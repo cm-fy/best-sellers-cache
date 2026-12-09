@@ -2,7 +2,9 @@ name: Update Best Sellers Caches
 
 on:
   schedule:
-    # Run every Saturday at 06:00 UTC (captures PublishNews Nielsen weekly update)
+    # Run daily at 09:00 UTC (captures BookBub daily deals + PublishNews updates)
+    - cron: '0 9 * * *'
+    # Also run Saturday at 06:00 UTC (captures PublishNews Nielsen weekly update)
     - cron: '0 6 * * 6'
   workflow_dispatch:
     inputs:
@@ -42,7 +44,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A publishnews/
+          git add -A publishnews/ bookbub/
           if git diff --cached --quiet; then
             echo "No cache updates detected."
           else
