@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "nonfiction",
   "category": "BookBub: General Nonfiction",
-  "updated_at": "2026-12-09T12:42:49.656356+00:00",
+  "updated_at": "2026-12-11T02:11:01.171006+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Things That Make Us [Sic]",
+      "author": "Martha Brockenbrough",
+      "authors": "Martha Brockenbrough",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796147165/pro_pbid_505137.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796147165/pro_pbid_505137.jpg",
+      "source_url": "https://www.bookbub.com/books/things-that-make-us-sic-by-martha-brockenbrough",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/things-that-make-us-sic-by-martha-brockenbrough"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "How the Scots Invented the Modern World",
+      "author": "Arthur Herman",
+      "authors": "Arthur Herman",
+      "publisher": "$2.99 (was $9.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "This “lively and informative” New York Times bestseller ( Library Journal ) chronicles the history of Scotland and its role in the making of our world today. “Herman’s book tells an exciting story with gusto… Its range and narrative verve make it an entertaining and illuminating read” ( The Sunday Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “lively and informative” New York Times bestseller ( Library Journal ) chronicles the history of Scotland and its role in the making of our world today. “Herman’s book tells an exciting story with gusto… Its range and narrative verve make it an entertaining and illuminating read” ( The Sunday Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “lively and informative” New York Times bestseller ( Library Journal ) chronicles the history of Scotland and its role in the making of our world today. “Herman’s book tells an exciting story with gusto… Its range and narrative verve make it an entertaining and illuminating read” ( The Sunday Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309651/pro_pbid_13448.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309651/pro_pbid_13448.jpg",
+      "source_url": "https://www.bookbub.com/books/how-the-scots-invented-the-modern-world-by-arthur-herman",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/how-the-scots-invented-the-modern-world-by-arthur-herman"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -480,66 +540,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-million-word-crossword-dictionary-by-daniel-stark-and-stanley-newman"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 17,
-      "rank_str": "17",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Best of All Possible Worlds",
-      "author": "Steven Nadler",
-      "authors": "Steven Nadler",
-      "publisher": "$1.99 (was $17.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "Why is there so much suffering in the world? This fascinating read sheds light on the friendship between three influential philosophers in 1670s Paris — and their quest to understand the nature of evil and more. “I can’t imagine a better guide to 17th-century philosophical thought” ( The Washington Post ).\n\nAvailable on: Amazon",
-      "summary": "Why is there so much suffering in the world? This fascinating read sheds light on the friendship between three influential philosophers in 1670s Paris — and their quest to understand the nature of evil and more. “I can’t imagine a better guide to 17th-century philosophical thought” ( The Washington Post ).\n\nAvailable on: Amazon",
-      "blurb": "Why is there so much suffering in the world? This fascinating read sheds light on the friendship between three influential philosophers in 1670s Paris — and their quest to understand the nature of evil and more. “I can’t imagine a better guide to 17th-century philosophical thought” ( The Washington Post ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792084363/pro_pbid_656193.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792084363/pro_pbid_656193.jpg",
-      "source_url": "https://www.bookbub.com/books/the-best-of-all-possible-worlds-by-steven-nadler",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-best-of-all-possible-worlds-by-steven-nadler"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 18,
-      "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Around the World in 80 Words",
-      "author": "Paul Anthony Jones",
-      "authors": "Paul Anthony Jones",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "Are Great Danes actually Danish? Where do Brazil nuts come from? An etymologist offers a fascinating linguistic tour of the world in this essential book that illuminates the stories and places behind common English words and phrases. “Fabulous and erudite… Logophiles will have a ball” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "summary": "Are Great Danes actually Danish? Where do Brazil nuts come from? An etymologist offers a fascinating linguistic tour of the world in this essential book that illuminates the stories and places behind common English words and phrases. “Fabulous and erudite… Logophiles will have a ball” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "blurb": "Are Great Danes actually Danish? Where do Brazil nuts come from? An etymologist offers a fascinating linguistic tour of the world in this essential book that illuminates the stories and places behind common English words and phrases. “Fabulous and erudite… Logophiles will have a ball” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793974021/pro_pbid_5160336.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793974021/pro_pbid_5160336.jpg",
-      "source_url": "https://www.bookbub.com/books/around-the-world-in-80-words-by-paul-anthony-jones",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/around-the-world-in-80-words-by-paul-anthony-jones"
         }
       ],
       "sales": ""

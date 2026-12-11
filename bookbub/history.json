@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "history",
   "category": "BookBub: History",
-  "updated_at": "2026-12-09T12:42:49.656356+00:00",
+  "updated_at": "2026-12-11T02:11:01.171006+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Fire in the Lake",
+      "author": "Frances FitzGerald",
+      "authors": "Frances FitzGerald",
+      "publisher": "$1.99 (was $11.49)",
+      "category": "BookBub: History",
+      "description": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
+      "source_url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "President Garfield: From Radical to Unifier",
+      "author": "C. W. Goodyear",
+      "authors": "C. W. Goodyear",
+      "publisher": "$2.99 (was $16.99)",
+      "category": "BookBub: History",
+      "description": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
+      "source_url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Inheritance",
+      "author": "Janet Reitman",
+      "authors": "Janet Reitman",
+      "publisher": "$5.99 (was $13.99)",
+      "category": "BookBub: History",
+      "description": "With this “landmark” new release ( Publishers Weekly ), a New York Times bestselling writer delivers a must-read “origin story for the present” ( The New York Times ). Tracing the lives of nine disparate Americans over three decades — including a young attorney and an FBI agent — this “swift-moving, expertly told” narrative history ( Kirkus Reviews ) paints a poignant portrait of the modern United States.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "With this “landmark” new release ( Publishers Weekly ), a New York Times bestselling writer delivers a must-read “origin story for the present” ( The New York Times ). Tracing the lives of nine disparate Americans over three decades — including a young attorney and an FBI agent — this “swift-moving, expertly told” narrative history ( Kirkus Reviews ) paints a poignant portrait of the modern United States.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "With this “landmark” new release ( Publishers Weekly ), a New York Times bestselling writer delivers a must-read “origin story for the present” ( The New York Times ). Tracing the lives of nine disparate Americans over three decades — including a young attorney and an FBI agent — this “swift-moving, expertly told” narrative history ( Kirkus Reviews ) paints a poignant portrait of the modern United States.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655438/pro_pbid_6988005.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655438/pro_pbid_6988005.jpg",
+      "source_url": "https://www.bookbub.com/books/the-inheritance-by-janet-reitman",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-inheritance-by-janet-reitman"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "How the Scots Invented the Modern World",
+      "author": "Arthur Herman",
+      "authors": "Arthur Herman",
+      "publisher": "$2.99 (was $9.99)",
+      "category": "BookBub: History",
+      "description": "This “lively and informative” New York Times bestseller ( Library Journal ) chronicles the history of Scotland and its role in the making of our world today. “Herman’s book tells an exciting story with gusto… Its range and narrative verve make it an entertaining and illuminating read” ( The Sunday Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “lively and informative” New York Times bestseller ( Library Journal ) chronicles the history of Scotland and its role in the making of our world today. “Herman’s book tells an exciting story with gusto… Its range and narrative verve make it an entertaining and illuminating read” ( The Sunday Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “lively and informative” New York Times bestseller ( Library Journal ) chronicles the history of Scotland and its role in the making of our world today. “Herman’s book tells an exciting story with gusto… Its range and narrative verve make it an entertaining and illuminating read” ( The Sunday Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309651/pro_pbid_13448.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309651/pro_pbid_13448.jpg",
+      "source_url": "https://www.bookbub.com/books/how-the-scots-invented-the-modern-world-by-arthur-herman",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/how-the-scots-invented-the-modern-world-by-arthur-herman"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,38 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The History of Money",
-      "author": "David McWilliams",
-      "authors": "David McWilliams",
-      "publisher": "$2.99 (was $16.99)",
-      "category": "BookBub: History",
-      "description": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739203506/pro_pbid_6413252.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739203506/pro_pbid_6413252.jpg",
-      "source_url": "https://www.bookbub.com/books/the-history-of-money-by-david-mcwilliams",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-history-of-money-by-david-mcwilliams"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,38 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The History of Money",
+      "author": "David McWilliams",
+      "authors": "David McWilliams",
+      "publisher": "$2.99 (was $16.99)",
+      "category": "BookBub: History",
+      "description": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739203506/pro_pbid_6413252.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739203506/pro_pbid_6413252.jpg",
+      "source_url": "https://www.bookbub.com/books/the-history-of-money-by-david-mcwilliams",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-history-of-money-by-david-mcwilliams"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,38 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Doom 34",
-      "author": "Trey Morriss",
-      "authors": "Trey Morriss",
-      "publisher": "$1.99 (was $18.99)",
-      "category": "BookBub: History",
-      "description": "Launching Operation Desert Storm, 57 airmen — only one of whom had combat experience — were chosen to fly aging B-52s on a nonstop, out-and-back strike. This read chronicles their top secret mission that’s considered one of the most dangerous in US Air Force history.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Launching Operation Desert Storm, 57 airmen — only one of whom had combat experience — were chosen to fly aging B-52s on a nonstop, out-and-back strike. This read chronicles their top secret mission that’s considered one of the most dangerous in US Air Force history.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Launching Operation Desert Storm, 57 airmen — only one of whom had combat experience — were chosen to fly aging B-52s on a nonstop, out-and-back strike. This read chronicles their top secret mission that’s considered one of the most dangerous in US Air Force history.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794947894/pro_pbid_6836010.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794947894/pro_pbid_6836010.jpg",
-      "source_url": "https://www.bookbub.com/books/doom-34-by-trey-morriss",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/doom-34-by-trey-morriss"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -496,9 +586,9 @@
       "authors": "Frank McLynn",
       "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: History",
-      "description": "The year 1759 brought a wave of victories for the British that would transform the culture, language, and government of North America. From a New York Times bestselling author, this “splendidly narrated” account “will enthrall all lovers of history told well” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "The year 1759 brought a wave of victories for the British that would transform the culture, language, and government of North America. From a New York Times bestselling author, this “splendidly narrated” account “will enthrall all lovers of history told well” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "The year 1759 brought a wave of victories for the British that would transform the culture, language, and government of North America. From a New York Times bestselling author, this “splendidly narrated” account “will enthrall all lovers of history told well” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "The year 1759 brought a wave of victories for the British that would transform the culture, language, and government of North America. From a New York Times bestselling author, this “splendidly narrated” account “will enthrall all lovers of history told well” ( Publishers Weekly starred review).\n\nAvailable on: Amazon",
+      "summary": "The year 1759 brought a wave of victories for the British that would transform the culture, language, and government of North America. From a New York Times bestselling author, this “splendidly narrated” account “will enthrall all lovers of history told well” ( Publishers Weekly starred review).\n\nAvailable on: Amazon",
+      "blurb": "The year 1759 brought a wave of victories for the British that would transform the culture, language, and government of North America. From a New York Times bestselling author, this “splendidly narrated” account “will enthrall all lovers of history told well” ( Publishers Weekly starred review).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -515,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -526,9 +616,9 @@
       "authors": "Max Hastings",
       "publisher": "$1.99 (was $19.99)",
       "category": "BookBub: History",
-      "description": "In June 1944, Germany’s 2nd SS Panzer Division rampaged across France. This “gripping blend of narrative and investigation” ( Evening Standard ) from a New York Times bestselling author offers a grim, compelling account of a World War II atrocity, perpetrated by an elite Nazi armor unit.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In June 1944, Germany’s 2nd SS Panzer Division rampaged across France. This “gripping blend of narrative and investigation” ( Evening Standard ) from a New York Times bestselling author offers a grim, compelling account of a World War II atrocity, perpetrated by an elite Nazi armor unit.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In June 1944, Germany’s 2nd SS Panzer Division rampaged across France. This “gripping blend of narrative and investigation” ( Evening Standard ) from a New York Times bestselling author offers a grim, compelling account of a World War II atrocity, perpetrated by an elite Nazi armor unit.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In June 1944, Germany’s 2nd SS Panzer Division rampaged across France. This “gripping blend of narrative and investigation” ( Evening Standard ) from a New York Times bestselling author offers a grim, compelling account of a World War II atrocity, perpetrated by an elite Nazi armor unit.\n\nAvailable on: Amazon",
+      "summary": "In June 1944, Germany’s 2nd SS Panzer Division rampaged across France. This “gripping blend of narrative and investigation” ( Evening Standard ) from a New York Times bestselling author offers a grim, compelling account of a World War II atrocity, perpetrated by an elite Nazi armor unit.\n\nAvailable on: Amazon",
+      "blurb": "In June 1944, Germany’s 2nd SS Panzer Division rampaged across France. This “gripping blend of narrative and investigation” ( Evening Standard ) from a New York Times bestselling author offers a grim, compelling account of a World War II atrocity, perpetrated by an elite Nazi armor unit.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -545,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,38 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Runaway America",
-      "author": "David Waldstreicher",
-      "authors": "David Waldstreicher",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: History",
-      "description": "This “intricately detailed” biography ( Chicago Sun-Times ) offers a nuanced look at the life of Benjamin Franklin — from his early years in indentured servitude to his printing empire’s complicity in slavery. “One of the freshest, most original books written about America’s ‘best-known colonist and revolutionary’” ( The New York Sun ).\n\nAvailable on: Amazon",
-      "summary": "This “intricately detailed” biography ( Chicago Sun-Times ) offers a nuanced look at the life of Benjamin Franklin — from his early years in indentured servitude to his printing empire’s complicity in slavery. “One of the freshest, most original books written about America’s ‘best-known colonist and revolutionary’” ( The New York Sun ).\n\nAvailable on: Amazon",
-      "blurb": "This “intricately detailed” biography ( Chicago Sun-Times ) offers a nuanced look at the life of Benjamin Franklin — from his early years in indentured servitude to his printing empire’s complicity in slavery. “One of the freshest, most original books written about America’s ‘best-known colonist and revolutionary’” ( The New York Sun ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795092795/pro_pbid_560543.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795092795/pro_pbid_560543.jpg",
-      "source_url": "https://www.bookbub.com/books/runaway-america-by-david-waldstreicher",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/runaway-america-by-david-waldstreicher"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

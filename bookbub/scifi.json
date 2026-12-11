@@ -2,11 +2,161 @@
   "source": "BookBub Deals",
   "slug": "scifi",
   "category": "BookBub: Science Fiction",
-  "updated_at": "2026-12-09T12:42:49.656356+00:00",
+  "updated_at": "2026-12-11T02:11:01.171006+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Warhorse",
+      "author": "Timothy Zahn",
+      "authors": "Timothy Zahn",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "From a #1 New York Times bestselling and Hugo Award–winning author: Only the Tampy aliens can understand and tame the telekinetic space horses. With human poachers desperate to control the majestic creatures, two species find themselves on the brink of war in this riveting sci-fi read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a #1 New York Times bestselling and Hugo Award–winning author: Only the Tampy aliens can understand and tame the telekinetic space horses. With human poachers desperate to control the majestic creatures, two species find themselves on the brink of war in this riveting sci-fi read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a #1 New York Times bestselling and Hugo Award–winning author: Only the Tampy aliens can understand and tame the telekinetic space horses. With human poachers desperate to control the majestic creatures, two species find themselves on the brink of war in this riveting sci-fi read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796147091/pro_pbid_14146.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796147091/pro_pbid_14146.jpg",
+      "source_url": "https://www.bookbub.com/books/warhorse-by-timothy-zahn",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/warhorse-by-timothy-zahn"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "We Were Soldiers",
+      "author": "Sean Robins",
+      "authors": "Sean Robins",
+      "publisher": "$0.99 (was $2.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "With humanity on the brink of starvation, Earth makes a devil’s bargain with a powerful alien empire: In exchange for the technology that could mean survival, they sign all their soldiers over. Mark Calder and his squad are dropped into one near-hopeless intergalactic mission after another in this action-packed series starter!\n\nAvailable on: Amazon",
+      "summary": "With humanity on the brink of starvation, Earth makes a devil’s bargain with a powerful alien empire: In exchange for the technology that could mean survival, they sign all their soldiers over. Mark Calder and his squad are dropped into one near-hopeless intergalactic mission after another in this action-packed series starter!\n\nAvailable on: Amazon",
+      "blurb": "With humanity on the brink of starvation, Earth makes a devil’s bargain with a powerful alien empire: In exchange for the technology that could mean survival, they sign all their soldiers over. Mark Calder and his squad are dropped into one near-hopeless intergalactic mission after another in this action-packed series starter!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794513620/pro_pbid_7080008.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794513620/pro_pbid_7080008.jpg",
+      "source_url": "https://www.bookbub.com/books/we-were-soldiers-by-sean-robins",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/we-were-soldiers-by-sean-robins"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "We Burned So Bright",
+      "author": "TJ Klune",
+      "authors": "TJ Klune",
+      "publisher": "$6.99 (was $13.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "The author of The House in the Cerulean Sea has crafted a New York Times bestselling “masterpiece” ( Daily Mail ) that’s sure to touch hearts with its “warm and cozy story” ( Booklist ). The end of the world in sight, an elderly couple embarks on one last road trip to settle unfinished business! Travel with them from Maine to the Pacific Northwest in this “beautiful” ( Publishers Weekly ) and “powerful” novel ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "The author of The House in the Cerulean Sea has crafted a New York Times bestselling “masterpiece” ( Daily Mail ) that’s sure to touch hearts with its “warm and cozy story” ( Booklist ). The end of the world in sight, an elderly couple embarks on one last road trip to settle unfinished business! Travel with them from Maine to the Pacific Northwest in this “beautiful” ( Publishers Weekly ) and “powerful” novel ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "The author of The House in the Cerulean Sea has crafted a New York Times bestselling “masterpiece” ( Daily Mail ) that’s sure to touch hearts with its “warm and cozy story” ( Booklist ). The end of the world in sight, an elderly couple embarks on one last road trip to settle unfinished business! Travel with them from Maine to the Pacific Northwest in this “beautiful” ( Publishers Weekly ) and “powerful” novel ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758718372/pro_pbid_6573773.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758718372/pro_pbid_6573773.jpg",
+      "source_url": "https://www.bookbub.com/books/we-burned-so-bright-by-tj-klune-2025-04-22",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/we-burned-so-bright-by-tj-klune-2025-04-22"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Gemini Finding",
+      "author": "John Lallier",
+      "authors": "John Lallier",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "Captain Christopher Ryan and the crew of the starship Republic must investigate the ruthless, alien Rrennak Imperium and the oppressed humans who live under its control — but Ryan and his crew are about to make an astonishing discovery. Can they survive long enough to tell the tale? An exciting sci-fi adventure!\n\nAvailable on: Amazon",
+      "summary": "Captain Christopher Ryan and the crew of the starship Republic must investigate the ruthless, alien Rrennak Imperium and the oppressed humans who live under its control — but Ryan and his crew are about to make an astonishing discovery. Can they survive long enough to tell the tale? An exciting sci-fi adventure!\n\nAvailable on: Amazon",
+      "blurb": "Captain Christopher Ryan and the crew of the starship Republic must investigate the ruthless, alien Rrennak Imperium and the oppressed humans who live under its control — but Ryan and his crew are about to make an astonishing discovery. Can they survive long enough to tell the tale? An exciting sci-fi adventure!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759934969/pro_pbid_6826186.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759934969/pro_pbid_6826186.jpg",
+      "source_url": "https://www.bookbub.com/books/the-gemini-finding-by-john-lallier",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-gemini-finding-by-john-lallier"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Battlestations",
+      "author": "Daniel Gibbs",
+      "authors": "Daniel Gibbs",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
+      "summary": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
+      "blurb": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742298598/pro_pbid_6476320.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742298598/pro_pbid_6476320.jpg",
+      "source_url": "https://www.bookbub.com/books/battlestations-by-daniel-gibbs",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/battlestations-by-daniel-gibbs"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,38 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Pilgrims",
-      "author": "M. R.  Leonard",
-      "authors": "M. R.  Leonard",
-      "publisher": "Free! (was $5.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "When aliens are sighted approaching Earth, an out-of-work Latin teacher is recruited to translate. But are these enigmatic visitors being completely honest? Humanity’s fate rests in one man’s hands in this absorbing first-contact story that “balances big-idea science fiction with thriller-like pacing” (Christopher Ruocchio).\n\nAvailable on: Amazon",
-      "summary": "When aliens are sighted approaching Earth, an out-of-work Latin teacher is recruited to translate. But are these enigmatic visitors being completely honest? Humanity’s fate rests in one man’s hands in this absorbing first-contact story that “balances big-idea science fiction with thriller-like pacing” (Christopher Ruocchio).\n\nAvailable on: Amazon",
-      "blurb": "When aliens are sighted approaching Earth, an out-of-work Latin teacher is recruited to translate. But are these enigmatic visitors being completely honest? Humanity’s fate rests in one man’s hands in this absorbing first-contact story that “balances big-idea science fiction with thriller-like pacing” (Christopher Ruocchio).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796664833/pro_pbid_6362778.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796664833/pro_pbid_6362778.jpg",
-      "source_url": "https://www.bookbub.com/books/pilgrims-by-m-r-leonard",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/pilgrims-by-m-r-leonard"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,38 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "True Winter",
-      "author": "Q.K. Petty",
-      "authors": "Q.K. Petty",
-      "publisher": "$0.99 (was $1.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Half a millennia ago, a powerful ancient relic known as the Chains of Peter vanished. When the artifact resurfaces in Alabama, investigator Eden ropes her estranged half brother into hunting it down before a shadowy society can claim it for their dark plans… This page-turning urban fantasy is first in a series!\n\nAvailable on: Amazon",
-      "summary": "Half a millennia ago, a powerful ancient relic known as the Chains of Peter vanished. When the artifact resurfaces in Alabama, investigator Eden ropes her estranged half brother into hunting it down before a shadowy society can claim it for their dark plans… This page-turning urban fantasy is first in a series!\n\nAvailable on: Amazon",
-      "blurb": "Half a millennia ago, a powerful ancient relic known as the Chains of Peter vanished. When the artifact resurfaces in Alabama, investigator Eden ropes her estranged half brother into hunting it down before a shadowy society can claim it for their dark plans… This page-turning urban fantasy is first in a series!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796133139/pro_pbid_5198044.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796133139/pro_pbid_5198044.jpg",
-      "source_url": "https://www.bookbub.com/books/true-winter-by-q-k-petty",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/true-winter-by-q-k-petty"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -556,9 +646,9 @@
       "authors": "Chuck Wendig",
       "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: Science Fiction",
-      "description": "From a New York Times bestselling author comes a novel perfect for fans of Michael Crichton and Neal Stephenson! When five rebellious hackers are forced to work for the government, they stumble across a dangerous NSA program that threatens the entire world. “Smart, timely, electrifying” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "From a New York Times bestselling author comes a novel perfect for fans of Michael Crichton and Neal Stephenson! When five rebellious hackers are forced to work for the government, they stumble across a dangerous NSA program that threatens the entire world. “Smart, timely, electrifying” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "From a New York Times bestselling author comes a novel perfect for fans of Michael Crichton and Neal Stephenson! When five rebellious hackers are forced to work for the government, they stumble across a dangerous NSA program that threatens the entire world. “Smart, timely, electrifying” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "description": "From a New York Times bestselling author comes a novel perfect for fans of Michael Crichton and Neal Stephenson! When five rebellious hackers are forced to work for the government, they stumble across a dangerous NSA program that threatens the entire world. “Smart, timely, electrifying” (NPR).\n\nAvailable on: Amazon",
+      "summary": "From a New York Times bestselling author comes a novel perfect for fans of Michael Crichton and Neal Stephenson! When five rebellious hackers are forced to work for the government, they stumble across a dangerous NSA program that threatens the entire world. “Smart, timely, electrifying” (NPR).\n\nAvailable on: Amazon",
+      "blurb": "From a New York Times bestselling author comes a novel perfect for fans of Michael Crichton and Neal Stephenson! When five rebellious hackers are forced to work for the government, they stumble across a dangerous NSA program that threatens the entire world. “Smart, timely, electrifying” (NPR).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -575,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1170,96 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/world-gone-down-by-benton-ford"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Space Colony One: Books 1–3",
-      "author": "J.J. Green",
-      "authors": "J.J. Green",
-      "publisher": "Free! (was $9.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Earth’s first deep space colonists finally reach their destination after centuries en route — but their new world is full of dangers… Can Ethan survive long enough to secure humanity’s future? A compelling sci-fi box set with over 1,300 five-star ratings on Amazon.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Earth’s first deep space colonists finally reach their destination after centuries en route — but their new world is full of dangers… Can Ethan survive long enough to secure humanity’s future? A compelling sci-fi box set with over 1,300 five-star ratings on Amazon.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Earth’s first deep space colonists finally reach their destination after centuries en route — but their new world is full of dangers… Can Ethan survive long enough to secure humanity’s future? A compelling sci-fi box set with over 1,300 five-star ratings on Amazon.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1773140235/pro_pbid_4967726.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1773140235/pro_pbid_4967726.jpg",
-      "source_url": "https://www.bookbub.com/books/space-colony-one-books-1-3-by-j-j-green",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/space-colony-one-books-1-3-by-j-j-green"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Roy",
-      "author": "Zachry Wheeler",
-      "authors": "Zachry Wheeler",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Roy’s bad decision is about to turn the universe upside down! When a lonely plumber accidentally jeopardizes a vast space station, interstellar chaos ensues… A sidesplitting sci-fi adventure for fans of The Hitchhiker’s Guide to the Galaxy .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Roy’s bad decision is about to turn the universe upside down! When a lonely plumber accidentally jeopardizes a vast space station, interstellar chaos ensues… A sidesplitting sci-fi adventure for fans of The Hitchhiker’s Guide to the Galaxy .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Roy’s bad decision is about to turn the universe upside down! When a lonely plumber accidentally jeopardizes a vast space station, interstellar chaos ensues… A sidesplitting sci-fi adventure for fans of The Hitchhiker’s Guide to the Galaxy .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1735988416/pro_pbid_4818883.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1735988416/pro_pbid_4818883.jpg",
-      "source_url": "https://www.bookbub.com/books/roy-by-zachry-wheeler",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/roy-by-zachry-wheeler"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Galaxy of Heroes",
-      "author": "Gus Flory",
-      "authors": "Gus Flory",
-      "publisher": "Free! (was Free!)",
-      "category": "BookBub: Science Fiction",
-      "description": "In the far future, humanity has spread across the galaxies — for better or worse. When a reckless captain, a weary soldier, a fiery fighter pilot, and an indestructible cyborg cross paths, they have a chance to change the arc of the universe… if they can survive a shared threat. An action-packed space opera!\n\nAvailable on: Barnes & Noble",
-      "summary": "In the far future, humanity has spread across the galaxies — for better or worse. When a reckless captain, a weary soldier, a fiery fighter pilot, and an indestructible cyborg cross paths, they have a chance to change the arc of the universe… if they can survive a shared threat. An action-packed space opera!\n\nAvailable on: Barnes & Noble",
-      "blurb": "In the far future, humanity has spread across the galaxies — for better or worse. When a reckless captain, a weary soldier, a fiery fighter pilot, and an indestructible cyborg cross paths, they have a chance to change the arc of the universe… if they can survive a shared threat. An action-packed space opera!\n\nAvailable on: Barnes & Noble",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1741011605/pro_pbid_3556651.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1741011605/pro_pbid_3556651.jpg",
-      "source_url": "https://www.bookbub.com/books/galaxy-of-heroes-by-gus-flory-2017-07-16",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/galaxy-of-heroes-by-gus-flory-2017-07-16"
         }
       ],
       "sales": ""

@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "ya",
   "category": "BookBub: Teen & Young Adult",
-  "updated_at": "2026-12-09T12:42:49.656356+00:00",
+  "updated_at": "2026-12-11T02:11:01.171006+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Everything, Everything",
+      "author": "Nicola Yoon",
+      "authors": "Nicola Yoon",
+      "publisher": "$1.99 (was $6.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605235/pro_pbid_826331.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605235/pro_pbid_826331.jpg",
+      "source_url": "https://www.bookbub.com/books/everything-everything-by-nicola-yoon",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/everything-everything-by-nicola-yoon"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "If I Fix You",
+      "author": "Abigail Johnson",
+      "authors": "Abigail Johnson",
+      "publisher": "$1.99 (was $7.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "“Heartfelt and romantic! Read it!” (Kasie West). After her mother leaves their family, 16-year-old Jill struggles to move forward — and navigates her feelings for two different boys. “A nuanced take on learning to fix yourself rather than fixing others” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Heartfelt and romantic! Read it!” (Kasie West). After her mother leaves their family, 16-year-old Jill struggles to move forward — and navigates her feelings for two different boys. “A nuanced take on learning to fix yourself rather than fixing others” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Heartfelt and romantic! Read it!” (Kasie West). After her mother leaves their family, 16-year-old Jill struggles to move forward — and navigates her feelings for two different boys. “A nuanced take on learning to fix yourself rather than fixing others” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796312117/pro_pbid_3435524.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796312117/pro_pbid_3435524.jpg",
+      "source_url": "https://www.bookbub.com/books/if-i-fix-you-by-abigail-johnson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/if-i-fix-you-by-abigail-johnson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "One of Us Is Lying",
+      "author": "Karen M. McManus",
+      "authors": "Karen M. McManus",
+      "publisher": "$1.99 (was $5.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796722585/pro_pbid_3618037.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796722585/pro_pbid_3618037.jpg",
+      "source_url": "https://www.bookbub.com/books/one-of-us-is-lying-by-karen-m-mcmanus",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/one-of-us-is-lying-by-karen-m-mcmanus"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Carlswick Affair",
+      "author": "SL Beaumont",
+      "authors": "SL Beaumont",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "While investigating her great-aunt’s suspicious death, Stephanie stumbles upon another puzzling mystery — and crosses paths with handsome guitarist James. But as Stephanie searches for the truth, someone is determined to stop her… A captivating tale filled with action, suspense, and romance!\n\nAvailable on: Amazon",
+      "summary": "While investigating her great-aunt’s suspicious death, Stephanie stumbles upon another puzzling mystery — and crosses paths with handsome guitarist James. But as Stephanie searches for the truth, someone is determined to stop her… A captivating tale filled with action, suspense, and romance!\n\nAvailable on: Amazon",
+      "blurb": "While investigating her great-aunt’s suspicious death, Stephanie stumbles upon another puzzling mystery — and crosses paths with handsome guitarist James. But as Stephanie searches for the truth, someone is determined to stop her… A captivating tale filled with action, suspense, and romance!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795519354/pro_pbid_4257933.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795519354/pro_pbid_4257933.jpg",
+      "source_url": "https://www.bookbub.com/books/the-carlswick-affair-by-sl-beaumont",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-carlswick-affair-by-sl-beaumont"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,38 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "As Old as Time",
-      "author": "Liz Braswell",
-      "authors": "Liz Braswell",
-      "publisher": "$1.99 (was $5.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "A mesmerizing fairy tale retelling from a New York Times bestselling author: Belle discovers that it was her mother who enchanted the Beast. But what does that mean about her past… or her future with the cursed prince? With over 14,300 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
-      "summary": "A mesmerizing fairy tale retelling from a New York Times bestselling author: Belle discovers that it was her mother who enchanted the Beast. But what does that mean about her past… or her future with the cursed prince? With over 14,300 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
-      "blurb": "A mesmerizing fairy tale retelling from a New York Times bestselling author: Belle discovers that it was her mother who enchanted the Beast. But what does that mean about her past… or her future with the cursed prince? With over 14,300 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795614257/pro_pbid_3678601.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795614257/pro_pbid_3678601.jpg",
-      "source_url": "https://www.bookbub.com/books/as-old-as-time-by-liz-braswell",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/as-old-as-time-by-liz-braswell"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -376,9 +466,9 @@
       "authors": "Lucas Flint",
       "publisher": "Free! (was $9.99)",
       "category": "BookBub: Teen & Young Adult",
-      "description": "A fast-paced box set! As the son of a legendary hero, 17-year-old Kevin must master his powers — and learn to rely on a team — as he faces a bully’s supervillain dad, a dangerous conspiracy, and a planetary crisis.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A fast-paced box set! As the son of a legendary hero, 17-year-old Kevin must master his powers — and learn to rely on a team — as he faces a bully’s supervillain dad, a dangerous conspiracy, and a planetary crisis.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A fast-paced box set! As the son of a legendary hero, 17-year-old Kevin must master his powers — and learn to rely on a team — as he faces a bully’s supervillain dad, a dangerous conspiracy, and a planetary crisis.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A fast-paced box set! As the son of a legendary hero, 17-year-old Kevin must master his powers — and learn to rely on a team — as he faces a bully’s supervillain dad, a dangerous conspiracy, and a planetary crisis.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A fast-paced box set! As the son of a legendary hero, 17-year-old Kevin must master his powers — and learn to rely on a team — as he faces a bully’s supervillain dad, a dangerous conspiracy, and a planetary crisis.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A fast-paced box set! As the son of a legendary hero, 17-year-old Kevin must master his powers — and learn to rely on a team — as he faces a bully’s supervillain dad, a dangerous conspiracy, and a planetary crisis.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,38 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "This Ravenous Fate",
-      "author": "Hayley Dennings",
-      "authors": "Hayley Dennings",
-      "publisher": "$1.99 (was $8.45)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "A “bewitching” New York Times bestseller ( Publishers Weekly ): In Jazz Age Harlem, Elise’s family hunts once-human vampires known as reapers — but she must team up with her ex–best friend, reaper Layla, to solve a deadly mystery… “Deliciously dark and beautifully vicious” (#1 New York Times bestselling author Ava Reid).\n\nAvailable on: Amazon",
-      "summary": "A “bewitching” New York Times bestseller ( Publishers Weekly ): In Jazz Age Harlem, Elise’s family hunts once-human vampires known as reapers — but she must team up with her ex–best friend, reaper Layla, to solve a deadly mystery… “Deliciously dark and beautifully vicious” (#1 New York Times bestselling author Ava Reid).\n\nAvailable on: Amazon",
-      "blurb": "A “bewitching” New York Times bestseller ( Publishers Weekly ): In Jazz Age Harlem, Elise’s family hunts once-human vampires known as reapers — but she must team up with her ex–best friend, reaper Layla, to solve a deadly mystery… “Deliciously dark and beautifully vicious” (#1 New York Times bestselling author Ava Reid).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1747338313/pro_pbid_5855231.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1747338313/pro_pbid_5855231.jpg",
-      "source_url": "https://www.bookbub.com/books/this-ravenous-fate-by-hayley-dennings",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/this-ravenous-fate-by-hayley-dennings"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -496,9 +556,9 @@
       "authors": "Frances Hardinge",
       "publisher": "$1.99 (was $7.99)",
       "category": "BookBub: Teen & Young Adult",
-      "description": "With over 8,100 five-star Goodreads ratings: In 19th-century Britain, Faith sets out to avenge her father’s death — with the help of a magical tree… “A murder mystery that dazzles at every level, shimmering all the more brightly the deeper down into it you go” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "With over 8,100 five-star Goodreads ratings: In 19th-century Britain, Faith sets out to avenge her father’s death — with the help of a magical tree… “A murder mystery that dazzles at every level, shimmering all the more brightly the deeper down into it you go” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "With over 8,100 five-star Goodreads ratings: In 19th-century Britain, Faith sets out to avenge her father’s death — with the help of a magical tree… “A murder mystery that dazzles at every level, shimmering all the more brightly the deeper down into it you go” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "With over 8,100 five-star Goodreads ratings: In 19th-century Britain, Faith sets out to avenge her father’s death — with the help of a magical tree… “A murder mystery that dazzles at every level, shimmering all the more brightly the deeper down into it you go” ( Chicago Tribune ).\n\nAvailable on: Amazon",
+      "summary": "With over 8,100 five-star Goodreads ratings: In 19th-century Britain, Faith sets out to avenge her father’s death — with the help of a magical tree… “A murder mystery that dazzles at every level, shimmering all the more brightly the deeper down into it you go” ( Chicago Tribune ).\n\nAvailable on: Amazon",
+      "blurb": "With over 8,100 five-star Goodreads ratings: In 19th-century Britain, Faith sets out to avenge her father’s death — with the help of a magical tree… “A murder mystery that dazzles at every level, shimmering all the more brightly the deeper down into it you go” ( Chicago Tribune ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -515,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,38 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Bring Me Your Midnight",
-      "author": "Rachel Griffin",
-      "authors": "Rachel Griffin",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "“Prepare to be bewitched” by this “devastatingly romantic and deliciously atmospheric” New York Times bestseller (Stephanie Garber)! Witch Tana was always meant to marry to secure a valuable alliance, until a fatal mistake brings her to Wolfe — who teaches her forbidden magic… With over 3,000 five-star Goodreads ratings!\n\nAvailable on: Amazon",
-      "summary": "“Prepare to be bewitched” by this “devastatingly romantic and deliciously atmospheric” New York Times bestseller (Stephanie Garber)! Witch Tana was always meant to marry to secure a valuable alliance, until a fatal mistake brings her to Wolfe — who teaches her forbidden magic… With over 3,000 five-star Goodreads ratings!\n\nAvailable on: Amazon",
-      "blurb": "“Prepare to be bewitched” by this “devastatingly romantic and deliciously atmospheric” New York Times bestseller (Stephanie Garber)! Witch Tana was always meant to marry to secure a valuable alliance, until a fatal mistake brings her to Wolfe — who teaches her forbidden magic… With over 3,000 five-star Goodreads ratings!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1737025264/pro_pbid_5201002.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1737025264/pro_pbid_5201002.jpg",
-      "source_url": "https://www.bookbub.com/books/bring-me-your-midnight-by-rachel-griffin",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/bring-me-your-midnight-by-rachel-griffin"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -586,9 +616,9 @@
       "authors": "Melissa Holtz",
       "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: Teen & Young Adult",
-      "description": "Adopted when they were babies, twins Kelsey and Chase never knew their biological family. But when they learn they have an aunt named Sarah, they go stay on her mysterious farm — where Kelsey’s strange visions and nightmares grow more and more intense… A stunning fantasy filled with intrigue and romance!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Adopted when they were babies, twins Kelsey and Chase never knew their biological family. But when they learn they have an aunt named Sarah, they go stay on her mysterious farm — where Kelsey’s strange visions and nightmares grow more and more intense… A stunning fantasy filled with intrigue and romance!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Adopted when they were babies, twins Kelsey and Chase never knew their biological family. But when they learn they have an aunt named Sarah, they go stay on her mysterious farm — where Kelsey’s strange visions and nightmares grow more and more intense… A stunning fantasy filled with intrigue and romance!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Adopted when they were babies, twins Kelsey and Chase never knew their biological family. But when they learn they have an aunt named Sarah, they go stay on her mysterious farm — where Kelsey’s strange visions and nightmares grow more and more intense… A stunning fantasy filled with intrigue and romance!\n\nAvailable on: Amazon",
+      "summary": "Adopted when they were babies, twins Kelsey and Chase never knew their biological family. But when they learn they have an aunt named Sarah, they go stay on her mysterious farm — where Kelsey’s strange visions and nightmares grow more and more intense… A stunning fantasy filled with intrigue and romance!\n\nAvailable on: Amazon",
+      "blurb": "Adopted when they were babies, twins Kelsey and Chase never knew their biological family. But when they learn they have an aunt named Sarah, they go stay on her mysterious farm — where Kelsey’s strange visions and nightmares grow more and more intense… A stunning fantasy filled with intrigue and romance!\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -630,36 +660,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/seventh-mark-by-w-j-may-2026-11-25"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 22,
-      "rank_str": "22",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Party Games",
-      "author": "R.L. Stine",
-      "authors": "R.L. Stine",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "From the New York Times bestselling author of the Goosebumps series: Rachel Martin jumps at the chance to attend Brendan Fear’s birthday party at his family’s mysterious island estate — but soon, she’s plunged into a dangerous game… A “page-turning” tale “that proves why Stine’s books endure” ( School Library Journal ).\n\nAvailable on: Amazon",
-      "summary": "From the New York Times bestselling author of the Goosebumps series: Rachel Martin jumps at the chance to attend Brendan Fear’s birthday party at his family’s mysterious island estate — but soon, she’s plunged into a dangerous game… A “page-turning” tale “that proves why Stine’s books endure” ( School Library Journal ).\n\nAvailable on: Amazon",
-      "blurb": "From the New York Times bestselling author of the Goosebumps series: Rachel Martin jumps at the chance to attend Brendan Fear’s birthday party at his family’s mysterious island estate — but soon, she’s plunged into a dangerous game… A “page-turning” tale “that proves why Stine’s books endure” ( School Library Journal ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795015232/pro_pbid_755541.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795015232/pro_pbid_755541.jpg",
-      "source_url": "https://www.bookbub.com/books/party-games-by-r-l-stine",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/party-games-by-r-l-stine"
         }
       ],
       "sales": ""
