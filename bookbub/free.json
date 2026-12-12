@@ -2,11 +2,521 @@
   "source": "BookBub Deals",
   "slug": "free",
   "category": "BookBub: Free Ebooks",
-  "updated_at": "2026-12-11T02:11:01.171006+00:00",
+  "updated_at": "2026-12-12T01:59:53.335757+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Broken Lines",
+      "author": "James Hunt",
+      "authors": "James Hunt",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "In the chaotic aftermath of an electromagnetic pulse, Mike races hundreds of miles to his family’s cabin, hoping to find them there… An action-packed survival story with over 1,800 five-star ratings on Amazon!\n\nAvailable on: Amazon",
+      "summary": "In the chaotic aftermath of an electromagnetic pulse, Mike races hundreds of miles to his family’s cabin, hoping to find them there… An action-packed survival story with over 1,800 five-star ratings on Amazon!\n\nAvailable on: Amazon",
+      "blurb": "In the chaotic aftermath of an electromagnetic pulse, Mike races hundreds of miles to his family’s cabin, hoping to find them there… An action-packed survival story with over 1,800 five-star ratings on Amazon!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1746046326/pro_pbid_4514702.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1746046326/pro_pbid_4514702.jpg",
+      "source_url": "https://www.bookbub.com/books/broken-lines-by-james-hunt-2026-12-11",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/broken-lines-by-james-hunt-2026-12-11"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Firewall Hearts",
+      "author": "Peyton Lux",
+      "authors": "Peyton Lux",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "A sizzling first book in a series: Hired to resolve a company’s cybersecurity crisis, Riley never expected to fall for grumpy CEO and single dad Derrick. As long nights in his office ignite a sizzling attraction, their professional relationship becomes increasingly personal…\n\nAvailable on: Amazon",
+      "summary": "A sizzling first book in a series: Hired to resolve a company’s cybersecurity crisis, Riley never expected to fall for grumpy CEO and single dad Derrick. As long nights in his office ignite a sizzling attraction, their professional relationship becomes increasingly personal…\n\nAvailable on: Amazon",
+      "blurb": "A sizzling first book in a series: Hired to resolve a company’s cybersecurity crisis, Riley never expected to fall for grumpy CEO and single dad Derrick. As long nights in his office ignite a sizzling attraction, their professional relationship becomes increasingly personal…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1769272252/pro_pbid_7008285.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1769272252/pro_pbid_7008285.jpg",
+      "source_url": "https://www.bookbub.com/books/firewall-hearts-by-peyton-lux",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/firewall-hearts-by-peyton-lux"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Psync",
+      "author": "Zile Elliven",
+      "authors": "Zile Elliven",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "While struggling to make it through his first months of college, Eli begins to hear a voice in his head. Bossy, snarky, and very seductive, he doesn’t mind it… Then he meets the owner of the voice: a sexy fellow student who claims to be his fated mate!\n\nAvailable on: Amazon",
+      "summary": "While struggling to make it through his first months of college, Eli begins to hear a voice in his head. Bossy, snarky, and very seductive, he doesn’t mind it… Then he meets the owner of the voice: a sexy fellow student who claims to be his fated mate!\n\nAvailable on: Amazon",
+      "blurb": "While struggling to make it through his first months of college, Eli begins to hear a voice in his head. Bossy, snarky, and very seductive, he doesn’t mind it… Then he meets the owner of the voice: a sexy fellow student who claims to be his fated mate!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010468/pro_pbid_4875947.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010468/pro_pbid_4875947.jpg",
+      "source_url": "https://www.bookbub.com/books/psync-by-zile-elliven",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/psync-by-zile-elliven"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Society of Imaginary Friends",
+      "author": "Kristen Pham",
+      "authors": "Kristen Pham",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "After orphan Valerie’s supernatural powers endanger her life, she’s visited by her childhood imaginary friend — who whisks her away to a new life on a magical planet! Now, Valerie finds herself on a journey filled with love, adventure, and danger… A dazzling fantasy series starter!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "After orphan Valerie’s supernatural powers endanger her life, she’s visited by her childhood imaginary friend — who whisks her away to a new life on a magical planet! Now, Valerie finds herself on a journey filled with love, adventure, and danger… A dazzling fantasy series starter!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "After orphan Valerie’s supernatural powers endanger her life, she’s visited by her childhood imaginary friend — who whisks her away to a new life on a magical planet! Now, Valerie finds herself on a journey filled with love, adventure, and danger… A dazzling fantasy series starter!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796319418/pro_pbid_17668.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796319418/pro_pbid_17668.jpg",
+      "source_url": "https://www.bookbub.com/books/the-society-of-imaginary-friends-by-kristen-pham",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-society-of-imaginary-friends-by-kristen-pham"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Unforgiven",
+      "author": "Annie Dyer",
+      "authors": "Annie Dyer",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "A recently released series starter: When a woman is found murdered in Manchester’s canal network, Detective Sergeant Mia McAllister investigates. As bodies pile up and anonymous messages offer baffling clues, Mia must uncover what connects the victims before the killer strikes again.\n\nAvailable on: Amazon",
+      "summary": "A recently released series starter: When a woman is found murdered in Manchester’s canal network, Detective Sergeant Mia McAllister investigates. As bodies pile up and anonymous messages offer baffling clues, Mia must uncover what connects the victims before the killer strikes again.\n\nAvailable on: Amazon",
+      "blurb": "A recently released series starter: When a woman is found murdered in Manchester’s canal network, Detective Sergeant Mia McAllister investigates. As bodies pile up and anonymous messages offer baffling clues, Mia must uncover what connects the victims before the killer strikes again.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1785421530/pro_pbid_7218853.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1785421530/pro_pbid_7218853.jpg",
+      "source_url": "https://www.bookbub.com/books/the-unforgiven-by-annie-dyer",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-unforgiven-by-annie-dyer"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Edelweiss Heist",
+      "author": "Rachel Selle",
+      "authors": "Rachel Selle",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "When Agatha and her cousins discover a valuable ruby in a simple wooden toy from a holiday market, they must protect it from a group of jewel thieves. A riveting and educational middle grade mystery set in Germany over Christmastime!\n\nAvailable on: Amazon",
+      "summary": "When Agatha and her cousins discover a valuable ruby in a simple wooden toy from a holiday market, they must protect it from a group of jewel thieves. A riveting and educational middle grade mystery set in Germany over Christmastime!\n\nAvailable on: Amazon",
+      "blurb": "When Agatha and her cousins discover a valuable ruby in a simple wooden toy from a holiday market, they must protect it from a group of jewel thieves. A riveting and educational middle grade mystery set in Germany over Christmastime!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763550378/pro_pbid_6914809.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763550378/pro_pbid_6914809.jpg",
+      "source_url": "https://www.bookbub.com/books/the-edelweiss-heist-by-rachel-selle",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-edelweiss-heist-by-rachel-selle"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Lost In Wonder",
+      "author": "Matt Buonocore",
+      "authors": "Matt Buonocore",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "A poet shares his spiritual journey in this inspiring collection of verse which touches on healing, mindfulness, embracing love, and acting in service to others.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "A poet shares his spiritual journey in this inspiring collection of verse which touches on healing, mindfulness, embracing love, and acting in service to others.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "A poet shares his spiritual journey in this inspiring collection of verse which touches on healing, mindfulness, embracing love, and acting in service to others.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1741004803/pro_pbid_4558453.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1741004803/pro_pbid_4558453.jpg",
+      "source_url": "https://www.bookbub.com/books/lost-in-wonder-by-matt-buonocore",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/lost-in-wonder-by-matt-buonocore"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Live and Let Pie",
+      "author": "Adelaide Mills",
+      "authors": "Adelaide Mills",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Retired MI6 agent Betty Fletcher has traded espionage for baking in a quiet Cotswold village — until a deadly pie contest interrupts her peaceful retirement! With an innocent neighbor accused and a suspicious stranger asking questions, Betty must dust off her spy skills to catch a poisoner.\n\nAvailable on: Amazon",
+      "summary": "Retired MI6 agent Betty Fletcher has traded espionage for baking in a quiet Cotswold village — until a deadly pie contest interrupts her peaceful retirement! With an innocent neighbor accused and a suspicious stranger asking questions, Betty must dust off her spy skills to catch a poisoner.\n\nAvailable on: Amazon",
+      "blurb": "Retired MI6 agent Betty Fletcher has traded espionage for baking in a quiet Cotswold village — until a deadly pie contest interrupts her peaceful retirement! With an innocent neighbor accused and a suspicious stranger asking questions, Betty must dust off her spy skills to catch a poisoner.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010442/pro_pbid_7168274.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010442/pro_pbid_7168274.jpg",
+      "source_url": "https://www.bookbub.com/books/live-and-let-pie-by-adelaide-mills",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/live-and-let-pie-by-adelaide-mills"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Extraction",
+      "author": "Kate Voss",
+      "authors": "Kate Voss",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Nine years ago, Boyd and Thea had a fling that ended badly, and now she is in control of his and his K-9 Duffy’s future. So when Boyd trusts his dog and breaks the rules to locate a missing hiker, Thea is there taking notes — but someone is willing to kill to make sure no one reads them…\n\nAvailable on: Amazon",
+      "summary": "Nine years ago, Boyd and Thea had a fling that ended badly, and now she is in control of his and his K-9 Duffy’s future. So when Boyd trusts his dog and breaks the rules to locate a missing hiker, Thea is there taking notes — but someone is willing to kill to make sure no one reads them…\n\nAvailable on: Amazon",
+      "blurb": "Nine years ago, Boyd and Thea had a fling that ended badly, and now she is in control of his and his K-9 Duffy’s future. So when Boyd trusts his dog and breaks the rules to locate a missing hiker, Thea is there taking notes — but someone is willing to kill to make sure no one reads them…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794430348/pro_pbid_7343861.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794430348/pro_pbid_7343861.jpg",
+      "source_url": "https://www.bookbub.com/books/extraction-by-kate-voss",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/extraction-by-kate-voss"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The All-Blazing",
+      "author": "Sergei Evland",
+      "authors": "Sergei Evland",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "In a sharply divided land of magic, Randagar is an anomaly. With the magic of the woodland Cantars and the sturdy logic of the dwarves he grew up with, he is a formidable leader — but the casual brutality of his half brother could spell doom for the world itself… A captivating science fantasy novel.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "In a sharply divided land of magic, Randagar is an anomaly. With the magic of the woodland Cantars and the sturdy logic of the dwarves he grew up with, he is a formidable leader — but the casual brutality of his half brother could spell doom for the world itself… A captivating science fantasy novel.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "In a sharply divided land of magic, Randagar is an anomaly. With the magic of the woodland Cantars and the sturdy logic of the dwarves he grew up with, he is a formidable leader — but the casual brutality of his half brother could spell doom for the world itself… A captivating science fantasy novel.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010496/pro_pbid_7362735.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010496/pro_pbid_7362735.jpg",
+      "source_url": "https://www.bookbub.com/books/the-all-blazing-by-sergei-evland",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-all-blazing-by-sergei-evland"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 11,
+      "rank_str": "11",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Trouble with Whiskey",
+      "author": "Melissa Foster",
+      "authors": "Melissa Foster",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "From a New York Times bestselling author: As Billie and Dare grapple with a shared tragedy, he’s determined to make sure she doesn’t let life pass her by. When he gives her a little push in the right direction, can he convince her to take a chance on love too? First in a series starring the Whiskey siblings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author: As Billie and Dare grapple with a shared tragedy, he’s determined to make sure she doesn’t let life pass her by. When he gives her a little push in the right direction, can he convince her to take a chance on love too? First in a series starring the Whiskey siblings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author: As Billie and Dare grapple with a shared tragedy, he’s determined to make sure she doesn’t let life pass her by. When he gives her a little push in the right direction, can he convince her to take a chance on love too? First in a series starring the Whiskey siblings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739476286/pro_pbid_4904853.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739476286/pro_pbid_4904853.jpg",
+      "source_url": "https://www.bookbub.com/books/the-trouble-with-whiskey-by-melissa-foster",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-trouble-with-whiskey-by-melissa-foster"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 12,
+      "rank_str": "12",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Rite of Castles and Secrets",
+      "author": "Laura Greenwood",
+      "authors": "Laura Greenwood",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Book one in a series: After uncovering a shocking family secret, Beatrice must fend for herself as she navigates an unfamiliar and extravagant world. And one encounter with a handsome stranger turns into a deal with a vampire that will change her life forever…\n\nAvailable on: Amazon",
+      "summary": "Book one in a series: After uncovering a shocking family secret, Beatrice must fend for herself as she navigates an unfamiliar and extravagant world. And one encounter with a handsome stranger turns into a deal with a vampire that will change her life forever…\n\nAvailable on: Amazon",
+      "blurb": "Book one in a series: After uncovering a shocking family secret, Beatrice must fend for herself as she navigates an unfamiliar and extravagant world. And one encounter with a handsome stranger turns into a deal with a vampire that will change her life forever…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781282165/pro_pbid_6140234.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781282165/pro_pbid_6140234.jpg",
+      "source_url": "https://www.bookbub.com/books/rite-of-castles-and-secrets-by-laura-greenwood",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/rite-of-castles-and-secrets-by-laura-greenwood"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 13,
+      "rank_str": "13",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "An Unwitting Match",
+      "author": "Laura Beers",
+      "authors": "Laura Beers",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Still recovering from her father’s death, Lady Edwina Lockwood is loath to entertain guests at Brockhall Manor — but the handsome Earl of Hilgrove is dealing with his own loss. As they bond over their shared grief, will opening themselves to love heal them both? First in a series starring the Lockwood family!\n\nAvailable on: Amazon",
+      "summary": "Still recovering from her father’s death, Lady Edwina Lockwood is loath to entertain guests at Brockhall Manor — but the handsome Earl of Hilgrove is dealing with his own loss. As they bond over their shared grief, will opening themselves to love heal them both? First in a series starring the Lockwood family!\n\nAvailable on: Amazon",
+      "blurb": "Still recovering from her father’s death, Lady Edwina Lockwood is loath to entertain guests at Brockhall Manor — but the handsome Earl of Hilgrove is dealing with his own loss. As they bond over their shared grief, will opening themselves to love heal them both? First in a series starring the Lockwood family!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1719258343/pro_pbid_6109257.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1719258343/pro_pbid_6109257.jpg",
+      "source_url": "https://www.bookbub.com/books/an-unwitting-match-by-laura-beers",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/an-unwitting-match-by-laura-beers"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 14,
+      "rank_str": "14",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Revenge of the Mad Scientist",
+      "author": "Lara Nance",
+      "authors": "Lara Nance",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "This steampunk adventure kicks off page-turning sci-fi series! When Lady Arabella Trunkett’s father is kidnapped, she must embark on a perilous airship journey to save him. Can she thwart the plans of a mad scientist in time to prevent a devastating world war?\n\nAvailable on: Amazon",
+      "summary": "This steampunk adventure kicks off page-turning sci-fi series! When Lady Arabella Trunkett’s father is kidnapped, she must embark on a perilous airship journey to save him. Can she thwart the plans of a mad scientist in time to prevent a devastating world war?\n\nAvailable on: Amazon",
+      "blurb": "This steampunk adventure kicks off page-turning sci-fi series! When Lady Arabella Trunkett’s father is kidnapped, she must embark on a perilous airship journey to save him. Can she thwart the plans of a mad scientist in time to prevent a devastating world war?\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010519/pro_pbid_6349.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010519/pro_pbid_6349.jpg",
+      "source_url": "https://www.bookbub.com/books/revenge-of-the-mad-scientist-by-lara-nance",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/revenge-of-the-mad-scientist-by-lara-nance"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 15,
+      "rank_str": "15",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "She Belongs to Me",
+      "author": "Carmen DeSousa",
+      "authors": "Carmen DeSousa",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "A tightly woven tale of love, possession, and secrets: When police officer Jordan Monroe finds his wife unconscious after a brutal attack, he must uncover the mystery of her past before it comes back to claim them both. With over 1,400 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A tightly woven tale of love, possession, and secrets: When police officer Jordan Monroe finds his wife unconscious after a brutal attack, he must uncover the mystery of her past before it comes back to claim them both. With over 1,400 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A tightly woven tale of love, possession, and secrets: When police officer Jordan Monroe finds his wife unconscious after a brutal attack, he must uncover the mystery of her past before it comes back to claim them both. With over 1,400 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1756980022/pro_pbid_9942.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1756980022/pro_pbid_9942.jpg",
+      "source_url": "https://www.bookbub.com/books/she-belongs-to-me-by-carmen-desousa",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/she-belongs-to-me-by-carmen-desousa"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Border Series: Box Set One",
+      "author": "Cecelia Mecca",
+      "authors": "Cecelia Mecca",
+      "publisher": "Free! (was $12.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Journey to the medieval Anglo-Scottish border in this steamy collection of romances! Featuring rugged Highlanders, spirited heroines, and forbidden attractions, these sweeping love stories bring together unlikely couples.\n\nAvailable on: Amazon",
+      "summary": "Journey to the medieval Anglo-Scottish border in this steamy collection of romances! Featuring rugged Highlanders, spirited heroines, and forbidden attractions, these sweeping love stories bring together unlikely couples.\n\nAvailable on: Amazon",
+      "blurb": "Journey to the medieval Anglo-Scottish border in this steamy collection of romances! Featuring rugged Highlanders, spirited heroines, and forbidden attractions, these sweeping love stories bring together unlikely couples.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794930057/pro_pbid_4114632.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794930057/pro_pbid_4114632.jpg",
+      "source_url": "https://www.bookbub.com/books/border-series-box-set-one-by-cecelia-mecca",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/border-series-box-set-one-by-cecelia-mecca"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 17,
+      "rank_str": "17",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Sophie Is Still Missing",
+      "author": "Joan Fallon",
+      "authors": "Joan Fallon",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "A series starter! Former Met officer Jacaranda Dunne trades London for the sun-drenched Spanish coast, hoping for a quieter life. But a desperate mother’s plea will drag her into the search for a missing girl… and the realization that her new home hides a dark underbelly of murder, crime, and corruption.\n\nAvailable on: Amazon",
+      "summary": "A series starter! Former Met officer Jacaranda Dunne trades London for the sun-drenched Spanish coast, hoping for a quieter life. But a desperate mother’s plea will drag her into the search for a missing girl… and the realization that her new home hides a dark underbelly of murder, crime, and corruption.\n\nAvailable on: Amazon",
+      "blurb": "A series starter! Former Met officer Jacaranda Dunne trades London for the sun-drenched Spanish coast, hoping for a quieter life. But a desperate mother’s plea will drag her into the search for a missing girl… and the realization that her new home hides a dark underbelly of murder, crime, and corruption.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794245107/pro_pbid_4965926.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794245107/pro_pbid_4965926.jpg",
+      "source_url": "https://www.bookbub.com/books/sophie-is-still-missing-by-joan-fallon",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/sophie-is-still-missing-by-joan-fallon"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,98 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Mistletoe and Mayhem",
-      "author": "Collected Authors",
-      "authors": "Collected Authors",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "This anthology of suspenseful romances set in North Pole, Montana, will keep you warm on a chilly winter’s night! Grab a blanket and curl up to follow feisty heroines through dangerous situations with their rugged heroes. Featuring tales from USA Today and New York Times bestselling authors.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This anthology of suspenseful romances set in North Pole, Montana, will keep you warm on a chilly winter’s night! Grab a blanket and curl up to follow feisty heroines through dangerous situations with their rugged heroes. Featuring tales from USA Today and New York Times bestselling authors.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This anthology of suspenseful romances set in North Pole, Montana, will keep you warm on a chilly winter’s night! Grab a blanket and curl up to follow feisty heroines through dangerous situations with their rugged heroes. Featuring tales from USA Today and New York Times bestselling authors.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796740531/pro_pbid_7200030.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796740531/pro_pbid_7200030.jpg",
-      "source_url": "https://www.bookbub.com/books/mistletoe-and-mayhem-by-katie-reus-and-cynthia-eden",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/mistletoe-and-mayhem-by-katie-reus-and-cynthia-eden"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 12,
-      "rank_str": "12",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Battlestations",
-      "author": "Daniel Gibbs",
-      "authors": "Daniel Gibbs",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
-      "summary": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
-      "blurb": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742298598/pro_pbid_6476320.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742298598/pro_pbid_6476320.jpg",
-      "source_url": "https://www.bookbub.com/books/battlestations-by-daniel-gibbs",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/battlestations-by-daniel-gibbs"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Jingle Blades",
-      "author": "Tomi Tabb",
-      "authors": "Tomi Tabb",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A sweet, festive romance: Figure skating champion Chloe has always focused on her career. But when she literally crashes into her best friend’s brother at a weeklong mountain retreat, a dash of holiday magic soon has them kissing under the mistletoe!\n\nAvailable on: Amazon",
-      "summary": "A sweet, festive romance: Figure skating champion Chloe has always focused on her career. But when she literally crashes into her best friend’s brother at a weeklong mountain retreat, a dash of holiday magic soon has them kissing under the mistletoe!\n\nAvailable on: Amazon",
-      "blurb": "A sweet, festive romance: Figure skating champion Chloe has always focused on her career. But when she literally crashes into her best friend’s brother at a weeklong mountain retreat, a dash of holiday magic soon has them kissing under the mistletoe!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836635/pro_pbid_6767701.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836635/pro_pbid_6767701.jpg",
-      "source_url": "https://www.bookbub.com/books/jingle-blades-by-tomi-tabb",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/jingle-blades-by-tomi-tabb"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,308 +845,38 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Knocked Up by My Doctors Next Door",
-      "author": "Hannah Ryder",
-      "authors": "Hannah Ryder",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "In this steamy 2026 release, Jade sends an accidental sext that sparks a connection with the three doctors next door! But when an unexpected pregnancy enters the picture, all three men make it clear they’re in it for the long haul — together.\n\nAvailable on: Amazon",
-      "summary": "In this steamy 2026 release, Jade sends an accidental sext that sparks a connection with the three doctors next door! But when an unexpected pregnancy enters the picture, all three men make it clear they’re in it for the long haul — together.\n\nAvailable on: Amazon",
-      "blurb": "In this steamy 2026 release, Jade sends an accidental sext that sparks a connection with the three doctors next door! But when an unexpected pregnancy enters the picture, all three men make it clear they’re in it for the long haul — together.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836822/pro_pbid_7129913.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836822/pro_pbid_7129913.jpg",
-      "source_url": "https://www.bookbub.com/books/knocked-up-by-my-doctors-next-door-by-hannah-ryder",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/knocked-up-by-my-doctors-next-door-by-hannah-ryder"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 16,
-      "rank_str": "16",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Secret Son for the Savage Bikers",
-      "author": "Hannah Ryder",
-      "authors": "Hannah Ryder",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A sizzling recent release: Six years ago, after a masquerade auction, Nora spent a steamy night with three sexy bikers. Now she’s back with the son who was conceived that night — and the men will burn down the world to protect them both…\n\nAvailable on: Amazon",
-      "summary": "A sizzling recent release: Six years ago, after a masquerade auction, Nora spent a steamy night with three sexy bikers. Now she’s back with the son who was conceived that night — and the men will burn down the world to protect them both…\n\nAvailable on: Amazon",
-      "blurb": "A sizzling recent release: Six years ago, after a masquerade auction, Nora spent a steamy night with three sexy bikers. Now she’s back with the son who was conceived that night — and the men will burn down the world to protect them both…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1788544671/pro_pbid_7260678.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1788544671/pro_pbid_7260678.jpg",
-      "source_url": "https://www.bookbub.com/books/secret-son-for-the-savage-bikers-by-hannah-ryder",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/secret-son-for-the-savage-bikers-by-hannah-ryder"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 17,
-      "rank_str": "17",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Ravensblood",
-      "author": "Shawna Reppert",
-      "authors": "Shawna Reppert",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "First in a thrilling urban fantasy series: Dark mage Raven must turn against his powerful master before he can seize control of the government and wreak havoc across the world. But that means joining forces with the Guardian he once betrayed — and risking his very soul…\n\nAvailable on: Amazon",
-      "summary": "First in a thrilling urban fantasy series: Dark mage Raven must turn against his powerful master before he can seize control of the government and wreak havoc across the world. But that means joining forces with the Guardian he once betrayed — and risking his very soul…\n\nAvailable on: Amazon",
-      "blurb": "First in a thrilling urban fantasy series: Dark mage Raven must turn against his powerful master before he can seize control of the government and wreak havoc across the world. But that means joining forces with the Guardian he once betrayed — and risking his very soul…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795407065/pro_pbid_826561.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795407065/pro_pbid_826561.jpg",
-      "source_url": "https://www.bookbub.com/books/ravensblood-by-shawna-reppert",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ravensblood-by-shawna-reppert"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 18,
-      "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Beyond Tomorrow",
-      "author": "Leigh Vernon",
-      "authors": "Leigh Vernon",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A thrilling urban fantasy! The ancient secret to waking the gods and an old, hungry beast has been discovered, and it’s up to Justin — whose own abilities have never been enough to make him a target — to outrun a powerful enemy before everything he knows is destroyed.\n\nAvailable on: Amazon",
-      "summary": "A thrilling urban fantasy! The ancient secret to waking the gods and an old, hungry beast has been discovered, and it’s up to Justin — whose own abilities have never been enough to make him a target — to outrun a powerful enemy before everything he knows is destroyed.\n\nAvailable on: Amazon",
-      "blurb": "A thrilling urban fantasy! The ancient secret to waking the gods and an old, hungry beast has been discovered, and it’s up to Justin — whose own abilities have never been enough to make him a target — to outrun a powerful enemy before everything he knows is destroyed.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836680/pro_pbid_4628331.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836680/pro_pbid_4628331.jpg",
-      "source_url": "https://www.bookbub.com/books/beyond-tomorrow-by-leigh-vernon",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/beyond-tomorrow-by-leigh-vernon"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Dead Queen",
-      "author": "Briar Knightly",
-      "authors": "Briar Knightly",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A captivating series starter for fans of The Knight and the Moth : After her grandmother’s mysterious death, reluctant heir Sienna is summoned to the Fox King’s court, where a deadly political conspiracy threatens her future. And when an enemy spy is caught, she will risk everything for answers…\n\nAvailable on: Amazon",
-      "summary": "A captivating series starter for fans of The Knight and the Moth : After her grandmother’s mysterious death, reluctant heir Sienna is summoned to the Fox King’s court, where a deadly political conspiracy threatens her future. And when an enemy spy is caught, she will risk everything for answers…\n\nAvailable on: Amazon",
-      "blurb": "A captivating series starter for fans of The Knight and the Moth : After her grandmother’s mysterious death, reluctant heir Sienna is summoned to the Fox King’s court, where a deadly political conspiracy threatens her future. And when an enemy spy is caught, she will risk everything for answers…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836781/pro_pbid_7008961.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836781/pro_pbid_7008961.jpg",
-      "source_url": "https://www.bookbub.com/books/the-dead-queen-by-briar-knightly",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-dead-queen-by-briar-knightly"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 20,
-      "rank_str": "20",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "I Can’t Believe My Girlfriend’s a Zombie",
-      "author": "Jack E. Mohr",
-      "authors": "Jack E. Mohr",
-      "publisher": "Free! (was $7.77)",
-      "category": "BookBub: Free Ebooks",
-      "description": "The first book in a riveting series: In a world ravaged by a mysterious plague that turns women into nearly indestructible monsters, Evynn’s transformations threaten the bond she has with Uriah. And when they become separated, they each face the shocking truth behind their postapocalyptic reality…\n\nAvailable on: Amazon",
-      "summary": "The first book in a riveting series: In a world ravaged by a mysterious plague that turns women into nearly indestructible monsters, Evynn’s transformations threaten the bond she has with Uriah. And when they become separated, they each face the shocking truth behind their postapocalyptic reality…\n\nAvailable on: Amazon",
-      "blurb": "The first book in a riveting series: In a world ravaged by a mysterious plague that turns women into nearly indestructible monsters, Evynn’s transformations threaten the bond she has with Uriah. And when they become separated, they each face the shocking truth behind their postapocalyptic reality…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836705/pro_pbid_7196467.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836705/pro_pbid_7196467.jpg",
-      "source_url": "https://www.bookbub.com/books/i-can-t-believe-my-girlfriend-s-a-zombie-by-jack-e-mohr",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/i-can-t-believe-my-girlfriend-s-a-zombie-by-jack-e-mohr"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 21,
-      "rank_str": "21",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Champions of the Dragon",
-      "author": "Michael James Ploof",
-      "authors": "Michael James Ploof",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A USA Today bestseller: Inept wizard’s apprentice Murland is shocked to be named a Champion of the Dragon. Sent on a quest with four madcap companions, can he find a way to defeat a legendary monster? “An amusing comic fantasy tale featuring a band of unlikely champions” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "summary": "A USA Today bestseller: Inept wizard’s apprentice Murland is shocked to be named a Champion of the Dragon. Sent on a quest with four madcap companions, can he find a way to defeat a legendary monster? “An amusing comic fantasy tale featuring a band of unlikely champions” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "blurb": "A USA Today bestseller: Inept wizard’s apprentice Murland is shocked to be named a Champion of the Dragon. Sent on a quest with four madcap companions, can he find a way to defeat a legendary monster? “An amusing comic fantasy tale featuring a band of unlikely champions” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836763/pro_pbid_3663054.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836763/pro_pbid_3663054.jpg",
-      "source_url": "https://www.bookbub.com/books/champions-of-the-dragon-by-michael-james-ploof",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/champions-of-the-dragon-by-michael-james-ploof"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 22,
-      "rank_str": "22",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Somebody Like You",
-      "author": "Heatherly Bell",
-      "authors": "Heatherly Bell",
+      "title": "Mistletoe and Mayhem",
+      "author": "Collected Authors",
+      "authors": "Collected Authors",
       "publisher": "Free! (was $0.99)",
       "category": "BookBub: Free Ebooks",
-      "description": "With her life in pieces, Brooke plans to restore a shutdown vineyard. But when a man from her past buys the land, her scheme takes an unusual turn — because Billy has been pining for her all this time… A romantic story of second chances.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "With her life in pieces, Brooke plans to restore a shutdown vineyard. But when a man from her past buys the land, her scheme takes an unusual turn — because Billy has been pining for her all this time… A romantic story of second chances.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "With her life in pieces, Brooke plans to restore a shutdown vineyard. But when a man from her past buys the land, her scheme takes an unusual turn — because Billy has been pining for her all this time… A romantic story of second chances.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This anthology of suspenseful romances set in North Pole, Montana, will keep you warm on a chilly winter’s night! Grab a blanket and curl up to follow feisty heroines through dangerous situations with their rugged heroes. Featuring tales from USA Today and New York Times bestselling authors.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This anthology of suspenseful romances set in North Pole, Montana, will keep you warm on a chilly winter’s night! Grab a blanket and curl up to follow feisty heroines through dangerous situations with their rugged heroes. Featuring tales from USA Today and New York Times bestselling authors.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This anthology of suspenseful romances set in North Pole, Montana, will keep you warm on a chilly winter’s night! Grab a blanket and curl up to follow feisty heroines through dangerous situations with their rugged heroes. Featuring tales from USA Today and New York Times bestselling authors.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1595435690/pro_pbid_826355.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1595435690/pro_pbid_826355.jpg",
-      "source_url": "https://www.bookbub.com/books/somebody-like-you-by-heatherly-bell",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796740531/pro_pbid_7200030.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796740531/pro_pbid_7200030.jpg",
+      "source_url": "https://www.bookbub.com/books/mistletoe-and-mayhem-by-katie-reus-and-cynthia-eden",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/somebody-like-you-by-heatherly-bell"
+          "url": "https://www.bookbub.com/books/mistletoe-and-mayhem-by-katie-reus-and-cynthia-eden"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Way",
-      "author": "Larry Jordan",
-      "authors": "Larry Jordan",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "This investigation into the Western worldview of separation and the Eastern notion of oneness examines ways belief systems can work in tandem to create a meaningful spirituality. Includes study questions that are suited for both personal contemplation and book club discussion.\n\nAvailable on: Amazon",
-      "summary": "This investigation into the Western worldview of separation and the Eastern notion of oneness examines ways belief systems can work in tandem to create a meaningful spirituality. Includes study questions that are suited for both personal contemplation and book club discussion.\n\nAvailable on: Amazon",
-      "blurb": "This investigation into the Western worldview of separation and the Eastern notion of oneness examines ways belief systems can work in tandem to create a meaningful spirituality. Includes study questions that are suited for both personal contemplation and book club discussion.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1780911751/pro_pbid_5804380.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1780911751/pro_pbid_5804380.jpg",
-      "source_url": "https://www.bookbub.com/books/the-way-by-larry-jordan",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-way-by-larry-jordan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "One Last Breath",
-      "author": "Sarah Sutton",
-      "authors": "Sarah Sutton",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836860/pro_pbid_4553343.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836860/pro_pbid_4553343.jpg",
-      "source_url": "https://www.bookbub.com/books/one-last-breath-by-sarah-sutton",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/one-last-breath-by-sarah-sutton"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +905,38 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 31,
+      "rank_str": "31",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Secret Son for the Savage Bikers",
+      "author": "Hannah Ryder",
+      "authors": "Hannah Ryder",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "A sizzling recent release: Six years ago, after a masquerade auction, Nora spent a steamy night with three sexy bikers. Now she’s back with the son who was conceived that night — and the men will burn down the world to protect them both…\n\nAvailable on: Amazon",
+      "summary": "A sizzling recent release: Six years ago, after a masquerade auction, Nora spent a steamy night with three sexy bikers. Now she’s back with the son who was conceived that night — and the men will burn down the world to protect them both…\n\nAvailable on: Amazon",
+      "blurb": "A sizzling recent release: Six years ago, after a masquerade auction, Nora spent a steamy night with three sexy bikers. Now she’s back with the son who was conceived that night — and the men will burn down the world to protect them both…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1788544671/pro_pbid_7260678.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1788544671/pro_pbid_7260678.jpg",
+      "source_url": "https://www.bookbub.com/books/secret-son-for-the-savage-bikers-by-hannah-ryder",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/secret-son-for-the-savage-bikers-by-hannah-ryder"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,211 +995,31 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Redshift",
-      "author": "R.M. Olson",
-      "authors": "R.M. Olson",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "When an alien capsule arrives through a mysterious portal in open space, it proves that they have a cure for a disease that’s killed millions of humans. A scientist, a Chief Justice, and an assassin on the run all have their own interests in the portal and the cure — but who are the aliens behind it, and what do they want?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "When an alien capsule arrives through a mysterious portal in open space, it proves that they have a cure for a disease that’s killed millions of humans. A scientist, a Chief Justice, and an assassin on the run all have their own interests in the portal and the cure — but who are the aliens behind it, and what do they want?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "When an alien capsule arrives through a mysterious portal in open space, it proves that they have a cure for a disease that’s killed millions of humans. A scientist, a Chief Justice, and an assassin on the run all have their own interests in the portal and the cure — but who are the aliens behind it, and what do they want?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793898454/pro_pbid_4946453.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793898454/pro_pbid_4946453.jpg",
-      "source_url": "https://www.bookbub.com/books/redshift-by-r-m-olson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/redshift-by-r-m-olson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 29,
-      "rank_str": "29",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Hat Check",
-      "author": "David F. Berens",
-      "authors": "David F. Berens",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "For fans of Elmore Leonard: Military veteran Troy Bodean’s placid fisherman life is turned upside down after a found hat containing seven million dollars leads to a murderous case of mistaken identity… An entertaining read featuring a cast of unforgettable characters and set in a small seaside town!\n\nAvailable on: Amazon",
-      "summary": "For fans of Elmore Leonard: Military veteran Troy Bodean’s placid fisherman life is turned upside down after a found hat containing seven million dollars leads to a murderous case of mistaken identity… An entertaining read featuring a cast of unforgettable characters and set in a small seaside town!\n\nAvailable on: Amazon",
-      "blurb": "For fans of Elmore Leonard: Military veteran Troy Bodean’s placid fisherman life is turned upside down after a found hat containing seven million dollars leads to a murderous case of mistaken identity… An entertaining read featuring a cast of unforgettable characters and set in a small seaside town!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793898550/pro_pbid_3904583.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793898550/pro_pbid_3904583.jpg",
-      "source_url": "https://www.bookbub.com/books/hat-check-by-david-f-berens",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/hat-check-by-david-f-berens"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 30,
-      "rank_str": "30",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Cowboy’s Return",
-      "author": "Jamie Dallas",
-      "authors": "Jamie Dallas",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Thanks to his father’s will, Colton must return home to live on the family ranch for a year before he can inherit the property. He and his brothers decide to start fixing it up — which brings the one who got away back into Colton’s life… A romantic standalone in a series starring the Hartman brothers!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Thanks to his father’s will, Colton must return home to live on the family ranch for a year before he can inherit the property. He and his brothers decide to start fixing it up — which brings the one who got away back into Colton’s life… A romantic standalone in a series starring the Hartman brothers!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Thanks to his father’s will, Colton must return home to live on the family ranch for a year before he can inherit the property. He and his brothers decide to start fixing it up — which brings the one who got away back into Colton’s life… A romantic standalone in a series starring the Hartman brothers!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1734606018/pro_pbid_4846314.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1734606018/pro_pbid_4846314.jpg",
-      "source_url": "https://www.bookbub.com/books/the-cowboy-s-return-by-jamie-dallas",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-cowboy-s-return-by-jamie-dallas"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 31,
-      "rank_str": "31",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Irresistibly Charming",
-      "author": "Victoria Pinder",
-      "authors": "Victoria Pinder",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Billionaire Logan will do anything to clear his family’s name, even take a wife. Desperate for money, Hannah can’t say no to his offer of a marriage of convenience. Can they help each other get what they want — or will falling in love ruin both of their plans?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Billionaire Logan will do anything to clear his family’s name, even take a wife. Desperate for money, Hannah can’t say no to his offer of a marriage of convenience. Can they help each other get what they want — or will falling in love ruin both of their plans?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Billionaire Logan will do anything to clear his family’s name, even take a wife. Desperate for money, Hannah can’t say no to his offer of a marriage of convenience. Can they help each other get what they want — or will falling in love ruin both of their plans?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796308708/pro_pbid_4225334.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796308708/pro_pbid_4225334.jpg",
-      "source_url": "https://www.bookbub.com/books/irresistibly-charming-by-victoria-pinder",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/irresistibly-charming-by-victoria-pinder"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 32,
-      "rank_str": "32",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Kings and Sirens",
-      "author": "India Amare",
-      "authors": "India Amare",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Vampire Leena is sent far north on a diplomatic mission to bear shifters, where she meets future king Atsila. Enormous, grumpy Atsila thinks he can deny his attraction to her — but the call of Fate may prove difficult to resist…\n\nAvailable on: Amazon",
-      "summary": "Vampire Leena is sent far north on a diplomatic mission to bear shifters, where she meets future king Atsila. Enormous, grumpy Atsila thinks he can deny his attraction to her — but the call of Fate may prove difficult to resist…\n\nAvailable on: Amazon",
-      "blurb": "Vampire Leena is sent far north on a diplomatic mission to bear shifters, where she meets future king Atsila. Enormous, grumpy Atsila thinks he can deny his attraction to her — but the call of Fate may prove difficult to resist…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1771450061/pro_pbid_5011396.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1771450061/pro_pbid_5011396.jpg",
-      "source_url": "https://www.bookbub.com/books/kings-and-sirens-by-india-amare",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/kings-and-sirens-by-india-amare"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 33,
-      "rank_str": "33",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Gunslinger to the Stars",
-      "author": "J.M. Wight",
-      "authors": "J.M. Wight",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Book one in a riveting sci-fi series! Sam Kletchka is the renowned captain of the Star Runner — but he began his career as a galaxy-crossing hired gun, facing death and finding adventure at every turn. Discover how he defeated immortal enemies and more in this absorbing read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Book one in a riveting sci-fi series! Sam Kletchka is the renowned captain of the Star Runner — but he began his career as a galaxy-crossing hired gun, facing death and finding adventure at every turn. Discover how he defeated immortal enemies and more in this absorbing read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Book one in a riveting sci-fi series! Sam Kletchka is the renowned captain of the Star Runner — but he began his career as a galaxy-crossing hired gun, facing death and finding adventure at every turn. Discover how he defeated immortal enemies and more in this absorbing read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794578950/pro_pbid_3775976.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794578950/pro_pbid_3775976.jpg",
-      "source_url": "https://www.bookbub.com/books/gunslinger-to-the-stars-by-j-m-wight",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/gunslinger-to-the-stars-by-j-m-wight"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 34,
       "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Silver Savage",
-      "author": "Iona Strom",
-      "authors": "Iona Strom",
+      "title": "Battlestations",
+      "author": "Daniel Gibbs",
+      "authors": "Daniel Gibbs",
       "publisher": "Free! (was $4.99)",
       "category": "BookBub: Free Ebooks",
-      "description": "When Lily gets abducted by aliens, the spaceship crash-lands on a distant world — where she meets an exiled alien king! Has Jakkar finally found his spirit mate to claim?\n\nAvailable on: Amazon",
-      "summary": "When Lily gets abducted by aliens, the spaceship crash-lands on a distant world — where she meets an exiled alien king! Has Jakkar finally found his spirit mate to claim?\n\nAvailable on: Amazon",
-      "blurb": "When Lily gets abducted by aliens, the spaceship crash-lands on a distant world — where she meets an exiled alien king! Has Jakkar finally found his spirit mate to claim?\n\nAvailable on: Amazon",
+      "description": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
+      "summary": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
+      "blurb": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794519702/pro_pbid_4797178.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794519702/pro_pbid_4797178.jpg",
-      "source_url": "https://www.bookbub.com/books/silver-savage-by-iona-strom",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742298598/pro_pbid_6476320.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742298598/pro_pbid_6476320.jpg",
+      "source_url": "https://www.bookbub.com/books/battlestations-by-daniel-gibbs",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/silver-savage-by-iona-strom"
+          "url": "https://www.bookbub.com/books/battlestations-by-daniel-gibbs"
         }
       ],
       "sales": ""
@@ -1031,25 +1031,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "All the Stars in Montana",
-      "author": "Debra Salonen",
-      "authors": "Debra Salonen",
+      "title": "Jingle Blades",
+      "author": "Tomi Tabb",
+      "authors": "Tomi Tabb",
       "publisher": "Free! (was $3.99)",
       "category": "BookBub: Free Ebooks",
-      "description": "Zachary Masters loves his job as a real estate broker for the rich and famous — but he can’t focus on work when Jade, his new assistant, is constantly on his mind. A no-strings fling seems like the best idea, but walking away won’t be so easy… A swoon-worthy romance!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Zachary Masters loves his job as a real estate broker for the rich and famous — but he can’t focus on work when Jade, his new assistant, is constantly on his mind. A no-strings fling seems like the best idea, but walking away won’t be so easy… A swoon-worthy romance!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Zachary Masters loves his job as a real estate broker for the rich and famous — but he can’t focus on work when Jade, his new assistant, is constantly on his mind. A no-strings fling seems like the best idea, but walking away won’t be so easy… A swoon-worthy romance!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A sweet, festive romance: Figure skating champion Chloe has always focused on her career. But when she literally crashes into her best friend’s brother at a weeklong mountain retreat, a dash of holiday magic soon has them kissing under the mistletoe!\n\nAvailable on: Amazon",
+      "summary": "A sweet, festive romance: Figure skating champion Chloe has always focused on her career. But when she literally crashes into her best friend’s brother at a weeklong mountain retreat, a dash of holiday magic soon has them kissing under the mistletoe!\n\nAvailable on: Amazon",
+      "blurb": "A sweet, festive romance: Figure skating champion Chloe has always focused on her career. But when she literally crashes into her best friend’s brother at a weeklong mountain retreat, a dash of holiday magic soon has them kissing under the mistletoe!\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739987353/pro_pbid_4605887.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739987353/pro_pbid_4605887.jpg",
-      "source_url": "https://www.bookbub.com/books/all-the-stars-in-montana-by-debra-salonen",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836635/pro_pbid_6767701.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836635/pro_pbid_6767701.jpg",
+      "source_url": "https://www.bookbub.com/books/jingle-blades-by-tomi-tabb",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/all-the-stars-in-montana-by-debra-salonen"
+          "url": "https://www.bookbub.com/books/jingle-blades-by-tomi-tabb"
         }
       ],
       "sales": ""
@@ -1061,25 +1061,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Uncatchable Earl",
-      "author": "Rose Pearson",
-      "authors": "Rose Pearson",
-      "publisher": "Free! (was $3.99)",
+      "title": "Ravensblood",
+      "author": "Shawna Reppert",
+      "authors": "Shawna Reppert",
+      "publisher": "Free! (was $4.99)",
       "category": "BookBub: Free Ebooks",
-      "description": "Andrew, the Earl of Wessex, has never once courted a particular woman — but losing a bet means that this Christmas, he needs to pay his attentions to widowed Lady Juliana Carsington. And the more she rebuffs his attempts, the more he realizes she’s exactly what he needs!\n\nAvailable on: Amazon",
-      "summary": "Andrew, the Earl of Wessex, has never once courted a particular woman — but losing a bet means that this Christmas, he needs to pay his attentions to widowed Lady Juliana Carsington. And the more she rebuffs his attempts, the more he realizes she’s exactly what he needs!\n\nAvailable on: Amazon",
-      "blurb": "Andrew, the Earl of Wessex, has never once courted a particular woman — but losing a bet means that this Christmas, he needs to pay his attentions to widowed Lady Juliana Carsington. And the more she rebuffs his attempts, the more he realizes she’s exactly what he needs!\n\nAvailable on: Amazon",
+      "description": "First in a thrilling urban fantasy series: Dark mage Raven must turn against his powerful master before he can seize control of the government and wreak havoc across the world. But that means joining forces with the Guardian he once betrayed — and risking his very soul…\n\nAvailable on: Amazon",
+      "summary": "First in a thrilling urban fantasy series: Dark mage Raven must turn against his powerful master before he can seize control of the government and wreak havoc across the world. But that means joining forces with the Guardian he once betrayed — and risking his very soul…\n\nAvailable on: Amazon",
+      "blurb": "First in a thrilling urban fantasy series: Dark mage Raven must turn against his powerful master before he can seize control of the government and wreak havoc across the world. But that means joining forces with the Guardian he once betrayed — and risking his very soul…\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794324917/pro_pbid_5876242.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794324917/pro_pbid_5876242.jpg",
-      "source_url": "https://www.bookbub.com/books/the-uncatchable-earl-by-rose-pearson",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795407065/pro_pbid_826561.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795407065/pro_pbid_826561.jpg",
+      "source_url": "https://www.bookbub.com/books/ravensblood-by-shawna-reppert",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-uncatchable-earl-by-rose-pearson"
+          "url": "https://www.bookbub.com/books/ravensblood-by-shawna-reppert"
         }
       ],
       "sales": ""
@@ -1091,25 +1091,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Prodigal Cowboy Returns",
-      "author": "Susan Lute",
-      "authors": "Susan Lute",
-      "publisher": "Free! (was $4.99)",
+      "title": "Beyond Tomorrow",
+      "author": "Leigh Vernon",
+      "authors": "Leigh Vernon",
+      "publisher": "Free! (was $2.99)",
       "category": "BookBub: Free Ebooks",
-      "description": "As widowed children’s book author Blake faces down a deadline while taking care of his late wife’s 12-year-old brother, an emergency forces him to return home to his family’s Colorado ranch — where he meets divorced nurse Malorie, whose twins love Blake’s books! An unlikely family comes together in this small-town romance.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "As widowed children’s book author Blake faces down a deadline while taking care of his late wife’s 12-year-old brother, an emergency forces him to return home to his family’s Colorado ranch — where he meets divorced nurse Malorie, whose twins love Blake’s books! An unlikely family comes together in this small-town romance.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "As widowed children’s book author Blake faces down a deadline while taking care of his late wife’s 12-year-old brother, an emergency forces him to return home to his family’s Colorado ranch — where he meets divorced nurse Malorie, whose twins love Blake’s books! An unlikely family comes together in this small-town romance.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A thrilling urban fantasy! The ancient secret to waking the gods and an old, hungry beast has been discovered, and it’s up to Justin — whose own abilities have never been enough to make him a target — to outrun a powerful enemy before everything he knows is destroyed.\n\nAvailable on: Amazon",
+      "summary": "A thrilling urban fantasy! The ancient secret to waking the gods and an old, hungry beast has been discovered, and it’s up to Justin — whose own abilities have never been enough to make him a target — to outrun a powerful enemy before everything he knows is destroyed.\n\nAvailable on: Amazon",
+      "blurb": "A thrilling urban fantasy! The ancient secret to waking the gods and an old, hungry beast has been discovered, and it’s up to Justin — whose own abilities have never been enough to make him a target — to outrun a powerful enemy before everything he knows is destroyed.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1748685624/pro_pbid_6076791.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1748685624/pro_pbid_6076791.jpg",
-      "source_url": "https://www.bookbub.com/books/the-prodigal-cowboy-returns-by-susan-lute",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836680/pro_pbid_4628331.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836680/pro_pbid_4628331.jpg",
+      "source_url": "https://www.bookbub.com/books/beyond-tomorrow-by-leigh-vernon",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-prodigal-cowboy-returns-by-susan-lute"
+          "url": "https://www.bookbub.com/books/beyond-tomorrow-by-leigh-vernon"
         }
       ],
       "sales": ""
@@ -1121,25 +1121,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Unwrapped",
-      "author": "Alexis Winter",
-      "authors": "Alexis Winter",
-      "publisher": "Free! (was $3.99)",
+      "title": "The Dead Queen",
+      "author": "Briar Knightly",
+      "authors": "Briar Knightly",
+      "publisher": "Free! (was $4.99)",
       "category": "BookBub: Free Ebooks",
-      "description": "When Ivy and her best friend decide to open their dream bakery, the last person Ivy expects to deal with is Asher — her high school crush and Chicago’s most tempting bachelor. But after some mistletoe stirs up old feelings, Ivy’s new business venture might also include love! A charming Christmas romance.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "When Ivy and her best friend decide to open their dream bakery, the last person Ivy expects to deal with is Asher — her high school crush and Chicago’s most tempting bachelor. But after some mistletoe stirs up old feelings, Ivy’s new business venture might also include love! A charming Christmas romance.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "When Ivy and her best friend decide to open their dream bakery, the last person Ivy expects to deal with is Asher — her high school crush and Chicago’s most tempting bachelor. But after some mistletoe stirs up old feelings, Ivy’s new business venture might also include love! A charming Christmas romance.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A captivating series starter for fans of The Knight and the Moth : After her grandmother’s mysterious death, reluctant heir Sienna is summoned to the Fox King’s court, where a deadly political conspiracy threatens her future. And when an enemy spy is caught, she will risk everything for answers…\n\nAvailable on: Amazon",
+      "summary": "A captivating series starter for fans of The Knight and the Moth : After her grandmother’s mysterious death, reluctant heir Sienna is summoned to the Fox King’s court, where a deadly political conspiracy threatens her future. And when an enemy spy is caught, she will risk everything for answers…\n\nAvailable on: Amazon",
+      "blurb": "A captivating series starter for fans of The Knight and the Moth : After her grandmother’s mysterious death, reluctant heir Sienna is summoned to the Fox King’s court, where a deadly political conspiracy threatens her future. And when an enemy spy is caught, she will risk everything for answers…\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1730933805/pro_pbid_6377039.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1730933805/pro_pbid_6377039.jpg",
-      "source_url": "https://www.bookbub.com/books/unwrapped-by-alexis-winter",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836781/pro_pbid_7008961.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836781/pro_pbid_7008961.jpg",
+      "source_url": "https://www.bookbub.com/books/the-dead-queen-by-briar-knightly",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/unwrapped-by-alexis-winter"
+          "url": "https://www.bookbub.com/books/the-dead-queen-by-briar-knightly"
         }
       ],
       "sales": ""
@@ -1151,25 +1151,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Ghosts of Royston",
-      "author": "Eric Dove",
-      "authors": "Eric Dove",
-      "publisher": "Free! (was $4.99)",
+      "title": "I Can’t Believe My Girlfriend’s a Zombie",
+      "author": "Jack E. Mohr",
+      "authors": "Jack E. Mohr",
+      "publisher": "Free! (was $7.77)",
       "category": "BookBub: Free Ebooks",
-      "description": "A man is searching for his daughter, who’s presumed dead in the car crash that killed his wife. Meanwhile, a teenage girl wakes up as a captive to a family who insists she belongs to them. Both their paths converge in a terrifying way in this twisty, suspenseful read from an author “primed for loyal fans of his own” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "summary": "A man is searching for his daughter, who’s presumed dead in the car crash that killed his wife. Meanwhile, a teenage girl wakes up as a captive to a family who insists she belongs to them. Both their paths converge in a terrifying way in this twisty, suspenseful read from an author “primed for loyal fans of his own” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "blurb": "A man is searching for his daughter, who’s presumed dead in the car crash that killed his wife. Meanwhile, a teenage girl wakes up as a captive to a family who insists she belongs to them. Both their paths converge in a terrifying way in this twisty, suspenseful read from an author “primed for loyal fans of his own” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "description": "The first book in a riveting series: In a world ravaged by a mysterious plague that turns women into nearly indestructible monsters, Evynn’s transformations threaten the bond she has with Uriah. And when they become separated, they each face the shocking truth behind their postapocalyptic reality…\n\nAvailable on: Amazon",
+      "summary": "The first book in a riveting series: In a world ravaged by a mysterious plague that turns women into nearly indestructible monsters, Evynn’s transformations threaten the bond she has with Uriah. And when they become separated, they each face the shocking truth behind their postapocalyptic reality…\n\nAvailable on: Amazon",
+      "blurb": "The first book in a riveting series: In a world ravaged by a mysterious plague that turns women into nearly indestructible monsters, Evynn’s transformations threaten the bond she has with Uriah. And when they become separated, they each face the shocking truth behind their postapocalyptic reality…\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063501/pro_pbid_6354258.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063501/pro_pbid_6354258.jpg",
-      "source_url": "https://www.bookbub.com/books/ghosts-of-royston-by-eric-dove",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836705/pro_pbid_7196467.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836705/pro_pbid_7196467.jpg",
+      "source_url": "https://www.bookbub.com/books/i-can-t-believe-my-girlfriend-s-a-zombie-by-jack-e-mohr",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ghosts-of-royston-by-eric-dove"
+          "url": "https://www.bookbub.com/books/i-can-t-believe-my-girlfriend-s-a-zombie-by-jack-e-mohr"
         }
       ],
       "sales": ""
@@ -1181,25 +1181,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Prez’s Pledge",
-      "author": "Elena DeLuca",
-      "authors": "Elena DeLuca",
-      "publisher": "Free! (was $0.99)",
+      "title": "Champions of the Dragon",
+      "author": "Michael James Ploof",
+      "authors": "Michael James Ploof",
+      "publisher": "Free! (was $3.99)",
       "category": "BookBub: Free Ebooks",
-      "description": "When motorcycle club president Cade rescues his enemy’s daughter from a wreck, he’s drawn to the beautiful nurse hiding dangerous secrets. But as Lena risks everything to escape her ruthless father’s control, Cade must choose between his loyalty to his club and the woman he never meant to fall for…\n\nAvailable on: Amazon",
-      "summary": "When motorcycle club president Cade rescues his enemy’s daughter from a wreck, he’s drawn to the beautiful nurse hiding dangerous secrets. But as Lena risks everything to escape her ruthless father’s control, Cade must choose between his loyalty to his club and the woman he never meant to fall for…\n\nAvailable on: Amazon",
-      "blurb": "When motorcycle club president Cade rescues his enemy’s daughter from a wreck, he’s drawn to the beautiful nurse hiding dangerous secrets. But as Lena risks everything to escape her ruthless father’s control, Cade must choose between his loyalty to his club and the woman he never meant to fall for…\n\nAvailable on: Amazon",
+      "description": "A USA Today bestseller: Inept wizard’s apprentice Murland is shocked to be named a Champion of the Dragon. Sent on a quest with four madcap companions, can he find a way to defeat a legendary monster? “An amusing comic fantasy tale featuring a band of unlikely champions” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "summary": "A USA Today bestseller: Inept wizard’s apprentice Murland is shocked to be named a Champion of the Dragon. Sent on a quest with four madcap companions, can he find a way to defeat a legendary monster? “An amusing comic fantasy tale featuring a band of unlikely champions” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "blurb": "A USA Today bestseller: Inept wizard’s apprentice Murland is shocked to be named a Champion of the Dragon. Sent on a quest with four madcap companions, can he find a way to defeat a legendary monster? “An amusing comic fantasy tale featuring a band of unlikely champions” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794241218/pro_pbid_7341613.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794241218/pro_pbid_7341613.jpg",
-      "source_url": "https://www.bookbub.com/books/prez-s-pledge-by-elena-deluca",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836763/pro_pbid_3663054.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836763/pro_pbid_3663054.jpg",
+      "source_url": "https://www.bookbub.com/books/champions-of-the-dragon-by-michael-james-ploof",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/prez-s-pledge-by-elena-deluca"
+          "url": "https://www.bookbub.com/books/champions-of-the-dragon-by-michael-james-ploof"
         }
       ],
       "sales": ""
@@ -1211,25 +1211,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Hailey Arquette Murder Files Box Set: Books 1–6",
-      "author": "Reily Garrett",
-      "authors": "Reily Garrett",
-      "publisher": "Free! (was $9.99)",
+      "title": "Somebody Like You",
+      "author": "Heatherly Bell",
+      "authors": "Heatherly Bell",
+      "publisher": "Free! (was $0.99)",
       "category": "BookBub: Free Ebooks",
-      "description": "In this gripping box set, psychic PI Hailey uses her connection to the spirit world to investigate twisted supernatural cases alongside FBI agent Trenton. From a missing teen to a disturbing murder, the pair will have to navigate shadowy secrets to uncover the truth…\n\nAvailable on: Amazon",
-      "summary": "In this gripping box set, psychic PI Hailey uses her connection to the spirit world to investigate twisted supernatural cases alongside FBI agent Trenton. From a missing teen to a disturbing murder, the pair will have to navigate shadowy secrets to uncover the truth…\n\nAvailable on: Amazon",
-      "blurb": "In this gripping box set, psychic PI Hailey uses her connection to the spirit world to investigate twisted supernatural cases alongside FBI agent Trenton. From a missing teen to a disturbing murder, the pair will have to navigate shadowy secrets to uncover the truth…\n\nAvailable on: Amazon",
+      "description": "With her life in pieces, Brooke plans to restore a shutdown vineyard. But when a man from her past buys the land, her scheme takes an unusual turn — because Billy has been pining for her all this time… A romantic story of second chances.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "With her life in pieces, Brooke plans to restore a shutdown vineyard. But when a man from her past buys the land, her scheme takes an unusual turn — because Billy has been pining for her all this time… A romantic story of second chances.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "With her life in pieces, Brooke plans to restore a shutdown vineyard. But when a man from her past buys the land, her scheme takes an unusual turn — because Billy has been pining for her all this time… A romantic story of second chances.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063584/pro_pbid_6348957.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063584/pro_pbid_6348957.jpg",
-      "source_url": "https://www.bookbub.com/books/hailey-arquette-murder-files-box-set-books-1-6-by-reily-garrett",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1595435690/pro_pbid_826355.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1595435690/pro_pbid_826355.jpg",
+      "source_url": "https://www.bookbub.com/books/somebody-like-you-by-heatherly-bell",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/hailey-arquette-murder-files-box-set-books-1-6-by-reily-garrett"
+          "url": "https://www.bookbub.com/books/somebody-like-you-by-heatherly-bell"
         }
       ],
       "sales": ""
@@ -1241,25 +1241,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Enigma of Lake Falls",
-      "author": "Brittany E. Brinegar",
-      "authors": "Brittany E. Brinegar",
-      "publisher": "Free! (was $0.99)",
+      "title": "One Last Breath",
+      "author": "Sarah Sutton",
+      "authors": "Sarah Sutton",
+      "publisher": "Free! (was $3.99)",
       "category": "BookBub: Free Ebooks",
-      "description": "In 1949, Boston socialite Jenny Nicolay starts over in idyllic Lake Falls, Texas — where she forms an unlikely partnership with aspiring private eye Sawyer Finn. Is there a Russian spy in their quiet town? A mysterious, coded message hints at a surprising secret, but Jenny is hiding the truth of her own past, too…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In 1949, Boston socialite Jenny Nicolay starts over in idyllic Lake Falls, Texas — where she forms an unlikely partnership with aspiring private eye Sawyer Finn. Is there a Russian spy in their quiet town? A mysterious, coded message hints at a surprising secret, but Jenny is hiding the truth of her own past, too…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In 1949, Boston socialite Jenny Nicolay starts over in idyllic Lake Falls, Texas — where she forms an unlikely partnership with aspiring private eye Sawyer Finn. Is there a Russian spy in their quiet town? A mysterious, coded message hints at a surprising secret, but Jenny is hiding the truth of her own past, too…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793123283/pro_pbid_4591216.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793123283/pro_pbid_4591216.jpg",
-      "source_url": "https://www.bookbub.com/books/enigma-of-lake-falls-by-brittany-e-brinegar",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836860/pro_pbid_4553343.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836860/pro_pbid_4553343.jpg",
+      "source_url": "https://www.bookbub.com/books/one-last-breath-by-sarah-sutton",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/enigma-of-lake-falls-by-brittany-e-brinegar"
+          "url": "https://www.bookbub.com/books/one-last-breath-by-sarah-sutton"
         }
       ],
       "sales": ""

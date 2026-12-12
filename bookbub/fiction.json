@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "fiction",
   "category": "BookBub: Literary Fiction",
-  "updated_at": "2026-12-11T02:11:01.171006+00:00",
+  "updated_at": "2026-12-12T01:59:53.335757+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Dream State",
+      "author": "Eric Puchner",
+      "authors": "Eric Puchner",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403605/pro_pbid_6113932.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403605/pro_pbid_6113932.jpg",
+      "source_url": "https://www.bookbub.com/books/dream-state-by-eric-puchner",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/dream-state-by-eric-puchner"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Wayfinder",
+      "author": "Adam Johnson",
+      "authors": "Adam Johnson",
+      "publisher": "$2.99 (was $12.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "From a National Book Award and Pulitzer Prize–winning author comes one of the top 10 best books of 2025 according to The Wall Street Journal and The Washington Post ! The arrival of a mysterious stranger on her remote island thrusts young Kōrero into a life-changing journey. “Good enough, wondrous enough… to be passed down, like legend” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a National Book Award and Pulitzer Prize–winning author comes one of the top 10 best books of 2025 according to The Wall Street Journal and The Washington Post ! The arrival of a mysterious stranger on her remote island thrusts young Kōrero into a life-changing journey. “Good enough, wondrous enough… to be passed down, like legend” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a National Book Award and Pulitzer Prize–winning author comes one of the top 10 best books of 2025 according to The Wall Street Journal and The Washington Post ! The arrival of a mysterious stranger on her remote island thrusts young Kōrero into a life-changing journey. “Good enough, wondrous enough… to be passed down, like legend” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792431611/pro_pbid_6413257.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792431611/pro_pbid_6413257.jpg",
+      "source_url": "https://www.bookbub.com/books/the-wayfinder-by-adam-johnson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-wayfinder-by-adam-johnson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Dickens at Christmas",
+      "author": "Charles Dickens",
+      "authors": "Charles Dickens",
+      "publisher": "$0.99 (was $6.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "Explore Charles Dickens’s holiday stories, including the timeless classic A Christmas Carol , in this collection that captures the spirit of the season. “Dickens is an indelible part of Yuletide reading” ( The Guardian ).\n\nAvailable on: Amazon, Apple Books",
+      "summary": "Explore Charles Dickens’s holiday stories, including the timeless classic A Christmas Carol , in this collection that captures the spirit of the season. “Dickens is an indelible part of Yuletide reading” ( The Guardian ).\n\nAvailable on: Amazon, Apple Books",
+      "blurb": "Explore Charles Dickens’s holiday stories, including the timeless classic A Christmas Carol , in this collection that captures the spirit of the season. “Dickens is an indelible part of Yuletide reading” ( The Guardian ).\n\nAvailable on: Amazon, Apple Books",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796829966/pro_pbid_332466.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796829966/pro_pbid_332466.jpg",
+      "source_url": "https://www.bookbub.com/books/dickens-at-christmas-by-charles-dickens",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/dickens-at-christmas-by-charles-dickens"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -120,96 +210,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-paris-hours-by-alex-george"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Time Travel for Beginners",
-      "author": "Jaclyn Moriarty",
-      "authors": "Jaclyn Moriarty",
-      "publisher": "$5.99 (was $14.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "The sparkling hidden gem that’s totally charmed Liane Moriarty (“truly extraordinary, exquisite”) comes with a challenge: “I dare you to read it and not fall absolutely in love” (Colleen Oakley). Behind a mysterious storefront lies a unique agency. And when a hapless single mom is offered a job, her life transforms! “Jaclyn Moriarty is one of my most favorite writers EVER” (Marian Keyes).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "The sparkling hidden gem that’s totally charmed Liane Moriarty (“truly extraordinary, exquisite”) comes with a challenge: “I dare you to read it and not fall absolutely in love” (Colleen Oakley). Behind a mysterious storefront lies a unique agency. And when a hapless single mom is offered a job, her life transforms! “Jaclyn Moriarty is one of my most favorite writers EVER” (Marian Keyes).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "The sparkling hidden gem that’s totally charmed Liane Moriarty (“truly extraordinary, exquisite”) comes with a challenge: “I dare you to read it and not fall absolutely in love” (Colleen Oakley). Behind a mysterious storefront lies a unique agency. And when a hapless single mom is offered a job, her life transforms! “Jaclyn Moriarty is one of my most favorite writers EVER” (Marian Keyes).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655315/pro_pbid_6872315.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655315/pro_pbid_6872315.jpg",
-      "source_url": "https://www.bookbub.com/books/time-travel-for-beginners-by-jaclyn-moriarty-2026-07-31",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/time-travel-for-beginners-by-jaclyn-moriarty-2026-07-31"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Newer World",
-      "author": "Sebastian Barry",
-      "authors": "Sebastian Barry",
-      "publisher": "$6.99 (was $14.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "“One of the best writers in the English language” ( The Washington Post ) is “at his best” ( The Observer ) in a new release that has Sarah Jessica Parker gushing, “I loved this… It’s a gift when a great author creates characters that his readers can’t and don’t want to forget.” In the wake of the Civil War, a Tennessee farmer journeys across the US as history unfolds. “Astonishing” ( The Guardian ) and “miraculous” ( Kirkus Reviews )!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“One of the best writers in the English language” ( The Washington Post ) is “at his best” ( The Observer ) in a new release that has Sarah Jessica Parker gushing, “I loved this… It’s a gift when a great author creates characters that his readers can’t and don’t want to forget.” In the wake of the Civil War, a Tennessee farmer journeys across the US as history unfolds. “Astonishing” ( The Guardian ) and “miraculous” ( Kirkus Reviews )!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“One of the best writers in the English language” ( The Washington Post ) is “at his best” ( The Observer ) in a new release that has Sarah Jessica Parker gushing, “I loved this… It’s a gift when a great author creates characters that his readers can’t and don’t want to forget.” In the wake of the Civil War, a Tennessee farmer journeys across the US as history unfolds. “Astonishing” ( The Guardian ) and “miraculous” ( Kirkus Reviews )!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1788862831/pro_pbid_6973292.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1788862831/pro_pbid_6973292.jpg",
-      "source_url": "https://www.bookbub.com/books/the-newer-world-by-sebastian-barry",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-newer-world-by-sebastian-barry"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Jane and Dan at the End of the World",
-      "author": "Colleen Oakley",
-      "authors": "Colleen Oakley",
-      "publisher": "$1.99 (was $7.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134529/pro_pbid_6081562.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134529/pro_pbid_6081562.jpg",
-      "source_url": "https://www.bookbub.com/books/jane-and-dan-at-the-end-of-the-world-by-colleen-oakley",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/jane-and-dan-at-the-end-of-the-world-by-colleen-oakley"
         }
       ],
       "sales": ""
@@ -251,6 +251,36 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "Jane and Dan at the End of the World",
+      "author": "Colleen Oakley",
+      "authors": "Colleen Oakley",
+      "publisher": "$1.99 (was $7.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134529/pro_pbid_6081562.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134529/pro_pbid_6081562.jpg",
+      "source_url": "https://www.bookbub.com/books/jane-and-dan-at-the-end-of-the-world-by-colleen-oakley",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/jane-and-dan-at-the-end-of-the-world-by-colleen-oakley"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "The Penguin Book of Christmas Stories",
       "author": "Jessica Harrison",
       "authors": "Jessica Harrison",
@@ -275,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,68 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Year of Wonders",
-      "author": "Geraldine Brooks",
-      "authors": "Geraldine Brooks",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "“A genuine treat” (Anita Shreve) from a Pulitzer Prize–winning author: When the Great Plague comes to an isolated English village, housemaid Anna must keep her community together in this “vividly imagined… tale of hope in a time of despair” ( Oprah Daily ). With over 62,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“A genuine treat” (Anita Shreve) from a Pulitzer Prize–winning author: When the Great Plague comes to an isolated English village, housemaid Anna must keep her community together in this “vividly imagined… tale of hope in a time of despair” ( Oprah Daily ). With over 62,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“A genuine treat” (Anita Shreve) from a Pulitzer Prize–winning author: When the Great Plague comes to an isolated English village, housemaid Anna must keep her community together in this “vividly imagined… tale of hope in a time of despair” ( Oprah Daily ). With over 62,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1747076925/pro_pbid_998950.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1747076925/pro_pbid_998950.jpg",
-      "source_url": "https://www.bookbub.com/books/year-of-wonders-by-geraldine-brooks-2019-03-30",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/year-of-wonders-by-geraldine-brooks-2019-03-30"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 23,
       "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Age of Innocence",
-      "author": "Edith Wharton",
-      "authors": "Edith Wharton",
-      "publisher": "$1.99 (was $3.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "A classic Pulitzer Prize–winning novel with over 71,000 five-star ratings on Goodreads: Young and wealthy lawyer Newland Archer’s fascination with scandalous countess Ellen Olenska threatens to destroy his family’s social standing forever.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A classic Pulitzer Prize–winning novel with over 71,000 five-star ratings on Goodreads: Young and wealthy lawyer Newland Archer’s fascination with scandalous countess Ellen Olenska threatens to destroy his family’s social standing forever.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A classic Pulitzer Prize–winning novel with over 71,000 five-star ratings on Goodreads: Young and wealthy lawyer Newland Archer’s fascination with scandalous countess Ellen Olenska threatens to destroy his family’s social standing forever.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796475050/pro_pbid_1025509.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796475050/pro_pbid_1025509.jpg",
-      "source_url": "https://www.bookbub.com/books/the-age-of-innocence-by-edith-wharton-2019-03-06",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-age-of-innocence-by-edith-wharton-2019-03-06"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,38 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Chilbury Ladies’ Choir",
-      "author": "Jennifer Ryan",
-      "authors": "Jennifer Ryan",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "Perfect for fans of The Guernsey Literary and Potato Peel Pie Society : Members of a village choir band together during World War II in this “charming slice of English wartime life that warms the soul like a hot toddy” (Martha Hall Kelly, author of Lilac Girls ). With over 10,900 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Perfect for fans of The Guernsey Literary and Potato Peel Pie Society : Members of a village choir band together during World War II in this “charming slice of English wartime life that warms the soul like a hot toddy” (Martha Hall Kelly, author of Lilac Girls ). With over 10,900 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Perfect for fans of The Guernsey Literary and Potato Peel Pie Society : Members of a village choir band together during World War II in this “charming slice of English wartime life that warms the soul like a hot toddy” (Martha Hall Kelly, author of Lilac Girls ). With over 10,900 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792665421/pro_pbid_3437916.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792665421/pro_pbid_3437916.jpg",
-      "source_url": "https://www.bookbub.com/books/the-chilbury-ladies-choir-by-jennifer-ryan",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-chilbury-ladies-choir-by-jennifer-ryan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,68 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Paris Wife",
-      "author": "Paula McLain",
-      "authors": "Paula McLain",
-      "publisher": "$1.99 (was $8.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "A New York Times bestseller “book groups are going to eat up” ( USA Today ): Ernest Hemingway travels with his new wife, Hadley, to Paris, where they’re swept up in a dizzying life alongside Gertrude Stein, F. Scott Fitzgerald, and others… “Beautifully crafted” ( Booklist ), with over 76,000 five-star Goodreads ratings.\n\nAvailable on: Amazon",
-      "summary": "A New York Times bestseller “book groups are going to eat up” ( USA Today ): Ernest Hemingway travels with his new wife, Hadley, to Paris, where they’re swept up in a dizzying life alongside Gertrude Stein, F. Scott Fitzgerald, and others… “Beautifully crafted” ( Booklist ), with over 76,000 five-star Goodreads ratings.\n\nAvailable on: Amazon",
-      "blurb": "A New York Times bestseller “book groups are going to eat up” ( USA Today ): Ernest Hemingway travels with his new wife, Hadley, to Paris, where they’re swept up in a dizzying life alongside Gertrude Stein, F. Scott Fitzgerald, and others… “Beautifully crafted” ( Booklist ), with over 76,000 five-star Goodreads ratings.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605122/pro_pbid_244032.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605122/pro_pbid_244032.jpg",
-      "source_url": "https://www.bookbub.com/books/the-paris-wife-by-paula-mclain",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-paris-wife-by-paula-mclain"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 28,
-      "rank_str": "28",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Mere Wife",
-      "author": "Maria Dahvana Headley",
-      "authors": "Maria Dahvana Headley",
-      "publisher": "$1.99 (was $17.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796145338/pro_pbid_4029481.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796145338/pro_pbid_4029481.jpg",
-      "source_url": "https://www.bookbub.com/books/the-mere-wife-by-maria-dahvana-headley",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-mere-wife-by-maria-dahvana-headley"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +755,38 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 26,
+      "rank_str": "26",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Mere Wife",
+      "author": "Maria Dahvana Headley",
+      "authors": "Maria Dahvana Headley",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796145338/pro_pbid_4029481.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796145338/pro_pbid_4029481.jpg",
+      "source_url": "https://www.bookbub.com/books/the-mere-wife-by-maria-dahvana-headley",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-mere-wife-by-maria-dahvana-headley"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1170,96 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/saltwater-by-jessica-andrews-2019-05-20"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 40,
+      "rank_str": "40",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Story Island",
+      "author": "Juliette Sobanet",
+      "authors": "Juliette Sobanet",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "When author Katerina flees to Hawaii to escape a bad case of writer’s block, a mystical encounter drops her into the world of her own novel. Trapped in the body of her heroine, Kat must uncover the island’s secrets and rewrite her character’s deadly fate in this captivating tale of self-discovery.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "When author Katerina flees to Hawaii to escape a bad case of writer’s block, a mystical encounter drops her into the world of her own novel. Trapped in the body of her heroine, Kat must uncover the island’s secrets and rewrite her character’s deadly fate in this captivating tale of self-discovery.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "When author Katerina flees to Hawaii to escape a bad case of writer’s block, a mystical encounter drops her into the world of her own novel. Trapped in the body of her heroine, Kat must uncover the island’s secrets and rewrite her character’s deadly fate in this captivating tale of self-discovery.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790613577/pro_pbid_6708119.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790613577/pro_pbid_6708119.jpg",
+      "source_url": "https://www.bookbub.com/books/story-island-by-juliette-sobanet",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/story-island-by-juliette-sobanet"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 41,
+      "rank_str": "41",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Hammond",
+      "author": "Jonathan LaPoma",
+      "authors": "Jonathan LaPoma",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "In this darkly funny coming-of-age tale, James Lombardi thinks basketball will save his troubled family. A “compelling” story ( Kirkus Reviews ) about adolescence and a group of boys trying to beat the odds.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this darkly funny coming-of-age tale, James Lombardi thinks basketball will save his troubled family. A “compelling” story ( Kirkus Reviews ) about adolescence and a group of boys trying to beat the odds.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this darkly funny coming-of-age tale, James Lombardi thinks basketball will save his troubled family. A “compelling” story ( Kirkus Reviews ) about adolescence and a group of boys trying to beat the odds.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781991547/pro_pbid_4261779.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781991547/pro_pbid_4261779.jpg",
+      "source_url": "https://www.bookbub.com/books/hammond-by-jonathan-lapoma",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/hammond-by-jonathan-lapoma"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Soul Tie",
+      "author": "R. L. Mosz",
+      "authors": "R. L. Mosz",
+      "publisher": "Free! (was Free!)",
+      "category": "BookBub: Literary Fiction",
+      "description": "In this recent release, Tamara struggles with her marriage to a controlling federal judge and connection to her stepchildren. But leaving leads to unforeseen consequences…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this recent release, Tamara struggles with her marriage to a controlling federal judge and connection to her stepchildren. But leaving leads to unforeseen consequences…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this recent release, Tamara struggles with her marriage to a controlling federal judge and connection to her stepchildren. But leaving leads to unforeseen consequences…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1770226476/pro_pbid_6776465.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1770226476/pro_pbid_6776465.jpg",
+      "source_url": "https://www.bookbub.com/books/soul-tie-by-r-l-mosz",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/soul-tie-by-r-l-mosz"
         }
       ],
       "sales": ""

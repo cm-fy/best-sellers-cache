@@ -2,11 +2,161 @@
   "source": "BookBub Deals",
   "slug": "thrillers",
   "category": "BookBub: Thrillers",
-  "updated_at": "2026-12-11T02:11:01.171006+00:00",
+  "updated_at": "2026-12-12T01:59:53.335757+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Talking to Strangers",
+      "author": "Fiona Barton",
+      "authors": "Fiona Barton",
+      "publisher": "$2.99 (was $13.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From the author of The Child : After a young woman meets her bloody end on Valentine’s Day, detective Elise King and journalist Kiki Nunn plumb the depths of a sleepy English town for answers. “A twisty and highly satisfying nail-biter that will have… readers burning the midnight oil” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the author of The Child : After a young woman meets her bloody end on Valentine’s Day, detective Elise King and journalist Kiki Nunn plumb the depths of a sleepy English town for answers. “A twisty and highly satisfying nail-biter that will have… readers burning the midnight oil” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the author of The Child : After a young woman meets her bloody end on Valentine’s Day, detective Elise King and journalist Kiki Nunn plumb the depths of a sleepy English town for answers. “A twisty and highly satisfying nail-biter that will have… readers burning the midnight oil” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403655/pro_pbid_5782268.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403655/pro_pbid_5782268.jpg",
+      "source_url": "https://www.bookbub.com/books/talking-to-strangers-by-fiona-barton",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/talking-to-strangers-by-fiona-barton"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "After Anna",
+      "author": "Lisa Scottoline",
+      "authors": "Lisa Scottoline",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From a New York Times bestselling author comes “a nail-biting thriller” ( Kirkus Reviews ). Maggie is overjoyed when her long-lost daughter, Anna, comes to live with her — but then Anna is murdered, and Maggie’s husband is accused of the crime. Can Maggie unearth the truth behind this unthinkable tragedy?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author comes “a nail-biting thriller” ( Kirkus Reviews ). Maggie is overjoyed when her long-lost daughter, Anna, comes to live with her — but then Anna is murdered, and Maggie’s husband is accused of the crime. Can Maggie unearth the truth behind this unthinkable tragedy?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author comes “a nail-biting thriller” ( Kirkus Reviews ). Maggie is overjoyed when her long-lost daughter, Anna, comes to live with her — but then Anna is murdered, and Maggie’s husband is accused of the crime. Can Maggie unearth the truth behind this unthinkable tragedy?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796404036/pro_pbid_3960696.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796404036/pro_pbid_3960696.jpg",
+      "source_url": "https://www.bookbub.com/books/after-anna-by-lisa-scottoline",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/after-anna-by-lisa-scottoline"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Secret Life of CeeCee Wilkes",
+      "author": "Diane Chamberlain",
+      "authors": "Diane Chamberlain",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From a New York Times bestselling author: When a pregnant woman’s remains are discovered 20 years after her disappearance, her unborn child is nowhere to be found. But CeeCee knows the truth behind what happened, and now she faces an impossible choice… With over 22,000 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author: When a pregnant woman’s remains are discovered 20 years after her disappearance, her unborn child is nowhere to be found. But CeeCee knows the truth behind what happened, and now she faces an impossible choice… With over 22,000 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author: When a pregnant woman’s remains are discovered 20 years after her disappearance, her unborn child is nowhere to be found. But CeeCee knows the truth behind what happened, and now she faces an impossible choice… With over 22,000 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1734433246/pro_pbid_757748.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1734433246/pro_pbid_757748.jpg",
+      "source_url": "https://www.bookbub.com/books/the-secret-life-of-ceecee-wilkes-by-diane-chamberlain",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-secret-life-of-ceecee-wilkes-by-diane-chamberlain"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Semper Fi",
+      "author": "W.E.B. Griffin",
+      "authors": "W.E.B. Griffin",
+      "publisher": "$1.99 (was $3.99)",
+      "category": "BookBub: Thrillers",
+      "description": "With over 5,300 five-star Goodreads ratings: This novel from a #1 New York Times bestselling author and “storyteller in the grand tradition” (Tom Clancy) follows US Marines in the aftermath of the attack on Pearl Harbor. “Griffin is very good at conveying a sense of what the ‘Old Corps’ was like” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "With over 5,300 five-star Goodreads ratings: This novel from a #1 New York Times bestselling author and “storyteller in the grand tradition” (Tom Clancy) follows US Marines in the aftermath of the attack on Pearl Harbor. “Griffin is very good at conveying a sense of what the ‘Old Corps’ was like” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "With over 5,300 five-star Goodreads ratings: This novel from a #1 New York Times bestselling author and “storyteller in the grand tradition” (Tom Clancy) follows US Marines in the aftermath of the attack on Pearl Harbor. “Griffin is very good at conveying a sense of what the ‘Old Corps’ was like” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403817/pro_pbid_826290.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403817/pro_pbid_826290.jpg",
+      "source_url": "https://www.bookbub.com/books/semper-fi-by-w-e-b-griffin",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/semper-fi-by-w-e-b-griffin"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Sophie Is Still Missing",
+      "author": "Joan Fallon",
+      "authors": "Joan Fallon",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Thrillers",
+      "description": "A series starter! Former Met officer Jacaranda Dunne trades London for the sun-drenched Spanish coast, hoping for a quieter life. But a desperate mother’s plea will drag her into the search for a missing girl… and the realization that her new home hides a dark underbelly of murder, crime, and corruption.\n\nAvailable on: Amazon",
+      "summary": "A series starter! Former Met officer Jacaranda Dunne trades London for the sun-drenched Spanish coast, hoping for a quieter life. But a desperate mother’s plea will drag her into the search for a missing girl… and the realization that her new home hides a dark underbelly of murder, crime, and corruption.\n\nAvailable on: Amazon",
+      "blurb": "A series starter! Former Met officer Jacaranda Dunne trades London for the sun-drenched Spanish coast, hoping for a quieter life. But a desperate mother’s plea will drag her into the search for a missing girl… and the realization that her new home hides a dark underbelly of murder, crime, and corruption.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794245107/pro_pbid_4965926.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794245107/pro_pbid_4965926.jpg",
+      "source_url": "https://www.bookbub.com/books/sophie-is-still-missing-by-joan-fallon",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/sophie-is-still-missing-by-joan-fallon"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,98 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Mrs. Shim Is a Killer",
-      "author": "Kang Jiyoung",
-      "authors": "Kang Jiyoung",
-      "publisher": "$5.99 (was $7.99)",
-      "category": "BookBub: Thrillers",
-      "description": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655497/pro_pbid_6688546.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655497/pro_pbid_6688546.jpg",
-      "source_url": "https://www.bookbub.com/books/mrs-shim-is-a-killer-by-kang-jiyoung",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/mrs-shim-is-a-killer-by-kang-jiyoung"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Munich Affair",
-      "author": "James Patterson, David Ellis",
-      "authors": "James Patterson, David Ellis",
-      "publisher": "$4.99 (was $14.99)",
-      "category": "BookBub: Thrillers",
-      "description": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779196285/pro_pbid_6986695.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779196285/pro_pbid_6986695.jpg",
-      "source_url": "https://www.bookbub.com/books/the-munich-affair-by-james-patterson-and-david-ellis",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-munich-affair-by-james-patterson-and-david-ellis"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Last Mandarin",
-      "author": "Louise Penny, Mellissa Fung",
-      "authors": "Louise Penny, Mellissa Fung",
-      "publisher": "$6.99 (was $14.99)",
-      "category": "BookBub: Thrillers",
-      "description": "The beloved author of the Armand Gamache series delivers a New York Times bestseller that will have readers “captivated by the race-against-time structure” ( Booklist ). When security alarms go off simultaneously across the world, activist Vivien and her daughter find themselves in a race to decode an ancient legend and prevent global catastrophe… “A gripping, high-octane roller coaster ride” ( Bookreporter ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "The beloved author of the Armand Gamache series delivers a New York Times bestseller that will have readers “captivated by the race-against-time structure” ( Booklist ). When security alarms go off simultaneously across the world, activist Vivien and her daughter find themselves in a race to decode an ancient legend and prevent global catastrophe… “A gripping, high-octane roller coaster ride” ( Bookreporter ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "The beloved author of the Armand Gamache series delivers a New York Times bestseller that will have readers “captivated by the race-against-time structure” ( Booklist ). When security alarms go off simultaneously across the world, activist Vivien and her daughter find themselves in a race to decode an ancient legend and prevent global catastrophe… “A gripping, high-octane roller coaster ride” ( Bookreporter ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781532185/pro_pbid_6718078.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781532185/pro_pbid_6718078.jpg",
-      "source_url": "https://www.bookbub.com/books/the-last-mandarin-by-louise-penny-and-mellissa-fung",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-last-mandarin-by-louise-penny-and-mellissa-fung"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,98 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Munich Affair",
+      "author": "James Patterson, David Ellis",
+      "authors": "James Patterson, David Ellis",
+      "publisher": "$4.99 (was $14.99)",
+      "category": "BookBub: Thrillers",
+      "description": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779196285/pro_pbid_6986695.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779196285/pro_pbid_6986695.jpg",
+      "source_url": "https://www.bookbub.com/books/the-munich-affair-by-james-patterson-and-david-ellis",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-munich-affair-by-james-patterson-and-david-ellis"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 12,
+      "rank_str": "12",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Mrs. Shim Is a Killer",
+      "author": "Kang Jiyoung",
+      "authors": "Kang Jiyoung",
+      "publisher": "$5.99 (was $7.99)",
+      "category": "BookBub: Thrillers",
+      "description": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655497/pro_pbid_6688546.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655497/pro_pbid_6688546.jpg",
+      "source_url": "https://www.bookbub.com/books/mrs-shim-is-a-killer-by-kang-jiyoung",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/mrs-shim-is-a-killer-by-kang-jiyoung"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 13,
+      "rank_str": "13",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Last Mandarin",
+      "author": "Louise Penny, Mellissa Fung",
+      "authors": "Louise Penny, Mellissa Fung",
+      "publisher": "$6.99 (was $14.99)",
+      "category": "BookBub: Thrillers",
+      "description": "The beloved author of the Armand Gamache series delivers a New York Times bestseller that will have readers “captivated by the race-against-time structure” ( Booklist ). When security alarms go off simultaneously across the world, activist Vivien and her daughter find themselves in a race to decode an ancient legend and prevent global catastrophe… “A gripping, high-octane roller coaster ride” ( Bookreporter ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "The beloved author of the Armand Gamache series delivers a New York Times bestseller that will have readers “captivated by the race-against-time structure” ( Booklist ). When security alarms go off simultaneously across the world, activist Vivien and her daughter find themselves in a race to decode an ancient legend and prevent global catastrophe… “A gripping, high-octane roller coaster ride” ( Bookreporter ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "The beloved author of the Armand Gamache series delivers a New York Times bestseller that will have readers “captivated by the race-against-time structure” ( Booklist ). When security alarms go off simultaneously across the world, activist Vivien and her daughter find themselves in a race to decode an ancient legend and prevent global catastrophe… “A gripping, high-octane roller coaster ride” ( Bookreporter ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781532185/pro_pbid_6718078.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781532185/pro_pbid_6718078.jpg",
+      "source_url": "https://www.bookbub.com/books/the-last-mandarin-by-louise-penny-and-mellissa-fung",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-last-mandarin-by-louise-penny-and-mellissa-fung"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,38 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Triple Cross",
-      "author": "Mark Sullivan",
-      "authors": "Mark Sullivan",
-      "publisher": "$0.99 (was $19.99)",
-      "category": "BookBub: Thrillers",
-      "description": "From a New York Times bestselling author: Former special agent Mickey Hennessey is working security at an isolated resort’s exclusive New Year’s Eve party when a mysterious paramilitary force attacks — taking the resort’s ultra-wealthy guests, and Mickey’s three children, hostage… “The story snaps and twists like a cracking whip” (Robert Crais).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a New York Times bestselling author: Former special agent Mickey Hennessey is working security at an isolated resort’s exclusive New Year’s Eve party when a mysterious paramilitary force attacks — taking the resort’s ultra-wealthy guests, and Mickey’s three children, hostage… “The story snaps and twists like a cracking whip” (Robert Crais).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a New York Times bestselling author: Former special agent Mickey Hennessey is working security at an isolated resort’s exclusive New Year’s Eve party when a mysterious paramilitary force attacks — taking the resort’s ultra-wealthy guests, and Mickey’s three children, hostage… “The story snaps and twists like a cracking whip” (Robert Crais).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134697/pro_pbid_633961.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134697/pro_pbid_633961.jpg",
-      "source_url": "https://www.bookbub.com/books/triple-cross-by-mark-sullivan",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/triple-cross-by-mark-sullivan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,38 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Triple Cross",
+      "author": "Mark Sullivan",
+      "authors": "Mark Sullivan",
+      "publisher": "$0.99 (was $19.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From a New York Times bestselling author: Former special agent Mickey Hennessey is working security at an isolated resort’s exclusive New Year’s Eve party when a mysterious paramilitary force attacks — taking the resort’s ultra-wealthy guests, and Mickey’s three children, hostage… “The story snaps and twists like a cracking whip” (Robert Crais).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author: Former special agent Mickey Hennessey is working security at an isolated resort’s exclusive New Year’s Eve party when a mysterious paramilitary force attacks — taking the resort’s ultra-wealthy guests, and Mickey’s three children, hostage… “The story snaps and twists like a cracking whip” (Robert Crais).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author: Former special agent Mickey Hennessey is working security at an isolated resort’s exclusive New Year’s Eve party when a mysterious paramilitary force attacks — taking the resort’s ultra-wealthy guests, and Mickey’s three children, hostage… “The story snaps and twists like a cracking whip” (Robert Crais).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134697/pro_pbid_633961.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134697/pro_pbid_633961.jpg",
+      "source_url": "https://www.bookbub.com/books/triple-cross-by-mark-sullivan",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/triple-cross-by-mark-sullivan"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,68 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Dead Account",
-      "author": "M.K. Quinn",
-      "authors": "M.K. Quinn",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Thrillers",
-      "description": "An influencer’s plan to go viral by disappearing goes badly wrong when she becomes an actual missing person. Now, private investigator Sloane Merritt must unearth decades-old secrets if she wants track the young woman down and keep the culprit from striking again… and again.\n\nAvailable on: Amazon",
-      "summary": "An influencer’s plan to go viral by disappearing goes badly wrong when she becomes an actual missing person. Now, private investigator Sloane Merritt must unearth decades-old secrets if she wants track the young woman down and keep the culprit from striking again… and again.\n\nAvailable on: Amazon",
-      "blurb": "An influencer’s plan to go viral by disappearing goes badly wrong when she becomes an actual missing person. Now, private investigator Sloane Merritt must unearth decades-old secrets if she wants track the young woman down and keep the culprit from striking again… and again.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063603/pro_pbid_7034895.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063603/pro_pbid_7034895.jpg",
-      "source_url": "https://www.bookbub.com/books/dead-account-by-m-k-quinn",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/dead-account-by-m-k-quinn"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 20,
-      "rank_str": "20",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Pirate Alley",
-      "author": "Stephen Coonts",
-      "authors": "Stephen Coonts",
-      "publisher": "$0.99 (was $24.99)",
-      "category": "BookBub: Thrillers",
-      "description": "From a New York Times bestselling author: When dangerous pirates capture a cruise ship, Jake Grafton must negotiate with their leader while Tommy Carmellini leads an undercover rescue operation. Can they prevent an all-out war? “Full of action and anchored by a pair of strong protagonists” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a New York Times bestselling author: When dangerous pirates capture a cruise ship, Jake Grafton must negotiate with their leader while Tommy Carmellini leads an undercover rescue operation. Can they prevent an all-out war? “Full of action and anchored by a pair of strong protagonists” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a New York Times bestselling author: When dangerous pirates capture a cruise ship, Jake Grafton must negotiate with their leader while Tommy Carmellini leads an undercover rescue operation. Can they prevent an all-out war? “Full of action and anchored by a pair of strong protagonists” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061686/pro_pbid_515558.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061686/pro_pbid_515558.jpg",
-      "source_url": "https://www.bookbub.com/books/pirate-alley-by-stephen-coonts-2018-12-13",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/pirate-alley-by-stephen-coonts-2018-12-13"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,38 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Pirate Alley",
+      "author": "Stephen Coonts",
+      "authors": "Stephen Coonts",
+      "publisher": "$0.99 (was $24.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From a New York Times bestselling author: When dangerous pirates capture a cruise ship, Jake Grafton must negotiate with their leader while Tommy Carmellini leads an undercover rescue operation. Can they prevent an all-out war? “Full of action and anchored by a pair of strong protagonists” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author: When dangerous pirates capture a cruise ship, Jake Grafton must negotiate with their leader while Tommy Carmellini leads an undercover rescue operation. Can they prevent an all-out war? “Full of action and anchored by a pair of strong protagonists” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author: When dangerous pirates capture a cruise ship, Jake Grafton must negotiate with their leader while Tommy Carmellini leads an undercover rescue operation. Can they prevent an all-out war? “Full of action and anchored by a pair of strong protagonists” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061686/pro_pbid_515558.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061686/pro_pbid_515558.jpg",
+      "source_url": "https://www.bookbub.com/books/pirate-alley-by-stephen-coonts-2018-12-13",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/pirate-alley-by-stephen-coonts-2018-12-13"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,38 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Stateline",
-      "author": "Dave Stanton",
-      "authors": "Dave Stanton",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Thrillers",
-      "description": "When a billionaire’s son is murdered on his wedding night, Dan Reno is offered a massive bounty to find the killer. Reno needs the reward, but the investigation soon turns deadly, fraught with crooked cops and shady dealings. Will he solve the crime — or become the next victim?\n\nAvailable on: Amazon",
-      "summary": "When a billionaire’s son is murdered on his wedding night, Dan Reno is offered a massive bounty to find the killer. Reno needs the reward, but the investigation soon turns deadly, fraught with crooked cops and shady dealings. Will he solve the crime — or become the next victim?\n\nAvailable on: Amazon",
-      "blurb": "When a billionaire’s son is murdered on his wedding night, Dan Reno is offered a massive bounty to find the killer. Reno needs the reward, but the investigation soon turns deadly, fraught with crooked cops and shady dealings. Will he solve the crime — or become the next victim?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061810/pro_pbid_15800.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061810/pro_pbid_15800.jpg",
-      "source_url": "https://www.bookbub.com/books/stateline-by-dave-stanton",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/stateline-by-dave-stanton"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,68 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Parisian Heist",
-      "author": "Jo Piazza",
-      "authors": "Jo Piazza",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Thrillers",
-      "description": "As a young American artist struggling in Paris, Emily forges an unexpected connection with a powerful art dealer family — and finds herself tangled in a dangerous game with a century-old connection to a vanished masterpiece. A “twisty, satisfying, and atmospheric” recent release (Kate Quinn).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "As a young American artist struggling in Paris, Emily forges an unexpected connection with a powerful art dealer family — and finds herself tangled in a dangerous game with a century-old connection to a vanished masterpiece. A “twisty, satisfying, and atmospheric” recent release (Kate Quinn).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "As a young American artist struggling in Paris, Emily forges an unexpected connection with a powerful art dealer family — and finds herself tangled in a dangerous game with a century-old connection to a vanished masterpiece. A “twisty, satisfying, and atmospheric” recent release (Kate Quinn).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059263/pro_pbid_6827556.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059263/pro_pbid_6827556.jpg",
-      "source_url": "https://www.bookbub.com/books/the-parisian-heist-by-jo-piazza",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-parisian-heist-by-jo-piazza"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Fractured",
-      "author": "Karin Slaughter",
-      "authors": "Karin Slaughter",
-      "publisher": "$2.99 (was $6.99)",
-      "category": "BookBub: Thrillers",
-      "description": "A New York Times bestseller filled with “unexpected twists” ( Entertainment Weekly ): When Detective Will Trent comes upon a bloody scene in a wealthy suburb, his search for the truth uncovers explosive answers… A “superior” installment ( The Washington Post ) of the series that inspired the ABC television show!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller filled with “unexpected twists” ( Entertainment Weekly ): When Detective Will Trent comes upon a bloody scene in a wealthy suburb, his search for the truth uncovers explosive answers… A “superior” installment ( The Washington Post ) of the series that inspired the ABC television show!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller filled with “unexpected twists” ( Entertainment Weekly ): When Detective Will Trent comes upon a bloody scene in a wealthy suburb, his search for the truth uncovers explosive answers… A “superior” installment ( The Washington Post ) of the series that inspired the ABC television show!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059291/pro_pbid_1055099.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059291/pro_pbid_1055099.jpg",
-      "source_url": "https://www.bookbub.com/books/fractured-by-karin-slaughter-2019-02-19",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fractured-by-karin-slaughter-2019-02-19"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1080,36 +1110,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/echo-burning-by-lee-child-2019-03-27"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 37,
-      "rank_str": "37",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Imitation in Death",
-      "author": "J. D. Robb",
-      "authors": "J. D. Robb",
-      "publisher": "$2.99 (was $7.99)",
-      "category": "BookBub: Thrillers",
-      "description": "A New York Times bestseller with over 17,000 five-star Goodreads ratings: When Lieutenant Eve Dallas finds a taunting note at a murder scene, she must discover a twisted killer’s identity before she becomes his next victim. “Will keep readers captivated” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "summary": "A New York Times bestseller with over 17,000 five-star Goodreads ratings: When Lieutenant Eve Dallas finds a taunting note at a murder scene, she must discover a twisted killer’s identity before she becomes his next victim. “Will keep readers captivated” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "blurb": "A New York Times bestseller with over 17,000 five-star Goodreads ratings: When Lieutenant Eve Dallas finds a taunting note at a murder scene, she must discover a twisted killer’s identity before she becomes his next victim. “Will keep readers captivated” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794951577/pro_pbid_75857.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794951577/pro_pbid_75857.jpg",
-      "source_url": "https://www.bookbub.com/books/imitation-in-death-by-j-d-robb-2023-08-22",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/imitation-in-death-by-j-d-robb-2023-08-22"
         }
       ],
       "sales": ""
@@ -1211,36 +1211,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Don’t Open the Door",
-      "author": "Allison Brennan",
-      "authors": "Allison Brennan",
-      "publisher": "$1.99 (was $6.99)",
-      "category": "BookBub: Thrillers",
-      "description": "From a New York Times bestselling author who “knows how to deliver” (Lisa Gardner): Years after her 10-year-old son’s murder case grows cold, US marshal Regan Merritt receives a chilling voicemail that promises new information about Chase’s killer. But her renewed investigation will force her to ask who she can truly trust…\n\nAvailable on: Kobo",
-      "summary": "From a New York Times bestselling author who “knows how to deliver” (Lisa Gardner): Years after her 10-year-old son’s murder case grows cold, US marshal Regan Merritt receives a chilling voicemail that promises new information about Chase’s killer. But her renewed investigation will force her to ask who she can truly trust…\n\nAvailable on: Kobo",
-      "blurb": "From a New York Times bestselling author who “knows how to deliver” (Lisa Gardner): Years after her 10-year-old son’s murder case grows cold, US marshal Regan Merritt receives a chilling voicemail that promises new information about Chase’s killer. But her renewed investigation will force her to ask who she can truly trust…\n\nAvailable on: Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794939560/pro_pbid_4998310.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794939560/pro_pbid_4998310.jpg",
-      "source_url": "https://www.bookbub.com/books/don-t-open-the-door-by-allison-brennan",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/don-t-open-the-door-by-allison-brennan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "A Long Shadow",
       "author": "H L Marsay",
       "authors": "H L Marsay",
@@ -1260,6 +1230,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/a-long-shadow-by-h-l-marsay"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Red Room",
+      "author": "Nicci French",
+      "authors": "Nicci French",
+      "publisher": "$1.99 (was $5.69)",
+      "category": "BookBub: Thrillers",
+      "description": "“A keep-you-up-all-nighter” ( People ): When psychologist Kit Quinn agrees to evaluate a ruthless predator, she’s plagued by sinister dreams — and an unsettling suspicion that Michael Doll is not guilty of the murder he’s been arrested for… “Razor-sharp prose and precision plotting” ( Booklist ).\n\nAvailable on: Amazon",
+      "summary": "“A keep-you-up-all-nighter” ( People ): When psychologist Kit Quinn agrees to evaluate a ruthless predator, she’s plagued by sinister dreams — and an unsettling suspicion that Michael Doll is not guilty of the murder he’s been arrested for… “Razor-sharp prose and precision plotting” ( Booklist ).\n\nAvailable on: Amazon",
+      "blurb": "“A keep-you-up-all-nighter” ( People ): When psychologist Kit Quinn agrees to evaluate a ruthless predator, she’s plagued by sinister dreams — and an unsettling suspicion that Michael Doll is not guilty of the murder he’s been arrested for… “Razor-sharp prose and precision plotting” ( Booklist ).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845292/pro_pbid_299120.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845292/pro_pbid_299120.jpg",
+      "source_url": "https://www.bookbub.com/books/the-red-room-by-nicci-french",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-red-room-by-nicci-french"
         }
       ],
       "sales": ""

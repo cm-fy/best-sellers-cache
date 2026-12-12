@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "bestsellers",
   "category": "BookBub: Bestsellers",
-  "updated_at": "2026-12-11T02:11:01.171006+00:00",
+  "updated_at": "2026-12-12T01:59:53.335757+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Burgess Boys",
-      "author": "Elizabeth Strout",
-      "authors": "Elizabeth Strout",
-      "publisher": "$2.99 (was $8.99)",
+      "title": "Rose Harbor in Bloom",
+      "author": "Debbie Macomber",
+      "authors": "Debbie Macomber",
+      "publisher": "$2.99 (was $6.99)",
       "category": "BookBub: Bestsellers",
-      "description": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1754992857/pro_pbid_762005.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1754992857/pro_pbid_762005.jpg",
-      "source_url": "https://www.bookbub.com/books/the-burgess-boys-by-elizabeth-strout-2019-03-07",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758627945/pro_pbid_783020.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758627945/pro_pbid_783020.jpg",
+      "source_url": "https://www.bookbub.com/books/rose-harbor-in-bloom-by-debbie-macomber-2018-10-18",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-burgess-boys-by-elizabeth-strout-2019-03-07"
+          "url": "https://www.bookbub.com/books/rose-harbor-in-bloom-by-debbie-macomber-2018-10-18"
         }
       ],
       "sales": ""
@@ -37,6 +37,66 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Dream State",
+      "author": "Eric Puchner",
+      "authors": "Eric Puchner",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403605/pro_pbid_6113932.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403605/pro_pbid_6113932.jpg",
+      "source_url": "https://www.bookbub.com/books/dream-state-by-eric-puchner",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/dream-state-by-eric-puchner"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "After Anna",
+      "author": "Lisa Scottoline",
+      "authors": "Lisa Scottoline",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "From a New York Times bestselling author comes “a nail-biting thriller” ( Kirkus Reviews ). Maggie is overjoyed when her long-lost daughter, Anna, comes to live with her — but then Anna is murdered, and Maggie’s husband is accused of the crime. Can Maggie unearth the truth behind this unthinkable tragedy?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author comes “a nail-biting thriller” ( Kirkus Reviews ). Maggie is overjoyed when her long-lost daughter, Anna, comes to live with her — but then Anna is murdered, and Maggie’s husband is accused of the crime. Can Maggie unearth the truth behind this unthinkable tragedy?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author comes “a nail-biting thriller” ( Kirkus Reviews ). Maggie is overjoyed when her long-lost daughter, Anna, comes to live with her — but then Anna is murdered, and Maggie’s husband is accused of the crime. Can Maggie unearth the truth behind this unthinkable tragedy?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796404036/pro_pbid_3960696.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796404036/pro_pbid_3960696.jpg",
+      "source_url": "https://www.bookbub.com/books/after-anna-by-lisa-scottoline",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/after-anna-by-lisa-scottoline"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,38 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Burgess Boys",
+      "author": "Elizabeth Strout",
+      "authors": "Elizabeth Strout",
+      "publisher": "$2.99 (was $8.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1754992857/pro_pbid_762005.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1754992857/pro_pbid_762005.jpg",
+      "source_url": "https://www.bookbub.com/books/the-burgess-boys-by-elizabeth-strout-2019-03-07",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-burgess-boys-by-elizabeth-strout-2019-03-07"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,38 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Jane and Dan at the End of the World",
-      "author": "Colleen Oakley",
-      "authors": "Colleen Oakley",
-      "publisher": "$1.99 (was $7.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134529/pro_pbid_6081562.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134529/pro_pbid_6081562.jpg",
-      "source_url": "https://www.bookbub.com/books/jane-and-dan-at-the-end-of-the-world-by-colleen-oakley",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/jane-and-dan-at-the-end-of-the-world-by-colleen-oakley"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,38 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Jane and Dan at the End of the World",
+      "author": "Colleen Oakley",
+      "authors": "Colleen Oakley",
+      "publisher": "$1.99 (was $7.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134529/pro_pbid_6081562.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134529/pro_pbid_6081562.jpg",
+      "source_url": "https://www.bookbub.com/books/jane-and-dan-at-the-end-of-the-world-by-colleen-oakley",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/jane-and-dan-at-the-end-of-the-world-by-colleen-oakley"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,38 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Remains of the Day",
-      "author": "Kazuo Ishiguro",
-      "authors": "Kazuo Ishiguro",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796064179/pro_pbid_954090.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796064179/pro_pbid_954090.jpg",
-      "source_url": "https://www.bookbub.com/books/the-remains-of-the-day-by-kazuo-ishiguro-2019-03-24",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-remains-of-the-day-by-kazuo-ishiguro-2019-03-24"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,38 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Remains of the Day",
+      "author": "Kazuo Ishiguro",
+      "authors": "Kazuo Ishiguro",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796064179/pro_pbid_954090.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796064179/pro_pbid_954090.jpg",
+      "source_url": "https://www.bookbub.com/books/the-remains-of-the-day-by-kazuo-ishiguro-2019-03-24",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-remains-of-the-day-by-kazuo-ishiguro-2019-03-24"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,38 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "These Summer Storms",
-      "author": "Sarah MacLean",
-      "authors": "Sarah MacLean",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "With over 30,000 five-star Goodreads ratings, this New York Times best book of 2025 is “deliciously impossible to put down” (Jodi Picoult)! When her father passes, Alice Storm must spend a week with her estranged siblings at their family estate on a private New England island. “A perfect book” (Ali Hazelwood).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "With over 30,000 five-star Goodreads ratings, this New York Times best book of 2025 is “deliciously impossible to put down” (Jodi Picoult)! When her father passes, Alice Storm must spend a week with her estranged siblings at their family estate on a private New England island. “A perfect book” (Ali Hazelwood).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "With over 30,000 five-star Goodreads ratings, this New York Times best book of 2025 is “deliciously impossible to put down” (Jodi Picoult)! When her father passes, Alice Storm must spend a week with her estranged siblings at their family estate on a private New England island. “A perfect book” (Ali Hazelwood).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063636/pro_pbid_6343159.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063636/pro_pbid_6343159.jpg",
-      "source_url": "https://www.bookbub.com/books/these-summer-storms-by-sarah-maclean",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/these-summer-storms-by-sarah-maclean"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,38 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "These Summer Storms",
+      "author": "Sarah MacLean",
+      "authors": "Sarah MacLean",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "With over 30,000 five-star Goodreads ratings, this New York Times best book of 2025 is “deliciously impossible to put down” (Jodi Picoult)! When her father passes, Alice Storm must spend a week with her estranged siblings at their family estate on a private New England island. “A perfect book” (Ali Hazelwood).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "With over 30,000 five-star Goodreads ratings, this New York Times best book of 2025 is “deliciously impossible to put down” (Jodi Picoult)! When her father passes, Alice Storm must spend a week with her estranged siblings at their family estate on a private New England island. “A perfect book” (Ali Hazelwood).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "With over 30,000 five-star Goodreads ratings, this New York Times best book of 2025 is “deliciously impossible to put down” (Jodi Picoult)! When her father passes, Alice Storm must spend a week with her estranged siblings at their family estate on a private New England island. “A perfect book” (Ali Hazelwood).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063636/pro_pbid_6343159.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063636/pro_pbid_6343159.jpg",
+      "source_url": "https://www.bookbub.com/books/these-summer-storms-by-sarah-maclean",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/these-summer-storms-by-sarah-maclean"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,38 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Year of Wonders",
-      "author": "Geraldine Brooks",
-      "authors": "Geraldine Brooks",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "“A genuine treat” (Anita Shreve) from a Pulitzer Prize–winning author: When the Great Plague comes to an isolated English village, housemaid Anna must keep her community together in this “vividly imagined… tale of hope in a time of despair” ( Oprah Daily ). With over 62,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“A genuine treat” (Anita Shreve) from a Pulitzer Prize–winning author: When the Great Plague comes to an isolated English village, housemaid Anna must keep her community together in this “vividly imagined… tale of hope in a time of despair” ( Oprah Daily ). With over 62,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“A genuine treat” (Anita Shreve) from a Pulitzer Prize–winning author: When the Great Plague comes to an isolated English village, housemaid Anna must keep her community together in this “vividly imagined… tale of hope in a time of despair” ( Oprah Daily ). With over 62,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1747076925/pro_pbid_998950.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1747076925/pro_pbid_998950.jpg",
-      "source_url": "https://www.bookbub.com/books/year-of-wonders-by-geraldine-brooks-2019-03-30",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/year-of-wonders-by-geraldine-brooks-2019-03-30"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,128 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Chilbury Ladies’ Choir",
-      "author": "Jennifer Ryan",
-      "authors": "Jennifer Ryan",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "Perfect for fans of The Guernsey Literary and Potato Peel Pie Society : Members of a village choir band together during World War II in this “charming slice of English wartime life that warms the soul like a hot toddy” (Martha Hall Kelly, author of Lilac Girls ). With over 10,900 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Perfect for fans of The Guernsey Literary and Potato Peel Pie Society : Members of a village choir band together during World War II in this “charming slice of English wartime life that warms the soul like a hot toddy” (Martha Hall Kelly, author of Lilac Girls ). With over 10,900 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Perfect for fans of The Guernsey Literary and Potato Peel Pie Society : Members of a village choir band together during World War II in this “charming slice of English wartime life that warms the soul like a hot toddy” (Martha Hall Kelly, author of Lilac Girls ). With over 10,900 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792665421/pro_pbid_3437916.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792665421/pro_pbid_3437916.jpg",
-      "source_url": "https://www.bookbub.com/books/the-chilbury-ladies-choir-by-jennifer-ryan",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-chilbury-ladies-choir-by-jennifer-ryan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 23,
-      "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Fractured",
-      "author": "Karin Slaughter",
-      "authors": "Karin Slaughter",
-      "publisher": "$2.99 (was $6.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "A New York Times bestseller filled with “unexpected twists” ( Entertainment Weekly ): When Detective Will Trent comes upon a bloody scene in a wealthy suburb, his search for the truth uncovers explosive answers… A “superior” installment ( The Washington Post ) of the series that inspired the ABC television show!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller filled with “unexpected twists” ( Entertainment Weekly ): When Detective Will Trent comes upon a bloody scene in a wealthy suburb, his search for the truth uncovers explosive answers… A “superior” installment ( The Washington Post ) of the series that inspired the ABC television show!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller filled with “unexpected twists” ( Entertainment Weekly ): When Detective Will Trent comes upon a bloody scene in a wealthy suburb, his search for the truth uncovers explosive answers… A “superior” installment ( The Washington Post ) of the series that inspired the ABC television show!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059291/pro_pbid_1055099.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059291/pro_pbid_1055099.jpg",
-      "source_url": "https://www.bookbub.com/books/fractured-by-karin-slaughter-2019-02-19",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fractured-by-karin-slaughter-2019-02-19"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 24,
       "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Paris Wife",
-      "author": "Paula McLain",
-      "authors": "Paula McLain",
-      "publisher": "$1.99 (was $8.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "A New York Times bestseller “book groups are going to eat up” ( USA Today ): Ernest Hemingway travels with his new wife, Hadley, to Paris, where they’re swept up in a dizzying life alongside Gertrude Stein, F. Scott Fitzgerald, and others… “Beautifully crafted” ( Booklist ), with over 76,000 five-star Goodreads ratings.\n\nAvailable on: Amazon",
-      "summary": "A New York Times bestseller “book groups are going to eat up” ( USA Today ): Ernest Hemingway travels with his new wife, Hadley, to Paris, where they’re swept up in a dizzying life alongside Gertrude Stein, F. Scott Fitzgerald, and others… “Beautifully crafted” ( Booklist ), with over 76,000 five-star Goodreads ratings.\n\nAvailable on: Amazon",
-      "blurb": "A New York Times bestseller “book groups are going to eat up” ( USA Today ): Ernest Hemingway travels with his new wife, Hadley, to Paris, where they’re swept up in a dizzying life alongside Gertrude Stein, F. Scott Fitzgerald, and others… “Beautifully crafted” ( Booklist ), with over 76,000 five-star Goodreads ratings.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605122/pro_pbid_244032.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605122/pro_pbid_244032.jpg",
-      "source_url": "https://www.bookbub.com/books/the-paris-wife-by-paula-mclain",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-paris-wife-by-paula-mclain"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "I’ve Got Your Number",
-      "author": "Sophie Kinsella",
-      "authors": "Sophie Kinsella",
-      "publisher": "$2.99 (was $12.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "An “utterly charming” romance ( USA Today ) from a #1 New York Times bestselling author! When Poppy loses her phone — and happens to find another one abandoned in a trash can — she becomes unexpectedly intertwined with gorgeous businessman Sam. “Delightful and exciting… One of Kinsella’s best” ( Booklist starred review).\n\nAvailable on: Amazon",
-      "summary": "An “utterly charming” romance ( USA Today ) from a #1 New York Times bestselling author! When Poppy loses her phone — and happens to find another one abandoned in a trash can — she becomes unexpectedly intertwined with gorgeous businessman Sam. “Delightful and exciting… One of Kinsella’s best” ( Booklist starred review).\n\nAvailable on: Amazon",
-      "blurb": "An “utterly charming” romance ( USA Today ) from a #1 New York Times bestselling author! When Poppy loses her phone — and happens to find another one abandoned in a trash can — she becomes unexpectedly intertwined with gorgeous businessman Sam. “Delightful and exciting… One of Kinsella’s best” ( Booklist starred review).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1762602897/pro_pbid_1011323.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1762602897/pro_pbid_1011323.jpg",
-      "source_url": "https://www.bookbub.com/books/i-ve-got-your-number-by-sophie-kinsella",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/i-ve-got-your-number-by-sophie-kinsella"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -856,9 +796,9 @@
       "authors": "Agatha Christie",
       "publisher": "$0.99 (was $7.99)",
       "category": "BookBub: Bestsellers",
-      "description": "The Queen of Crime’s most famous sleuths solve baffling mysteries in this must-read collection of whodunits! Hercule Poirot investigates a case involving stolen miniatures, Miss Marple unravels the motive behind a murder, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "The Queen of Crime’s most famous sleuths solve baffling mysteries in this must-read collection of whodunits! Hercule Poirot investigates a case involving stolen miniatures, Miss Marple unravels the motive behind a murder, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "The Queen of Crime’s most famous sleuths solve baffling mysteries in this must-read collection of whodunits! Hercule Poirot investigates a case involving stolen miniatures, Miss Marple unravels the motive behind a murder, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "description": "The Queen of Crime’s most famous sleuths solve baffling mysteries in this must-read collection of whodunits! Hercule Poirot investigates a case involving stolen miniatures, Miss Marple unravels the motive behind a murder, and more.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "The Queen of Crime’s most famous sleuths solve baffling mysteries in this must-read collection of whodunits! Hercule Poirot investigates a case involving stolen miniatures, Miss Marple unravels the motive behind a murder, and more.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "The Queen of Crime’s most famous sleuths solve baffling mysteries in this must-read collection of whodunits! Hercule Poirot investigates a case involving stolen miniatures, Miss Marple unravels the motive behind a murder, and more.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -875,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,38 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Imitation in Death",
-      "author": "J. D. Robb",
-      "authors": "J. D. Robb",
-      "publisher": "$2.99 (was $7.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "A New York Times bestseller with over 17,000 five-star Goodreads ratings: When Lieutenant Eve Dallas finds a taunting note at a murder scene, she must discover a twisted killer’s identity before she becomes his next victim. “Will keep readers captivated” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "summary": "A New York Times bestseller with over 17,000 five-star Goodreads ratings: When Lieutenant Eve Dallas finds a taunting note at a murder scene, she must discover a twisted killer’s identity before she becomes his next victim. “Will keep readers captivated” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "blurb": "A New York Times bestseller with over 17,000 five-star Goodreads ratings: When Lieutenant Eve Dallas finds a taunting note at a murder scene, she must discover a twisted killer’s identity before she becomes his next victim. “Will keep readers captivated” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794951577/pro_pbid_75857.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794951577/pro_pbid_75857.jpg",
-      "source_url": "https://www.bookbub.com/books/imitation-in-death-by-j-d-robb-2023-08-22",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/imitation-in-death-by-j-d-robb-2023-08-22"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

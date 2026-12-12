@@ -2,11 +2,41 @@
   "source": "BookBub Deals",
   "slug": "biographies",
   "category": "BookBub: Biographies & Memoirs",
-  "updated_at": "2026-12-11T02:11:01.171006+00:00",
+  "updated_at": "2026-12-12T01:59:53.335757+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Plateau",
+      "author": "Maggie Paxson",
+      "authors": "Maggie Paxson",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "Named a Best Book of the Year by BookPage : When the Nazis occupied France, the rural village of Le Chambon-sur-Lignon became a secret refuge for hundreds of Jewish children. This “beautifully written, often heartrending narrative is as unforgettable as the region and individuals it brings to life” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Named a Best Book of the Year by BookPage : When the Nazis occupied France, the rural village of Le Chambon-sur-Lignon became a secret refuge for hundreds of Jewish children. This “beautifully written, often heartrending narrative is as unforgettable as the region and individuals it brings to life” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Named a Best Book of the Year by BookPage : When the Nazis occupied France, the rural village of Le Chambon-sur-Lignon became a secret refuge for hundreds of Jewish children. This “beautifully written, often heartrending narrative is as unforgettable as the region and individuals it brings to life” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830423/pro_pbid_7267972.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830423/pro_pbid_7267972.jpg",
+      "source_url": "https://www.bookbub.com/books/the-plateau-by-maggie-paxson-2026-09-17",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-plateau-by-maggie-paxson-2026-09-17"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -30,36 +60,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/sunrise-with-seamonsters-by-paul-theroux"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 2,
-      "rank_str": "2",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Inheritance",
-      "author": "Janet Reitman",
-      "authors": "Janet Reitman",
-      "publisher": "$5.99 (was $13.99)",
-      "category": "BookBub: Biographies & Memoirs",
-      "description": "With this “landmark” new release ( Publishers Weekly ), a New York Times bestselling writer delivers a must-read “origin story for the present” ( The New York Times ). Tracing the lives of nine disparate Americans over three decades — including a young attorney and an FBI agent — this “swift-moving, expertly told” narrative history ( Kirkus Reviews ) paints a poignant portrait of the modern United States.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "With this “landmark” new release ( Publishers Weekly ), a New York Times bestselling writer delivers a must-read “origin story for the present” ( The New York Times ). Tracing the lives of nine disparate Americans over three decades — including a young attorney and an FBI agent — this “swift-moving, expertly told” narrative history ( Kirkus Reviews ) paints a poignant portrait of the modern United States.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "With this “landmark” new release ( Publishers Weekly ), a New York Times bestselling writer delivers a must-read “origin story for the present” ( The New York Times ). Tracing the lives of nine disparate Americans over three decades — including a young attorney and an FBI agent — this “swift-moving, expertly told” narrative history ( Kirkus Reviews ) paints a poignant portrait of the modern United States.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655438/pro_pbid_6988005.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655438/pro_pbid_6988005.jpg",
-      "source_url": "https://www.bookbub.com/books/the-inheritance-by-janet-reitman",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-inheritance-by-janet-reitman"
         }
       ],
       "sales": ""
@@ -517,36 +517,6 @@
     {
       "rank": 18,
       "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Smalltime",
-      "author": "Russell Shorto",
-      "authors": "Russell Shorto",
-      "publisher": "$2.99 (was $9.99)",
-      "category": "BookBub: Biographies & Memoirs",
-      "description": "In this Kirkus Reviews Best Nonfiction Book of the Year, a New York Times bestselling author unearths the long-hidden story of his Italian American grandfather’s secret life as a small-town mob boss. “A world so vividly rendered, you will find it hard to leave” ( New York Times bestselling author Adriana Trigiani).\n\nAvailable on: Amazon",
-      "summary": "In this Kirkus Reviews Best Nonfiction Book of the Year, a New York Times bestselling author unearths the long-hidden story of his Italian American grandfather’s secret life as a small-town mob boss. “A world so vividly rendered, you will find it hard to leave” ( New York Times bestselling author Adriana Trigiani).\n\nAvailable on: Amazon",
-      "blurb": "In this Kirkus Reviews Best Nonfiction Book of the Year, a New York Times bestselling author unearths the long-hidden story of his Italian American grandfather’s secret life as a small-town mob boss. “A world so vividly rendered, you will find it hard to leave” ( New York Times bestselling author Adriana Trigiani).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794241957/pro_pbid_4653530.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794241957/pro_pbid_4653530.jpg",
-      "source_url": "https://www.bookbub.com/books/smalltime-by-russell-shorto",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/smalltime-by-russell-shorto"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

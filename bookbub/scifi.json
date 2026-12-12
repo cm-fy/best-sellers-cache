@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "scifi",
   "category": "BookBub: Science Fiction",
-  "updated_at": "2026-12-11T02:11:01.171006+00:00",
+  "updated_at": "2026-12-12T01:59:53.335757+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Friction",
+      "author": "R.S. Penney",
+      "authors": "R.S. Penney",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "The alliance between Earth and planet Leyria is tenuous — and a terrorist could destroy peace entirely. With danger all around and conspiracies unfolding, Jack must figure out who his real allies are as he races to find who’s using advanced alien technology to kill. A gripping sci-fi read!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "The alliance between Earth and planet Leyria is tenuous — and a terrorist could destroy peace entirely. With danger all around and conspiracies unfolding, Jack must figure out who his real allies are as he races to find who’s using advanced alien technology to kill. A gripping sci-fi read!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "The alliance between Earth and planet Leyria is tenuous — and a terrorist could destroy peace entirely. With danger all around and conspiracies unfolding, Jack must figure out who his real allies are as he races to find who’s using advanced alien technology to kill. A gripping sci-fi read!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1752478866/pro_pbid_5069638.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1752478866/pro_pbid_5069638.jpg",
+      "source_url": "https://www.bookbub.com/books/friction-by-r-s-penney",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/friction-by-r-s-penney"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Revenge of the Mad Scientist",
+      "author": "Lara Nance",
+      "authors": "Lara Nance",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "This steampunk adventure kicks off page-turning sci-fi series! When Lady Arabella Trunkett’s father is kidnapped, she must embark on a perilous airship journey to save him. Can she thwart the plans of a mad scientist in time to prevent a devastating world war?\n\nAvailable on: Amazon",
+      "summary": "This steampunk adventure kicks off page-turning sci-fi series! When Lady Arabella Trunkett’s father is kidnapped, she must embark on a perilous airship journey to save him. Can she thwart the plans of a mad scientist in time to prevent a devastating world war?\n\nAvailable on: Amazon",
+      "blurb": "This steampunk adventure kicks off page-turning sci-fi series! When Lady Arabella Trunkett’s father is kidnapped, she must embark on a perilous airship journey to save him. Can she thwart the plans of a mad scientist in time to prevent a devastating world war?\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010519/pro_pbid_6349.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010519/pro_pbid_6349.jpg",
+      "source_url": "https://www.bookbub.com/books/revenge-of-the-mad-scientist-by-lara-nance",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/revenge-of-the-mad-scientist-by-lara-nance"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Cold Between",
+      "author": "Elizabeth Bonesteel",
+      "authors": "Elizabeth Bonesteel",
+      "publisher": "$1.99 (was $5.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "“A welcome addition to the space opera genre” ( Tor.com ): When starship mechanic Elena Shaw sets out to find a killer, she uncovers a secret government plot that could wreak havoc on the galaxy! “Bonesteel’s debut sets the stakes impressively high. A promising start to a new series” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "“A welcome addition to the space opera genre” ( Tor.com ): When starship mechanic Elena Shaw sets out to find a killer, she uncovers a secret government plot that could wreak havoc on the galaxy! “Bonesteel’s debut sets the stakes impressively high. A promising start to a new series” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "“A welcome addition to the space opera genre” ( Tor.com ): When starship mechanic Elena Shaw sets out to find a killer, she uncovers a secret government plot that could wreak havoc on the galaxy! “Bonesteel’s debut sets the stakes impressively high. A promising start to a new series” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795519082/pro_pbid_995480.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795519082/pro_pbid_995480.jpg",
+      "source_url": "https://www.bookbub.com/books/the-cold-between-by-elizabeth-bonesteel",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-cold-between-by-elizabeth-bonesteel"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,68 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Gemini Finding",
-      "author": "John Lallier",
-      "authors": "John Lallier",
-      "publisher": "$0.99 (was $3.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Captain Christopher Ryan and the crew of the starship Republic must investigate the ruthless, alien Rrennak Imperium and the oppressed humans who live under its control — but Ryan and his crew are about to make an astonishing discovery. Can they survive long enough to tell the tale? An exciting sci-fi adventure!\n\nAvailable on: Amazon",
-      "summary": "Captain Christopher Ryan and the crew of the starship Republic must investigate the ruthless, alien Rrennak Imperium and the oppressed humans who live under its control — but Ryan and his crew are about to make an astonishing discovery. Can they survive long enough to tell the tale? An exciting sci-fi adventure!\n\nAvailable on: Amazon",
-      "blurb": "Captain Christopher Ryan and the crew of the starship Republic must investigate the ruthless, alien Rrennak Imperium and the oppressed humans who live under its control — but Ryan and his crew are about to make an astonishing discovery. Can they survive long enough to tell the tale? An exciting sci-fi adventure!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759934969/pro_pbid_6826186.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759934969/pro_pbid_6826186.jpg",
-      "source_url": "https://www.bookbub.com/books/the-gemini-finding-by-john-lallier",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-gemini-finding-by-john-lallier"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Battlestations",
-      "author": "Daniel Gibbs",
-      "authors": "Daniel Gibbs",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
-      "summary": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
-      "blurb": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742298598/pro_pbid_6476320.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742298598/pro_pbid_6476320.jpg",
-      "source_url": "https://www.bookbub.com/books/battlestations-by-daniel-gibbs",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/battlestations-by-daniel-gibbs"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +215,68 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Gemini Finding",
+      "author": "John Lallier",
+      "authors": "John Lallier",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "Captain Christopher Ryan and the crew of the starship Republic must investigate the ruthless, alien Rrennak Imperium and the oppressed humans who live under its control — but Ryan and his crew are about to make an astonishing discovery. Can they survive long enough to tell the tale? An exciting sci-fi adventure!\n\nAvailable on: Amazon",
+      "summary": "Captain Christopher Ryan and the crew of the starship Republic must investigate the ruthless, alien Rrennak Imperium and the oppressed humans who live under its control — but Ryan and his crew are about to make an astonishing discovery. Can they survive long enough to tell the tale? An exciting sci-fi adventure!\n\nAvailable on: Amazon",
+      "blurb": "Captain Christopher Ryan and the crew of the starship Republic must investigate the ruthless, alien Rrennak Imperium and the oppressed humans who live under its control — but Ryan and his crew are about to make an astonishing discovery. Can they survive long enough to tell the tale? An exciting sci-fi adventure!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759934969/pro_pbid_6826186.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759934969/pro_pbid_6826186.jpg",
+      "source_url": "https://www.bookbub.com/books/the-gemini-finding-by-john-lallier",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-gemini-finding-by-john-lallier"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Battlestations",
+      "author": "Daniel Gibbs",
+      "authors": "Daniel Gibbs",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
+      "summary": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
+      "blurb": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742298598/pro_pbid_6476320.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742298598/pro_pbid_6476320.jpg",
+      "source_url": "https://www.bookbub.com/books/battlestations-by-daniel-gibbs",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/battlestations-by-daniel-gibbs"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,38 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Fleet of Ghosts",
-      "author": "Taylor Anderson",
-      "authors": "Taylor Anderson",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "From a New York Times bestselling author: After the USS Walker enters an alternate universe during World War II, naturalist Courtney Bradford assembles a team to explore their new Earth — but they aren’t this world’s only newcomers… “I cannot recommend [these books] too highly” ( New York Times bestselling author David Weber).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a New York Times bestselling author: After the USS Walker enters an alternate universe during World War II, naturalist Courtney Bradford assembles a team to explore their new Earth — but they aren’t this world’s only newcomers… “I cannot recommend [these books] too highly” ( New York Times bestselling author David Weber).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a New York Times bestselling author: After the USS Walker enters an alternate universe during World War II, naturalist Courtney Bradford assembles a team to explore their new Earth — but they aren’t this world’s only newcomers… “I cannot recommend [these books] too highly” ( New York Times bestselling author David Weber).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795569123/pro_pbid_6763961.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795569123/pro_pbid_6763961.jpg",
-      "source_url": "https://www.bookbub.com/books/fleet-of-ghosts-by-taylor-anderson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fleet-of-ghosts-by-taylor-anderson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1200,66 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/wings-of-earth-by-eric-michael-craig-2026-11-12"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Transient",
-      "author": "Zachry Wheeler",
-      "authors": "Zachry Wheeler",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "In 2578, immortals rule Earth while humanity approaches extinction — but as human spy Jonas infiltrates eternal society, he begins to admire their ways… Jonas must make a world-shattering choice in this dark, futuristic series starter.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In 2578, immortals rule Earth while humanity approaches extinction — but as human spy Jonas infiltrates eternal society, he begins to admire their ways… Jonas must make a world-shattering choice in this dark, futuristic series starter.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In 2578, immortals rule Earth while humanity approaches extinction — but as human spy Jonas infiltrates eternal society, he begins to admire their ways… Jonas must make a world-shattering choice in this dark, futuristic series starter.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776507566/pro_pbid_4037338.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776507566/pro_pbid_4037338.jpg",
-      "source_url": "https://www.bookbub.com/books/transient-by-zachry-wheeler",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/transient-by-zachry-wheeler"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "World Gone Down",
-      "author": "Benton Ford",
-      "authors": "Benton Ford",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "When civilization descends into chaos, teacher Claire protects her students from monsters, nurse Alan fights to save his father’s life, and convict Mark searches for his family. But the first deadly onslaught is only a preview of the horrors to come… A gripping postapocalyptic tale!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "When civilization descends into chaos, teacher Claire protects her students from monsters, nurse Alan fights to save his father’s life, and convict Mark searches for his family. But the first deadly onslaught is only a preview of the horrors to come… A gripping postapocalyptic tale!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "When civilization descends into chaos, teacher Claire protects her students from monsters, nurse Alan fights to save his father’s life, and convict Mark searches for his family. But the first deadly onslaught is only a preview of the horrors to come… A gripping postapocalyptic tale!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1775718517/pro_pbid_5857144.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1775718517/pro_pbid_5857144.jpg",
-      "source_url": "https://www.bookbub.com/books/world-gone-down-by-benton-ford",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/world-gone-down-by-benton-ford"
         }
       ],
       "sales": ""

@@ -2,11 +2,191 @@
   "source": "BookBub Deals",
   "slug": "crime",
   "category": "BookBub: Crime Fiction",
-  "updated_at": "2026-12-11T02:11:01.171006+00:00",
+  "updated_at": "2026-12-12T01:59:53.335757+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Talking to Strangers",
+      "author": "Fiona Barton",
+      "authors": "Fiona Barton",
+      "publisher": "$2.99 (was $13.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "From the author of The Child : After a young woman meets her bloody end on Valentine’s Day, detective Elise King and journalist Kiki Nunn plumb the depths of a sleepy English town for answers. “A twisty and highly satisfying nail-biter that will have… readers burning the midnight oil” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the author of The Child : After a young woman meets her bloody end on Valentine’s Day, detective Elise King and journalist Kiki Nunn plumb the depths of a sleepy English town for answers. “A twisty and highly satisfying nail-biter that will have… readers burning the midnight oil” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the author of The Child : After a young woman meets her bloody end on Valentine’s Day, detective Elise King and journalist Kiki Nunn plumb the depths of a sleepy English town for answers. “A twisty and highly satisfying nail-biter that will have… readers burning the midnight oil” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403655/pro_pbid_5782268.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403655/pro_pbid_5782268.jpg",
+      "source_url": "https://www.bookbub.com/books/talking-to-strangers-by-fiona-barton",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/talking-to-strangers-by-fiona-barton"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "After Anna",
+      "author": "Lisa Scottoline",
+      "authors": "Lisa Scottoline",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "From a New York Times bestselling author comes “a nail-biting thriller” ( Kirkus Reviews ). Maggie is overjoyed when her long-lost daughter, Anna, comes to live with her — but then Anna is murdered, and Maggie’s husband is accused of the crime. Can Maggie unearth the truth behind this unthinkable tragedy?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author comes “a nail-biting thriller” ( Kirkus Reviews ). Maggie is overjoyed when her long-lost daughter, Anna, comes to live with her — but then Anna is murdered, and Maggie’s husband is accused of the crime. Can Maggie unearth the truth behind this unthinkable tragedy?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author comes “a nail-biting thriller” ( Kirkus Reviews ). Maggie is overjoyed when her long-lost daughter, Anna, comes to live with her — but then Anna is murdered, and Maggie’s husband is accused of the crime. Can Maggie unearth the truth behind this unthinkable tragedy?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796404036/pro_pbid_3960696.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796404036/pro_pbid_3960696.jpg",
+      "source_url": "https://www.bookbub.com/books/after-anna-by-lisa-scottoline",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/after-anna-by-lisa-scottoline"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Secret Life of CeeCee Wilkes",
+      "author": "Diane Chamberlain",
+      "authors": "Diane Chamberlain",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "From a New York Times bestselling author: When a pregnant woman’s remains are discovered 20 years after her disappearance, her unborn child is nowhere to be found. But CeeCee knows the truth behind what happened, and now she faces an impossible choice… With over 22,000 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author: When a pregnant woman’s remains are discovered 20 years after her disappearance, her unborn child is nowhere to be found. But CeeCee knows the truth behind what happened, and now she faces an impossible choice… With over 22,000 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author: When a pregnant woman’s remains are discovered 20 years after her disappearance, her unborn child is nowhere to be found. But CeeCee knows the truth behind what happened, and now she faces an impossible choice… With over 22,000 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1734433246/pro_pbid_757748.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1734433246/pro_pbid_757748.jpg",
+      "source_url": "https://www.bookbub.com/books/the-secret-life-of-ceecee-wilkes-by-diane-chamberlain",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-secret-life-of-ceecee-wilkes-by-diane-chamberlain"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Unforgiven",
+      "author": "Annie Dyer",
+      "authors": "Annie Dyer",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "A recently released series starter: When a woman is found murdered in Manchester’s canal network, Detective Sergeant Mia McAllister investigates. As bodies pile up and anonymous messages offer baffling clues, Mia must uncover what connects the victims before the killer strikes again.\n\nAvailable on: Amazon",
+      "summary": "A recently released series starter: When a woman is found murdered in Manchester’s canal network, Detective Sergeant Mia McAllister investigates. As bodies pile up and anonymous messages offer baffling clues, Mia must uncover what connects the victims before the killer strikes again.\n\nAvailable on: Amazon",
+      "blurb": "A recently released series starter: When a woman is found murdered in Manchester’s canal network, Detective Sergeant Mia McAllister investigates. As bodies pile up and anonymous messages offer baffling clues, Mia must uncover what connects the victims before the killer strikes again.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1785421530/pro_pbid_7218853.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1785421530/pro_pbid_7218853.jpg",
+      "source_url": "https://www.bookbub.com/books/the-unforgiven-by-annie-dyer",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-unforgiven-by-annie-dyer"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Flying Finish",
+      "author": "Dick Francis",
+      "authors": "Dick Francis",
+      "publisher": "$0.99 (was $15.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "After jockey Henry Grey enters the racehorse business, he’s forced to play detective — and save his own life — when he realizes that both his predecessors vanished… From a classic Edgar Award–winning mystery author hailed as “a genius” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "After jockey Henry Grey enters the racehorse business, he’s forced to play detective — and save his own life — when he realizes that both his predecessors vanished… From a classic Edgar Award–winning mystery author hailed as “a genius” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "After jockey Henry Grey enters the racehorse business, he’s forced to play detective — and save his own life — when he realizes that both his predecessors vanished… From a classic Edgar Award–winning mystery author hailed as “a genius” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794513681/pro_pbid_4402053.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794513681/pro_pbid_4402053.jpg",
+      "source_url": "https://www.bookbub.com/books/flying-finish-by-dick-francis-2022-11-07",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/flying-finish-by-dick-francis-2022-11-07"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Sophie Is Still Missing",
+      "author": "Joan Fallon",
+      "authors": "Joan Fallon",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "A series starter! Former Met officer Jacaranda Dunne trades London for the sun-drenched Spanish coast, hoping for a quieter life. But a desperate mother’s plea will drag her into the search for a missing girl… and the realization that her new home hides a dark underbelly of murder, crime, and corruption.\n\nAvailable on: Amazon",
+      "summary": "A series starter! Former Met officer Jacaranda Dunne trades London for the sun-drenched Spanish coast, hoping for a quieter life. But a desperate mother’s plea will drag her into the search for a missing girl… and the realization that her new home hides a dark underbelly of murder, crime, and corruption.\n\nAvailable on: Amazon",
+      "blurb": "A series starter! Former Met officer Jacaranda Dunne trades London for the sun-drenched Spanish coast, hoping for a quieter life. But a desperate mother’s plea will drag her into the search for a missing girl… and the realization that her new home hides a dark underbelly of murder, crime, and corruption.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794245107/pro_pbid_4965926.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794245107/pro_pbid_4965926.jpg",
+      "source_url": "https://www.bookbub.com/books/sophie-is-still-missing-by-joan-fallon",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/sophie-is-still-missing-by-joan-fallon"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,38 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Homecoming",
-      "author": "Kate Morton",
-      "authors": "Kate Morton",
-      "publisher": "$1.99 (was $9.49)",
-      "category": "BookBub: Crime Fiction",
-      "description": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134897/pro_pbid_5113594.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134897/pro_pbid_5113594.jpg",
-      "source_url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +365,38 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 13,
+      "rank_str": "13",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Homecoming",
+      "author": "Kate Morton",
+      "authors": "Kate Morton",
+      "publisher": "$1.99 (was $9.49)",
+      "category": "BookBub: Crime Fiction",
+      "description": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134897/pro_pbid_5113594.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134897/pro_pbid_5113594.jpg",
+      "source_url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,68 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Golden Spiders",
-      "author": "Rex Stout",
-      "authors": "Rex Stout",
-      "publisher": "$1.99 (was $4.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "Brilliant private detective Nero Wolfe rarely does anything without good reason — which is why his assistant is shocked when he accepts a case for only a few dollars. But the truth of this strange case may test all of Nero’s skills… “It is always a treat to read a Nero Wolfe mystery” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Brilliant private detective Nero Wolfe rarely does anything without good reason — which is why his assistant is shocked when he accepts a case for only a few dollars. But the truth of this strange case may test all of Nero’s skills… “It is always a treat to read a Nero Wolfe mystery” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Brilliant private detective Nero Wolfe rarely does anything without good reason — which is why his assistant is shocked when he accepts a case for only a few dollars. But the truth of this strange case may test all of Nero’s skills… “It is always a treat to read a Nero Wolfe mystery” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1765470603/pro_pbid_108191.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1765470603/pro_pbid_108191.jpg",
-      "source_url": "https://www.bookbub.com/books/the-golden-spiders-by-rex-stout",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-golden-spiders-by-rex-stout"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 11,
-      "rank_str": "11",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Complete Maggie Killian Series",
-      "author": "Pamela Fagan Hutchins",
-      "authors": "Pamela Fagan Hutchins",
-      "publisher": "$0.99 (was $6.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "Maggie Killian weathers bad luck, ex-boyfriends, and murder as she travels between Wyoming and Texas in this complete trio of mysteries perfect for fans of Janet Evanovich! “Maggie is an irresistible train wreck” ( New York Times bestselling author Robert Dugoni).\n\nAvailable on: Amazon",
-      "summary": "Maggie Killian weathers bad luck, ex-boyfriends, and murder as she travels between Wyoming and Texas in this complete trio of mysteries perfect for fans of Janet Evanovich! “Maggie is an irresistible train wreck” ( New York Times bestselling author Robert Dugoni).\n\nAvailable on: Amazon",
-      "blurb": "Maggie Killian weathers bad luck, ex-boyfriends, and murder as she travels between Wyoming and Texas in this complete trio of mysteries perfect for fans of Janet Evanovich! “Maggie is an irresistible train wreck” ( New York Times bestselling author Robert Dugoni).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793898618/pro_pbid_4340354.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793898618/pro_pbid_4340354.jpg",
-      "source_url": "https://www.bookbub.com/books/the-complete-maggie-killian-series-by-pamela-fagan-hutchins",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-complete-maggie-killian-series-by-pamela-fagan-hutchins"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +485,68 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 17,
+      "rank_str": "17",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Complete Maggie Killian Series",
+      "author": "Pamela Fagan Hutchins",
+      "authors": "Pamela Fagan Hutchins",
+      "publisher": "$0.99 (was $6.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "Maggie Killian weathers bad luck, ex-boyfriends, and murder as she travels between Wyoming and Texas in this complete trio of mysteries perfect for fans of Janet Evanovich! “Maggie is an irresistible train wreck” ( New York Times bestselling author Robert Dugoni).\n\nAvailable on: Amazon",
+      "summary": "Maggie Killian weathers bad luck, ex-boyfriends, and murder as she travels between Wyoming and Texas in this complete trio of mysteries perfect for fans of Janet Evanovich! “Maggie is an irresistible train wreck” ( New York Times bestselling author Robert Dugoni).\n\nAvailable on: Amazon",
+      "blurb": "Maggie Killian weathers bad luck, ex-boyfriends, and murder as she travels between Wyoming and Texas in this complete trio of mysteries perfect for fans of Janet Evanovich! “Maggie is an irresistible train wreck” ( New York Times bestselling author Robert Dugoni).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793898618/pro_pbid_4340354.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793898618/pro_pbid_4340354.jpg",
+      "source_url": "https://www.bookbub.com/books/the-complete-maggie-killian-series-by-pamela-fagan-hutchins",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-complete-maggie-killian-series-by-pamela-fagan-hutchins"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 18,
+      "rank_str": "18",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Golden Spiders",
+      "author": "Rex Stout",
+      "authors": "Rex Stout",
+      "publisher": "$1.99 (was $4.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "Brilliant private detective Nero Wolfe rarely does anything without good reason — which is why his assistant is shocked when he accepts a case for only a few dollars. But the truth of this strange case may test all of Nero’s skills… “It is always a treat to read a Nero Wolfe mystery” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Brilliant private detective Nero Wolfe rarely does anything without good reason — which is why his assistant is shocked when he accepts a case for only a few dollars. But the truth of this strange case may test all of Nero’s skills… “It is always a treat to read a Nero Wolfe mystery” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Brilliant private detective Nero Wolfe rarely does anything without good reason — which is why his assistant is shocked when he accepts a case for only a few dollars. But the truth of this strange case may test all of Nero’s skills… “It is always a treat to read a Nero Wolfe mystery” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1765470603/pro_pbid_108191.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1765470603/pro_pbid_108191.jpg",
+      "source_url": "https://www.bookbub.com/books/the-golden-spiders-by-rex-stout",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-golden-spiders-by-rex-stout"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,38 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Vera Wong’s Unsolicited Advice for Murderers",
-      "author": "Jesse Q. Sutanto",
-      "authors": "Jesse Q. Sutanto",
-      "publisher": "$2.99 (was $12.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "Meet your “new favorite sleuth” in this mystery hailed as “comfort food for the soul” (Elle Cosimano, author of Finlay Donovan Is Killing It ). As a 60-year-old widow, Vera Wong’s life isn’t exactly eventful. So when she wakes one morning to find a dead body in her cozy tea shop, she takes it upon herself to find answers!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Meet your “new favorite sleuth” in this mystery hailed as “comfort food for the soul” (Elle Cosimano, author of Finlay Donovan Is Killing It ). As a 60-year-old widow, Vera Wong’s life isn’t exactly eventful. So when she wakes one morning to find a dead body in her cozy tea shop, she takes it upon herself to find answers!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Meet your “new favorite sleuth” in this mystery hailed as “comfort food for the soul” (Elle Cosimano, author of Finlay Donovan Is Killing It ). As a 60-year-old widow, Vera Wong’s life isn’t exactly eventful. So when she wakes one morning to find a dead body in her cozy tea shop, she takes it upon herself to find answers!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763271267/pro_pbid_5090682.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763271267/pro_pbid_5090682.jpg",
-      "source_url": "https://www.bookbub.com/books/vera-wong-s-unsolicited-advice-for-murderers-by-jesse-q-sutanto",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/vera-wong-s-unsolicited-advice-for-murderers-by-jesse-q-sutanto"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +605,38 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 21,
+      "rank_str": "21",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Vera Wong’s Unsolicited Advice for Murderers",
+      "author": "Jesse Q. Sutanto",
+      "authors": "Jesse Q. Sutanto",
+      "publisher": "$2.99 (was $12.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "Meet your “new favorite sleuth” in this mystery hailed as “comfort food for the soul” (Elle Cosimano, author of Finlay Donovan Is Killing It ). As a 60-year-old widow, Vera Wong’s life isn’t exactly eventful. So when she wakes one morning to find a dead body in her cozy tea shop, she takes it upon herself to find answers!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Meet your “new favorite sleuth” in this mystery hailed as “comfort food for the soul” (Elle Cosimano, author of Finlay Donovan Is Killing It ). As a 60-year-old widow, Vera Wong’s life isn’t exactly eventful. So when she wakes one morning to find a dead body in her cozy tea shop, she takes it upon herself to find answers!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Meet your “new favorite sleuth” in this mystery hailed as “comfort food for the soul” (Elle Cosimano, author of Finlay Donovan Is Killing It ). As a 60-year-old widow, Vera Wong’s life isn’t exactly eventful. So when she wakes one morning to find a dead body in her cozy tea shop, she takes it upon herself to find answers!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763271267/pro_pbid_5090682.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763271267/pro_pbid_5090682.jpg",
+      "source_url": "https://www.bookbub.com/books/vera-wong-s-unsolicited-advice-for-murderers-by-jesse-q-sutanto",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/vera-wong-s-unsolicited-advice-for-murderers-by-jesse-q-sutanto"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,68 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Storm Reaper",
-      "author": "Kristen Van Nest",
-      "authors": "Kristen Van Nest",
-      "publisher": "$0.99 (was $5.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "Violet Crisp is a sharp-eyed cop on Fire Island, where she grew up. For over a decade, she’s suspected that a serial killer is operating on the island — because every time a storm comes in, someone dies. With a hurricane approaching, the truth could be closer than she ever imagined… A recent release!\n\nAvailable on: Amazon",
-      "summary": "Violet Crisp is a sharp-eyed cop on Fire Island, where she grew up. For over a decade, she’s suspected that a serial killer is operating on the island — because every time a storm comes in, someone dies. With a hurricane approaching, the truth could be closer than she ever imagined… A recent release!\n\nAvailable on: Amazon",
-      "blurb": "Violet Crisp is a sharp-eyed cop on Fire Island, where she grew up. For over a decade, she’s suspected that a serial killer is operating on the island — because every time a storm comes in, someone dies. With a hurricane approaching, the truth could be closer than she ever imagined… A recent release!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793630203/pro_pbid_7332348.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793630203/pro_pbid_7332348.jpg",
-      "source_url": "https://www.bookbub.com/books/the-storm-reaper-by-kristen-van-nest",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-storm-reaper-by-kristen-van-nest"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Stateline",
-      "author": "Dave Stanton",
-      "authors": "Dave Stanton",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "When a billionaire’s son is murdered on his wedding night, Dan Reno is offered a massive bounty to find the killer. Reno needs the reward, but the investigation soon turns deadly, fraught with crooked cops and shady dealings. Will he solve the crime — or become the next victim?\n\nAvailable on: Amazon",
-      "summary": "When a billionaire’s son is murdered on his wedding night, Dan Reno is offered a massive bounty to find the killer. Reno needs the reward, but the investigation soon turns deadly, fraught with crooked cops and shady dealings. Will he solve the crime — or become the next victim?\n\nAvailable on: Amazon",
-      "blurb": "When a billionaire’s son is murdered on his wedding night, Dan Reno is offered a massive bounty to find the killer. Reno needs the reward, but the investigation soon turns deadly, fraught with crooked cops and shady dealings. Will he solve the crime — or become the next victim?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061810/pro_pbid_15800.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061810/pro_pbid_15800.jpg",
-      "source_url": "https://www.bookbub.com/books/stateline-by-dave-stanton",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/stateline-by-dave-stanton"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,38 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Fractured",
-      "author": "Karin Slaughter",
-      "authors": "Karin Slaughter",
-      "publisher": "$2.99 (was $6.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "A New York Times bestseller filled with “unexpected twists” ( Entertainment Weekly ): When Detective Will Trent comes upon a bloody scene in a wealthy suburb, his search for the truth uncovers explosive answers… A “superior” installment ( The Washington Post ) of the series that inspired the ABC television show!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller filled with “unexpected twists” ( Entertainment Weekly ): When Detective Will Trent comes upon a bloody scene in a wealthy suburb, his search for the truth uncovers explosive answers… A “superior” installment ( The Washington Post ) of the series that inspired the ABC television show!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller filled with “unexpected twists” ( Entertainment Weekly ): When Detective Will Trent comes upon a bloody scene in a wealthy suburb, his search for the truth uncovers explosive answers… A “superior” installment ( The Washington Post ) of the series that inspired the ABC television show!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059291/pro_pbid_1055099.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059291/pro_pbid_1055099.jpg",
-      "source_url": "https://www.bookbub.com/books/fractured-by-karin-slaughter-2019-02-19",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fractured-by-karin-slaughter-2019-02-19"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1156,9 +1246,9 @@
       "authors": "Agatha Christie",
       "publisher": "$0.99 (was $7.99)",
       "category": "BookBub: Crime Fiction",
-      "description": "The Queen of Crime’s most famous sleuths solve baffling mysteries in this must-read collection of whodunits! Hercule Poirot investigates a case involving stolen miniatures, Miss Marple unravels the motive behind a murder, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "The Queen of Crime’s most famous sleuths solve baffling mysteries in this must-read collection of whodunits! Hercule Poirot investigates a case involving stolen miniatures, Miss Marple unravels the motive behind a murder, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "The Queen of Crime’s most famous sleuths solve baffling mysteries in this must-read collection of whodunits! Hercule Poirot investigates a case involving stolen miniatures, Miss Marple unravels the motive behind a murder, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "description": "The Queen of Crime’s most famous sleuths solve baffling mysteries in this must-read collection of whodunits! Hercule Poirot investigates a case involving stolen miniatures, Miss Marple unravels the motive behind a murder, and more.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "The Queen of Crime’s most famous sleuths solve baffling mysteries in this must-read collection of whodunits! Hercule Poirot investigates a case involving stolen miniatures, Miss Marple unravels the motive behind a murder, and more.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "The Queen of Crime’s most famous sleuths solve baffling mysteries in this must-read collection of whodunits! Hercule Poirot investigates a case involving stolen miniatures, Miss Marple unravels the motive behind a murder, and more.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -1170,96 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/double-sin-by-agatha-christie-2024-02-27"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Echo Burning",
-      "author": "Lee Child",
-      "authors": "Lee Child",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "Hailed as “the best mystery I have read all year” ( The Boston Globe ), this New York Times bestseller has over 38,000 five-star Goodreads ratings! As Jack Reacher crosses the Texas desert, he hitches a ride with a stranger… and becomes embroiled in a dangerous mystery. “Smashingly suspenseful” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "summary": "Hailed as “the best mystery I have read all year” ( The Boston Globe ), this New York Times bestseller has over 38,000 five-star Goodreads ratings! As Jack Reacher crosses the Texas desert, he hitches a ride with a stranger… and becomes embroiled in a dangerous mystery. “Smashingly suspenseful” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "blurb": "Hailed as “the best mystery I have read all year” ( The Boston Globe ), this New York Times bestseller has over 38,000 five-star Goodreads ratings! As Jack Reacher crosses the Texas desert, he hitches a ride with a stranger… and becomes embroiled in a dangerous mystery. “Smashingly suspenseful” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794951531/pro_pbid_1006067.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794951531/pro_pbid_1006067.jpg",
-      "source_url": "https://www.bookbub.com/books/echo-burning-by-lee-child-2019-03-27",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/echo-burning-by-lee-child-2019-03-27"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Imitation in Death",
-      "author": "J. D. Robb",
-      "authors": "J. D. Robb",
-      "publisher": "$2.99 (was $7.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "A New York Times bestseller with over 17,000 five-star Goodreads ratings: When Lieutenant Eve Dallas finds a taunting note at a murder scene, she must discover a twisted killer’s identity before she becomes his next victim. “Will keep readers captivated” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "summary": "A New York Times bestseller with over 17,000 five-star Goodreads ratings: When Lieutenant Eve Dallas finds a taunting note at a murder scene, she must discover a twisted killer’s identity before she becomes his next victim. “Will keep readers captivated” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "blurb": "A New York Times bestseller with over 17,000 five-star Goodreads ratings: When Lieutenant Eve Dallas finds a taunting note at a murder scene, she must discover a twisted killer’s identity before she becomes his next victim. “Will keep readers captivated” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794951577/pro_pbid_75857.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794951577/pro_pbid_75857.jpg",
-      "source_url": "https://www.bookbub.com/books/imitation-in-death-by-j-d-robb-2023-08-22",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/imitation-in-death-by-j-d-robb-2023-08-22"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Where the Bodies Are Buried",
-      "author": "Christopher Brookmyre",
-      "authors": "Christopher Brookmyre",
-      "publisher": "$0.99 (was $14.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "An international bestselling crime writer promises a “funny, tragic, and satisfying” ride ( Chicago Tribune ) when detective Catherine McLeod and actress Jasmine Sharp team up to investigate the murder of a small-time criminal.\n\nAvailable on: Amazon",
-      "summary": "An international bestselling crime writer promises a “funny, tragic, and satisfying” ride ( Chicago Tribune ) when detective Catherine McLeod and actress Jasmine Sharp team up to investigate the murder of a small-time criminal.\n\nAvailable on: Amazon",
-      "blurb": "An international bestselling crime writer promises a “funny, tragic, and satisfying” ride ( Chicago Tribune ) when detective Catherine McLeod and actress Jasmine Sharp team up to investigate the murder of a small-time criminal.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792177400/pro_pbid_10353.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792177400/pro_pbid_10353.jpg",
-      "source_url": "https://www.bookbub.com/books/where-the-bodies-are-buried-by-christopher-brookmyre",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/where-the-bodies-are-buried-by-christopher-brookmyre"
         }
       ],
       "sales": ""

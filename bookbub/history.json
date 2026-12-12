@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "history",
   "category": "BookBub: History",
-  "updated_at": "2026-12-11T02:11:01.171006+00:00",
+  "updated_at": "2026-12-12T01:59:53.335757+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Fire in the Lake",
-      "author": "Frances FitzGerald",
-      "authors": "Frances FitzGerald",
-      "publisher": "$1.99 (was $11.49)",
+      "title": "Out of the East",
+      "author": "Paul Freedman",
+      "authors": "Paul Freedman",
+      "publisher": "$1.99 (was $27.99)",
       "category": "BookBub: History",
-      "description": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
-      "source_url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796314918/pro_pbid_1110870.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796314918/pro_pbid_1110870.jpg",
+      "source_url": "https://www.bookbub.com/books/out-of-the-east-by-paul-freedman",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald"
+          "url": "https://www.bookbub.com/books/out-of-the-east-by-paul-freedman"
         }
       ],
       "sales": ""
@@ -37,6 +37,36 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Far Traveler",
+      "author": "Nancy Marie Brown",
+      "authors": "Nancy Marie Brown",
+      "publisher": "$1.99 (was $10.44)",
+      "category": "BookBub: History",
+      "description": "According to legend, one Viking explorer set sail from Iceland in the early 11th century — and arrived in the Americas nearly 500 years before Columbus. Discover the little-known story of Gudrid in this “impressively researched account” ( Publishers Weekly ) that “will charm even readers who didn’t know they were interested” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "According to legend, one Viking explorer set sail from Iceland in the early 11th century — and arrived in the Americas nearly 500 years before Columbus. Discover the little-known story of Gudrid in this “impressively researched account” ( Publishers Weekly ) that “will charm even readers who didn’t know they were interested” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "According to legend, one Viking explorer set sail from Iceland in the early 11th century — and arrived in the Americas nearly 500 years before Columbus. Discover the little-known story of Gudrid in this “impressively researched account” ( Publishers Weekly ) that “will charm even readers who didn’t know they were interested” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796315000/pro_pbid_111301.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796315000/pro_pbid_111301.jpg",
+      "source_url": "https://www.bookbub.com/books/the-far-traveler-by-nancy-marie-brown",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-far-traveler-by-nancy-marie-brown"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,38 +95,38 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Inheritance",
-      "author": "Janet Reitman",
-      "authors": "Janet Reitman",
-      "publisher": "$5.99 (was $13.99)",
+      "title": "Fire in the Lake",
+      "author": "Frances FitzGerald",
+      "authors": "Frances FitzGerald",
+      "publisher": "$1.99 (was $11.49)",
       "category": "BookBub: History",
-      "description": "With this “landmark” new release ( Publishers Weekly ), a New York Times bestselling writer delivers a must-read “origin story for the present” ( The New York Times ). Tracing the lives of nine disparate Americans over three decades — including a young attorney and an FBI agent — this “swift-moving, expertly told” narrative history ( Kirkus Reviews ) paints a poignant portrait of the modern United States.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "With this “landmark” new release ( Publishers Weekly ), a New York Times bestselling writer delivers a must-read “origin story for the present” ( The New York Times ). Tracing the lives of nine disparate Americans over three decades — including a young attorney and an FBI agent — this “swift-moving, expertly told” narrative history ( Kirkus Reviews ) paints a poignant portrait of the modern United States.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "With this “landmark” new release ( Publishers Weekly ), a New York Times bestselling writer delivers a must-read “origin story for the present” ( The New York Times ). Tracing the lives of nine disparate Americans over three decades — including a young attorney and an FBI agent — this “swift-moving, expertly told” narrative history ( Kirkus Reviews ) paints a poignant portrait of the modern United States.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655438/pro_pbid_6988005.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655438/pro_pbid_6988005.jpg",
-      "source_url": "https://www.bookbub.com/books/the-inheritance-by-janet-reitman",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
+      "source_url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-inheritance-by-janet-reitman"
+          "url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -330,36 +360,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-history-of-money-by-david-mcwilliams"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 12,
-      "rank_str": "12",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Proud Tower",
-      "author": "Barbara W. Tuchman",
-      "authors": "Barbara W. Tuchman",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: History",
-      "description": "A Pulitzer Prize–winning author examines the Western world in the 25 years prior to World War I. “A rare combination of impeccable scholarship and literary polish… It would be impossible to read The Proud Tower without pleasure and admiration” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A Pulitzer Prize–winning author examines the Western world in the 25 years prior to World War I. “A rare combination of impeccable scholarship and literary polish… It would be impossible to read The Proud Tower without pleasure and admiration” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A Pulitzer Prize–winning author examines the Western world in the 25 years prior to World War I. “A rare combination of impeccable scholarship and literary polish… It would be impossible to read The Proud Tower without pleasure and admiration” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796051260/pro_pbid_1049754.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796051260/pro_pbid_1049754.jpg",
-      "source_url": "https://www.bookbub.com/books/the-proud-tower-by-barbara-w-tuchman",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-proud-tower-by-barbara-w-tuchman"
         }
       ],
       "sales": ""
@@ -551,36 +551,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Battle for Spain",
-      "author": "Antony Beevor",
-      "authors": "Antony Beevor",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: History",
-      "description": "From a New York Times bestselling author: Witness a defining conflict of the 20th century in this gripping account of the Spanish Civil War that offers penetrating insights into its causes, key events, and far-reaching consequences. With over 2,100 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "summary": "From a New York Times bestselling author: Witness a defining conflict of the 20th century in this gripping account of the Spanish Civil War that offers penetrating insights into its causes, key events, and far-reaching consequences. With over 2,100 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "blurb": "From a New York Times bestselling author: Witness a defining conflict of the 20th century in this gripping account of the Spanish Civil War that offers penetrating insights into its causes, key events, and far-reaching consequences. With over 2,100 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739617502/pro_pbid_1030429.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739617502/pro_pbid_1030429.jpg",
-      "source_url": "https://www.bookbub.com/books/the-battle-for-spain-by-antony-beevor",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-battle-for-spain-by-antony-beevor"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 20,
-      "rank_str": "20",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "1759",
       "author": "Frank McLynn",
       "authors": "Frank McLynn",
@@ -605,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
