@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "fiction",
   "category": "BookBub: Literary Fiction",
-  "updated_at": "2026-12-12T01:59:53.335757+00:00",
+  "updated_at": "2026-12-12T21:27:34.785910+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Where the Line Bleeds",
+      "author": "Jesmyn Ward",
+      "authors": "Jesmyn Ward",
+      "publisher": "$2.99 (was $12.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830652/pro_pbid_3988602.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830652/pro_pbid_3988602.jpg",
+      "source_url": "https://www.bookbub.com/books/where-the-line-bleeds-by-jesmyn-ward-2018-07-16",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/where-the-line-bleeds-by-jesmyn-ward-2018-07-16"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Jellyfish Problem",
+      "author": "Tessa Yang",
+      "authors": "Tessa Yang",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796758354/pro_pbid_6755163.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796758354/pro_pbid_6755163.jpg",
+      "source_url": "https://www.bookbub.com/books/the-jellyfish-problem-by-tessa-yang",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-jellyfish-problem-by-tessa-yang"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Decameron",
+      "author": "Giovanni Boccaccio, Wayne A. Rebhorn",
+      "authors": "Giovanni Boccaccio, Wayne A. Rebhorn",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "An “inexhaustibly rich” classic (Stephen Greenblatt) hailed as “the first great masterpiece of European storytelling” (Hermann Hesse): As the Black Death ravages 14th-century Florence, 10 youths retreat to the countryside — where they trade irreverent stories. “This is the version [of The Decameron ] I would recommend” ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "An “inexhaustibly rich” classic (Stephen Greenblatt) hailed as “the first great masterpiece of European storytelling” (Hermann Hesse): As the Black Death ravages 14th-century Florence, 10 youths retreat to the countryside — where they trade irreverent stories. “This is the version [of The Decameron ] I would recommend” ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "An “inexhaustibly rich” classic (Stephen Greenblatt) hailed as “the first great masterpiece of European storytelling” (Hermann Hesse): As the Black Death ravages 14th-century Florence, 10 youths retreat to the countryside — where they trade irreverent stories. “This is the version [of The Decameron ] I would recommend” ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658269/pro_pbid_399013.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658269/pro_pbid_399013.jpg",
+      "source_url": "https://www.bookbub.com/books/the-decameron-by-giovanni-boccaccio-and-wayne-a-rebhorn",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-decameron-by-giovanni-boccaccio-and-wayne-a-rebhorn"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Yiddish Policemen’s Union",
+      "author": "Michael Chabon",
+      "authors": "Michael Chabon",
+      "publisher": "$1.99 (was $15.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "In this #1 New York Times bestseller and “novel of towering achievement” ( The New York Times ) from a Pulitzer Prize–winning author, a murder investigation turns a vibrant Yiddish community in the Alaskan panhandle upside down. “Extraordinary… Deeply entertaining… Breathtaking” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this #1 New York Times bestseller and “novel of towering achievement” ( The New York Times ) from a Pulitzer Prize–winning author, a murder investigation turns a vibrant Yiddish community in the Alaskan panhandle upside down. “Extraordinary… Deeply entertaining… Breathtaking” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this #1 New York Times bestseller and “novel of towering achievement” ( The New York Times ) from a Pulitzer Prize–winning author, a murder investigation turns a vibrant Yiddish community in the Alaskan panhandle upside down. “Extraordinary… Deeply entertaining… Breathtaking” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743760898/pro_pbid_5220.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743760898/pro_pbid_5220.jpg",
+      "source_url": "https://www.bookbub.com/books/the-yiddish-policemen-s-union-by-michael-chabon",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-yiddish-policemen-s-union-by-michael-chabon"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,38 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Take What You Can",
-      "author": "Naima Coster",
-      "authors": "Naima Coster",
-      "publisher": "$6.99 (was $14.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "This Time Best Book of 2026 and Good Morning America Book Club pick is “a delicious page-turner” ( Kirkus Reviews ) that bowled over Sandwich author Catherine Newman: “So brilliantly, unbelievably good I have a burning in my heart from gulping it down too fast.” Over 10 years ago, Val and Milly were taken under the wing of a wealthy older woman while visiting France — and now, secrets emerge as they reunite to raise their newborn girls side by side.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This Time Best Book of 2026 and Good Morning America Book Club pick is “a delicious page-turner” ( Kirkus Reviews ) that bowled over Sandwich author Catherine Newman: “So brilliantly, unbelievably good I have a burning in my heart from gulping it down too fast.” Over 10 years ago, Val and Milly were taken under the wing of a wealthy older woman while visiting France — and now, secrets emerge as they reunite to raise their newborn girls side by side.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This Time Best Book of 2026 and Good Morning America Book Club pick is “a delicious page-turner” ( Kirkus Reviews ) that bowled over Sandwich author Catherine Newman: “So brilliantly, unbelievably good I have a burning in my heart from gulping it down too fast.” Over 10 years ago, Val and Milly were taken under the wing of a wealthy older woman while visiting France — and now, secrets emerge as they reunite to raise their newborn girls side by side.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655955/pro_pbid_6827559.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655955/pro_pbid_6827559.jpg",
-      "source_url": "https://www.bookbub.com/books/take-what-you-can-by-naima-coster",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/take-what-you-can-by-naima-coster"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,38 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Evening Begins the Day",
-      "author": "Jessica Brilliant Keener",
-      "authors": "Jessica Brilliant Keener",
-      "publisher": "$0.99 (was $9.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "After Rachel witnesses Cynthia’s daughter get carried away in an ambulance, the two neighbors develop a transformative connection despite their differences. “A beautiful and ultimately uplifting book” (#1 New York Times bestselling author Elizabeth Letts).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "After Rachel witnesses Cynthia’s daughter get carried away in an ambulance, the two neighbors develop a transformative connection despite their differences. “A beautiful and ultimately uplifting book” (#1 New York Times bestselling author Elizabeth Letts).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "After Rachel witnesses Cynthia’s daughter get carried away in an ambulance, the two neighbors develop a transformative connection despite their differences. “A beautiful and ultimately uplifting book” (#1 New York Times bestselling author Elizabeth Letts).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796827686/pro_pbid_7199611.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796827686/pro_pbid_7199611.jpg",
-      "source_url": "https://www.bookbub.com/books/evening-begins-the-day-by-jessica-brilliant-keener",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/evening-begins-the-day-by-jessica-brilliant-keener"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,38 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Nickel Boys",
-      "author": "Colson Whitehead",
-      "authors": "Colson Whitehead",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "From “one of the greatest American writers alive” ( Time ) comes a Pulitzer Prize winner and “necessary read” (Barack Obama) that inspired an Academy Award–nominated film. When young Elwood is unfairly sent to a reform school in 1960s Florida, his harrowing experiences will echo across decades. “A great American novel” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From “one of the greatest American writers alive” ( Time ) comes a Pulitzer Prize winner and “necessary read” (Barack Obama) that inspired an Academy Award–nominated film. When young Elwood is unfairly sent to a reform school in 1960s Florida, his harrowing experiences will echo across decades. “A great American novel” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From “one of the greatest American writers alive” ( Time ) comes a Pulitzer Prize winner and “necessary read” (Barack Obama) that inspired an Academy Award–nominated film. When young Elwood is unfairly sent to a reform school in 1960s Florida, his harrowing experiences will echo across decades. “A great American novel” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061508/pro_pbid_4243926.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061508/pro_pbid_4243926.jpg",
-      "source_url": "https://www.bookbub.com/books/the-nickel-boys-by-colson-whitehead",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-nickel-boys-by-colson-whitehead"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -720,36 +750,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-hired-man-by-aminatta-forna"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Way Things Were",
-      "author": "Aatish Taseer",
-      "authors": "Aatish Taseer",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "This “timeless, masterful epic” ( Kirkus Reviews starred review) spanning three timelines is a book “you can’t put down” ( People )! When Skanda travels to Delhi to fulfill her late father’s last wish, the story of her parents’ past unravels… “Intensely engrossing” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This “timeless, masterful epic” ( Kirkus Reviews starred review) spanning three timelines is a book “you can’t put down” ( People )! When Skanda travels to Delhi to fulfill her late father’s last wish, the story of her parents’ past unravels… “Intensely engrossing” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This “timeless, masterful epic” ( Kirkus Reviews starred review) spanning three timelines is a book “you can’t put down” ( People )! When Skanda travels to Delhi to fulfill her late father’s last wish, the story of her parents’ past unravels… “Intensely engrossing” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796321570/pro_pbid_682155.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796321570/pro_pbid_682155.jpg",
-      "source_url": "https://www.bookbub.com/books/the-way-things-were-by-aatish-taseer",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-way-things-were-by-aatish-taseer"
         }
       ],
       "sales": ""
@@ -791,6 +791,36 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "The Way Things Were",
+      "author": "Aatish Taseer",
+      "authors": "Aatish Taseer",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "This “timeless, masterful epic” ( Kirkus Reviews starred review) spanning three timelines is a book “you can’t put down” ( People )! When Skanda travels to Delhi to fulfill her late father’s last wish, the story of her parents’ past unravels… “Intensely engrossing” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “timeless, masterful epic” ( Kirkus Reviews starred review) spanning three timelines is a book “you can’t put down” ( People )! When Skanda travels to Delhi to fulfill her late father’s last wish, the story of her parents’ past unravels… “Intensely engrossing” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “timeless, masterful epic” ( Kirkus Reviews starred review) spanning three timelines is a book “you can’t put down” ( People )! When Skanda travels to Delhi to fulfill her late father’s last wish, the story of her parents’ past unravels… “Intensely engrossing” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796321570/pro_pbid_682155.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796321570/pro_pbid_682155.jpg",
+      "source_url": "https://www.bookbub.com/books/the-way-things-were-by-aatish-taseer",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-way-things-were-by-aatish-taseer"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 28,
+      "rank_str": "28",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "Cloudstreet",
       "author": "Tim Winton",
       "authors": "Tim Winton",
@@ -815,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1230,36 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/hammond-by-jonathan-lapoma"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Soul Tie",
-      "author": "R. L. Mosz",
-      "authors": "R. L. Mosz",
-      "publisher": "Free! (was Free!)",
-      "category": "BookBub: Literary Fiction",
-      "description": "In this recent release, Tamara struggles with her marriage to a controlling federal judge and connection to her stepchildren. But leaving leads to unforeseen consequences…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this recent release, Tamara struggles with her marriage to a controlling federal judge and connection to her stepchildren. But leaving leads to unforeseen consequences…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this recent release, Tamara struggles with her marriage to a controlling federal judge and connection to her stepchildren. But leaving leads to unforeseen consequences…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1770226476/pro_pbid_6776465.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1770226476/pro_pbid_6776465.jpg",
-      "source_url": "https://www.bookbub.com/books/soul-tie-by-r-l-mosz",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/soul-tie-by-r-l-mosz"
         }
       ],
       "sales": ""

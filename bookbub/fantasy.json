@@ -2,11 +2,41 @@
   "source": "BookBub Deals",
   "slug": "fantasy",
   "category": "BookBub: Fantasy",
-  "updated_at": "2026-12-12T01:59:53.335757+00:00",
+  "updated_at": "2026-12-12T21:27:34.785910+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Upscaled",
+      "author": "Joseph John Lee",
+      "authors": "Joseph John Lee",
+      "publisher": "$0.99 (was $2.99)",
+      "category": "BookBub: Fantasy",
+      "description": "With dragons largely moved to the far north, most people of the southern lands have never even seen one. But when a dragon egg falls into the hands of teenager Ailís, the hatchling that soon emerges will change everything about her life — whether she likes it or not. A delightful, humorous fantasy adventure!\n\nAvailable on: Amazon",
+      "summary": "With dragons largely moved to the far north, most people of the southern lands have never even seen one. But when a dragon egg falls into the hands of teenager Ailís, the hatchling that soon emerges will change everything about her life — whether she likes it or not. A delightful, humorous fantasy adventure!\n\nAvailable on: Amazon",
+      "blurb": "With dragons largely moved to the far north, most people of the southern lands have never even seen one. But when a dragon egg falls into the hands of teenager Ailís, the hatchling that soon emerges will change everything about her life — whether she likes it or not. A delightful, humorous fantasy adventure!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1720543588/pro_pbid_6128584.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1720543588/pro_pbid_6128584.jpg",
+      "source_url": "https://www.bookbub.com/books/upscaled-by-joseph-john-lee",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/upscaled-by-joseph-john-lee"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +65,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -376,9 +406,9 @@
       "authors": "Julian Winters",
       "publisher": "$1.99 (was $8.99)",
       "category": "BookBub: Fantasy",
-      "description": "Grief-stricken after his boyfriend’s tragic death, August stumbles into the dark, extravagant Underworld — where he searches for his lost love with the help of Cary, the mysterious ferrier of souls… An “inventive supernatural romance” ( Publishers Weekly ) starring “brooding boys worth rooting for” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Grief-stricken after his boyfriend’s tragic death, August stumbles into the dark, extravagant Underworld — where he searches for his lost love with the help of Cary, the mysterious ferrier of souls… An “inventive supernatural romance” ( Publishers Weekly ) starring “brooding boys worth rooting for” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Grief-stricken after his boyfriend’s tragic death, August stumbles into the dark, extravagant Underworld — where he searches for his lost love with the help of Cary, the mysterious ferrier of souls… An “inventive supernatural romance” ( Publishers Weekly ) starring “brooding boys worth rooting for” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Grief-stricken after his boyfriend’s tragic death, August stumbles into the dark, extravagant Underworld — where he searches for his lost love with the help of Cary, the mysterious ferrier of souls… An “inventive supernatural romance” ( Publishers Weekly ) starring “brooding boys worth rooting for” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "summary": "Grief-stricken after his boyfriend’s tragic death, August stumbles into the dark, extravagant Underworld — where he searches for his lost love with the help of Cary, the mysterious ferrier of souls… An “inventive supernatural romance” ( Publishers Weekly ) starring “brooding boys worth rooting for” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "blurb": "Grief-stricken after his boyfriend’s tragic death, August stumbles into the dark, extravagant Underworld — where he searches for his lost love with the help of Cary, the mysterious ferrier of souls… An “inventive supernatural romance” ( Publishers Weekly ) starring “brooding boys worth rooting for” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -390,36 +420,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/find-my-way-down-to-you-by-julian-winters"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 14,
-      "rank_str": "14",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Heir to the Darkmage",
-      "author": "Lisa Cassidy",
-      "authors": "Lisa Cassidy",
-      "publisher": "Free! (was $6.99)",
-      "category": "BookBub: Fantasy",
-      "description": "Book one in a dark, magical series: Two decades after the war between mages, ambitious Lira, the only living heir to the Darkmage, struggles to rise to power. And when she’s kidnapped, she finds herself drawn into a deadly game of cat and mouse…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "summary": "Book one in a dark, magical series: Two decades after the war between mages, ambitious Lira, the only living heir to the Darkmage, struggles to rise to power. And when she’s kidnapped, she finds herself drawn into a deadly game of cat and mouse…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "blurb": "Book one in a dark, magical series: Two decades after the war between mages, ambitious Lira, the only living heir to the Darkmage, struggles to rise to power. And when she’s kidnapped, she finds herself drawn into a deadly game of cat and mouse…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794512241/pro_pbid_4792042.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794512241/pro_pbid_4792042.jpg",
-      "source_url": "https://www.bookbub.com/books/heir-to-the-darkmage-by-lisa-cassidy",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/heir-to-the-darkmage-by-lisa-cassidy"
         }
       ],
       "sales": ""
@@ -616,9 +616,9 @@
       "authors": "Jo Walton",
       "publisher": "$1.99 (was $19.99)",
       "category": "BookBub: Fantasy",
-      "description": "At an English boarding school, magic offers young outcast Morwenna Phelps a much-needed escape… and puts her in unexpected danger. This unforgettable fantasy is a Hugo and Nebula Award winner with over 6,700 five-star ratings on Goodreads. “Funny, touching, and gently magical” (Patrick Rothfuss).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "At an English boarding school, magic offers young outcast Morwenna Phelps a much-needed escape… and puts her in unexpected danger. This unforgettable fantasy is a Hugo and Nebula Award winner with over 6,700 five-star ratings on Goodreads. “Funny, touching, and gently magical” (Patrick Rothfuss).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "At an English boarding school, magic offers young outcast Morwenna Phelps a much-needed escape… and puts her in unexpected danger. This unforgettable fantasy is a Hugo and Nebula Award winner with over 6,700 five-star ratings on Goodreads. “Funny, touching, and gently magical” (Patrick Rothfuss).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "At an English boarding school, magic offers young outcast Morwenna Phelps a much-needed escape… and puts her in unexpected danger. This unforgettable fantasy is a Hugo and Nebula Award winner with over 6,700 five-star ratings on Goodreads. “Funny, touching, and gently magical” (Patrick Rothfuss).\n\nAvailable on: Amazon",
+      "summary": "At an English boarding school, magic offers young outcast Morwenna Phelps a much-needed escape… and puts her in unexpected danger. This unforgettable fantasy is a Hugo and Nebula Award winner with over 6,700 five-star ratings on Goodreads. “Funny, touching, and gently magical” (Patrick Rothfuss).\n\nAvailable on: Amazon",
+      "blurb": "At an English boarding school, magic offers young outcast Morwenna Phelps a much-needed escape… and puts her in unexpected danger. This unforgettable fantasy is a Hugo and Nebula Award winner with over 6,700 five-star ratings on Goodreads. “Funny, touching, and gently magical” (Patrick Rothfuss).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -821,36 +821,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Stranger at the Wedding",
-      "author": "Barbara Hambly",
-      "authors": "Barbara Hambly",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Fantasy",
-      "description": "From a New York Times bestselling, Locus Award–winning author: Alarmed by a series of chilling premonitions, wizard-in-training Kyra must use her limited magical abilities to derail her sister’s wedding to a wealthy, mysterious merchant… “Barbara is a fabulously talented writer” (Charlaine Harris).\n\nAvailable on: Amazon",
-      "summary": "From a New York Times bestselling, Locus Award–winning author: Alarmed by a series of chilling premonitions, wizard-in-training Kyra must use her limited magical abilities to derail her sister’s wedding to a wealthy, mysterious merchant… “Barbara is a fabulously talented writer” (Charlaine Harris).\n\nAvailable on: Amazon",
-      "blurb": "From a New York Times bestselling, Locus Award–winning author: Alarmed by a series of chilling premonitions, wizard-in-training Kyra must use her limited magical abilities to derail her sister’s wedding to a wealthy, mysterious merchant… “Barbara is a fabulously talented writer” (Charlaine Harris).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792173845/pro_pbid_148190.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792173845/pro_pbid_148190.jpg",
-      "source_url": "https://www.bookbub.com/books/stranger-at-the-wedding-by-barbara-hambly",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/stranger-at-the-wedding-by-barbara-hambly"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 29,
-      "rank_str": "29",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "The Book of Red",
       "author": "Jaden Stewart",
       "authors": "Jaden Stewart",
@@ -875,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1230,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/born-of-water-by-autumn-m-birt"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Heir to Magic",
+      "author": "Adam K. Watts",
+      "authors": "Adam K. Watts",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Fantasy",
+      "description": "After a portal spell gone wrong strands Mira in a magical realm, she becomes caught amid a brewing uprising. And soon, she learns its fate rests in her hands… First in a series featuring found family and magical adventures!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "After a portal spell gone wrong strands Mira in a magical realm, she becomes caught amid a brewing uprising. And soon, she learns its fate rests in her hands… First in a series featuring found family and magical adventures!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "After a portal spell gone wrong strands Mira in a magical realm, she becomes caught amid a brewing uprising. And soon, she learns its fate rests in her hands… First in a series featuring found family and magical adventures!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1787759582/pro_pbid_4964544.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1787759582/pro_pbid_4964544.jpg",
+      "source_url": "https://www.bookbub.com/books/heir-to-magic-by-adam-k-watts",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/heir-to-magic-by-adam-k-watts"
         }
       ],
       "sales": ""

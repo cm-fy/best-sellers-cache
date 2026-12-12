@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "ya",
   "category": "BookBub: Teen & Young Adult",
-  "updated_at": "2026-12-12T01:59:53.335757+00:00",
+  "updated_at": "2026-12-12T21:27:34.785910+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Wakers",
+      "author": "Orson Scott Card",
+      "authors": "Orson Scott Card",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "From the #1 New York Times bestselling author of Ender’s Game : Laz has the ability to jump between parallel worlds and versions of his own consciousness — but everything changes when he wakes up in an abandoned cloning facility. “Richly textured… [The] characters are relatable and likable” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the #1 New York Times bestselling author of Ender’s Game : Laz has the ability to jump between parallel worlds and versions of his own consciousness — but everything changes when he wakes up in an abandoned cloning facility. “Richly textured… [The] characters are relatable and likable” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the #1 New York Times bestselling author of Ender’s Game : Laz has the ability to jump between parallel worlds and versions of his own consciousness — but everything changes when he wakes up in an abandoned cloning facility. “Richly textured… [The] characters are relatable and likable” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1738262982/pro_pbid_4783228.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1738262982/pro_pbid_4783228.jpg",
+      "source_url": "https://www.bookbub.com/books/wakers-by-orson-scott-card",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/wakers-by-orson-scott-card"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Timecaster Chronicles: Volume One",
+      "author": "R.L. Perez",
+      "authors": "R.L. Perez",
+      "publisher": "$0.99 (was $9.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "After getting sucked into a time portal, Brielle wakes up in 18th-century Spain — where she makes enemies with a group of demons led by infuriating vampire Leo. But when her dark magic connects her to Lilith, the queen of the Underworld, Brielle must turn to Leo for help… A mesmerizing box set!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "After getting sucked into a time portal, Brielle wakes up in 18th-century Spain — where she makes enemies with a group of demons led by infuriating vampire Leo. But when her dark magic connects her to Lilith, the queen of the Underworld, Brielle must turn to Leo for help… A mesmerizing box set!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "After getting sucked into a time portal, Brielle wakes up in 18th-century Spain — where she makes enemies with a group of demons led by infuriating vampire Leo. But when her dark magic connects her to Lilith, the queen of the Underworld, Brielle must turn to Leo for help… A mesmerizing box set!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795124575/pro_pbid_4814978.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795124575/pro_pbid_4814978.jpg",
+      "source_url": "https://www.bookbub.com/books/timecaster-chronicles-volume-one-by-r-l-perez",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/timecaster-chronicles-volume-one-by-r-l-perez"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Upscaled",
+      "author": "Joseph John Lee",
+      "authors": "Joseph John Lee",
+      "publisher": "$0.99 (was $2.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "With dragons largely moved to the far north, most people of the southern lands have never even seen one. But when a dragon egg falls into the hands of teenager Ailís, the hatchling that soon emerges will change everything about her life — whether she likes it or not. A delightful, humorous fantasy adventure!\n\nAvailable on: Amazon",
+      "summary": "With dragons largely moved to the far north, most people of the southern lands have never even seen one. But when a dragon egg falls into the hands of teenager Ailís, the hatchling that soon emerges will change everything about her life — whether she likes it or not. A delightful, humorous fantasy adventure!\n\nAvailable on: Amazon",
+      "blurb": "With dragons largely moved to the far north, most people of the southern lands have never even seen one. But when a dragon egg falls into the hands of teenager Ailís, the hatchling that soon emerges will change everything about her life — whether she likes it or not. A delightful, humorous fantasy adventure!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1720543588/pro_pbid_6128584.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1720543588/pro_pbid_6128584.jpg",
+      "source_url": "https://www.bookbub.com/books/upscaled-by-joseph-john-lee",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/upscaled-by-joseph-john-lee"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,38 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Carlswick Affair",
-      "author": "SL Beaumont",
-      "authors": "SL Beaumont",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "While investigating her great-aunt’s suspicious death, Stephanie stumbles upon another puzzling mystery — and crosses paths with handsome guitarist James. But as Stephanie searches for the truth, someone is determined to stop her… A captivating tale filled with action, suspense, and romance!\n\nAvailable on: Amazon",
-      "summary": "While investigating her great-aunt’s suspicious death, Stephanie stumbles upon another puzzling mystery — and crosses paths with handsome guitarist James. But as Stephanie searches for the truth, someone is determined to stop her… A captivating tale filled with action, suspense, and romance!\n\nAvailable on: Amazon",
-      "blurb": "While investigating her great-aunt’s suspicious death, Stephanie stumbles upon another puzzling mystery — and crosses paths with handsome guitarist James. But as Stephanie searches for the truth, someone is determined to stop her… A captivating tale filled with action, suspense, and romance!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795519354/pro_pbid_4257933.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795519354/pro_pbid_4257933.jpg",
-      "source_url": "https://www.bookbub.com/books/the-carlswick-affair-by-sl-beaumont",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-carlswick-affair-by-sl-beaumont"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,38 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Slivers of Memory",
-      "author": "Kris Ruhler, AJ Dasher",
-      "authors": "Kris Ruhler, AJ Dasher",
-      "publisher": "Free! (was $3.47)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "After a troubled past, 15-year-old Arctic hides his supernatural powers from the world. But when others like him start disappearing, he embarks on a dangerous quest to find them…\n\nAvailable on: Amazon",
-      "summary": "After a troubled past, 15-year-old Arctic hides his supernatural powers from the world. But when others like him start disappearing, he embarks on a dangerous quest to find them…\n\nAvailable on: Amazon",
-      "blurb": "After a troubled past, 15-year-old Arctic hides his supernatural powers from the world. But when others like him start disappearing, he embarks on a dangerous quest to find them…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795172490/pro_pbid_5728568.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795172490/pro_pbid_5728568.jpg",
-      "source_url": "https://www.bookbub.com/books/slivers-of-memory-by-kris-ruhler-and-aj-dasher",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/slivers-of-memory-by-kris-ruhler-and-aj-dasher"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,36 +305,6 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Smoke and Mirrors",
-      "author": "Krysten Harlow",
-      "authors": "Krysten Harlow",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "Freya leads a totally normal life in New York City — or so she thinks. When she’s suddenly able to see the future, she teams up with her brother and a supernatural bounty hunter to take down a villain with demons at his command and his eye on world domination. First in a series!\n\nAvailable on: Amazon",
-      "summary": "Freya leads a totally normal life in New York City — or so she thinks. When she’s suddenly able to see the future, she teams up with her brother and a supernatural bounty hunter to take down a villain with demons at his command and his eye on world domination. First in a series!\n\nAvailable on: Amazon",
-      "blurb": "Freya leads a totally normal life in New York City — or so she thinks. When she’s suddenly able to see the future, she teams up with her brother and a supernatural bounty hunter to take down a villain with demons at his command and his eye on world domination. First in a series!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796664672/pro_pbid_4855757.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796664672/pro_pbid_4855757.jpg",
-      "source_url": "https://www.bookbub.com/books/smoke-and-mirrors-by-krysten-harlow",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/smoke-and-mirrors-by-krysten-harlow"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 11,
       "rank_str": "11",
       "rankLastWeek": 0,
@@ -316,9 +316,9 @@
       "authors": "Julian Winters",
       "publisher": "$1.99 (was $8.99)",
       "category": "BookBub: Teen & Young Adult",
-      "description": "Grief-stricken after his boyfriend’s tragic death, August stumbles into the dark, extravagant Underworld — where he searches for his lost love with the help of Cary, the mysterious ferrier of souls… An “inventive supernatural romance” ( Publishers Weekly ) starring “brooding boys worth rooting for” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Grief-stricken after his boyfriend’s tragic death, August stumbles into the dark, extravagant Underworld — where he searches for his lost love with the help of Cary, the mysterious ferrier of souls… An “inventive supernatural romance” ( Publishers Weekly ) starring “brooding boys worth rooting for” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Grief-stricken after his boyfriend’s tragic death, August stumbles into the dark, extravagant Underworld — where he searches for his lost love with the help of Cary, the mysterious ferrier of souls… An “inventive supernatural romance” ( Publishers Weekly ) starring “brooding boys worth rooting for” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Grief-stricken after his boyfriend’s tragic death, August stumbles into the dark, extravagant Underworld — where he searches for his lost love with the help of Cary, the mysterious ferrier of souls… An “inventive supernatural romance” ( Publishers Weekly ) starring “brooding boys worth rooting for” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "summary": "Grief-stricken after his boyfriend’s tragic death, August stumbles into the dark, extravagant Underworld — where he searches for his lost love with the help of Cary, the mysterious ferrier of souls… An “inventive supernatural romance” ( Publishers Weekly ) starring “brooding boys worth rooting for” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "blurb": "Grief-stricken after his boyfriend’s tragic death, August stumbles into the dark, extravagant Underworld — where he searches for his lost love with the help of Cary, the mysterious ferrier of souls… An “inventive supernatural romance” ( Publishers Weekly ) starring “brooding boys worth rooting for” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -371,36 +371,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Heir to the Darkmage",
-      "author": "Lisa Cassidy",
-      "authors": "Lisa Cassidy",
-      "publisher": "Free! (was $6.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "Book one in a dark, magical series: Two decades after the war between mages, ambitious Lira, the only living heir to the Darkmage, struggles to rise to power. And when she’s kidnapped, she finds herself drawn into a deadly game of cat and mouse…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "summary": "Book one in a dark, magical series: Two decades after the war between mages, ambitious Lira, the only living heir to the Darkmage, struggles to rise to power. And when she’s kidnapped, she finds herself drawn into a deadly game of cat and mouse…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "blurb": "Book one in a dark, magical series: Two decades after the war between mages, ambitious Lira, the only living heir to the Darkmage, struggles to rise to power. And when she’s kidnapped, she finds herself drawn into a deadly game of cat and mouse…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794512241/pro_pbid_4792042.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794512241/pro_pbid_4792042.jpg",
-      "source_url": "https://www.bookbub.com/books/heir-to-the-darkmage-by-lisa-cassidy",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/heir-to-the-darkmage-by-lisa-cassidy"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 14,
-      "rank_str": "14",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "Thorn",
       "author": "Intisar Khanani",
       "authors": "Intisar Khanani",
@@ -425,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1230,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-bloodless-assassin-by-celine-jeanjean"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "A Healer’s Prophecy",
+      "author": "Karoline Ettinger",
+      "authors": "Karoline Ettinger",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "A dark fairy king plays a dangerous game, and 15-year-old Alina will be the one who either saves or dooms the realm in this enchanting novel that’s first in a trilogy!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A dark fairy king plays a dangerous game, and 15-year-old Alina will be the one who either saves or dooms the realm in this enchanting novel that’s first in a trilogy!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A dark fairy king plays a dangerous game, and 15-year-old Alina will be the one who either saves or dooms the realm in this enchanting novel that’s first in a trilogy!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760539830/pro_pbid_6377070.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760539830/pro_pbid_6377070.jpg",
+      "source_url": "https://www.bookbub.com/books/a-healer-s-prophecy-by-karoline-ettinger",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/a-healer-s-prophecy-by-karoline-ettinger"
         }
       ],
       "sales": ""

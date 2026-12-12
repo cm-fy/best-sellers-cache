@@ -2,11 +2,251 @@
   "source": "BookBub Deals",
   "slug": "thrillers",
   "category": "BookBub: Thrillers",
-  "updated_at": "2026-12-12T01:59:53.335757+00:00",
+  "updated_at": "2026-12-12T21:27:34.785910+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Abandon",
+      "author": "Blake Crouch",
+      "authors": "Blake Crouch",
+      "publisher": "$2.99 (was $7.99)",
+      "category": "BookBub: Thrillers",
+      "description": "In this haunting tale from the New York Times bestselling author of Dark Matter , a ragtag crew investigates what happened on Christmas Day in 1893 — when every living soul in an isolated mining town vanished… “Terrific” (Lee Child), with over 7,100 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this haunting tale from the New York Times bestselling author of Dark Matter , a ragtag crew investigates what happened on Christmas Day in 1893 — when every living soul in an isolated mining town vanished… “Terrific” (Lee Child), with over 7,100 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this haunting tale from the New York Times bestselling author of Dark Matter , a ragtag crew investigates what happened on Christmas Day in 1893 — when every living soul in an isolated mining town vanished… “Terrific” (Lee Child), with over 7,100 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657802/pro_pbid_5050815.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657802/pro_pbid_5050815.jpg",
+      "source_url": "https://www.bookbub.com/books/abandon-by-blake-crouch-2022-04-04",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/abandon-by-blake-crouch-2022-04-04"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "One False Move",
+      "author": "Harlan Coben",
+      "authors": "Harlan Coben",
+      "publisher": "$2.99 (was $6.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657882/pro_pbid_198547.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657882/pro_pbid_198547.jpg",
+      "source_url": "https://www.bookbub.com/books/one-false-move-by-harlan-coben",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/one-false-move-by-harlan-coben"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Look Closer",
+      "author": "David Ellis",
+      "authors": "David Ellis",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: Thrillers",
+      "description": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657841/pro_pbid_4940895.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657841/pro_pbid_4940895.jpg",
+      "source_url": "https://www.bookbub.com/books/look-closer-by-david-ellis",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/look-closer-by-david-ellis"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Scarecrow Returns",
+      "author": "Matthew Reilly",
+      "authors": "Matthew Reilly",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From a New York Times bestselling author: Captain Shane Schofield and his team face impossible odds to save Earth from a doomsday device in this nonstop thrill-ride with over 6,500 five-star ratings on Goodreads. “Nobody writes action like Matthew Reilly” ( New York Times bestselling author Vince Flynn).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author: Captain Shane Schofield and his team face impossible odds to save Earth from a doomsday device in this nonstop thrill-ride with over 6,500 five-star ratings on Goodreads. “Nobody writes action like Matthew Reilly” ( New York Times bestselling author Vince Flynn).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author: Captain Shane Schofield and his team face impossible odds to save Earth from a doomsday device in this nonstop thrill-ride with over 6,500 five-star ratings on Goodreads. “Nobody writes action like Matthew Reilly” ( New York Times bestselling author Vince Flynn).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657916/pro_pbid_352108.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657916/pro_pbid_352108.jpg",
+      "source_url": "https://www.bookbub.com/books/scarecrow-returns-by-matthew-reilly",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/scarecrow-returns-by-matthew-reilly"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Over Your Shoulder",
+      "author": "CJ Carver",
+      "authors": "CJ Carver",
+      "publisher": "$0.99 (was $8.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From an author who writes “solid gold A-grade” stories (Lee Child): As far as Nick knows, his brother, Rob, drowned 12 years ago. But when Rob suddenly reappears, Nick is forced to question everything — including how well he knows the woman he loves…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From an author who writes “solid gold A-grade” stories (Lee Child): As far as Nick knows, his brother, Rob, drowned 12 years ago. But when Rob suddenly reappears, Nick is forced to question everything — including how well he knows the woman he loves…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From an author who writes “solid gold A-grade” stories (Lee Child): As far as Nick knows, his brother, Rob, drowned 12 years ago. But when Rob suddenly reappears, Nick is forced to question everything — including how well he knows the woman he loves…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794513965/pro_pbid_4904265.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794513965/pro_pbid_4904265.jpg",
+      "source_url": "https://www.bookbub.com/books/over-your-shoulder-by-cj-carver",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/over-your-shoulder-by-cj-carver"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Daughter in the Cellar",
+      "author": "Yvette Davies",
+      "authors": "Yvette Davies",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Thrillers",
+      "description": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
+      "summary": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
+      "blurb": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845143/pro_pbid_7351431.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845143/pro_pbid_7351431.jpg",
+      "source_url": "https://www.bookbub.com/books/the-daughter-in-the-cellar-by-yvette-davies",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-daughter-in-the-cellar-by-yvette-davies"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Just Between Us",
+      "author": "Rebecca Drake",
+      "authors": "Rebecca Drake",
+      "publisher": "$1.99 (was $20.99)",
+      "category": "BookBub: Thrillers",
+      "description": "“Compulsively readable” ( O, The Oprah Magazine ): Suburban mothers Alison, Julie, Sarah, and Heather share almost everything with each other — and when one of them commits murder, the rest will have to decide how far they’ll go to help. “Twisty… Bombshell-laden and action-packed” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Compulsively readable” ( O, The Oprah Magazine ): Suburban mothers Alison, Julie, Sarah, and Heather share almost everything with each other — and when one of them commits murder, the rest will have to decide how far they’ll go to help. “Twisty… Bombshell-laden and action-packed” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Compulsively readable” ( O, The Oprah Magazine ): Suburban mothers Alison, Julie, Sarah, and Heather share almost everything with each other — and when one of them commits murder, the rest will have to decide how far they’ll go to help. “Twisty… Bombshell-laden and action-packed” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658347/pro_pbid_3660285.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658347/pro_pbid_3660285.jpg",
+      "source_url": "https://www.bookbub.com/books/just-between-us-by-rebecca-drake",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/just-between-us-by-rebecca-drake"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Tombstoning",
+      "author": "P G Robertson",
+      "authors": "P G Robertson",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Thrillers",
+      "description": "When a surfer disappears from an Australian fishing village, Detective Ange Watson anticipates a straightforward investigation and a relaxing weekend at the beach. But as disturbing connections emerge, Ange finds herself racing to unravel a mystery far more sinister than she ever imagined…\n\nAvailable on: Amazon",
+      "summary": "When a surfer disappears from an Australian fishing village, Detective Ange Watson anticipates a straightforward investigation and a relaxing weekend at the beach. But as disturbing connections emerge, Ange finds herself racing to unravel a mystery far more sinister than she ever imagined…\n\nAvailable on: Amazon",
+      "blurb": "When a surfer disappears from an Australian fishing village, Detective Ange Watson anticipates a straightforward investigation and a relaxing weekend at the beach. But as disturbing connections emerge, Ange finds herself racing to unravel a mystery far more sinister than she ever imagined…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1786929114/pro_pbid_7236756.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1786929114/pro_pbid_7236756.jpg",
+      "source_url": "https://www.bookbub.com/books/tombstoning-by-p-g-robertson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/tombstoning-by-p-g-robertson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,38 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Lost Codex",
-      "author": "Alan Jacobson",
-      "authors": "Alan Jacobson",
-      "publisher": "$0.99 (was $11.99)",
-      "category": "BookBub: Thrillers",
-      "description": "An “undeniable page-turner” ( Publishers Weekly ) from “a storyteller at the top of his game” (Jeffery Deaver): When two ancient biblical documents spark a terrorist attack on United States soil, the president assembles a team of covert operatives to eliminate the responsible parties at any cost.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "An “undeniable page-turner” ( Publishers Weekly ) from “a storyteller at the top of his game” (Jeffery Deaver): When two ancient biblical documents spark a terrorist attack on United States soil, the president assembles a team of covert operatives to eliminate the responsible parties at any cost.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "An “undeniable page-turner” ( Publishers Weekly ) from “a storyteller at the top of his game” (Jeffery Deaver): When two ancient biblical documents spark a terrorist attack on United States soil, the president assembles a team of covert operatives to eliminate the responsible parties at any cost.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796140415/pro_pbid_837428.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796140415/pro_pbid_837428.jpg",
-      "source_url": "https://www.bookbub.com/books/the-lost-codex-by-alan-jacobson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-lost-codex-by-alan-jacobson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +455,38 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Lost Codex",
+      "author": "Alan Jacobson",
+      "authors": "Alan Jacobson",
+      "publisher": "$0.99 (was $11.99)",
+      "category": "BookBub: Thrillers",
+      "description": "An “undeniable page-turner” ( Publishers Weekly ) from “a storyteller at the top of his game” (Jeffery Deaver): When two ancient biblical documents spark a terrorist attack on United States soil, the president assembles a team of covert operatives to eliminate the responsible parties at any cost.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An “undeniable page-turner” ( Publishers Weekly ) from “a storyteller at the top of his game” (Jeffery Deaver): When two ancient biblical documents spark a terrorist attack on United States soil, the president assembles a team of covert operatives to eliminate the responsible parties at any cost.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An “undeniable page-turner” ( Publishers Weekly ) from “a storyteller at the top of his game” (Jeffery Deaver): When two ancient biblical documents spark a terrorist attack on United States soil, the president assembles a team of covert operatives to eliminate the responsible parties at any cost.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796140415/pro_pbid_837428.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796140415/pro_pbid_837428.jpg",
+      "source_url": "https://www.bookbub.com/books/the-lost-codex-by-alan-jacobson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-lost-codex-by-alan-jacobson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,38 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "One of Us Is Lying",
-      "author": "Karen M. McManus",
-      "authors": "Karen M. McManus",
-      "publisher": "$1.99 (was $5.99)",
-      "category": "BookBub: Thrillers",
-      "description": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796722585/pro_pbid_3618037.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796722585/pro_pbid_3618037.jpg",
-      "source_url": "https://www.bookbub.com/books/one-of-us-is-lying-by-karen-m-mcmanus",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/one-of-us-is-lying-by-karen-m-mcmanus"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,38 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Mrs. Shim Is a Killer",
-      "author": "Kang Jiyoung",
-      "authors": "Kang Jiyoung",
-      "publisher": "$5.99 (was $7.99)",
-      "category": "BookBub: Thrillers",
-      "description": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655497/pro_pbid_6688546.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655497/pro_pbid_6688546.jpg",
-      "source_url": "https://www.bookbub.com/books/mrs-shim-is-a-killer-by-kang-jiyoung",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/mrs-shim-is-a-killer-by-kang-jiyoung"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +575,68 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 20,
+      "rank_str": "20",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Mrs. Shim Is a Killer",
+      "author": "Kang Jiyoung",
+      "authors": "Kang Jiyoung",
+      "publisher": "$5.99 (was $7.99)",
+      "category": "BookBub: Thrillers",
+      "description": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655497/pro_pbid_6688546.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655497/pro_pbid_6688546.jpg",
+      "source_url": "https://www.bookbub.com/books/mrs-shim-is-a-killer-by-kang-jiyoung",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/mrs-shim-is-a-killer-by-kang-jiyoung"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 21,
+      "rank_str": "21",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "One of Us Is Lying",
+      "author": "Karen M. McManus",
+      "authors": "Karen M. McManus",
+      "publisher": "$1.99 (was $5.99)",
+      "category": "BookBub: Thrillers",
+      "description": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796722585/pro_pbid_3618037.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796722585/pro_pbid_3618037.jpg",
+      "source_url": "https://www.bookbub.com/books/one-of-us-is-lying-by-karen-m-mcmanus",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/one-of-us-is-lying-by-karen-m-mcmanus"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,38 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Cold Zero",
-      "author": "Brad Thor, Ward Larsen",
-      "authors": "Brad Thor, Ward Larsen",
-      "publisher": "$2.99 (was $13.99)",
-      "category": "BookBub: Thrillers",
-      "description": "Cowritten by a #1 New York Times bestselling author: In this work of “high-caliber suspense” ( Publishers Weekly ), CIA operative Kasey Sheridan and veteran fighter pilot Brett Sharpe race against time to prevent a global conflict. An “exciting, suspenseful” 2026 release ( Booklist ) with over 5,700 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "summary": "Cowritten by a #1 New York Times bestselling author: In this work of “high-caliber suspense” ( Publishers Weekly ), CIA operative Kasey Sheridan and veteran fighter pilot Brett Sharpe race against time to prevent a global conflict. An “exciting, suspenseful” 2026 release ( Booklist ) with over 5,700 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "blurb": "Cowritten by a #1 New York Times bestselling author: In this work of “high-caliber suspense” ( Publishers Weekly ), CIA operative Kasey Sheridan and veteran fighter pilot Brett Sharpe race against time to prevent a global conflict. An “exciting, suspenseful” 2026 release ( Booklist ) with over 5,700 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796064343/pro_pbid_6637668.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796064343/pro_pbid_6637668.jpg",
-      "source_url": "https://www.bookbub.com/books/cold-zero-by-brad-thor-and-ward-larsen",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/cold-zero-by-brad-thor-and-ward-larsen"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +785,38 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 27,
+      "rank_str": "27",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Cold Zero",
+      "author": "Brad Thor, Ward Larsen",
+      "authors": "Brad Thor, Ward Larsen",
+      "publisher": "$2.99 (was $13.99)",
+      "category": "BookBub: Thrillers",
+      "description": "Cowritten by a #1 New York Times bestselling author: In this work of “high-caliber suspense” ( Publishers Weekly ), CIA operative Kasey Sheridan and veteran fighter pilot Brett Sharpe race against time to prevent a global conflict. An “exciting, suspenseful” 2026 release ( Booklist ) with over 5,700 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "Cowritten by a #1 New York Times bestselling author: In this work of “high-caliber suspense” ( Publishers Weekly ), CIA operative Kasey Sheridan and veteran fighter pilot Brett Sharpe race against time to prevent a global conflict. An “exciting, suspenseful” 2026 release ( Booklist ) with over 5,700 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "Cowritten by a #1 New York Times bestselling author: In this work of “high-caliber suspense” ( Publishers Weekly ), CIA operative Kasey Sheridan and veteran fighter pilot Brett Sharpe race against time to prevent a global conflict. An “exciting, suspenseful” 2026 release ( Booklist ) with over 5,700 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796064343/pro_pbid_6637668.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796064343/pro_pbid_6637668.jpg",
+      "source_url": "https://www.bookbub.com/books/cold-zero-by-brad-thor-and-ward-larsen",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/cold-zero-by-brad-thor-and-ward-larsen"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,68 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Ghosts of Royston",
-      "author": "Eric Dove",
-      "authors": "Eric Dove",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Thrillers",
-      "description": "A man is searching for his daughter, who’s presumed dead in the car crash that killed his wife. Meanwhile, a teenage girl wakes up as a captive to a family who insists she belongs to them. Both their paths converge in a terrifying way in this twisty, suspenseful read from an author “primed for loyal fans of his own” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "summary": "A man is searching for his daughter, who’s presumed dead in the car crash that killed his wife. Meanwhile, a teenage girl wakes up as a captive to a family who insists she belongs to them. Both their paths converge in a terrifying way in this twisty, suspenseful read from an author “primed for loyal fans of his own” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "blurb": "A man is searching for his daughter, who’s presumed dead in the car crash that killed his wife. Meanwhile, a teenage girl wakes up as a captive to a family who insists she belongs to them. Both their paths converge in a terrifying way in this twisty, suspenseful read from an author “primed for loyal fans of his own” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063501/pro_pbid_6354258.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063501/pro_pbid_6354258.jpg",
-      "source_url": "https://www.bookbub.com/books/ghosts-of-royston-by-eric-dove",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ghosts-of-royston-by-eric-dove"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Stone Monkey",
-      "author": "Jeffery Deaver",
-      "authors": "Jeffery Deaver",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: Thrillers",
-      "description": "From a New York Times bestselling author: Criminologist Lincoln Rhyme and NYPD officer Amelia Sachs are recruited by the FBI to track down an infamous human smuggler, prompting a desperate race through New York’s Chinatown to save two families who have escaped his clutches. “Page-turning suspense” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a New York Times bestselling author: Criminologist Lincoln Rhyme and NYPD officer Amelia Sachs are recruited by the FBI to track down an infamous human smuggler, prompting a desperate race through New York’s Chinatown to save two families who have escaped his clutches. “Page-turning suspense” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a New York Times bestselling author: Criminologist Lincoln Rhyme and NYPD officer Amelia Sachs are recruited by the FBI to track down an infamous human smuggler, prompting a desperate race through New York’s Chinatown to save two families who have escaped his clutches. “Page-turning suspense” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061637/pro_pbid_716094.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061637/pro_pbid_716094.jpg",
-      "source_url": "https://www.bookbub.com/books/the-stone-monkey-by-jeffery-deaver-2018-03-25",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-stone-monkey-by-jeffery-deaver-2018-03-25"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +935,38 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 32,
+      "rank_str": "32",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Stone Monkey",
+      "author": "Jeffery Deaver",
+      "authors": "Jeffery Deaver",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From a New York Times bestselling author: Criminologist Lincoln Rhyme and NYPD officer Amelia Sachs are recruited by the FBI to track down an infamous human smuggler, prompting a desperate race through New York’s Chinatown to save two families who have escaped his clutches. “Page-turning suspense” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author: Criminologist Lincoln Rhyme and NYPD officer Amelia Sachs are recruited by the FBI to track down an infamous human smuggler, prompting a desperate race through New York’s Chinatown to save two families who have escaped his clutches. “Page-turning suspense” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author: Criminologist Lincoln Rhyme and NYPD officer Amelia Sachs are recruited by the FBI to track down an infamous human smuggler, prompting a desperate race through New York’s Chinatown to save two families who have escaped his clutches. “Page-turning suspense” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061637/pro_pbid_716094.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061637/pro_pbid_716094.jpg",
+      "source_url": "https://www.bookbub.com/books/the-stone-monkey-by-jeffery-deaver-2018-03-25",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-stone-monkey-by-jeffery-deaver-2018-03-25"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1050,216 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-killing-game-by-kate-bold"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 36,
-      "rank_str": "36",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Secrets, Lies and Betrayals",
-      "author": "Lynn Wood",
-      "authors": "Lynn Wood",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Thrillers",
-      "description": "Decades after her grandfather’s assassination, Michaela Manning makes a living in Rome as a sculpture artist — but her father’s decision to run for political office shatters her peaceful anonymity…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "Decades after her grandfather’s assassination, Michaela Manning makes a living in Rome as a sculpture artist — but her father’s decision to run for political office shatters her peaceful anonymity…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "Decades after her grandfather’s assassination, Michaela Manning makes a living in Rome as a sculpture artist — but her father’s decision to run for political office shatters her peaceful anonymity…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1789432402/pro_pbid_5984801.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1789432402/pro_pbid_5984801.jpg",
-      "source_url": "https://www.bookbub.com/books/secrets-lies-and-betrayals-by-lynn-wood",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/secrets-lies-and-betrayals-by-lynn-wood"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 37,
-      "rank_str": "37",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Echo Burning",
-      "author": "Lee Child",
-      "authors": "Lee Child",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Thrillers",
-      "description": "Hailed as “the best mystery I have read all year” ( The Boston Globe ), this New York Times bestseller has over 38,000 five-star Goodreads ratings! As Jack Reacher crosses the Texas desert, he hitches a ride with a stranger… and becomes embroiled in a dangerous mystery. “Smashingly suspenseful” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "summary": "Hailed as “the best mystery I have read all year” ( The Boston Globe ), this New York Times bestseller has over 38,000 five-star Goodreads ratings! As Jack Reacher crosses the Texas desert, he hitches a ride with a stranger… and becomes embroiled in a dangerous mystery. “Smashingly suspenseful” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "blurb": "Hailed as “the best mystery I have read all year” ( The Boston Globe ), this New York Times bestseller has over 38,000 five-star Goodreads ratings! As Jack Reacher crosses the Texas desert, he hitches a ride with a stranger… and becomes embroiled in a dangerous mystery. “Smashingly suspenseful” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794951531/pro_pbid_1006067.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794951531/pro_pbid_1006067.jpg",
-      "source_url": "https://www.bookbub.com/books/echo-burning-by-lee-child-2019-03-27",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/echo-burning-by-lee-child-2019-03-27"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 38,
-      "rank_str": "38",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Scapegoat",
-      "author": "Daphne du Maurier",
-      "authors": "Daphne du Maurier",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Thrillers",
-      "description": "From the celebrated author of Rebecca : A chance encounter brings together two men who look remarkably alike. But when Jean steals John’s identity, John is forced to take on Jean’s troubled life… “What a magnificent thriller this is” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
-      "summary": "From the celebrated author of Rebecca : A chance encounter brings together two men who look remarkably alike. But when Jean steals John’s identity, John is forced to take on Jean’s troubled life… “What a magnificent thriller this is” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
-      "blurb": "From the celebrated author of Rebecca : A chance encounter brings together two men who look remarkably alike. But when Jean steals John’s identity, John is forced to take on Jean’s troubled life… “What a magnificent thriller this is” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794947682/pro_pbid_484628.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794947682/pro_pbid_484628.jpg",
-      "source_url": "https://www.bookbub.com/books/the-scapegoat-by-daphne-du-maurier",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-scapegoat-by-daphne-du-maurier"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 39,
-      "rank_str": "39",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Where the Bodies Are Buried",
-      "author": "Christopher Brookmyre",
-      "authors": "Christopher Brookmyre",
-      "publisher": "$0.99 (was $14.99)",
-      "category": "BookBub: Thrillers",
-      "description": "An international bestselling crime writer promises a “funny, tragic, and satisfying” ride ( Chicago Tribune ) when detective Catherine McLeod and actress Jasmine Sharp team up to investigate the murder of a small-time criminal.\n\nAvailable on: Amazon",
-      "summary": "An international bestselling crime writer promises a “funny, tragic, and satisfying” ride ( Chicago Tribune ) when detective Catherine McLeod and actress Jasmine Sharp team up to investigate the murder of a small-time criminal.\n\nAvailable on: Amazon",
-      "blurb": "An international bestselling crime writer promises a “funny, tragic, and satisfying” ride ( Chicago Tribune ) when detective Catherine McLeod and actress Jasmine Sharp team up to investigate the murder of a small-time criminal.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792177400/pro_pbid_10353.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792177400/pro_pbid_10353.jpg",
-      "source_url": "https://www.bookbub.com/books/where-the-bodies-are-buried-by-christopher-brookmyre",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/where-the-bodies-are-buried-by-christopher-brookmyre"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "So Long",
-      "author": "Blake Pierce",
-      "authors": "Blake Pierce",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Thrillers",
-      "description": "After a near-fatal encounter with a serial killer, FBI Special Agent Faith Bold isn’t ready to return to duty — until she meets Turk, a traumatized K-9 German shepherd. Faith and Turk will face their demons together as they hunt down a sadistic murderer…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "After a near-fatal encounter with a serial killer, FBI Special Agent Faith Bold isn’t ready to return to duty — until she meets Turk, a traumatized K-9 German shepherd. Faith and Turk will face their demons together as they hunt down a sadistic murderer…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "After a near-fatal encounter with a serial killer, FBI Special Agent Faith Bold isn’t ready to return to duty — until she meets Turk, a traumatized K-9 German shepherd. Faith and Turk will face their demons together as they hunt down a sadistic murderer…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751018423/pro_pbid_5658262.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751018423/pro_pbid_5658262.jpg",
-      "source_url": "https://www.bookbub.com/books/so-long-by-blake-pierce",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/so-long-by-blake-pierce"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Long Shadow",
-      "author": "H L Marsay",
-      "authors": "H L Marsay",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Thrillers",
-      "description": "In York, DCI John Shadow and his mismatched new partner, Sergeant Jimmy Chang, must find the link between seemingly unrelated cases when two bodies turn up on the same day: one of a troubled young woman and the other a girl who went missing 30 years ago…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In York, DCI John Shadow and his mismatched new partner, Sergeant Jimmy Chang, must find the link between seemingly unrelated cases when two bodies turn up on the same day: one of a troubled young woman and the other a girl who went missing 30 years ago…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In York, DCI John Shadow and his mismatched new partner, Sergeant Jimmy Chang, must find the link between seemingly unrelated cases when two bodies turn up on the same day: one of a troubled young woman and the other a girl who went missing 30 years ago…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792665227/pro_pbid_4655123.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792665227/pro_pbid_4655123.jpg",
-      "source_url": "https://www.bookbub.com/books/a-long-shadow-by-h-l-marsay",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-long-shadow-by-h-l-marsay"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Red Room",
-      "author": "Nicci French",
-      "authors": "Nicci French",
-      "publisher": "$1.99 (was $5.69)",
-      "category": "BookBub: Thrillers",
-      "description": "“A keep-you-up-all-nighter” ( People ): When psychologist Kit Quinn agrees to evaluate a ruthless predator, she’s plagued by sinister dreams — and an unsettling suspicion that Michael Doll is not guilty of the murder he’s been arrested for… “Razor-sharp prose and precision plotting” ( Booklist ).\n\nAvailable on: Amazon",
-      "summary": "“A keep-you-up-all-nighter” ( People ): When psychologist Kit Quinn agrees to evaluate a ruthless predator, she’s plagued by sinister dreams — and an unsettling suspicion that Michael Doll is not guilty of the murder he’s been arrested for… “Razor-sharp prose and precision plotting” ( Booklist ).\n\nAvailable on: Amazon",
-      "blurb": "“A keep-you-up-all-nighter” ( People ): When psychologist Kit Quinn agrees to evaluate a ruthless predator, she’s plagued by sinister dreams — and an unsettling suspicion that Michael Doll is not guilty of the murder he’s been arrested for… “Razor-sharp prose and precision plotting” ( Booklist ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845292/pro_pbid_299120.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845292/pro_pbid_299120.jpg",
-      "source_url": "https://www.bookbub.com/books/the-red-room-by-nicci-french",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-red-room-by-nicci-french"
         }
       ],
       "sales": ""

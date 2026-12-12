@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "history",
   "category": "BookBub: History",
-  "updated_at": "2026-12-12T01:59:53.335757+00:00",
+  "updated_at": "2026-12-12T21:27:34.785910+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Eisenhower: Soldier and President",
+      "author": "Stephen E. Ambrose",
+      "authors": "Stephen E. Ambrose",
+      "publisher": "$2.99 (was $13.99)",
+      "category": "BookBub: History",
+      "description": "The #1 New York Times bestselling author of Band of Brothers delivers “the definitive one-volume biography of Eisenhower” ( Publishers Weekly ), with over 5,300 five-star Goodreads ratings. “Superb… An indispensable contribution to our understanding of our country in the 20th century” (Pulitzer Prize–winning author Robert A. Caro).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "The #1 New York Times bestselling author of Band of Brothers delivers “the definitive one-volume biography of Eisenhower” ( Publishers Weekly ), with over 5,300 five-star Goodreads ratings. “Superb… An indispensable contribution to our understanding of our country in the 20th century” (Pulitzer Prize–winning author Robert A. Caro).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "The #1 New York Times bestselling author of Band of Brothers delivers “the definitive one-volume biography of Eisenhower” ( Publishers Weekly ), with over 5,300 five-star Goodreads ratings. “Superb… An indispensable contribution to our understanding of our country in the 20th century” (Pulitzer Prize–winning author Robert A. Caro).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796320649/pro_pbid_63498.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796320649/pro_pbid_63498.jpg",
+      "source_url": "https://www.bookbub.com/books/eisenhower-soldier-and-president-by-stephen-e-ambrose-2026-12-10",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/eisenhower-soldier-and-president-by-stephen-e-ambrose-2026-12-10"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Göring’s Man in Paris",
+      "author": "Jonathan Petropoulos",
+      "authors": "Jonathan Petropoulos",
+      "publisher": "$1.99 (was $39.99)",
+      "category": "BookBub: History",
+      "description": "During World War II, Nazi art dealer Bruno Lohse supervised the theft of more than 30,000 works from Jewish families — a crime that would echo through the art world for decades to come. “Reads like an Agatha Christie mystery… A compelling and maddening page-turner” (Deborah Lipstadt).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "During World War II, Nazi art dealer Bruno Lohse supervised the theft of more than 30,000 works from Jewish families — a crime that would echo through the art world for decades to come. “Reads like an Agatha Christie mystery… A compelling and maddening page-turner” (Deborah Lipstadt).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "During World War II, Nazi art dealer Bruno Lohse supervised the theft of more than 30,000 works from Jewish families — a crime that would echo through the art world for decades to come. “Reads like an Agatha Christie mystery… A compelling and maddening page-turner” (Deborah Lipstadt).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796320745/pro_pbid_4736536.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796320745/pro_pbid_4736536.jpg",
+      "source_url": "https://www.bookbub.com/books/goring-s-man-in-paris-by-jonathan-petropoulos",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/goring-s-man-in-paris-by-jonathan-petropoulos"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Lend Me Your Ears",
+      "author": "William Safire",
+      "authors": "William Safire",
+      "publisher": "$1.99 (was $20.99)",
+      "category": "BookBub: History",
+      "description": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658321/pro_pbid_14695.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658321/pro_pbid_14695.jpg",
+      "source_url": "https://www.bookbub.com/books/lend-me-your-ears-by-william-safire-and-william-safire",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/lend-me-your-ears-by-william-safire-and-william-safire"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,38 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "President Garfield: From Radical to Unifier",
-      "author": "C. W. Goodyear",
-      "authors": "C. W. Goodyear",
-      "publisher": "$2.99 (was $16.99)",
-      "category": "BookBub: History",
-      "description": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
-      "source_url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,38 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "President Garfield: From Radical to Unifier",
+      "author": "C. W. Goodyear",
+      "authors": "C. W. Goodyear",
+      "publisher": "$2.99 (was $16.99)",
+      "category": "BookBub: History",
+      "description": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
+      "source_url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,38 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Hiroshima, 8:15",
-      "author": "Kiyoshi Tanimoto",
-      "authors": "Kiyoshi Tanimoto",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: History",
-      "description": "In this recently resurfaced account, a young Japanese minister chronicles the immediate aftermath of the atomic bombing of Hiroshima — and his tireless efforts to save his congregants amid the devastation. “Both a stunning historical discovery and a heartrending testimony of human suffering” (Pulitzer Prize–winning author Kai Bird).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this recently resurfaced account, a young Japanese minister chronicles the immediate aftermath of the atomic bombing of Hiroshima — and his tireless efforts to save his congregants amid the devastation. “Both a stunning historical discovery and a heartrending testimony of human suffering” (Pulitzer Prize–winning author Kai Bird).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this recently resurfaced account, a young Japanese minister chronicles the immediate aftermath of the atomic bombing of Hiroshima — and his tireless efforts to save his congregants amid the devastation. “Both a stunning historical discovery and a heartrending testimony of human suffering” (Pulitzer Prize–winning author Kai Bird).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796074532/pro_pbid_6939601.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796074532/pro_pbid_6939601.jpg",
-      "source_url": "https://www.bookbub.com/books/hiroshima-8-15-by-kiyoshi-tanimoto",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/hiroshima-8-15-by-kiyoshi-tanimoto"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -526,9 +586,9 @@
       "authors": "John Man",
       "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: History",
-      "description": "In the 12th century, Muslim sultan Saladin united disparate Arab factions to defend Islam during the Crusades. This compelling history explores Saladin’s eventful life against the backdrop of the medieval Islamic world. “One could not wish for a better storyteller than John Man” (Simon Sebag Montefiore).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In the 12th century, Muslim sultan Saladin united disparate Arab factions to defend Islam during the Crusades. This compelling history explores Saladin’s eventful life against the backdrop of the medieval Islamic world. “One could not wish for a better storyteller than John Man” (Simon Sebag Montefiore).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In the 12th century, Muslim sultan Saladin united disparate Arab factions to defend Islam during the Crusades. This compelling history explores Saladin’s eventful life against the backdrop of the medieval Islamic world. “One could not wish for a better storyteller than John Man” (Simon Sebag Montefiore).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In the 12th century, Muslim sultan Saladin united disparate Arab factions to defend Islam during the Crusades. This compelling history explores Saladin’s eventful life against the backdrop of the medieval Islamic world. “One could not wish for a better storyteller than John Man” (Simon Sebag Montefiore).\n\nAvailable on: Amazon",
+      "summary": "In the 12th century, Muslim sultan Saladin united disparate Arab factions to defend Islam during the Crusades. This compelling history explores Saladin’s eventful life against the backdrop of the medieval Islamic world. “One could not wish for a better storyteller than John Man” (Simon Sebag Montefiore).\n\nAvailable on: Amazon",
+      "blurb": "In the 12th century, Muslim sultan Saladin united disparate Arab factions to defend Islam during the Crusades. This compelling history explores Saladin’s eventful life against the backdrop of the medieval Islamic world. “One could not wish for a better storyteller than John Man” (Simon Sebag Montefiore).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -545,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -840,36 +900,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/buses-are-a-comin-by-richard-rooker-and-charles-person"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 29,
-      "rank_str": "29",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The New World",
-      "author": "Winston Churchill",
-      "authors": "Winston Churchill",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: History",
-      "description": "Winston Churchill explores Britain’s eventful past, taking readers on a riveting trip through the 16th and 17th centuries. Part of the series that led to the former prime minister’s Nobel Prize in Literature! “This history will endure; not only because Sir Winston has written it, but also because of its own inherent virtues” ( The Telegraph ).\n\nAvailable on: Amazon",
-      "summary": "Winston Churchill explores Britain’s eventful past, taking readers on a riveting trip through the 16th and 17th centuries. Part of the series that led to the former prime minister’s Nobel Prize in Literature! “This history will endure; not only because Sir Winston has written it, but also because of its own inherent virtues” ( The Telegraph ).\n\nAvailable on: Amazon",
-      "blurb": "Winston Churchill explores Britain’s eventful past, taking readers on a riveting trip through the 16th and 17th centuries. Part of the series that led to the former prime minister’s Nobel Prize in Literature! “This history will endure; not only because Sir Winston has written it, but also because of its own inherent virtues” ( The Telegraph ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793717674/pro_pbid_4320203.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793717674/pro_pbid_4320203.jpg",
-      "source_url": "https://www.bookbub.com/books/the-new-world-by-winston-churchill-2023-05-03",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-new-world-by-winston-churchill-2023-05-03"
         }
       ],
       "sales": ""
