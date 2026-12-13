@@ -2,41 +2,11 @@
   "source": "BookBub Deals",
   "slug": "all",
   "category": "BookBub: All Ebook Deals",
-  "updated_at": "2026-12-12T21:27:34.785910+00:00",
+  "updated_at": "2026-12-13T00:44:53.634240+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Jellyfish Problem",
-      "author": "Tessa Yang",
-      "authors": "Tessa Yang",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: All Ebook Deals",
-      "description": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796758354/pro_pbid_6755163.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796758354/pro_pbid_6755163.jpg",
-      "source_url": "https://www.bookbub.com/books/the-jellyfish-problem-by-tessa-yang",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-jellyfish-problem-by-tessa-yang"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 2,
-      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -60,6 +30,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/look-closer-by-david-ellis"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Where the Line Bleeds",
+      "author": "Jesmyn Ward",
+      "authors": "Jesmyn Ward",
+      "publisher": "$2.99 (was $12.99)",
+      "category": "BookBub: All Ebook Deals",
+      "description": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830652/pro_pbid_3988602.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830652/pro_pbid_3988602.jpg",
+      "source_url": "https://www.bookbub.com/books/where-the-line-bleeds-by-jesmyn-ward-2018-07-16",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/where-the-line-bleeds-by-jesmyn-ward-2018-07-16"
         }
       ],
       "sales": ""
@@ -161,25 +161,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Where the Line Bleeds",
-      "author": "Jesmyn Ward",
-      "authors": "Jesmyn Ward",
-      "publisher": "$2.99 (was $12.99)",
+      "title": "The Jellyfish Problem",
+      "author": "Tessa Yang",
+      "authors": "Tessa Yang",
+      "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: All Ebook Deals",
-      "description": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830652/pro_pbid_3988602.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830652/pro_pbid_3988602.jpg",
-      "source_url": "https://www.bookbub.com/books/where-the-line-bleeds-by-jesmyn-ward-2018-07-16",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796758354/pro_pbid_6755163.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796758354/pro_pbid_6755163.jpg",
+      "source_url": "https://www.bookbub.com/books/the-jellyfish-problem-by-tessa-yang",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/where-the-line-bleeds-by-jesmyn-ward-2018-07-16"
+          "url": "https://www.bookbub.com/books/the-jellyfish-problem-by-tessa-yang"
         }
       ],
       "sales": ""
@@ -491,36 +491,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "A Hazy Shade of Winter",
-      "author": "Simon Bestwick",
-      "authors": "Simon Bestwick",
-      "publisher": "$1.99 (was $8.99)",
-      "category": "BookBub: All Ebook Deals",
-      "description": "Terror spans every season — from a sweltering summer’s day to a chilling Christmas — in this short story collection from “one of the most accomplished and eloquent British horror writers” (Ramsey Campbell). “Bestwick is brilliant” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Terror spans every season — from a sweltering summer’s day to a chilling Christmas — in this short story collection from “one of the most accomplished and eloquent British horror writers” (Ramsey Campbell). “Bestwick is brilliant” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Terror spans every season — from a sweltering summer’s day to a chilling Christmas — in this short story collection from “one of the most accomplished and eloquent British horror writers” (Ramsey Campbell). “Bestwick is brilliant” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796831104/pro_pbid_7215171.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796831104/pro_pbid_7215171.jpg",
-      "source_url": "https://www.bookbub.com/books/a-hazy-shade-of-winter-by-simon-bestwick",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-hazy-shade-of-winter-by-simon-bestwick"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 18,
-      "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "The Complete Healthy Eating Cookbook",
       "author": "Lauren  O’Connor",
       "authors": "Lauren  O’Connor",
@@ -540,6 +510,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-complete-healthy-eating-cookbook-by-lauren-o-connor"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 18,
+      "rank_str": "18",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "A Hazy Shade of Winter",
+      "author": "Simon Bestwick",
+      "authors": "Simon Bestwick",
+      "publisher": "$1.99 (was $8.99)",
+      "category": "BookBub: All Ebook Deals",
+      "description": "Terror spans every season — from a sweltering summer’s day to a chilling Christmas — in this short story collection from “one of the most accomplished and eloquent British horror writers” (Ramsey Campbell). “Bestwick is brilliant” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Terror spans every season — from a sweltering summer’s day to a chilling Christmas — in this short story collection from “one of the most accomplished and eloquent British horror writers” (Ramsey Campbell). “Bestwick is brilliant” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Terror spans every season — from a sweltering summer’s day to a chilling Christmas — in this short story collection from “one of the most accomplished and eloquent British horror writers” (Ramsey Campbell). “Bestwick is brilliant” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796831104/pro_pbid_7215171.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796831104/pro_pbid_7215171.jpg",
+      "source_url": "https://www.bookbub.com/books/a-hazy-shade-of-winter-by-simon-bestwick",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/a-hazy-shade-of-winter-by-simon-bestwick"
         }
       ],
       "sales": ""
@@ -731,36 +731,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Christmas Angel",
-      "author": "Jane Maas",
-      "authors": "Jane Maas",
-      "publisher": "$0.99 (was $17.99)",
-      "category": "BookBub: All Ebook Deals",
-      "description": "In 1875, a poor Welsh coal miner and a beautiful actress fall in love — but their romance is not meant to be. Heartbroken, Owen starts anew in the United States, where a special angel looks down over five generations… “This is a story that will linger in your mind and in your heart” (Debbie Macomber).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In 1875, a poor Welsh coal miner and a beautiful actress fall in love — but their romance is not meant to be. Heartbroken, Owen starts anew in the United States, where a special angel looks down over five generations… “This is a story that will linger in your mind and in your heart” (Debbie Macomber).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In 1875, a poor Welsh coal miner and a beautiful actress fall in love — but their romance is not meant to be. Heartbroken, Owen starts anew in the United States, where a special angel looks down over five generations… “This is a story that will linger in your mind and in your heart” (Debbie Macomber).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796394126/pro_pbid_504533.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796394126/pro_pbid_504533.jpg",
-      "source_url": "https://www.bookbub.com/books/the-christmas-angel-by-jane-maas",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-christmas-angel-by-jane-maas"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "1986",
       "author": "Jason Ayres",
       "authors": "Jason Ayres",
@@ -780,6 +750,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/1986-by-jason-ayres"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 26,
+      "rank_str": "26",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Christmas Angel",
+      "author": "Jane Maas",
+      "authors": "Jane Maas",
+      "publisher": "$0.99 (was $17.99)",
+      "category": "BookBub: All Ebook Deals",
+      "description": "In 1875, a poor Welsh coal miner and a beautiful actress fall in love — but their romance is not meant to be. Heartbroken, Owen starts anew in the United States, where a special angel looks down over five generations… “This is a story that will linger in your mind and in your heart” (Debbie Macomber).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In 1875, a poor Welsh coal miner and a beautiful actress fall in love — but their romance is not meant to be. Heartbroken, Owen starts anew in the United States, where a special angel looks down over five generations… “This is a story that will linger in your mind and in your heart” (Debbie Macomber).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In 1875, a poor Welsh coal miner and a beautiful actress fall in love — but their romance is not meant to be. Heartbroken, Owen starts anew in the United States, where a special angel looks down over five generations… “This is a story that will linger in your mind and in your heart” (Debbie Macomber).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796394126/pro_pbid_504533.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796394126/pro_pbid_504533.jpg",
+      "source_url": "https://www.bookbub.com/books/the-christmas-angel-by-jane-maas",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-christmas-angel-by-jane-maas"
         }
       ],
       "sales": ""
