@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "fiction",
   "category": "BookBub: Literary Fiction",
-  "updated_at": "2026-12-13T00:44:53.634240+00:00",
+  "updated_at": "2026-12-14T00:19:23.494097+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Where the Line Bleeds",
-      "author": "Jesmyn Ward",
-      "authors": "Jesmyn Ward",
-      "publisher": "$2.99 (was $12.99)",
+      "title": "Pet",
+      "author": "Catherine Chidgey",
+      "authors": "Catherine Chidgey",
+      "publisher": "$1.99 (was $13.79)",
       "category": "BookBub: Literary Fiction",
-      "description": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“Lovers of The Prime of Miss Jean Brodie and Donna Tartt’s The Secret History will want to read this compelling novel” ( Booklist ). In this Washington Post and New Yorker Best Book of 2023 hailed as a “revelation” ( Library Journal ), Justine and her classmates fall under the spell of a charming new teacher.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Lovers of The Prime of Miss Jean Brodie and Donna Tartt’s The Secret History will want to read this compelling novel” ( Booklist ). In this Washington Post and New Yorker Best Book of 2023 hailed as a “revelation” ( Library Journal ), Justine and her classmates fall under the spell of a charming new teacher.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Lovers of The Prime of Miss Jean Brodie and Donna Tartt’s The Secret History will want to read this compelling novel” ( Booklist ). In this Washington Post and New Yorker Best Book of 2023 hailed as a “revelation” ( Library Journal ), Justine and her classmates fall under the spell of a charming new teacher.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830652/pro_pbid_3988602.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830652/pro_pbid_3988602.jpg",
-      "source_url": "https://www.bookbub.com/books/where-the-line-bleeds-by-jesmyn-ward-2018-07-16",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938969/pro_pbid_7106812.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938969/pro_pbid_7106812.jpg",
+      "source_url": "https://www.bookbub.com/books/pet-by-catherine-chidgey",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/where-the-line-bleeds-by-jesmyn-ward-2018-07-16"
+          "url": "https://www.bookbub.com/books/pet-by-catherine-chidgey"
         }
       ],
       "sales": ""
@@ -37,6 +37,66 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "A Heartbreaking Work of Staggering Genius",
+      "author": "Dave Eggers",
+      "authors": "Dave Eggers",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
+      "source_url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Coleman Hill",
+      "author": "Kim Coleman Foote",
+      "authors": "Kim Coleman Foote",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "summary": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "blurb": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938923/pro_pbid_5809408.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938923/pro_pbid_5809408.jpg",
+      "source_url": "https://www.bookbub.com/books/coleman-hill-by-kim-coleman-foote",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/coleman-hill-by-kim-coleman-foote"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,38 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Where the Line Bleeds",
+      "author": "Jesmyn Ward",
+      "authors": "Jesmyn Ward",
+      "publisher": "$2.99 (was $12.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“A resonant novel for any reader” ( Booklist ) from the National Book Award–winning author of Sing, Unburied, Sing : In rural Mississippi, twin brothers Joshua and Christophe face adult life — but in the wake of Hurricane Katrina, their lives diverge. “Richly textured… Creates its own world” ( The Times-Picayune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830652/pro_pbid_3988602.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830652/pro_pbid_3988602.jpg",
+      "source_url": "https://www.bookbub.com/books/where-the-line-bleeds-by-jesmyn-ward-2018-07-16",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/where-the-line-bleeds-by-jesmyn-ward-2018-07-16"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -556,9 +646,9 @@
       "authors": "Sarah MacLean",
       "publisher": "$1.99 (was $12.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "With over 30,000 five-star Goodreads ratings, this New York Times best book of 2025 is “deliciously impossible to put down” (Jodi Picoult)! When her father passes, Alice Storm must spend a week with her estranged siblings at their family estate on a private New England island. “A perfect book” (Ali Hazelwood).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "With over 30,000 five-star Goodreads ratings, this New York Times best book of 2025 is “deliciously impossible to put down” (Jodi Picoult)! When her father passes, Alice Storm must spend a week with her estranged siblings at their family estate on a private New England island. “A perfect book” (Ali Hazelwood).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "With over 30,000 five-star Goodreads ratings, this New York Times best book of 2025 is “deliciously impossible to put down” (Jodi Picoult)! When her father passes, Alice Storm must spend a week with her estranged siblings at their family estate on a private New England island. “A perfect book” (Ali Hazelwood).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "With over 30,000 five-star Goodreads ratings, this New York Times best book of 2025 is “deliciously impossible to put down” (Jodi Picoult)! When her father passes, Alice Storm must spend a week with her estranged siblings at their family estate on a private New England island. “A perfect book” (Ali Hazelwood).\n\nAvailable on: Amazon",
+      "summary": "With over 30,000 five-star Goodreads ratings, this New York Times best book of 2025 is “deliciously impossible to put down” (Jodi Picoult)! When her father passes, Alice Storm must spend a week with her estranged siblings at their family estate on a private New England island. “A perfect book” (Ali Hazelwood).\n\nAvailable on: Amazon",
+      "blurb": "With over 30,000 five-star Goodreads ratings, this New York Times best book of 2025 is “deliciously impossible to put down” (Jodi Picoult)! When her father passes, Alice Storm must spend a week with her estranged siblings at their family estate on a private New England island. “A perfect book” (Ali Hazelwood).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -575,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,38 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Mere Wife",
-      "author": "Maria Dahvana Headley",
-      "authors": "Maria Dahvana Headley",
-      "publisher": "$1.99 (was $17.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796145338/pro_pbid_4029481.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796145338/pro_pbid_4029481.jpg",
-      "source_url": "https://www.bookbub.com/books/the-mere-wife-by-maria-dahvana-headley",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-mere-wife-by-maria-dahvana-headley"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +875,38 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 30,
+      "rank_str": "30",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Mere Wife",
+      "author": "Maria Dahvana Headley",
+      "authors": "Maria Dahvana Headley",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796145338/pro_pbid_4029481.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796145338/pro_pbid_4029481.jpg",
+      "source_url": "https://www.bookbub.com/books/the-mere-wife-by-maria-dahvana-headley",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-mere-wife-by-maria-dahvana-headley"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -976,9 +1066,9 @@
       "authors": "Pete Hamill",
       "publisher": "$1.99 (was $8.87)",
       "category": "BookBub: Literary Fiction",
-      "description": "From a New York Times bestselling author: After his wife and daughter disappear, a compassionate New York City doctor finds his three-year-old grandson abandoned on his doorstep on a snowy New Year’s Day. “A beautiful novel… that showcases the power of human goodness” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a New York Times bestselling author: After his wife and daughter disappear, a compassionate New York City doctor finds his three-year-old grandson abandoned on his doorstep on a snowy New Year’s Day. “A beautiful novel… that showcases the power of human goodness” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a New York Times bestselling author: After his wife and daughter disappear, a compassionate New York City doctor finds his three-year-old grandson abandoned on his doorstep on a snowy New Year’s Day. “A beautiful novel… that showcases the power of human goodness” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From a New York Times bestselling author: After his wife and daughter disappear, a compassionate New York City doctor finds his three-year-old grandson abandoned on his doorstep on a snowy New Year’s Day. “A beautiful novel… that showcases the power of human goodness” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "summary": "From a New York Times bestselling author: After his wife and daughter disappear, a compassionate New York City doctor finds his three-year-old grandson abandoned on his doorstep on a snowy New Year’s Day. “A beautiful novel… that showcases the power of human goodness” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "blurb": "From a New York Times bestselling author: After his wife and daughter disappear, a compassionate New York City doctor finds his three-year-old grandson abandoned on his doorstep on a snowy New Year’s Day. “A beautiful novel… that showcases the power of human goodness” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -995,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,38 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "There Are Rivers in the Sky",
-      "author": "Elif Shafak",
-      "authors": "Elif Shafak",
-      "publisher": "$2.99 (was $12.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "This NPR Best Book of 2024 with over 57,000 five-star Goodreads ratings is “a dazzling feat of storytelling” ( Oprah Daily ). One drop of water binds three very different lives together across millennia — from ancient Nineveh to 21st-century London. “Held me to the last page. Wonderful” (Bonnie Garmus, author of Lessons in Chemistry ).\n\nAvailable on: Amazon",
-      "summary": "This NPR Best Book of 2024 with over 57,000 five-star Goodreads ratings is “a dazzling feat of storytelling” ( Oprah Daily ). One drop of water binds three very different lives together across millennia — from ancient Nineveh to 21st-century London. “Held me to the last page. Wonderful” (Bonnie Garmus, author of Lessons in Chemistry ).\n\nAvailable on: Amazon",
-      "blurb": "This NPR Best Book of 2024 with over 57,000 five-star Goodreads ratings is “a dazzling feat of storytelling” ( Oprah Daily ). One drop of water binds three very different lives together across millennia — from ancient Nineveh to 21st-century London. “Held me to the last page. Wonderful” (Bonnie Garmus, author of Lessons in Chemistry ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794947622/pro_pbid_5881893.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794947622/pro_pbid_5881893.jpg",
-      "source_url": "https://www.bookbub.com/books/there-are-rivers-in-the-sky-by-elif-shafak",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/there-are-rivers-in-the-sky-by-elif-shafak"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1200,66 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/saltwater-by-jessica-andrews-2019-05-20"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Story Island",
-      "author": "Juliette Sobanet",
-      "authors": "Juliette Sobanet",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "When author Katerina flees to Hawaii to escape a bad case of writer’s block, a mystical encounter drops her into the world of her own novel. Trapped in the body of her heroine, Kat must uncover the island’s secrets and rewrite her character’s deadly fate in this captivating tale of self-discovery.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "When author Katerina flees to Hawaii to escape a bad case of writer’s block, a mystical encounter drops her into the world of her own novel. Trapped in the body of her heroine, Kat must uncover the island’s secrets and rewrite her character’s deadly fate in this captivating tale of self-discovery.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "When author Katerina flees to Hawaii to escape a bad case of writer’s block, a mystical encounter drops her into the world of her own novel. Trapped in the body of her heroine, Kat must uncover the island’s secrets and rewrite her character’s deadly fate in this captivating tale of self-discovery.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790613577/pro_pbid_6708119.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790613577/pro_pbid_6708119.jpg",
-      "source_url": "https://www.bookbub.com/books/story-island-by-juliette-sobanet",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/story-island-by-juliette-sobanet"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Hammond",
-      "author": "Jonathan LaPoma",
-      "authors": "Jonathan LaPoma",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "In this darkly funny coming-of-age tale, James Lombardi thinks basketball will save his troubled family. A “compelling” story ( Kirkus Reviews ) about adolescence and a group of boys trying to beat the odds.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this darkly funny coming-of-age tale, James Lombardi thinks basketball will save his troubled family. A “compelling” story ( Kirkus Reviews ) about adolescence and a group of boys trying to beat the odds.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this darkly funny coming-of-age tale, James Lombardi thinks basketball will save his troubled family. A “compelling” story ( Kirkus Reviews ) about adolescence and a group of boys trying to beat the odds.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781991547/pro_pbid_4261779.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781991547/pro_pbid_4261779.jpg",
-      "source_url": "https://www.bookbub.com/books/hammond-by-jonathan-lapoma",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/hammond-by-jonathan-lapoma"
         }
       ],
       "sales": ""

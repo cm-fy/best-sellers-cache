@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "thrillers",
   "category": "BookBub: Thrillers",
-  "updated_at": "2026-12-13T00:44:53.634240+00:00",
+  "updated_at": "2026-12-14T00:19:23.494097+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Lying Beside You",
+      "author": "Michael Robotham",
+      "authors": "Michael Robotham",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Thrillers",
+      "description": "“[Robotham] can’t write a bad book. This is one of his best, suspenseful and hard to put down” (Stephen King). While investigating a crime scene involving a murdered man and his missing daughter, forensic psychologist Cyrus Haven finds an unlikely partner in troubled teenager Evie Cormac. A standalone in a gripping series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“[Robotham] can’t write a bad book. This is one of his best, suspenseful and hard to put down” (Stephen King). While investigating a crime scene involving a murdered man and his missing daughter, forensic psychologist Cyrus Haven finds an unlikely partner in troubled teenager Evie Cormac. A standalone in a gripping series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“[Robotham] can’t write a bad book. This is one of his best, suspenseful and hard to put down” (Stephen King). While investigating a crime scene involving a murdered man and his missing daughter, forensic psychologist Cyrus Haven finds an unlikely partner in troubled teenager Evie Cormac. A standalone in a gripping series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659251/pro_pbid_5089474.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659251/pro_pbid_5089474.jpg",
+      "source_url": "https://www.bookbub.com/books/lying-beside-you-by-michael-robotham-8acec01e-da0d-4877-a753-b3f2d1575402",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/lying-beside-you-by-michael-robotham-8acec01e-da0d-4877-a753-b3f2d1575402"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Grid Zero",
+      "author": "Andrew Diamond",
+      "authors": "Andrew Diamond",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Thrillers",
+      "description": "The American East Coast emerges from an extended summertime blackout to learn thousands are dead and an elusive malware is wreaking havoc on nationwide power networks — leaving a federal investigator and a lone hacker to root out the conspiracy before another disaster strikes…\n\nAvailable on: Amazon",
+      "summary": "The American East Coast emerges from an extended summertime blackout to learn thousands are dead and an elusive malware is wreaking havoc on nationwide power networks — leaving a federal investigator and a lone hacker to root out the conspiracy before another disaster strikes…\n\nAvailable on: Amazon",
+      "blurb": "The American East Coast emerges from an extended summertime blackout to learn thousands are dead and an elusive malware is wreaking havoc on nationwide power networks — leaving a federal investigator and a lone hacker to root out the conspiracy before another disaster strikes…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659520/pro_pbid_6594361.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659520/pro_pbid_6594361.jpg",
+      "source_url": "https://www.bookbub.com/books/grid-zero-by-andrew-diamond",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/grid-zero-by-andrew-diamond"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Most Dangerous Game",
+      "author": "A P Bateman",
+      "authors": "A P Bateman",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Thrillers",
+      "description": "Six people gather for a weekend at a South African game reserve. They’re all connected to the property’s mysterious owner — but they must figure out the reason for their presence by playing a deadly game…\n\nAvailable on: Amazon",
+      "summary": "Six people gather for a weekend at a South African game reserve. They’re all connected to the property’s mysterious owner — but they must figure out the reason for their presence by playing a deadly game…\n\nAvailable on: Amazon",
+      "blurb": "Six people gather for a weekend at a South African game reserve. They’re all connected to the property’s mysterious owner — but they must figure out the reason for their presence by playing a deadly game…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659230/pro_pbid_6009233.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659230/pro_pbid_6009233.jpg",
+      "source_url": "https://www.bookbub.com/books/the-most-dangerous-game-by-a-p-bateman",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-most-dangerous-game-by-a-p-bateman"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,38 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Munich Affair",
-      "author": "James Patterson, David Ellis",
-      "authors": "James Patterson, David Ellis",
-      "publisher": "$4.99 (was $14.99)",
-      "category": "BookBub: Thrillers",
-      "description": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779196285/pro_pbid_6986695.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779196285/pro_pbid_6986695.jpg",
-      "source_url": "https://www.bookbub.com/books/the-munich-affair-by-james-patterson-and-david-ellis",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-munich-affair-by-james-patterson-and-david-ellis"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,38 +635,38 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Mrs. Shim Is a Killer",
-      "author": "Kang Jiyoung",
-      "authors": "Kang Jiyoung",
-      "publisher": "$5.99 (was $7.99)",
+      "title": "The Munich Affair",
+      "author": "James Patterson, David Ellis",
+      "authors": "James Patterson, David Ellis",
+      "publisher": "$4.99 (was $14.99)",
       "category": "BookBub: Thrillers",
-      "description": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655497/pro_pbid_6688546.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655497/pro_pbid_6688546.jpg",
-      "source_url": "https://www.bookbub.com/books/mrs-shim-is-a-killer-by-kang-jiyoung",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779196285/pro_pbid_6986695.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779196285/pro_pbid_6986695.jpg",
+      "source_url": "https://www.bookbub.com/books/the-munich-affair-by-james-patterson-and-david-ellis",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/mrs-shim-is-a-killer-by-kang-jiyoung"
+          "url": "https://www.bookbub.com/books/the-munich-affair-by-james-patterson-and-david-ellis"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,38 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "This Side of Dark",
-      "author": "Caren Hahn",
-      "authors": "Caren Hahn",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Thrillers",
-      "description": "In the peaceful coastal town of Ellis Cove, an 11-year-old girl vanishes, seemingly into thin air. Schoolteacher Grace has her suspicions, but no one else seems interested in the truth… A twisty, intricately woven thriller that will keep you turning pages!\n\nAvailable on: Amazon",
-      "summary": "In the peaceful coastal town of Ellis Cove, an 11-year-old girl vanishes, seemingly into thin air. Schoolteacher Grace has her suspicions, but no one else seems interested in the truth… A twisty, intricately woven thriller that will keep you turning pages!\n\nAvailable on: Amazon",
-      "blurb": "In the peaceful coastal town of Ellis Cove, an 11-year-old girl vanishes, seemingly into thin air. Schoolteacher Grace has her suspicions, but no one else seems interested in the truth… A twisty, intricately woven thriller that will keep you turning pages!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1764369005/pro_pbid_5770866.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1764369005/pro_pbid_5770866.jpg",
-      "source_url": "https://www.bookbub.com/books/this-side-of-dark-by-caren-hahn",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/this-side-of-dark-by-caren-hahn"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -736,9 +766,9 @@
       "authors": "Sarah Sutton",
       "publisher": "Free! (was $3.99)",
       "category": "BookBub: Thrillers",
-      "description": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Google, Kobo",
+      "summary": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Google, Kobo",
+      "blurb": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -750,36 +780,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/one-last-breath-by-sarah-sutton"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Wife",
-      "author": "Alafair Burke",
-      "authors": "Alafair Burke",
-      "publisher": "$1.99 (was $8.49)",
-      "category": "BookBub: Thrillers",
-      "description": "Angela must question her trust in her brilliant, well-known husband after a shocking accusation is made against him. “A subtly sneaky, emotionally complex… novel of psychological suspense, The Wife delivers on all fronts” (Lisa Scottoline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Angela must question her trust in her brilliant, well-known husband after a shocking accusation is made against him. “A subtly sneaky, emotionally complex… novel of psychological suspense, The Wife delivers on all fronts” (Lisa Scottoline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Angela must question her trust in her brilliant, well-known husband after a shocking accusation is made against him. “A subtly sneaky, emotionally complex… novel of psychological suspense, The Wife delivers on all fronts” (Lisa Scottoline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605913/pro_pbid_3916642.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605913/pro_pbid_3916642.jpg",
-      "source_url": "https://www.bookbub.com/books/the-wife-by-alafair-burke",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-wife-by-alafair-burke"
         }
       ],
       "sales": ""
@@ -821,6 +821,36 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "The Wife",
+      "author": "Alafair Burke",
+      "authors": "Alafair Burke",
+      "publisher": "$1.99 (was $8.49)",
+      "category": "BookBub: Thrillers",
+      "description": "Angela must question her trust in her brilliant, well-known husband after a shocking accusation is made against him. “A subtly sneaky, emotionally complex… novel of psychological suspense, The Wife delivers on all fronts” (Lisa Scottoline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Angela must question her trust in her brilliant, well-known husband after a shocking accusation is made against him. “A subtly sneaky, emotionally complex… novel of psychological suspense, The Wife delivers on all fronts” (Lisa Scottoline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Angela must question her trust in her brilliant, well-known husband after a shocking accusation is made against him. “A subtly sneaky, emotionally complex… novel of psychological suspense, The Wife delivers on all fronts” (Lisa Scottoline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605913/pro_pbid_3916642.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605913/pro_pbid_3916642.jpg",
+      "source_url": "https://www.bookbub.com/books/the-wife-by-alafair-burke",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-wife-by-alafair-burke"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 29,
+      "rank_str": "29",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "My Wife Is Missing",
       "author": "D. J. Palmer",
       "authors": "D. J. Palmer",
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -856,9 +886,9 @@
       "authors": "Carl Hiaasen",
       "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: Thrillers",
-      "description": "In this New York Times bestseller from “an American treasure” ( San Francisco Examiner ), two winning lottery tickets send an unlikely cast of characters on a collision course in rural Florida. “Hiaasen writes witty dialogue that crackles, and his characters are eccentrically colorful” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this New York Times bestseller from “an American treasure” ( San Francisco Examiner ), two winning lottery tickets send an unlikely cast of characters on a collision course in rural Florida. “Hiaasen writes witty dialogue that crackles, and his characters are eccentrically colorful” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this New York Times bestseller from “an American treasure” ( San Francisco Examiner ), two winning lottery tickets send an unlikely cast of characters on a collision course in rural Florida. “Hiaasen writes witty dialogue that crackles, and his characters are eccentrically colorful” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In this New York Times bestseller from “an American treasure” ( San Francisco Examiner ), two winning lottery tickets send an unlikely cast of characters on a collision course in rural Florida. “Hiaasen writes witty dialogue that crackles, and his characters are eccentrically colorful” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
+      "summary": "In this New York Times bestseller from “an American treasure” ( San Francisco Examiner ), two winning lottery tickets send an unlikely cast of characters on a collision course in rural Florida. “Hiaasen writes witty dialogue that crackles, and his characters are eccentrically colorful” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
+      "blurb": "In this New York Times bestseller from “an American treasure” ( San Francisco Examiner ), two winning lottery tickets send an unlikely cast of characters on a collision course in rural Florida. “Hiaasen writes witty dialogue that crackles, and his characters are eccentrically colorful” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1230,36 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/blood-on-the-snow-by-alex-pine"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Killing Game",
-      "author": "Kate Bold",
-      "authors": "Kate Bold",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Thrillers",
-      "description": "Tormented by her keen insight into serial killers, profiler Alexa Chase leaves the FBI’s Behavioral Analysis Unit to become a US marshal. But then a notorious murderer escapes — and Alexa has no choice but to descend once more into the darkness of the human mind.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Tormented by her keen insight into serial killers, profiler Alexa Chase leaves the FBI’s Behavioral Analysis Unit to become a US marshal. But then a notorious murderer escapes — and Alexa has no choice but to descend once more into the darkness of the human mind.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Tormented by her keen insight into serial killers, profiler Alexa Chase leaves the FBI’s Behavioral Analysis Unit to become a US marshal. But then a notorious murderer escapes — and Alexa has no choice but to descend once more into the darkness of the human mind.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794851489/pro_pbid_4925759.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794851489/pro_pbid_4925759.jpg",
-      "source_url": "https://www.bookbub.com/books/the-killing-game-by-kate-bold",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-killing-game-by-kate-bold"
         }
       ],
       "sales": ""

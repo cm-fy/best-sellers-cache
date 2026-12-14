@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "historical",
   "category": "BookBub: Historical Fiction",
-  "updated_at": "2026-12-13T00:44:53.634240+00:00",
+  "updated_at": "2026-12-14T00:19:23.494097+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Coleman Hill",
+      "author": "Kim Coleman Foote",
+      "authors": "Kim Coleman Foote",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "summary": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "blurb": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938923/pro_pbid_5809408.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938923/pro_pbid_5809408.jpg",
+      "source_url": "https://www.bookbub.com/books/coleman-hill-by-kim-coleman-foote",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/coleman-hill-by-kim-coleman-foote"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Midwinter Daughter",
+      "author": "Dilly Court",
+      "authors": "Dilly Court",
+      "publisher": "$0.99 (was $16.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "Eliza and her twin sister, Angelica, were born into a traveling circus — but when their father casts them out, Eliza is forced to become a scullery maid for the cruel Wildblood family. As she bonds with Captain Luke Wildblood, she unravels the family’s hidden secrets… A new release from a #1 Sunday Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Eliza and her twin sister, Angelica, were born into a traveling circus — but when their father casts them out, Eliza is forced to become a scullery maid for the cruel Wildblood family. As she bonds with Captain Luke Wildblood, she unravels the family’s hidden secrets… A new release from a #1 Sunday Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Eliza and her twin sister, Angelica, were born into a traveling circus — but when their father casts them out, Eliza is forced to become a scullery maid for the cruel Wildblood family. As she bonds with Captain Luke Wildblood, she unravels the family’s hidden secrets… A new release from a #1 Sunday Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605147/pro_pbid_6879031.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605147/pro_pbid_6879031.jpg",
+      "source_url": "https://www.bookbub.com/books/the-midwinter-daughter-by-dilly-court",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-midwinter-daughter-by-dilly-court"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,38 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Homecoming",
-      "author": "Kate Morton",
-      "authors": "Kate Morton",
-      "publisher": "$1.99 (was $9.49)",
-      "category": "BookBub: Historical Fiction",
-      "description": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134897/pro_pbid_5113594.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134897/pro_pbid_5113594.jpg",
-      "source_url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +335,38 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 12,
+      "rank_str": "12",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Homecoming",
+      "author": "Kate Morton",
+      "authors": "Kate Morton",
+      "publisher": "$1.99 (was $9.49)",
+      "category": "BookBub: Historical Fiction",
+      "description": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134897/pro_pbid_5113594.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134897/pro_pbid_5113594.jpg",
+      "source_url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -406,9 +466,9 @@
       "authors": "Caleb Carr",
       "publisher": "$1.99 (was $9.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "A #1 New York Times bestseller and “first-rate tale” ( Entertainment Weekly ): When a boy is murdered in 1890s New York, a reporter and a psychologist must track down the killer before he strikes again… “High-spirited, charged-up, and unfailingly smart” ( Los Angeles Times ), with over 70,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A #1 New York Times bestseller and “first-rate tale” ( Entertainment Weekly ): When a boy is murdered in 1890s New York, a reporter and a psychologist must track down the killer before he strikes again… “High-spirited, charged-up, and unfailingly smart” ( Los Angeles Times ), with over 70,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A #1 New York Times bestseller and “first-rate tale” ( Entertainment Weekly ): When a boy is murdered in 1890s New York, a reporter and a psychologist must track down the killer before he strikes again… “High-spirited, charged-up, and unfailingly smart” ( Los Angeles Times ), with over 70,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A #1 New York Times bestseller and “first-rate tale” ( Entertainment Weekly ): When a boy is murdered in 1890s New York, a reporter and a psychologist must track down the killer before he strikes again… “High-spirited, charged-up, and unfailingly smart” ( Los Angeles Times ), with over 70,000 five-star Goodreads ratings.\n\nAvailable on: Amazon",
+      "summary": "A #1 New York Times bestseller and “first-rate tale” ( Entertainment Weekly ): When a boy is murdered in 1890s New York, a reporter and a psychologist must track down the killer before he strikes again… “High-spirited, charged-up, and unfailingly smart” ( Los Angeles Times ), with over 70,000 five-star Goodreads ratings.\n\nAvailable on: Amazon",
+      "blurb": "A #1 New York Times bestseller and “first-rate tale” ( Entertainment Weekly ): When a boy is murdered in 1890s New York, a reporter and a psychologist must track down the killer before he strikes again… “High-spirited, charged-up, and unfailingly smart” ( Los Angeles Times ), with over 70,000 five-star Goodreads ratings.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,38 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "There Are Rivers in the Sky",
-      "author": "Elif Shafak",
-      "authors": "Elif Shafak",
-      "publisher": "$2.99 (was $12.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "This NPR Best Book of 2024 with over 57,000 five-star Goodreads ratings is “a dazzling feat of storytelling” ( Oprah Daily ). One drop of water binds three very different lives together across millennia — from ancient Nineveh to 21st-century London. “Held me to the last page. Wonderful” (Bonnie Garmus, author of Lessons in Chemistry ).\n\nAvailable on: Amazon",
-      "summary": "This NPR Best Book of 2024 with over 57,000 five-star Goodreads ratings is “a dazzling feat of storytelling” ( Oprah Daily ). One drop of water binds three very different lives together across millennia — from ancient Nineveh to 21st-century London. “Held me to the last page. Wonderful” (Bonnie Garmus, author of Lessons in Chemistry ).\n\nAvailable on: Amazon",
-      "blurb": "This NPR Best Book of 2024 with over 57,000 five-star Goodreads ratings is “a dazzling feat of storytelling” ( Oprah Daily ). One drop of water binds three very different lives together across millennia — from ancient Nineveh to 21st-century London. “Held me to the last page. Wonderful” (Bonnie Garmus, author of Lessons in Chemistry ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794947622/pro_pbid_5881893.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794947622/pro_pbid_5881893.jpg",
-      "source_url": "https://www.bookbub.com/books/there-are-rivers-in-the-sky-by-elif-shafak",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/there-are-rivers-in-the-sky-by-elif-shafak"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

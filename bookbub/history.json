@@ -2,11 +2,161 @@
   "source": "BookBub Deals",
   "slug": "history",
   "category": "BookBub: History",
-  "updated_at": "2026-12-13T00:44:53.634240+00:00",
+  "updated_at": "2026-12-14T00:19:23.494097+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Wonder Drug",
+      "author": "Jennifer Vanderbes",
+      "authors": "Jennifer Vanderbes",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: History",
+      "description": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611336/pro_pbid_5150194.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611336/pro_pbid_5150194.jpg",
+      "source_url": "https://www.bookbub.com/books/wonder-drug-by-jennifer-vanderbes-2023-08-15",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/wonder-drug-by-jennifer-vanderbes-2023-08-15"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Murderland",
+      "author": "Caroline Fraser",
+      "authors": "Caroline Fraser",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: History",
+      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
+      "source_url": "https://www.bookbub.com/books/murderland-by-caroline-fraser",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/murderland-by-caroline-fraser"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Behind the Scenes",
+      "author": "Elizabeth Keckley",
+      "authors": "Elizabeth Keckley",
+      "publisher": "$1.99 (was $5.99)",
+      "category": "BookBub: History",
+      "description": "Born into slavery, talented seamstress Elizabeth Keckley bought her own freedom — and went on to find success as a dressmaker and become First Lady Mary Todd Lincoln’s confidant. Keckley tells her story in this memoir hailed as “remarkable” ( Chicago Sun-Times ) and “invaluable” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Born into slavery, talented seamstress Elizabeth Keckley bought her own freedom — and went on to find success as a dressmaker and become First Lady Mary Todd Lincoln’s confidant. Keckley tells her story in this memoir hailed as “remarkable” ( Chicago Sun-Times ) and “invaluable” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Born into slavery, talented seamstress Elizabeth Keckley bought her own freedom — and went on to find success as a dressmaker and become First Lady Mary Todd Lincoln’s confidant. Keckley tells her story in this memoir hailed as “remarkable” ( Chicago Sun-Times ) and “invaluable” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938608/pro_pbid_1246016.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938608/pro_pbid_1246016.jpg",
+      "source_url": "https://www.bookbub.com/books/behind-the-scenes-by-elizabeth-keckley-2019-03-29",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/behind-the-scenes-by-elizabeth-keckley-2019-03-29"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Stonehenge: A New Understanding",
+      "author": "Mike Parker Pearson",
+      "authors": "Mike Parker Pearson",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: History",
+      "description": "“The most authoritative, important book on Stonehenge to date” ( Kirkus Reviews starred review): This “immensely rewarding” read ( Publishers Weekly ) offers fresh archaeological insights into one of the world’s most famous, enigmatic monuments and its role in prehistoric human society.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“The most authoritative, important book on Stonehenge to date” ( Kirkus Reviews starred review): This “immensely rewarding” read ( Publishers Weekly ) offers fresh archaeological insights into one of the world’s most famous, enigmatic monuments and its role in prehistoric human society.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“The most authoritative, important book on Stonehenge to date” ( Kirkus Reviews starred review): This “immensely rewarding” read ( Publishers Weekly ) offers fresh archaeological insights into one of the world’s most famous, enigmatic monuments and its role in prehistoric human society.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796419895/pro_pbid_944490.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796419895/pro_pbid_944490.jpg",
+      "source_url": "https://www.bookbub.com/books/stonehenge-a-new-understanding-by-mike-parker-pearson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/stonehenge-a-new-understanding-by-mike-parker-pearson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Searchers",
+      "author": "Glenn Frankel",
+      "authors": "Glenn Frankel",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: History",
+      "description": "Named a Best Book of the Year by Parade , Kirkus Reviews , and more, this “revelatory” New York Times bestseller ( The New York Times Book Review ) examines an extraordinary true story from 19th-century frontier Texas that inspired a landmark film — and a pervasive myth. “A gripping portrayal of a mesmerizing period of American history” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "Named a Best Book of the Year by Parade , Kirkus Reviews , and more, this “revelatory” New York Times bestseller ( The New York Times Book Review ) examines an extraordinary true story from 19th-century frontier Texas that inspired a landmark film — and a pervasive myth. “A gripping portrayal of a mesmerizing period of American history” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "Named a Best Book of the Year by Parade , Kirkus Reviews , and more, this “revelatory” New York Times bestseller ( The New York Times Book Review ) examines an extraordinary true story from 19th-century frontier Texas that inspired a landmark film — and a pervasive myth. “A gripping portrayal of a mesmerizing period of American history” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796419179/pro_pbid_510712.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796419179/pro_pbid_510712.jpg",
+      "source_url": "https://www.bookbub.com/books/the-searchers-by-glenn-frankel",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-searchers-by-glenn-frankel"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Out of the East",
-      "author": "Paul Freedman",
-      "authors": "Paul Freedman",
-      "publisher": "$1.99 (was $27.99)",
-      "category": "BookBub: History",
-      "description": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796314918/pro_pbid_1110870.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796314918/pro_pbid_1110870.jpg",
-      "source_url": "https://www.bookbub.com/books/out-of-the-east-by-paul-freedman",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/out-of-the-east-by-paul-freedman"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +275,38 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Out of the East",
+      "author": "Paul Freedman",
+      "authors": "Paul Freedman",
+      "publisher": "$1.99 (was $27.99)",
+      "category": "BookBub: History",
+      "description": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796314918/pro_pbid_1110870.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796314918/pro_pbid_1110870.jpg",
+      "source_url": "https://www.bookbub.com/books/out-of-the-east-by-paul-freedman",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/out-of-the-east-by-paul-freedman"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,38 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Women in White Coats",
-      "author": "Olivia Campbell",
-      "authors": "Olivia Campbell",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: History",
-      "description": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059559/pro_pbid_4594439.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059559/pro_pbid_4594439.jpg",
-      "source_url": "https://www.bookbub.com/books/women-in-white-coats-by-olivia-campbell",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/women-in-white-coats-by-olivia-campbell"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +545,38 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Women in White Coats",
+      "author": "Olivia Campbell",
+      "authors": "Olivia Campbell",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: History",
+      "description": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059559/pro_pbid_4594439.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059559/pro_pbid_4594439.jpg",
+      "source_url": "https://www.bookbub.com/books/women-in-white-coats-by-olivia-campbell",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/women-in-white-coats-by-olivia-campbell"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -840,66 +990,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/never-again-by-martin-gilbert"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 29,
-      "rank_str": "29",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Case Closed",
-      "author": "Gerald Posner",
-      "authors": "Gerald Posner",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: History",
-      "description": "Who killed President John F. Kennedy? This riveting Pulitzer Prize finalist and New York Times bestseller aims to reveal what really happened on that tragic day in Dallas. “Lucid and compelling” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
-      "summary": "Who killed President John F. Kennedy? This riveting Pulitzer Prize finalist and New York Times bestseller aims to reveal what really happened on that tragic day in Dallas. “Lucid and compelling” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
-      "blurb": "Who killed President John F. Kennedy? This riveting Pulitzer Prize finalist and New York Times bestseller aims to reveal what really happened on that tragic day in Dallas. “Lucid and compelling” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760409289/pro_pbid_201273.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760409289/pro_pbid_201273.jpg",
-      "source_url": "https://www.bookbub.com/books/case-closed-by-gerald-posner",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/case-closed-by-gerald-posner"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 30,
-      "rank_str": "30",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Buses Are a Comin’",
-      "author": "Richard Rooker, Charles Person",
-      "authors": "Richard Rooker, Charles Person",
-      "publisher": "$1.99 (was $15.06)",
-      "category": "BookBub: History",
-      "description": "Civil rights activist Charles Person was just 18 when he joined the fight against segregation in 1961 as a Freedom Rider… He recounts his experiences in this “inspirational account” that “captures the magnitude of what the early civil rights movement was up against” ( Publishers Weekly starred review).\n\nAvailable on: Amazon",
-      "summary": "Civil rights activist Charles Person was just 18 when he joined the fight against segregation in 1961 as a Freedom Rider… He recounts his experiences in this “inspirational account” that “captures the magnitude of what the early civil rights movement was up against” ( Publishers Weekly starred review).\n\nAvailable on: Amazon",
-      "blurb": "Civil rights activist Charles Person was just 18 when he joined the fight against segregation in 1961 as a Freedom Rider… He recounts his experiences in this “inspirational account” that “captures the magnitude of what the early civil rights movement was up against” ( Publishers Weekly starred review).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794328279/pro_pbid_4609304.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794328279/pro_pbid_4609304.jpg",
-      "source_url": "https://www.bookbub.com/books/buses-are-a-comin-by-richard-rooker-and-charles-person",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/buses-are-a-comin-by-richard-rooker-and-charles-person"
         }
       ],
       "sales": ""

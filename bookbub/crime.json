@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "crime",
   "category": "BookBub: Crime Fiction",
-  "updated_at": "2026-12-13T00:44:53.634240+00:00",
+  "updated_at": "2026-12-14T00:19:23.494097+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Look Closer",
-      "author": "David Ellis",
-      "authors": "David Ellis",
-      "publisher": "$1.99 (was $12.99)",
+      "title": "Mortal Fall",
+      "author": "Christine Carbo",
+      "authors": "Christine Carbo",
+      "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: Crime Fiction",
-      "description": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "When a respected biologist falls to his death from the treacherously beautiful cliffs of Glacier National Park, park police officer Monty Harris has a feeling it’s no accident… especially after a second body is found. “Compulsively readable” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "When a respected biologist falls to his death from the treacherously beautiful cliffs of Glacier National Park, park police officer Monty Harris has a feeling it’s no accident… especially after a second body is found. “Compulsively readable” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "When a respected biologist falls to his death from the treacherously beautiful cliffs of Glacier National Park, park police officer Monty Harris has a feeling it’s no accident… especially after a second body is found. “Compulsively readable” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657841/pro_pbid_4940895.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657841/pro_pbid_4940895.jpg",
-      "source_url": "https://www.bookbub.com/books/look-closer-by-david-ellis",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795114317/pro_pbid_1023445.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795114317/pro_pbid_1023445.jpg",
+      "source_url": "https://www.bookbub.com/books/mortal-fall-by-christine-carbo",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/look-closer-by-david-ellis"
+          "url": "https://www.bookbub.com/books/mortal-fall-by-christine-carbo"
         }
       ],
       "sales": ""
@@ -37,6 +37,36 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Man Who Killed His Brother",
+      "author": "Stephen R. Donaldson",
+      "authors": "Stephen R. Donaldson",
+      "publisher": "$0.99 (was $11.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "Once a talented private investigator, Mick Axbrewder made a terrible mistake when he accidentally shot and killed a cop — one who happened to be his brother. Years later, he’s barely living, scraping by on odd enforcement jobs. But when his brother’s daughter vanishes, he might be the only man who can bring her home…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Once a talented private investigator, Mick Axbrewder made a terrible mistake when he accidentally shot and killed a cop — one who happened to be his brother. Years later, he’s barely living, scraping by on odd enforcement jobs. But when his brother’s daughter vanishes, he might be the only man who can bring her home…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Once a talented private investigator, Mick Axbrewder made a terrible mistake when he accidentally shot and killed a cop — one who happened to be his brother. Years later, he’s barely living, scraping by on odd enforcement jobs. But when his brother’s daughter vanishes, he might be the only man who can bring her home…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794514050/pro_pbid_559213.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794514050/pro_pbid_559213.jpg",
+      "source_url": "https://www.bookbub.com/books/the-man-who-killed-his-brother-by-stephen-r-donaldson-2018-02-05",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-man-who-killed-his-brother-by-stephen-r-donaldson-2018-02-05"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +95,38 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Look Closer",
+      "author": "David Ellis",
+      "authors": "David Ellis",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657841/pro_pbid_4940895.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657841/pro_pbid_4940895.jpg",
+      "source_url": "https://www.bookbub.com/books/look-closer-by-david-ellis",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/look-closer-by-david-ellis"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Daughter in the Cellar",
-      "author": "Yvette Davies",
-      "authors": "Yvette Davies",
-      "publisher": "$0.99 (was $3.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
-      "summary": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
-      "blurb": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845143/pro_pbid_7351431.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845143/pro_pbid_7351431.jpg",
-      "source_url": "https://www.bookbub.com/books/the-daughter-in-the-cellar-by-yvette-davies",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-daughter-in-the-cellar-by-yvette-davies"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +185,38 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Daughter in the Cellar",
+      "author": "Yvette Davies",
+      "authors": "Yvette Davies",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
+      "summary": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
+      "blurb": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845143/pro_pbid_7351431.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845143/pro_pbid_7351431.jpg",
+      "source_url": "https://www.bookbub.com/books/the-daughter-in-the-cellar-by-yvette-davies",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-daughter-in-the-cellar-by-yvette-davies"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -166,9 +226,9 @@
       "authors": "Aaron Elkins",
       "publisher": "$0.99 (was $8.99)",
       "category": "BookBub: Crime Fiction",
-      "description": "When a human skeleton is found on a drowning victim’s family estate, Professor Gideon Oliver is called in to investigate. But identifying the bones may prove to be a deadly task… Featuring “a thrilling final scene” ( Publishers Weekly ), this Edgar Award winner is a must-read for fans of Kathy Reichs!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "When a human skeleton is found on a drowning victim’s family estate, Professor Gideon Oliver is called in to investigate. But identifying the bones may prove to be a deadly task… Featuring “a thrilling final scene” ( Publishers Weekly ), this Edgar Award winner is a must-read for fans of Kathy Reichs!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "When a human skeleton is found on a drowning victim’s family estate, Professor Gideon Oliver is called in to investigate. But identifying the bones may prove to be a deadly task… Featuring “a thrilling final scene” ( Publishers Weekly ), this Edgar Award winner is a must-read for fans of Kathy Reichs!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "When a human skeleton is found on a drowning victim’s family estate, Professor Gideon Oliver is called in to investigate. But identifying the bones may prove to be a deadly task… Featuring “a thrilling final scene” ( Publishers Weekly ), this Edgar Award winner is a must-read for fans of Kathy Reichs!\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "summary": "When a human skeleton is found on a drowning victim’s family estate, Professor Gideon Oliver is called in to investigate. But identifying the bones may prove to be a deadly task… Featuring “a thrilling final scene” ( Publishers Weekly ), this Edgar Award winner is a must-read for fans of Kathy Reichs!\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "blurb": "When a human skeleton is found on a drowning victim’s family estate, Professor Gideon Oliver is called in to investigate. But identifying the bones may prove to be a deadly task… Featuring “a thrilling final scene” ( Publishers Weekly ), this Edgar Award winner is a must-read for fans of Kathy Reichs!\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -185,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,98 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Homecoming",
-      "author": "Kate Morton",
-      "authors": "Kate Morton",
-      "publisher": "$1.99 (was $9.49)",
-      "category": "BookBub: Crime Fiction",
-      "description": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134897/pro_pbid_5113594.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134897/pro_pbid_5113594.jpg",
-      "source_url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 20,
-      "rank_str": "20",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "One of Us Is Lying",
-      "author": "Karen M. McManus",
-      "authors": "Karen M. McManus",
-      "publisher": "$1.99 (was $5.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796722585/pro_pbid_3618037.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796722585/pro_pbid_3618037.jpg",
-      "source_url": "https://www.bookbub.com/books/one-of-us-is-lying-by-karen-m-mcmanus",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/one-of-us-is-lying-by-karen-m-mcmanus"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 21,
       "rank_str": "21",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Mrs. Shim Is a Killer",
-      "author": "Kang Jiyoung",
-      "authors": "Kang Jiyoung",
-      "publisher": "$5.99 (was $7.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Think Richard Osman and Dexter don’t mix? Think again! This Korean bestseller is at once “entertaining and strangely cozy” ( Shelf Awareness ), building to “a spectacular final standoff” ( The Guardian ). After she’s fired from the butcher shop, a middle-aged widow stumbles upon a gig that puts her carving skills to use in new ways! “Stuffed with surprises” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655497/pro_pbid_6688546.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796655497/pro_pbid_6688546.jpg",
-      "source_url": "https://www.bookbub.com/books/mrs-shim-is-a-killer-by-kang-jiyoung",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/mrs-shim-is-a-killer-by-kang-jiyoung"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 22,
-      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +635,68 @@
       "sales": ""
     },
     {
+      "rank": 22,
+      "rank_str": "22",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "One of Us Is Lying",
+      "author": "Karen M. McManus",
+      "authors": "Karen M. McManus",
+      "publisher": "$1.99 (was $5.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796722585/pro_pbid_3618037.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796722585/pro_pbid_3618037.jpg",
+      "source_url": "https://www.bookbub.com/books/one-of-us-is-lying-by-karen-m-mcmanus",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/one-of-us-is-lying-by-karen-m-mcmanus"
+        }
+      ],
+      "sales": ""
+    },
+    {
       "rank": 23,
       "rank_str": "23",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Homecoming",
+      "author": "Kate Morton",
+      "authors": "Kate Morton",
+      "publisher": "$1.99 (was $9.49)",
+      "category": "BookBub: Crime Fiction",
+      "description": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134897/pro_pbid_5113594.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134897/pro_pbid_5113594.jpg",
+      "source_url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,68 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "This Side of Dark",
-      "author": "Caren Hahn",
-      "authors": "Caren Hahn",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "In the peaceful coastal town of Ellis Cove, an 11-year-old girl vanishes, seemingly into thin air. Schoolteacher Grace has her suspicions, but no one else seems interested in the truth… A twisty, intricately woven thriller that will keep you turning pages!\n\nAvailable on: Amazon",
-      "summary": "In the peaceful coastal town of Ellis Cove, an 11-year-old girl vanishes, seemingly into thin air. Schoolteacher Grace has her suspicions, but no one else seems interested in the truth… A twisty, intricately woven thriller that will keep you turning pages!\n\nAvailable on: Amazon",
-      "blurb": "In the peaceful coastal town of Ellis Cove, an 11-year-old girl vanishes, seemingly into thin air. Schoolteacher Grace has her suspicions, but no one else seems interested in the truth… A twisty, intricately woven thriller that will keep you turning pages!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1764369005/pro_pbid_5770866.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1764369005/pro_pbid_5770866.jpg",
-      "source_url": "https://www.bookbub.com/books/this-side-of-dark-by-caren-hahn",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/this-side-of-dark-by-caren-hahn"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 25,
       "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Complete Maggie Killian Series",
-      "author": "Pamela Fagan Hutchins",
-      "authors": "Pamela Fagan Hutchins",
-      "publisher": "$0.99 (was $6.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "Maggie Killian weathers bad luck, ex-boyfriends, and murder as she travels between Wyoming and Texas in this complete trio of mysteries perfect for fans of Janet Evanovich! “Maggie is an irresistible train wreck” ( New York Times bestselling author Robert Dugoni).\n\nAvailable on: Amazon",
-      "summary": "Maggie Killian weathers bad luck, ex-boyfriends, and murder as she travels between Wyoming and Texas in this complete trio of mysteries perfect for fans of Janet Evanovich! “Maggie is an irresistible train wreck” ( New York Times bestselling author Robert Dugoni).\n\nAvailable on: Amazon",
-      "blurb": "Maggie Killian weathers bad luck, ex-boyfriends, and murder as she travels between Wyoming and Texas in this complete trio of mysteries perfect for fans of Janet Evanovich! “Maggie is an irresistible train wreck” ( New York Times bestselling author Robert Dugoni).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793898618/pro_pbid_4340354.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793898618/pro_pbid_4340354.jpg",
-      "source_url": "https://www.bookbub.com/books/the-complete-maggie-killian-series-by-pamela-fagan-hutchins",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-complete-maggie-killian-series-by-pamela-fagan-hutchins"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -796,9 +766,9 @@
       "authors": "Sarah Sutton",
       "publisher": "Free! (was $3.99)",
       "category": "BookBub: Crime Fiction",
-      "description": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Google, Kobo",
+      "summary": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Google, Kobo",
+      "blurb": "A popular beach town community is rocked by a teenage girl’s disappearance — only for her body to appear, a year later, in the wake of a devastating storm. When yet another corpse is found, FBI agent Tara Mills must race to track down a newly discovered serial killer before more lives are taken.\n\nAvailable on: Barnes & Noble, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -815,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -916,9 +886,9 @@
       "authors": "Carl Hiaasen",
       "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: Crime Fiction",
-      "description": "In this New York Times bestseller from “an American treasure” ( San Francisco Examiner ), two winning lottery tickets send an unlikely cast of characters on a collision course in rural Florida. “Hiaasen writes witty dialogue that crackles, and his characters are eccentrically colorful” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this New York Times bestseller from “an American treasure” ( San Francisco Examiner ), two winning lottery tickets send an unlikely cast of characters on a collision course in rural Florida. “Hiaasen writes witty dialogue that crackles, and his characters are eccentrically colorful” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this New York Times bestseller from “an American treasure” ( San Francisco Examiner ), two winning lottery tickets send an unlikely cast of characters on a collision course in rural Florida. “Hiaasen writes witty dialogue that crackles, and his characters are eccentrically colorful” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In this New York Times bestseller from “an American treasure” ( San Francisco Examiner ), two winning lottery tickets send an unlikely cast of characters on a collision course in rural Florida. “Hiaasen writes witty dialogue that crackles, and his characters are eccentrically colorful” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
+      "summary": "In this New York Times bestseller from “an American treasure” ( San Francisco Examiner ), two winning lottery tickets send an unlikely cast of characters on a collision course in rural Florida. “Hiaasen writes witty dialogue that crackles, and his characters are eccentrically colorful” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
+      "blurb": "In this New York Times bestseller from “an American treasure” ( San Francisco Examiner ), two winning lottery tickets send an unlikely cast of characters on a collision course in rural Florida. “Hiaasen writes witty dialogue that crackles, and his characters are eccentrically colorful” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -935,38 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Payment in Blood",
-      "author": "Elizabeth George",
-      "authors": "Elizabeth George",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "From a #1 New York Times bestselling author hailed as a “master of the English mystery” ( The New York Times ): Inspector Thomas Lynley and his partner, DS Barbara Havers, investigate a famous playwright’s grisly murder on a Scottish Highlands estate. “Complex, rich, and accomplished” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a #1 New York Times bestselling author hailed as a “master of the English mystery” ( The New York Times ): Inspector Thomas Lynley and his partner, DS Barbara Havers, investigate a famous playwright’s grisly murder on a Scottish Highlands estate. “Complex, rich, and accomplished” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a #1 New York Times bestselling author hailed as a “master of the English mystery” ( The New York Times ): Inspector Thomas Lynley and his partner, DS Barbara Havers, investigate a famous playwright’s grisly murder on a Scottish Highlands estate. “Complex, rich, and accomplished” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795610464/pro_pbid_956337.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795610464/pro_pbid_956337.jpg",
-      "source_url": "https://www.bookbub.com/books/payment-in-blood-by-elizabeth-george-2019-02-16",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/payment-in-blood-by-elizabeth-george-2019-02-16"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1200,66 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-outsider-by-jane-casey"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 41,
+      "rank_str": "41",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Blood on the Snow",
+      "author": "Alex Pine",
+      "authors": "Alex Pine",
+      "publisher": "$0.99 (was $2.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "In this riveting read, two vacationing women are found murdered, with no sign of forced entry and their phones missing. DCI James Walker faces a growing list of suspects, but the closer he gets to the truth, the more dangerous the case becomes.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this riveting read, two vacationing women are found murdered, with no sign of forced entry and their phones missing. DCI James Walker faces a growing list of suspects, but the closer he gets to the truth, the more dangerous the case becomes.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this riveting read, two vacationing women are found murdered, with no sign of forced entry and their phones missing. DCI James Walker faces a growing list of suspects, but the closer he gets to the truth, the more dangerous the case becomes.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793983720/pro_pbid_6866902.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793983720/pro_pbid_6866902.jpg",
+      "source_url": "https://www.bookbub.com/books/blood-on-the-snow-by-alex-pine",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/blood-on-the-snow-by-alex-pine"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Manhattan Mayhem",
+      "author": "Collected Authors",
+      "authors": "Collected Authors",
+      "publisher": "$0.99 (was $9.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "Witness murder and intrigue on the island of Manhattan in this essential crime fiction anthology from celebrated authors such as Lee Child, Mary Higgins Clark, Jeffery Deaver, and others. “An impressive roster… that’s a must for every mystery fan” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "summary": "Witness murder and intrigue on the island of Manhattan in this essential crime fiction anthology from celebrated authors such as Lee Child, Mary Higgins Clark, Jeffery Deaver, and others. “An impressive roster… that’s a must for every mystery fan” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "blurb": "Witness murder and intrigue on the island of Manhattan in this essential crime fiction anthology from celebrated authors such as Lee Child, Mary Higgins Clark, Jeffery Deaver, and others. “An impressive roster… that’s a must for every mystery fan” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794510400/pro_pbid_994617.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794510400/pro_pbid_994617.jpg",
+      "source_url": "https://www.bookbub.com/books/manhattan-mayhem-by-mary-higgins-clark-and-julie-hyzy",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/manhattan-mayhem-by-mary-higgins-clark-and-julie-hyzy"
         }
       ],
       "sales": ""

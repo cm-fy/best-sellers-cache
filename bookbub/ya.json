@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "ya",
   "category": "BookBub: Teen & Young Adult",
-  "updated_at": "2026-12-13T00:44:53.634240+00:00",
+  "updated_at": "2026-12-14T00:19:23.494097+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Rules for Being a Girl",
+      "author": "Candace Bushnell, Katie Cotugno",
+      "authors": "Candace Bushnell, Katie Cotugno",
+      "publisher": "$1.99 (was $9.89)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "An “engrossing and engaging read” (Associated Press) from two New York Times bestselling authors: After one of her teachers behaves inappropriately, Marin tells the administration — but no one believes her. With the help of the school newspaper and a new book club, can she find ways to fight back?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "An “engrossing and engaging read” (Associated Press) from two New York Times bestselling authors: After one of her teachers behaves inappropriately, Marin tells the administration — but no one believes her. With the help of the school newspaper and a new book club, can she find ways to fight back?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "An “engrossing and engaging read” (Associated Press) from two New York Times bestselling authors: After one of her teachers behaves inappropriately, Marin tells the administration — but no one believes her. With the help of the school newspaper and a new book club, can she find ways to fight back?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796419330/pro_pbid_4402859.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796419330/pro_pbid_4402859.jpg",
+      "source_url": "https://www.bookbub.com/books/rules-for-being-a-girl-by-katie-cotugno-and-candace-bushnell",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/rules-for-being-a-girl-by-katie-cotugno-and-candace-bushnell"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Crescent",
+      "author": "Caitlin Liao",
+      "authors": "Caitlin Liao",
+      "publisher": "$0.99 (was $6.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "A heart-pounding dystopian romance and recent release! After losing most of her family during the war, Crescent must fight in deadly trials to protect her sick brother, Soleil. To survive, she has to rely on two very different instructors — but getting close to each of them is dangerously impossible to resist…\n\nAvailable on: Amazon",
+      "summary": "A heart-pounding dystopian romance and recent release! After losing most of her family during the war, Crescent must fight in deadly trials to protect her sick brother, Soleil. To survive, she has to rely on two very different instructors — but getting close to each of them is dangerously impossible to resist…\n\nAvailable on: Amazon",
+      "blurb": "A heart-pounding dystopian romance and recent release! After losing most of her family during the war, Crescent must fight in deadly trials to protect her sick brother, Soleil. To survive, she has to rely on two very different instructors — but getting close to each of them is dangerously impossible to resist…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794224093/pro_pbid_7340872.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794224093/pro_pbid_7340872.jpg",
+      "source_url": "https://www.bookbub.com/books/crescent-by-caitlin-liao",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/crescent-by-caitlin-liao"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -270,66 +330,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-vagabond-circus-series-by-sarah-noffke"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Not Never",
-      "author": "Regan Ure",
-      "authors": "Regan Ure",
-      "publisher": "Free! (was $5.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "Uncomfortably familiar with the pain and jealousy love can cause, Ashley Rae is determined to avoid dating forever. But when she meets troublemaker Maddox Larson, resident bad boy at her high school, she can’t resist their undeniable connection…\n\nAvailable on: Amazon, Apple Books, Kobo",
-      "summary": "Uncomfortably familiar with the pain and jealousy love can cause, Ashley Rae is determined to avoid dating forever. But when she meets troublemaker Maddox Larson, resident bad boy at her high school, she can’t resist their undeniable connection…\n\nAvailable on: Amazon, Apple Books, Kobo",
-      "blurb": "Uncomfortably familiar with the pain and jealousy love can cause, Ashley Rae is determined to avoid dating forever. But when she meets troublemaker Maddox Larson, resident bad boy at her high school, she can’t resist their undeniable connection…\n\nAvailable on: Amazon, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794944645/pro_pbid_5825303.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794944645/pro_pbid_5825303.jpg",
-      "source_url": "https://www.bookbub.com/books/not-never-by-regan-ure",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/not-never-by-regan-ure"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 11,
-      "rank_str": "11",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Children of Echoes",
-      "author": "A.J. Stopani",
-      "authors": "A.J. Stopani",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "An unputdownable sci-fi novel and 2025 release: When her father transports her to Karanik, her birthplace, Ayla Beyz learns she’s from another world — and that Earth is under attack. As she contends with a long-lost sister, a controlling grandmother, and a missing crush, can she find a way to save everyone?\n\nAvailable on: Amazon",
-      "summary": "An unputdownable sci-fi novel and 2025 release: When her father transports her to Karanik, her birthplace, Ayla Beyz learns she’s from another world — and that Earth is under attack. As she contends with a long-lost sister, a controlling grandmother, and a missing crush, can she find a way to save everyone?\n\nAvailable on: Amazon",
-      "blurb": "An unputdownable sci-fi novel and 2025 release: When her father transports her to Karanik, her birthplace, Ayla Beyz learns she’s from another world — and that Earth is under attack. As she contends with a long-lost sister, a controlling grandmother, and a missing crush, can she find a way to save everyone?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795172485/pro_pbid_6821031.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795172485/pro_pbid_6821031.jpg",
-      "source_url": "https://www.bookbub.com/books/children-of-echoes-by-a-j-stopani",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/children-of-echoes-by-a-j-stopani"
         }
       ],
       "sales": ""
@@ -461,36 +461,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Birthright Series: Books 1–3",
-      "author": "Bridget E. Baker",
-      "authors": "Bridget E. Baker",
-      "publisher": "$0.99 (was $19.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "Chancery must fight her twin sister for their mother’s throne — but an arcane prophecy could change everything. A box set of thrilling fantasies! “Baker’s writing is swift but potent… Chancery’s exciting choices power the narrative from start to epic climax” ( Publishers Weekly on Displaced ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Chancery must fight her twin sister for their mother’s throne — but an arcane prophecy could change everything. A box set of thrilling fantasies! “Baker’s writing is swift but potent… Chancery’s exciting choices power the narrative from start to epic climax” ( Publishers Weekly on Displaced ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Chancery must fight her twin sister for their mother’s throne — but an arcane prophecy could change everything. A box set of thrilling fantasies! “Baker’s writing is swift but potent… Chancery’s exciting choices power the narrative from start to epic climax” ( Publishers Weekly on Displaced ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793638774/pro_pbid_4747137.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793638774/pro_pbid_4747137.jpg",
-      "source_url": "https://www.bookbub.com/books/the-birthright-series-books-1-3-by-bridget-e-baker",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-birthright-series-books-1-3-by-bridget-e-baker"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 17,
-      "rank_str": "17",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "The Lie Tree",
       "author": "Frances Hardinge",
       "authors": "Frances Hardinge",
@@ -515,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1230,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/beginning-s-end-box-set-books-1-3-by-w-j-may"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "We Own the Sky",
+      "author": "Sara Crawford",
+      "authors": "Sara Crawford",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "An enchanting fantasy that’s first in a series! When teenage Sylvia meets a Muse named Vincent, he helps her unleash her musical creativity — and she finds herself falling in love. But the return of old Greek Muses threatens a war she might not survive…\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "An enchanting fantasy that’s first in a series! When teenage Sylvia meets a Muse named Vincent, he helps her unleash her musical creativity — and she finds herself falling in love. But the return of old Greek Muses threatens a war she might not survive…\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "An enchanting fantasy that’s first in a series! When teenage Sylvia meets a Muse named Vincent, he helps her unleash her musical creativity — and she finds herself falling in love. But the return of old Greek Muses threatens a war she might not survive…\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1755739931/pro_pbid_3971829.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1755739931/pro_pbid_3971829.jpg",
+      "source_url": "https://www.bookbub.com/books/we-own-the-sky-by-sara-crawford",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/we-own-the-sky-by-sara-crawford"
         }
       ],
       "sales": ""

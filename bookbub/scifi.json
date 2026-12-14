@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "scifi",
   "category": "BookBub: Science Fiction",
-  "updated_at": "2026-12-13T00:44:53.634240+00:00",
+  "updated_at": "2026-12-14T00:19:23.494097+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Architects of Memory",
+      "author": "Karen Osborne",
+      "authors": "Karen Osborne",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "Terminally ill and indentured to a ruthless corporation, salvage pilot Ash Jackson will do whatever it takes to reclaim her future… but everything changes when she finds a genocidal alien weapon on a decaying starship. “Osborne’s world-building shines” ( Publishers Weekly ) in this exciting sci-fi novel.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Terminally ill and indentured to a ruthless corporation, salvage pilot Ash Jackson will do whatever it takes to reclaim her future… but everything changes when she finds a genocidal alien weapon on a decaying starship. “Osborne’s world-building shines” ( Publishers Weekly ) in this exciting sci-fi novel.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Terminally ill and indentured to a ruthless corporation, salvage pilot Ash Jackson will do whatever it takes to reclaim her future… but everything changes when she finds a genocidal alien weapon on a decaying starship. “Osborne’s world-building shines” ( Publishers Weekly ) in this exciting sci-fi novel.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796149476/pro_pbid_4453664.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796149476/pro_pbid_4453664.jpg",
+      "source_url": "https://www.bookbub.com/books/architects-of-memory-by-karen-osborne",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/architects-of-memory-by-karen-osborne"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Judge, Jury & Executioner Box Set: Books 1–7",
+      "author": "Craig Martelle",
+      "authors": "Craig Martelle",
+      "publisher": "$0.99 (was $12.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "A riveting box set: When lawyer Rivka Anoa is accused of killing a murderer, she’s ready to face the consequences — but instead she’s offered a second chance. Rivka is sent into space to judge and punish the guilty, but she must find a way to deliver justice without losing her own sense of morality…\n\nAvailable on: Amazon",
+      "summary": "A riveting box set: When lawyer Rivka Anoa is accused of killing a murderer, she’s ready to face the consequences — but instead she’s offered a second chance. Rivka is sent into space to judge and punish the guilty, but she must find a way to deliver justice without losing her own sense of morality…\n\nAvailable on: Amazon",
+      "blurb": "A riveting box set: When lawyer Rivka Anoa is accused of killing a murderer, she’s ready to face the consequences — but instead she’s offered a second chance. Rivka is sent into space to judge and punish the guilty, but she must find a way to deliver justice without losing her own sense of morality…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791017315/pro_pbid_7294405.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791017315/pro_pbid_7294405.jpg",
+      "source_url": "https://www.bookbub.com/books/judge-jury-executioner-box-set-books-1-7-by-craig-martelle",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/judge-jury-executioner-box-set-books-1-7-by-craig-martelle"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,38 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Revenge of the Mad Scientist",
-      "author": "Lara Nance",
-      "authors": "Lara Nance",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "This steampunk adventure kicks off page-turning sci-fi series! When Lady Arabella Trunkett’s father is kidnapped, she must embark on a perilous airship journey to save him. Can she thwart the plans of a mad scientist in time to prevent a devastating world war?\n\nAvailable on: Amazon",
-      "summary": "This steampunk adventure kicks off page-turning sci-fi series! When Lady Arabella Trunkett’s father is kidnapped, she must embark on a perilous airship journey to save him. Can she thwart the plans of a mad scientist in time to prevent a devastating world war?\n\nAvailable on: Amazon",
-      "blurb": "This steampunk adventure kicks off page-turning sci-fi series! When Lady Arabella Trunkett’s father is kidnapped, she must embark on a perilous airship journey to save him. Can she thwart the plans of a mad scientist in time to prevent a devastating world war?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010519/pro_pbid_6349.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010519/pro_pbid_6349.jpg",
-      "source_url": "https://www.bookbub.com/books/revenge-of-the-mad-scientist-by-lara-nance",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/revenge-of-the-mad-scientist-by-lara-nance"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +245,38 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Revenge of the Mad Scientist",
+      "author": "Lara Nance",
+      "authors": "Lara Nance",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "This steampunk adventure kicks off page-turning sci-fi series! When Lady Arabella Trunkett’s father is kidnapped, she must embark on a perilous airship journey to save him. Can she thwart the plans of a mad scientist in time to prevent a devastating world war?\n\nAvailable on: Amazon",
+      "summary": "This steampunk adventure kicks off page-turning sci-fi series! When Lady Arabella Trunkett’s father is kidnapped, she must embark on a perilous airship journey to save him. Can she thwart the plans of a mad scientist in time to prevent a devastating world war?\n\nAvailable on: Amazon",
+      "blurb": "This steampunk adventure kicks off page-turning sci-fi series! When Lady Arabella Trunkett’s father is kidnapped, she must embark on a perilous airship journey to save him. Can she thwart the plans of a mad scientist in time to prevent a devastating world war?\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010519/pro_pbid_6349.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010519/pro_pbid_6349.jpg",
+      "source_url": "https://www.bookbub.com/books/revenge-of-the-mad-scientist-by-lara-nance",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/revenge-of-the-mad-scientist-by-lara-nance"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,38 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Children of Echoes",
-      "author": "A.J. Stopani",
-      "authors": "A.J. Stopani",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "An unputdownable sci-fi novel and 2025 release: When her father transports her to Karanik, her birthplace, Ayla Beyz learns she’s from another world — and that Earth is under attack. As she contends with a long-lost sister, a controlling grandmother, and a missing crush, can she find a way to save everyone?\n\nAvailable on: Amazon",
-      "summary": "An unputdownable sci-fi novel and 2025 release: When her father transports her to Karanik, her birthplace, Ayla Beyz learns she’s from another world — and that Earth is under attack. As she contends with a long-lost sister, a controlling grandmother, and a missing crush, can she find a way to save everyone?\n\nAvailable on: Amazon",
-      "blurb": "An unputdownable sci-fi novel and 2025 release: When her father transports her to Karanik, her birthplace, Ayla Beyz learns she’s from another world — and that Earth is under attack. As she contends with a long-lost sister, a controlling grandmother, and a missing crush, can she find a way to save everyone?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795172485/pro_pbid_6821031.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795172485/pro_pbid_6821031.jpg",
-      "source_url": "https://www.bookbub.com/books/children-of-echoes-by-a-j-stopani",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/children-of-echoes-by-a-j-stopani"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1230,36 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/quantum-tangle-by-chris-reher"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Qualify",
-      "author": "Vera Nazarian",
-      "authors": "Vera Nazarian",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "From a two-time Nebula Award finalist: In the near future, an asteroid threatens to wipe out life on Earth. Aliens offer protection — but only perfect candidates will qualify. Can Gwen beat the odds and pass the test? A series starter with over 4,500 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a two-time Nebula Award finalist: In the near future, an asteroid threatens to wipe out life on Earth. Aliens offer protection — but only perfect candidates will qualify. Can Gwen beat the odds and pass the test? A series starter with over 4,500 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a two-time Nebula Award finalist: In the near future, an asteroid threatens to wipe out life on Earth. Aliens offer protection — but only perfect candidates will qualify. Can Gwen beat the odds and pass the test? A series starter with over 4,500 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1782921991/pro_pbid_18873.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1782921991/pro_pbid_18873.jpg",
-      "source_url": "https://www.bookbub.com/books/qualify-by-vera-nazarian",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/qualify-by-vera-nazarian"
         }
       ],
       "sales": ""

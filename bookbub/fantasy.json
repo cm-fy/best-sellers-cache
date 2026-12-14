@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "fantasy",
   "category": "BookBub: Fantasy",
-  "updated_at": "2026-12-13T00:44:53.634240+00:00",
+  "updated_at": "2026-12-14T00:19:23.494097+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Moon Over Brendle",
+      "author": "Jeff Noon",
+      "authors": "Jeff Noon",
+      "publisher": "$0.99 (was $9.99)",
+      "category": "BookBub: Fantasy",
+      "description": "Lancashire, 1968: Joe Sutter is one of the few people who can always see Greot, the mysterious rainbow-colored dust that blankets the world. But it takes a chance encounter with a science fiction writer to set Joe on a lifelong journey to uncover its secrets…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Lancashire, 1968: Joe Sutter is one of the few people who can always see Greot, the mysterious rainbow-colored dust that blankets the world. But it takes a chance encounter with a science fiction writer to set Joe on a lifelong journey to uncover its secrets…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Lancashire, 1968: Joe Sutter is one of the few people who can always see Greot, the mysterious rainbow-colored dust that blankets the world. But it takes a chance encounter with a science fiction writer to set Joe on a lifelong journey to uncover its secrets…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795543348/pro_pbid_6719149.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795543348/pro_pbid_6719149.jpg",
+      "source_url": "https://www.bookbub.com/books/moon-over-brendle-by-jeff-noon",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/moon-over-brendle-by-jeff-noon"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Rise of the Wyverns",
+      "author": "Craig A. Price Jr.",
+      "authors": "Craig A. Price Jr.",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Fantasy",
+      "description": "A dragon-filled adventure from a USA Today bestselling author: Courageous Devarius, once a quiet man, is now filled with rage at the Empire that slaughtered his family and razed his village. He joins the resistance to seek revenge — and their aim is to stop the Empire from destroying the entire world…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A dragon-filled adventure from a USA Today bestselling author: Courageous Devarius, once a quiet man, is now filled with rage at the Empire that slaughtered his family and razed his village. He joins the resistance to seek revenge — and their aim is to stop the Empire from destroying the entire world…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A dragon-filled adventure from a USA Today bestselling author: Courageous Devarius, once a quiet man, is now filled with rage at the Empire that slaughtered his family and razed his village. He joins the resistance to seek revenge — and their aim is to stop the Empire from destroying the entire world…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795114046/pro_pbid_4166020.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795114046/pro_pbid_4166020.jpg",
+      "source_url": "https://www.bookbub.com/books/rise-of-the-wyverns-by-craig-a-price-jr",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/rise-of-the-wyverns-by-craig-a-price-jr"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Zendragon",
+      "author": "Gordon Preston",
+      "authors": "Gordon Preston",
+      "publisher": "Free! (was $8.00)",
+      "category": "BookBub: Fantasy",
+      "description": "In a world of demons and dragons, blademaster Winteru joins an order of mystical martial artists. From protecting a young girl who could shift the balance of power to closing a magical portal, Winteru must confront formidable enemies in this action-packed series starter.\n\nAvailable on: Amazon",
+      "summary": "In a world of demons and dragons, blademaster Winteru joins an order of mystical martial artists. From protecting a young girl who could shift the balance of power to closing a magical portal, Winteru must confront formidable enemies in this action-packed series starter.\n\nAvailable on: Amazon",
+      "blurb": "In a world of demons and dragons, blademaster Winteru joins an order of mystical martial artists. From protecting a young girl who could shift the balance of power to closing a magical portal, Winteru must confront formidable enemies in this action-packed series starter.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794922606/pro_pbid_6678517.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794922606/pro_pbid_6678517.jpg",
+      "source_url": "https://www.bookbub.com/books/zendragon-by-gordon-preston",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/zendragon-by-gordon-preston"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,38 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Black Bane",
-      "author": "Lucy Lyons",
-      "authors": "Lucy Lyons",
-      "publisher": "$0.99 (was $3.99)",
-      "category": "BookBub: Fantasy",
-      "description": "Immune to magic, Kailas Darkchar doesn’t trust the old priest who offers her a bag of gold to retrieve his god’s bones from the dark, cursed forest. Fleeing, she accepts help from a golden-eyed stranger — but Kailas will be forced to risk her safety and her soul if she’s going to protect the world from the encroaching darkness…\n\nAvailable on: Amazon",
-      "summary": "Immune to magic, Kailas Darkchar doesn’t trust the old priest who offers her a bag of gold to retrieve his god’s bones from the dark, cursed forest. Fleeing, she accepts help from a golden-eyed stranger — but Kailas will be forced to risk her safety and her soul if she’s going to protect the world from the encroaching darkness…\n\nAvailable on: Amazon",
-      "blurb": "Immune to magic, Kailas Darkchar doesn’t trust the old priest who offers her a bag of gold to retrieve his god’s bones from the dark, cursed forest. Fleeing, she accepts help from a golden-eyed stranger — but Kailas will be forced to risk her safety and her soul if she’s going to protect the world from the encroaching darkness…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794405653/pro_pbid_7008669.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794405653/pro_pbid_7008669.jpg",
-      "source_url": "https://www.bookbub.com/books/the-black-bane-by-lucy-lyons",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-black-bane-by-lucy-lyons"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,38 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Black Bane",
+      "author": "Lucy Lyons",
+      "authors": "Lucy Lyons",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Fantasy",
+      "description": "Immune to magic, Kailas Darkchar doesn’t trust the old priest who offers her a bag of gold to retrieve his god’s bones from the dark, cursed forest. Fleeing, she accepts help from a golden-eyed stranger — but Kailas will be forced to risk her safety and her soul if she’s going to protect the world from the encroaching darkness…\n\nAvailable on: Amazon",
+      "summary": "Immune to magic, Kailas Darkchar doesn’t trust the old priest who offers her a bag of gold to retrieve his god’s bones from the dark, cursed forest. Fleeing, she accepts help from a golden-eyed stranger — but Kailas will be forced to risk her safety and her soul if she’s going to protect the world from the encroaching darkness…\n\nAvailable on: Amazon",
+      "blurb": "Immune to magic, Kailas Darkchar doesn’t trust the old priest who offers her a bag of gold to retrieve his god’s bones from the dark, cursed forest. Fleeing, she accepts help from a golden-eyed stranger — but Kailas will be forced to risk her safety and her soul if she’s going to protect the world from the encroaching darkness…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794405653/pro_pbid_7008669.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794405653/pro_pbid_7008669.jpg",
+      "source_url": "https://www.bookbub.com/books/the-black-bane-by-lucy-lyons",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-black-bane-by-lucy-lyons"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,68 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Ravensblood",
-      "author": "Shawna Reppert",
-      "authors": "Shawna Reppert",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Fantasy",
-      "description": "First in a thrilling urban fantasy series: Dark mage Raven must turn against his powerful master before he can seize control of the government and wreak havoc across the world. But that means joining forces with the Guardian he once betrayed — and risking his very soul…\n\nAvailable on: Amazon",
-      "summary": "First in a thrilling urban fantasy series: Dark mage Raven must turn against his powerful master before he can seize control of the government and wreak havoc across the world. But that means joining forces with the Guardian he once betrayed — and risking his very soul…\n\nAvailable on: Amazon",
-      "blurb": "First in a thrilling urban fantasy series: Dark mage Raven must turn against his powerful master before he can seize control of the government and wreak havoc across the world. But that means joining forces with the Guardian he once betrayed — and risking his very soul…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795407065/pro_pbid_826561.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795407065/pro_pbid_826561.jpg",
-      "source_url": "https://www.bookbub.com/books/ravensblood-by-shawna-reppert",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ravensblood-by-shawna-reppert"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 11,
-      "rank_str": "11",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Champions of the Dragon",
-      "author": "Michael James Ploof",
-      "authors": "Michael James Ploof",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Fantasy",
-      "description": "A USA Today bestseller: Inept wizard’s apprentice Murland is shocked to be named a Champion of the Dragon. Sent on a quest with four madcap companions, can he find a way to defeat a legendary monster? “An amusing comic fantasy tale featuring a band of unlikely champions” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "summary": "A USA Today bestseller: Inept wizard’s apprentice Murland is shocked to be named a Champion of the Dragon. Sent on a quest with four madcap companions, can he find a way to defeat a legendary monster? “An amusing comic fantasy tale featuring a band of unlikely champions” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "blurb": "A USA Today bestseller: Inept wizard’s apprentice Murland is shocked to be named a Champion of the Dragon. Sent on a quest with four madcap companions, can he find a way to defeat a legendary monster? “An amusing comic fantasy tale featuring a band of unlikely champions” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836763/pro_pbid_3663054.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796836763/pro_pbid_3663054.jpg",
-      "source_url": "https://www.bookbub.com/books/champions-of-the-dragon-by-michael-james-ploof",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/champions-of-the-dragon-by-michael-james-ploof"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,68 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Birthright Series: Books 1–3",
-      "author": "Bridget E. Baker",
-      "authors": "Bridget E. Baker",
-      "publisher": "$0.99 (was $19.99)",
-      "category": "BookBub: Fantasy",
-      "description": "Chancery must fight her twin sister for their mother’s throne — but an arcane prophecy could change everything. A box set of thrilling fantasies! “Baker’s writing is swift but potent… Chancery’s exciting choices power the narrative from start to epic climax” ( Publishers Weekly on Displaced ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Chancery must fight her twin sister for their mother’s throne — but an arcane prophecy could change everything. A box set of thrilling fantasies! “Baker’s writing is swift but potent… Chancery’s exciting choices power the narrative from start to epic climax” ( Publishers Weekly on Displaced ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Chancery must fight her twin sister for their mother’s throne — but an arcane prophecy could change everything. A box set of thrilling fantasies! “Baker’s writing is swift but potent… Chancery’s exciting choices power the narrative from start to epic climax” ( Publishers Weekly on Displaced ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793638774/pro_pbid_4747137.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793638774/pro_pbid_4747137.jpg",
-      "source_url": "https://www.bookbub.com/books/the-birthright-series-books-1-3-by-bridget-e-baker",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-birthright-series-books-1-3-by-bridget-e-baker"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 20,
       "rank_str": "20",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Among Others",
-      "author": "Jo Walton",
-      "authors": "Jo Walton",
-      "publisher": "$1.99 (was $19.99)",
-      "category": "BookBub: Fantasy",
-      "description": "At an English boarding school, magic offers young outcast Morwenna Phelps a much-needed escape… and puts her in unexpected danger. This unforgettable fantasy is a Hugo and Nebula Award winner with over 6,700 five-star ratings on Goodreads. “Funny, touching, and gently magical” (Patrick Rothfuss).\n\nAvailable on: Amazon",
-      "summary": "At an English boarding school, magic offers young outcast Morwenna Phelps a much-needed escape… and puts her in unexpected danger. This unforgettable fantasy is a Hugo and Nebula Award winner with over 6,700 five-star ratings on Goodreads. “Funny, touching, and gently magical” (Patrick Rothfuss).\n\nAvailable on: Amazon",
-      "blurb": "At an English boarding school, magic offers young outcast Morwenna Phelps a much-needed escape… and puts her in unexpected danger. This unforgettable fantasy is a Hugo and Nebula Award winner with over 6,700 five-star ratings on Goodreads. “Funny, touching, and gently magical” (Patrick Rothfuss).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792177576/pro_pbid_140495.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792177576/pro_pbid_140495.jpg",
-      "source_url": "https://www.bookbub.com/books/among-others-by-jo-walton-2026-10-16",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/among-others-by-jo-walton-2026-10-16"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 21,
-      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,38 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Brown Girl in the Ring",
-      "author": "Nalo Hopkinson",
-      "authors": "Nalo Hopkinson",
-      "publisher": "$1.99 (was $8.99)",
-      "category": "BookBub: Fantasy",
-      "description": "In this “rich, evocative” fantasy ( Library Journal ) perfect for fans of Octavia E. Butler, Ti-Jeanne must face the mystery surrounding her mother and grandmother and strike a deal with the gods to protect her future…\n\nAvailable on: Amazon",
-      "summary": "In this “rich, evocative” fantasy ( Library Journal ) perfect for fans of Octavia E. Butler, Ti-Jeanne must face the mystery surrounding her mother and grandmother and strike a deal with the gods to protect her future…\n\nAvailable on: Amazon",
-      "blurb": "In this “rich, evocative” fantasy ( Library Journal ) perfect for fans of Octavia E. Butler, Ti-Jeanne must face the mystery surrounding her mother and grandmother and strike a deal with the gods to protect her future…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1770255984/pro_pbid_84825.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1770255984/pro_pbid_84825.jpg",
-      "source_url": "https://www.bookbub.com/books/brown-girl-in-the-ring-by-nalo-hopkinson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/brown-girl-in-the-ring-by-nalo-hopkinson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1200,66 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/brews-and-clues-by-a-n-payton-2026-05-28"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 41,
+      "rank_str": "41",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Bloodbound: Cycle One",
+      "author": "Morgan Rice",
+      "authors": "Morgan Rice",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Fantasy",
+      "description": "In Lumenhearth, blood color defines station in life — and Violet must keep her purple luminescent veins hidden. But when her magic erupts, she’s forced to flee… and forms a reluctant alliance with Ash, a royal blood hunter. A spellbinding 2025 release from a New York Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In Lumenhearth, blood color defines station in life — and Violet must keep her purple luminescent veins hidden. But when her magic erupts, she’s forced to flee… and forms a reluctant alliance with Ash, a royal blood hunter. A spellbinding 2025 release from a New York Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In Lumenhearth, blood color defines station in life — and Violet must keep her purple luminescent veins hidden. But when her magic erupts, she’s forced to flee… and forms a reluctant alliance with Ash, a royal blood hunter. A spellbinding 2025 release from a New York Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1784558847/pro_pbid_6869042.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1784558847/pro_pbid_6869042.jpg",
+      "source_url": "https://www.bookbub.com/books/bloodbound-cycle-one-by-morgan-rice",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/bloodbound-cycle-one-by-morgan-rice"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Thief in the Castle",
+      "author": "B.B. Morgan",
+      "authors": "B.B. Morgan",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Fantasy",
+      "description": "To save her head, thief Juniper agrees to protect the crown prince in a royal scheme — and hopes to get it over with quickly, before anyone discovers her even bigger secret. But demons, strange disappearances, and a grouchy squire make the mission nearly impossible in this enchanting series starter!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "To save her head, thief Juniper agrees to protect the crown prince in a royal scheme — and hopes to get it over with quickly, before anyone discovers her even bigger secret. But demons, strange disappearances, and a grouchy squire make the mission nearly impossible in this enchanting series starter!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "To save her head, thief Juniper agrees to protect the crown prince in a royal scheme — and hopes to get it over with quickly, before anyone discovers her even bigger secret. But demons, strange disappearances, and a grouchy squire make the mission nearly impossible in this enchanting series starter!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1784910747/pro_pbid_4465567.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1784910747/pro_pbid_4465567.jpg",
+      "source_url": "https://www.bookbub.com/books/thief-in-the-castle-by-b-b-morgan",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/thief-in-the-castle-by-b-b-morgan"
         }
       ],
       "sales": ""
