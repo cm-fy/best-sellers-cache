@@ -2,11 +2,161 @@
   "source": "BookBub Deals",
   "slug": "historical",
   "category": "BookBub: Historical Fiction",
-  "updated_at": "2026-12-14T00:19:23.494097+00:00",
+  "updated_at": "2026-12-15T05:53:30.843283+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Blood Rising",
+      "author": "Markus Redmond",
+      "authors": "Markus Redmond",
+      "publisher": "$1.99 (was $9.52)",
+      "category": "BookBub: Historical Fiction",
+      "description": "In 1710, the battle for a sprawling Carolina plantation — now controlled by a tribe of formerly enslaved Africans with a bloody secret — will change the fate of the country… Stephen King meets alternate history in this gripping recent release from an author of “monumental” and “unforgettable” fiction ( Publishers Weekly ).\n\nAvailable on: Barnes & Noble, Apple Books, Google",
+      "summary": "In 1710, the battle for a sprawling Carolina plantation — now controlled by a tribe of formerly enslaved Africans with a bloody secret — will change the fate of the country… Stephen King meets alternate history in this gripping recent release from an author of “monumental” and “unforgettable” fiction ( Publishers Weekly ).\n\nAvailable on: Barnes & Noble, Apple Books, Google",
+      "blurb": "In 1710, the battle for a sprawling Carolina plantation — now controlled by a tribe of formerly enslaved Africans with a bloody secret — will change the fate of the country… Stephen King meets alternate history in this gripping recent release from an author of “monumental” and “unforgettable” fiction ( Publishers Weekly ).\n\nAvailable on: Barnes & Noble, Apple Books, Google",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1789407842/pro_pbid_6897219.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1789407842/pro_pbid_6897219.jpg",
+      "source_url": "https://www.bookbub.com/books/blood-rising-by-markus-redmond",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/blood-rising-by-markus-redmond"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "A Hundred Summers",
+      "author": "Beatriz Williams",
+      "authors": "Beatriz Williams",
+      "publisher": "$1.99 (was $8.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "A “smart and engrossing” New York Times bestseller (Elin Hilderbrand) with over 15,400 five-star Goodreads ratings! When Lily returns to the Rhode Island beach town of Seaview, she reconnects with her former best friend and her ex-fiancé — but their reunions have unexpected consequences… “Sweeping” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “smart and engrossing” New York Times bestseller (Elin Hilderbrand) with over 15,400 five-star Goodreads ratings! When Lily returns to the Rhode Island beach town of Seaview, she reconnects with her former best friend and her ex-fiancé — but their reunions have unexpected consequences… “Sweeping” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “smart and engrossing” New York Times bestseller (Elin Hilderbrand) with over 15,400 five-star Goodreads ratings! When Lily returns to the Rhode Island beach town of Seaview, she reconnects with her former best friend and her ex-fiancé — but their reunions have unexpected consequences… “Sweeping” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605287/pro_pbid_995569.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605287/pro_pbid_995569.jpg",
+      "source_url": "https://www.bookbub.com/books/a-hundred-summers-by-beatriz-williams-2019-02-26",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/a-hundred-summers-by-beatriz-williams-2019-02-26"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Adam & Eve",
+      "author": "Jeffrey Archer",
+      "authors": "Jeffrey Archer",
+      "publisher": "$0.99 (was $14.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "A new release and the final novel from a celebrated author who was a “peerless master of the page-turner” ( Daily Mail ): On the last day of World War I, shepherd’s son Adam and aristocrat’s daughter Eve are born — and in 1940, they’ll change the world…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A new release and the final novel from a celebrated author who was a “peerless master of the page-turner” ( Daily Mail ): On the last day of World War I, shepherd’s son Adam and aristocrat’s daughter Eve are born — and in 1940, they’ll change the world…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A new release and the final novel from a celebrated author who was a “peerless master of the page-turner” ( Daily Mail ): On the last day of World War I, shepherd’s son Adam and aristocrat’s daughter Eve are born — and in 1940, they’ll change the world…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796660611/pro_pbid_7381377.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796660611/pro_pbid_7381377.jpg",
+      "source_url": "https://www.bookbub.com/books/adam-eve-by-jeffrey-archer",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/adam-eve-by-jeffrey-archer"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Choices We Made",
+      "author": "Andy Kutler",
+      "authors": "Andy Kutler",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "Near the end of World War II, American soldier Luke is sent on a dangerous mission in Nazi territory near the Czechoslovakian border. As Soviet forces close in, he and his team race to save POWs and priceless horses on a farm in this gripping tale inspired by true events.\n\nAvailable on: Amazon",
+      "summary": "Near the end of World War II, American soldier Luke is sent on a dangerous mission in Nazi territory near the Czechoslovakian border. As Soviet forces close in, he and his team race to save POWs and priceless horses on a farm in this gripping tale inspired by true events.\n\nAvailable on: Amazon",
+      "blurb": "Near the end of World War II, American soldier Luke is sent on a dangerous mission in Nazi territory near the Czechoslovakian border. As Soviet forces close in, he and his team race to save POWs and priceless horses on a farm in this gripping tale inspired by true events.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790809131/pro_pbid_7291139.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790809131/pro_pbid_7291139.jpg",
+      "source_url": "https://www.bookbub.com/books/the-choices-we-made-by-andy-kutler",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-choices-we-made-by-andy-kutler"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Journeys",
+      "author": "Jeanne Roland",
+      "authors": "Jeanne Roland",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "In 14th-century Ardennes, 15-year-old Marieke defies convention to enter the all-male archers’ guild at St. Sebastian disguised as a boy. There, she faces shifting politics, unforeseen barriers, and a blossoming romance in her hunt for the truth about her father’s death.\n\nAvailable on: Amazon",
+      "summary": "In 14th-century Ardennes, 15-year-old Marieke defies convention to enter the all-male archers’ guild at St. Sebastian disguised as a boy. There, she faces shifting politics, unforeseen barriers, and a blossoming romance in her hunt for the truth about her father’s death.\n\nAvailable on: Amazon",
+      "blurb": "In 14th-century Ardennes, 15-year-old Marieke defies convention to enter the all-male archers’ guild at St. Sebastian disguised as a boy. There, she faces shifting politics, unforeseen barriers, and a blossoming romance in her hunt for the truth about her father’s death.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743264062/pro_pbid_4962156.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743264062/pro_pbid_4962156.jpg",
+      "source_url": "https://www.bookbub.com/books/journeys-by-jeanne-roland",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/journeys-by-jeanne-roland"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -16,9 +166,9 @@
       "authors": "Kim Coleman Foote",
       "publisher": "$1.99 (was $9.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "summary": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "blurb": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "description": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon",
+      "summary": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon",
+      "blurb": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -35,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Decameron",
-      "author": "Giovanni Boccaccio, Wayne A. Rebhorn",
-      "authors": "Giovanni Boccaccio, Wayne A. Rebhorn",
-      "publisher": "$1.99 (was $17.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "An “inexhaustibly rich” classic (Stephen Greenblatt) hailed as “the first great masterpiece of European storytelling” (Hermann Hesse): As the Black Death ravages 14th-century Florence, 10 youths retreat to the countryside — where they trade irreverent stories. “This is the version [of The Decameron ] I would recommend” ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "An “inexhaustibly rich” classic (Stephen Greenblatt) hailed as “the first great masterpiece of European storytelling” (Hermann Hesse): As the Black Death ravages 14th-century Florence, 10 youths retreat to the countryside — where they trade irreverent stories. “This is the version [of The Decameron ] I would recommend” ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "An “inexhaustibly rich” classic (Stephen Greenblatt) hailed as “the first great masterpiece of European storytelling” (Hermann Hesse): As the Black Death ravages 14th-century Florence, 10 youths retreat to the countryside — where they trade irreverent stories. “This is the version [of The Decameron ] I would recommend” ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658269/pro_pbid_399013.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658269/pro_pbid_399013.jpg",
-      "source_url": "https://www.bookbub.com/books/the-decameron-by-giovanni-boccaccio-and-wayne-a-rebhorn",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-decameron-by-giovanni-boccaccio-and-wayne-a-rebhorn"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +275,38 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Decameron",
+      "author": "Giovanni Boccaccio, Wayne A. Rebhorn",
+      "authors": "Giovanni Boccaccio, Wayne A. Rebhorn",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "An “inexhaustibly rich” classic (Stephen Greenblatt) hailed as “the first great masterpiece of European storytelling” (Hermann Hesse): As the Black Death ravages 14th-century Florence, 10 youths retreat to the countryside — where they trade irreverent stories. “This is the version [of The Decameron ] I would recommend” ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "An “inexhaustibly rich” classic (Stephen Greenblatt) hailed as “the first great masterpiece of European storytelling” (Hermann Hesse): As the Black Death ravages 14th-century Florence, 10 youths retreat to the countryside — where they trade irreverent stories. “This is the version [of The Decameron ] I would recommend” ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "An “inexhaustibly rich” classic (Stephen Greenblatt) hailed as “the first great masterpiece of European storytelling” (Hermann Hesse): As the Black Death ravages 14th-century Florence, 10 youths retreat to the countryside — where they trade irreverent stories. “This is the version [of The Decameron ] I would recommend” ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658269/pro_pbid_399013.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658269/pro_pbid_399013.jpg",
+      "source_url": "https://www.bookbub.com/books/the-decameron-by-giovanni-boccaccio-and-wayne-a-rebhorn",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-decameron-by-giovanni-boccaccio-and-wayne-a-rebhorn"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,38 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "There’s Nothing You Can Do",
-      "author": "Ken Lingo",
-      "authors": "Ken Lingo",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "When her father is arrested by the Gestapo, teenage Marie recruits two friends to help her rescue him. Now, they must risk everything to stop a heavily guarded train heading to Auschwitz… A gripping and heart-wrenching World War II novel.\n\nAvailable on: Amazon",
-      "summary": "When her father is arrested by the Gestapo, teenage Marie recruits two friends to help her rescue him. Now, they must risk everything to stop a heavily guarded train heading to Auschwitz… A gripping and heart-wrenching World War II novel.\n\nAvailable on: Amazon",
-      "blurb": "When her father is arrested by the Gestapo, teenage Marie recruits two friends to help her rescue him. Now, they must risk everything to stop a heavily guarded train heading to Auschwitz… A gripping and heart-wrenching World War II novel.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794253608/pro_pbid_7341900.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794253608/pro_pbid_7341900.jpg",
-      "source_url": "https://www.bookbub.com/books/there-s-nothing-you-can-do-by-ken-lingo",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/there-s-nothing-you-can-do-by-ken-lingo"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,38 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Munich Affair",
-      "author": "James Patterson, David Ellis",
-      "authors": "James Patterson, David Ellis",
-      "publisher": "$4.99 (was $14.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This instant New York Times bestseller “from two masters at the top of their game” is one “you need to read… and never forget” (Steve Berry)! When a woman is found dead in rising politician Adolf Hitler’s apartment, DI Thomas Bauer knows it’s murder. Decades later, historian Eleanor Robbins comes face-to-face with the truth… “I had to remind myself to breathe” ( New York Times bestselling author Martha Hall Kelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779196285/pro_pbid_6986695.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779196285/pro_pbid_6986695.jpg",
-      "source_url": "https://www.bookbub.com/books/the-munich-affair-by-james-patterson-and-david-ellis",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-munich-affair-by-james-patterson-and-david-ellis"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -406,9 +496,9 @@
       "authors": "Kazuo Ishiguro",
       "publisher": "$1.99 (was $12.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon",
+      "summary": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon",
+      "blurb": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -425,38 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Last White Rose",
-      "author": "Alison Weir",
-      "authors": "Alison Weir",
-      "publisher": "$2.99 (was $8.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "Elizabeth of York enters a dangerous new world when her infamous uncle, Richard III, seizes her late father’s throne — but after exiled Henry Tudor defeats Richard, Elizabeth will become the dynasty’s first queen… A New York Times bestselling author delivers “a sumptuously recreated atmosphere of late-medieval royal life” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Elizabeth of York enters a dangerous new world when her infamous uncle, Richard III, seizes her late father’s throne — but after exiled Henry Tudor defeats Richard, Elizabeth will become the dynasty’s first queen… A New York Times bestselling author delivers “a sumptuously recreated atmosphere of late-medieval royal life” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Elizabeth of York enters a dangerous new world when her infamous uncle, Richard III, seizes her late father’s throne — but after exiled Henry Tudor defeats Richard, Elizabeth will become the dynasty’s first queen… A New York Times bestselling author delivers “a sumptuously recreated atmosphere of late-medieval royal life” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796307837/pro_pbid_4900285.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796307837/pro_pbid_4900285.jpg",
-      "source_url": "https://www.bookbub.com/books/the-last-white-rose-by-alison-weir",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-last-white-rose-by-alison-weir"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -616,9 +676,9 @@
       "authors": "George Eliot",
       "publisher": "$1.99 (was $6.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "“A first-rate novel” ( The Times ) from the celebrated author of Middlemarch : In a small pastoral village in 18th-century England, the lives of hardworking Adam, milkmaid Hetty, wealthy Arthur, and preacher Dinah collide — with destructive results. “I cannot praise it enough” (Charles Dickens).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“A first-rate novel” ( The Times ) from the celebrated author of Middlemarch : In a small pastoral village in 18th-century England, the lives of hardworking Adam, milkmaid Hetty, wealthy Arthur, and preacher Dinah collide — with destructive results. “I cannot praise it enough” (Charles Dickens).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“A first-rate novel” ( The Times ) from the celebrated author of Middlemarch : In a small pastoral village in 18th-century England, the lives of hardworking Adam, milkmaid Hetty, wealthy Arthur, and preacher Dinah collide — with destructive results. “I cannot praise it enough” (Charles Dickens).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“A first-rate novel” ( The Times ) from the celebrated author of Middlemarch : In a small pastoral village in 18th-century England, the lives of hardworking Adam, milkmaid Hetty, wealthy Arthur, and preacher Dinah collide — with destructive results. “I cannot praise it enough” (Charles Dickens).\n\nAvailable on: Amazon",
+      "summary": "“A first-rate novel” ( The Times ) from the celebrated author of Middlemarch : In a small pastoral village in 18th-century England, the lives of hardworking Adam, milkmaid Hetty, wealthy Arthur, and preacher Dinah collide — with destructive results. “I cannot praise it enough” (Charles Dickens).\n\nAvailable on: Amazon",
+      "blurb": "“A first-rate novel” ( The Times ) from the celebrated author of Middlemarch : In a small pastoral village in 18th-century England, the lives of hardworking Adam, milkmaid Hetty, wealthy Arthur, and preacher Dinah collide — with destructive results. “I cannot praise it enough” (Charles Dickens).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -635,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

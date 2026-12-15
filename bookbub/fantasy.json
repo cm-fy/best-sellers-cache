@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "fantasy",
   "category": "BookBub: Fantasy",
-  "updated_at": "2026-12-14T00:19:23.494097+00:00",
+  "updated_at": "2026-12-15T05:53:30.843283+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Moon Over Brendle",
-      "author": "Jeff Noon",
-      "authors": "Jeff Noon",
-      "publisher": "$0.99 (was $9.99)",
+      "title": "The Witches of El Paso",
+      "author": "Luis Jaramillo",
+      "authors": "Luis Jaramillo",
+      "publisher": "$2.99 (was $13.99)",
       "category": "BookBub: Fantasy",
-      "description": "Lancashire, 1968: Joe Sutter is one of the few people who can always see Greot, the mysterious rainbow-colored dust that blankets the world. But it takes a chance encounter with a science fiction writer to set Joe on a lifelong journey to uncover its secrets…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Lancashire, 1968: Joe Sutter is one of the few people who can always see Greot, the mysterious rainbow-colored dust that blankets the world. But it takes a chance encounter with a science fiction writer to set Joe on a lifelong journey to uncover its secrets…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Lancashire, 1968: Joe Sutter is one of the few people who can always see Greot, the mysterious rainbow-colored dust that blankets the world. But it takes a chance encounter with a science fiction writer to set Joe on a lifelong journey to uncover its secrets…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "El Paso, Texas, 1943: Teenage Nena travels across time and space, finding love and magic in colonial Mexico. Decades later, with her great-niece’s help, Nena sets out to find the daughter she left behind. “Gripping and cinematic… will bewitch and enrapture” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "El Paso, Texas, 1943: Teenage Nena travels across time and space, finding love and magic in colonial Mexico. Decades later, with her great-niece’s help, Nena sets out to find the daughter she left behind. “Gripping and cinematic… will bewitch and enrapture” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "El Paso, Texas, 1943: Teenage Nena travels across time and space, finding love and magic in colonial Mexico. Decades later, with her great-niece’s help, Nena sets out to find the daughter she left behind. “Gripping and cinematic… will bewitch and enrapture” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795543348/pro_pbid_6719149.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795543348/pro_pbid_6719149.jpg",
-      "source_url": "https://www.bookbub.com/books/moon-over-brendle-by-jeff-noon",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795114544/pro_pbid_5950865.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795114544/pro_pbid_5950865.jpg",
+      "source_url": "https://www.bookbub.com/books/the-witches-of-el-paso-by-luis-jaramillo",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/moon-over-brendle-by-jeff-noon"
+          "url": "https://www.bookbub.com/books/the-witches-of-el-paso-by-luis-jaramillo"
         }
       ],
       "sales": ""
@@ -37,6 +37,36 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Miss Bennet’s Dragon",
+      "author": "M. Verant",
+      "authors": "M. Verant",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Fantasy",
+      "description": "“A charming retelling” ( Locus ) set in Regency England: To save her sister from a mysterious illness — and her country from Napoleon — Elizabeth Bennet must use her ability to speak with the fire-breathing draca. Is it possible the infuriating Mr. Darcy could aid her in her mission?\n\nAvailable on: Amazon",
+      "summary": "“A charming retelling” ( Locus ) set in Regency England: To save her sister from a mysterious illness — and her country from Napoleon — Elizabeth Bennet must use her ability to speak with the fire-breathing draca. Is it possible the infuriating Mr. Darcy could aid her in her mission?\n\nAvailable on: Amazon",
+      "blurb": "“A charming retelling” ( Locus ) set in Regency England: To save her sister from a mysterious illness — and her country from Napoleon — Elizabeth Bennet must use her ability to speak with the fire-breathing draca. Is it possible the infuriating Mr. Darcy could aid her in her mission?\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794348152/pro_pbid_4819726.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794348152/pro_pbid_4819726.jpg",
+      "source_url": "https://www.bookbub.com/books/miss-bennet-s-dragon-by-m-verant",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/miss-bennet-s-dragon-by-m-verant"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -120,36 +150,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/upscaled-by-joseph-john-lee"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Storyland",
-      "author": "Amy Jeffs",
-      "authors": "Amy Jeffs",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: Fantasy",
-      "description": "Immerse yourself in the folklore of Britain, from giants to dragons to heroes, in this “gorgeous book [that] should live on the bookshelves in every house that cares about the idea of Britain, what it was, and where it came from” ( The Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "Immerse yourself in the folklore of Britain, from giants to dragons to heroes, in this “gorgeous book [that] should live on the bookshelves in every house that cares about the idea of Britain, what it was, and where it came from” ( The Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "Immerse yourself in the folklore of Britain, from giants to dragons to heroes, in this “gorgeous book [that] should live on the bookshelves in every house that cares about the idea of Britain, what it was, and where it came from” ( The Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796147418/pro_pbid_5747369.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796147418/pro_pbid_5747369.jpg",
-      "source_url": "https://www.bookbub.com/books/storyland-by-amy-jeffs",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/storyland-by-amy-jeffs"
         }
       ],
       "sales": ""
@@ -191,6 +191,36 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "Storyland",
+      "author": "Amy Jeffs",
+      "authors": "Amy Jeffs",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: Fantasy",
+      "description": "Immerse yourself in the folklore of Britain, from giants to dragons to heroes, in this “gorgeous book [that] should live on the bookshelves in every house that cares about the idea of Britain, what it was, and where it came from” ( The Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "Immerse yourself in the folklore of Britain, from giants to dragons to heroes, in this “gorgeous book [that] should live on the bookshelves in every house that cares about the idea of Britain, what it was, and where it came from” ( The Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "Immerse yourself in the folklore of Britain, from giants to dragons to heroes, in this “gorgeous book [that] should live on the bookshelves in every house that cares about the idea of Britain, what it was, and where it came from” ( The Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796147418/pro_pbid_5747369.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796147418/pro_pbid_5747369.jpg",
+      "source_url": "https://www.bookbub.com/books/storyland-by-amy-jeffs",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/storyland-by-amy-jeffs"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "The Black Bane",
       "author": "Lucy Lyons",
       "authors": "Lucy Lyons",
@@ -215,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -270,36 +300,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/demon-s-bluff-by-kim-harrison"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Books of the Five: Books 1–2",
-      "author": "S F Burgess",
-      "authors": "S F Burgess",
-      "publisher": "$0.99 (was $7.99)",
-      "category": "BookBub: Fantasy",
-      "description": "On the day of her death, Eleanor is brought to a mythical world to be reborn as an Avatar — the incarnation of an ancient magic. Now she must master her new powers and face deadly enemies bent on her destruction in this thrilling fantasy box set!\n\nAvailable on: Amazon",
-      "summary": "On the day of her death, Eleanor is brought to a mythical world to be reborn as an Avatar — the incarnation of an ancient magic. Now she must master her new powers and face deadly enemies bent on her destruction in this thrilling fantasy box set!\n\nAvailable on: Amazon",
-      "blurb": "On the day of her death, Eleanor is brought to a mythical world to be reborn as an Avatar — the incarnation of an ancient magic. Now she must master her new powers and face deadly enemies bent on her destruction in this thrilling fantasy box set!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793898699/pro_pbid_956857.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793898699/pro_pbid_956857.jpg",
-      "source_url": "https://www.bookbub.com/books/the-books-of-the-five-books-1-2-by-s-f-burgess",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-books-of-the-five-books-1-2-by-s-f-burgess"
         }
       ],
       "sales": ""
@@ -376,9 +376,9 @@
       "authors": "Veronica Roth",
       "publisher": "$2.99 (was $14.99)",
       "category": "BookBub: Fantasy",
-      "description": "From the #1 New York Times bestselling author of the blockbuster Divergent trilogy: Soldier Elegy has been trained to defend her small country from a powerful empire that worships a mysterious fever. But a prophecy binding her to a ruthless enemy general will change her fate… “Roth reaches for epic, and grabs it beautifully” (John Scalzi).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the #1 New York Times bestselling author of the blockbuster Divergent trilogy: Soldier Elegy has been trained to defend her small country from a powerful empire that worships a mysterious fever. But a prophecy binding her to a ruthless enemy general will change her fate… “Roth reaches for epic, and grabs it beautifully” (John Scalzi).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the #1 New York Times bestselling author of the blockbuster Divergent trilogy: Soldier Elegy has been trained to defend her small country from a powerful empire that worships a mysterious fever. But a prophecy binding her to a ruthless enemy general will change her fate… “Roth reaches for epic, and grabs it beautifully” (John Scalzi).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From the #1 New York Times bestselling author of the blockbuster Divergent trilogy: Soldier Elegy has been trained to defend her small country from a powerful empire that worships a mysterious fever. But a prophecy binding her to a ruthless enemy general will change her fate… “Roth reaches for epic, and grabs it beautifully” (John Scalzi).\n\nAvailable on: Amazon",
+      "summary": "From the #1 New York Times bestselling author of the blockbuster Divergent trilogy: Soldier Elegy has been trained to defend her small country from a powerful empire that worships a mysterious fever. But a prophecy binding her to a ruthless enemy general will change her fate… “Roth reaches for epic, and grabs it beautifully” (John Scalzi).\n\nAvailable on: Amazon",
+      "blurb": "From the #1 New York Times bestselling author of the blockbuster Divergent trilogy: Soldier Elegy has been trained to defend her small country from a powerful empire that worships a mysterious fever. But a prophecy binding her to a ruthless enemy general will change her fate… “Roth reaches for epic, and grabs it beautifully” (John Scalzi).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",

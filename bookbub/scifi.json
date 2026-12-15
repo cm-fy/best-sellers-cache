@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "scifi",
   "category": "BookBub: Science Fiction",
-  "updated_at": "2026-12-14T00:19:23.494097+00:00",
+  "updated_at": "2026-12-15T05:53:30.843283+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "House of Suns",
+      "author": "Alastair Reynolds",
+      "authors": "Alastair Reynolds",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "From the Locus Award–winning author of Revelation Space : Part of a line of clones observing empires across the galaxy, Campion and Purslane must unravel the threat trying to eliminate their kind. “A thrilling, mind-boggling adventure” ( The Times ) with over 15,900 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the Locus Award–winning author of Revelation Space : Part of a line of clones observing empires across the galaxy, Campion and Purslane must unravel the threat trying to eliminate their kind. “A thrilling, mind-boggling adventure” ( The Times ) with over 15,900 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the Locus Award–winning author of Revelation Space : Part of a line of clones observing empires across the galaxy, Campion and Purslane must unravel the threat trying to eliminate their kind. “A thrilling, mind-boggling adventure” ( The Times ) with over 15,900 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759161118/pro_pbid_4498071.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759161118/pro_pbid_4498071.jpg",
+      "source_url": "https://www.bookbub.com/books/house-of-suns-by-alastair-reynolds-2019-11-05",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/house-of-suns-by-alastair-reynolds-2019-11-05"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Toothsucker",
+      "author": "Kaden Love",
+      "authors": "Kaden Love",
+      "publisher": "$0.99 (was $2.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "With a disease ravaging the planet and dissolving the bones of anyone with cybernetic implants, refugee Petya is just desperate enough to volunteer for an experimental cure. But when he winds up with an insatiable appetite for teeth, he’s no longer interested in following the rules… A dark cyberpunk adventure!\n\nAvailable on: Amazon",
+      "summary": "With a disease ravaging the planet and dissolving the bones of anyone with cybernetic implants, refugee Petya is just desperate enough to volunteer for an experimental cure. But when he winds up with an insatiable appetite for teeth, he’s no longer interested in following the rules… A dark cyberpunk adventure!\n\nAvailable on: Amazon",
+      "blurb": "With a disease ravaging the planet and dissolving the bones of anyone with cybernetic implants, refugee Petya is just desperate enough to volunteer for an experimental cure. But when he winds up with an insatiable appetite for teeth, he’s no longer interested in following the rules… A dark cyberpunk adventure!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1748033920/pro_pbid_6605212.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1748033920/pro_pbid_6605212.jpg",
+      "source_url": "https://www.bookbub.com/books/toothsucker-by-kaden-love",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/toothsucker-by-kaden-love"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "SkyWorld",
+      "author": "Anthony Robinson",
+      "authors": "Anthony Robinson",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "An action-packed sci-fi adventure: On the floating continents of Charybdis, the United Colonies have long found safety. But with a cadre of ruthless air pirates now patrolling the skies, nowhere is safe — and it’s up to gutsy fighter pilot Lieutenant Roland Blackburn to protect his people.\n\nAvailable on: Amazon",
+      "summary": "An action-packed sci-fi adventure: On the floating continents of Charybdis, the United Colonies have long found safety. But with a cadre of ruthless air pirates now patrolling the skies, nowhere is safe — and it’s up to gutsy fighter pilot Lieutenant Roland Blackburn to protect his people.\n\nAvailable on: Amazon",
+      "blurb": "An action-packed sci-fi adventure: On the floating continents of Charybdis, the United Colonies have long found safety. But with a cadre of ruthless air pirates now patrolling the skies, nowhere is safe — and it’s up to gutsy fighter pilot Lieutenant Roland Blackburn to protect his people.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795800608/pro_pbid_7287014.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795800608/pro_pbid_7287014.jpg",
+      "source_url": "https://www.bookbub.com/books/skyworld-by-anthony-robinson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/skyworld-by-anthony-robinson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,38 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Scorpio",
-      "author": "Marko Kloos",
-      "authors": "Marko Kloos",
-      "publisher": "$2.49 (was $4.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Alex Archer was orphaned by the alien invasion that drove her Earth colony underground — but now, eight years later, a disastrous salvage operation attracts the attention of the enemies they’ve been evading ever since. “There is nobody who does [military science fiction] better than Marko Kloos” (George R. R. Martin).\n\nAvailable on: Amazon",
-      "summary": "Alex Archer was orphaned by the alien invasion that drove her Earth colony underground — but now, eight years later, a disastrous salvage operation attracts the attention of the enemies they’ve been evading ever since. “There is nobody who does [military science fiction] better than Marko Kloos” (George R. R. Martin).\n\nAvailable on: Amazon",
-      "blurb": "Alex Archer was orphaned by the alien invasion that drove her Earth colony underground — but now, eight years later, a disastrous salvage operation attracts the attention of the enemies they’ve been evading ever since. “There is nobody who does [military science fiction] better than Marko Kloos” (George R. R. Martin).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1777717728/pro_pbid_5876687.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1777717728/pro_pbid_5876687.jpg",
-      "source_url": "https://www.bookbub.com/books/scorpio-by-marko-kloos",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/scorpio-by-marko-kloos"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,38 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Scorpio",
+      "author": "Marko Kloos",
+      "authors": "Marko Kloos",
+      "publisher": "$2.49 (was $4.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "Alex Archer was orphaned by the alien invasion that drove her Earth colony underground — but now, eight years later, a disastrous salvage operation attracts the attention of the enemies they’ve been evading ever since. “There is nobody who does [military science fiction] better than Marko Kloos” (George R. R. Martin).\n\nAvailable on: Amazon",
+      "summary": "Alex Archer was orphaned by the alien invasion that drove her Earth colony underground — but now, eight years later, a disastrous salvage operation attracts the attention of the enemies they’ve been evading ever since. “There is nobody who does [military science fiction] better than Marko Kloos” (George R. R. Martin).\n\nAvailable on: Amazon",
+      "blurb": "Alex Archer was orphaned by the alien invasion that drove her Earth colony underground — but now, eight years later, a disastrous salvage operation attracts the attention of the enemies they’ve been evading ever since. “There is nobody who does [military science fiction] better than Marko Kloos” (George R. R. Martin).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1777717728/pro_pbid_5876687.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1777717728/pro_pbid_5876687.jpg",
+      "source_url": "https://www.bookbub.com/books/scorpio-by-marko-kloos",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/scorpio-by-marko-kloos"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,68 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Gemini Finding",
-      "author": "John Lallier",
-      "authors": "John Lallier",
-      "publisher": "$0.99 (was $3.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Captain Christopher Ryan and the crew of the starship Republic must investigate the ruthless, alien Rrennak Imperium and the oppressed humans who live under its control — but Ryan and his crew are about to make an astonishing discovery. Can they survive long enough to tell the tale? An exciting sci-fi adventure!\n\nAvailable on: Amazon",
-      "summary": "Captain Christopher Ryan and the crew of the starship Republic must investigate the ruthless, alien Rrennak Imperium and the oppressed humans who live under its control — but Ryan and his crew are about to make an astonishing discovery. Can they survive long enough to tell the tale? An exciting sci-fi adventure!\n\nAvailable on: Amazon",
-      "blurb": "Captain Christopher Ryan and the crew of the starship Republic must investigate the ruthless, alien Rrennak Imperium and the oppressed humans who live under its control — but Ryan and his crew are about to make an astonishing discovery. Can they survive long enough to tell the tale? An exciting sci-fi adventure!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759934969/pro_pbid_6826186.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759934969/pro_pbid_6826186.jpg",
-      "source_url": "https://www.bookbub.com/books/the-gemini-finding-by-john-lallier",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-gemini-finding-by-john-lallier"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 15,
-      "rank_str": "15",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Battlestations",
-      "author": "Daniel Gibbs",
-      "authors": "Daniel Gibbs",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
-      "summary": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
-      "blurb": "“Bold, action-packed military science fiction with characters so real, they feel alive” (Rhett C. Bruno): When the Orion Spur is bombarded by terrorist strikes, Lt. Colonel Arthur Hanson must spearhead the charge against a ruthless enemy. Can the quiet former engineer summon the steel to become the leader his ship needs?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742298598/pro_pbid_6476320.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742298598/pro_pbid_6476320.jpg",
-      "source_url": "https://www.bookbub.com/books/battlestations-by-daniel-gibbs",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/battlestations-by-daniel-gibbs"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -496,9 +526,9 @@
       "authors": "J.M. Wight",
       "publisher": "Free! (was $4.99)",
       "category": "BookBub: Science Fiction",
-      "description": "Book one in a riveting sci-fi series! Sam Kletchka is the renowned captain of the Star Runner — but he began his career as a galaxy-crossing hired gun, facing death and finding adventure at every turn. Discover how he defeated immortal enemies and more in this absorbing read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Book one in a riveting sci-fi series! Sam Kletchka is the renowned captain of the Star Runner — but he began his career as a galaxy-crossing hired gun, facing death and finding adventure at every turn. Discover how he defeated immortal enemies and more in this absorbing read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Book one in a riveting sci-fi series! Sam Kletchka is the renowned captain of the Star Runner — but he began his career as a galaxy-crossing hired gun, facing death and finding adventure at every turn. Discover how he defeated immortal enemies and more in this absorbing read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Book one in a riveting sci-fi series! Sam Kletchka is the renowned captain of the Star Runner — but he began his career as a galaxy-crossing hired gun, facing death and finding adventure at every turn. Discover how he defeated immortal enemies and more in this absorbing read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "Book one in a riveting sci-fi series! Sam Kletchka is the renowned captain of the Star Runner — but he began his career as a galaxy-crossing hired gun, facing death and finding adventure at every turn. Discover how he defeated immortal enemies and more in this absorbing read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "Book one in a riveting sci-fi series! Sam Kletchka is the renowned captain of the Star Runner — but he began his career as a galaxy-crossing hired gun, facing death and finding adventure at every turn. Discover how he defeated immortal enemies and more in this absorbing read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -796,9 +826,9 @@
       "authors": "Collected Authors",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: Science Fiction",
-      "description": "From a “group of visionaries” ( The New York Times ) including Hugo Award–winning author Elizabeth Bear and New York Times bestselling author Cory Doctorow, these near-future stories are thought-provoking and hopeful. “An important book” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a “group of visionaries” ( The New York Times ) including Hugo Award–winning author Elizabeth Bear and New York Times bestselling author Cory Doctorow, these near-future stories are thought-provoking and hopeful. “An important book” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a “group of visionaries” ( The New York Times ) including Hugo Award–winning author Elizabeth Bear and New York Times bestselling author Cory Doctorow, these near-future stories are thought-provoking and hopeful. “An important book” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From a “group of visionaries” ( The New York Times ) including Hugo Award–winning author Elizabeth Bear and New York Times bestselling author Cory Doctorow, these near-future stories are thought-provoking and hopeful. “An important book” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "From a “group of visionaries” ( The New York Times ) including Hugo Award–winning author Elizabeth Bear and New York Times bestselling author Cory Doctorow, these near-future stories are thought-provoking and hopeful. “An important book” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "From a “group of visionaries” ( The New York Times ) including Hugo Award–winning author Elizabeth Bear and New York Times bestselling author Cory Doctorow, these near-future stories are thought-provoking and hopeful. “An important book” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -815,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1230,36 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/dinosaur-lake-by-kathryn-meyer-griffith"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Quantum Tangle",
-      "author": "Chris Reher",
-      "authors": "Chris Reher",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "After a wrong turn, Sethran Kada awakens in a far-flung galaxy with an alien aboard his ship. Her people are in danger — and when Sethran discovers the ruling Commonwealth’s deadly invasion plot, he flies into rebel territory with no plan but to stay alive and save a species.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "After a wrong turn, Sethran Kada awakens in a far-flung galaxy with an alien aboard his ship. Her people are in danger — and when Sethran discovers the ruling Commonwealth’s deadly invasion plot, he flies into rebel territory with no plan but to stay alive and save a species.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "After a wrong turn, Sethran Kada awakens in a far-flung galaxy with an alien aboard his ship. Her people are in danger — and when Sethran discovers the ruling Commonwealth’s deadly invasion plot, he flies into rebel territory with no plan but to stay alive and save a species.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1782136267/pro_pbid_18786.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1782136267/pro_pbid_18786.jpg",
-      "source_url": "https://www.bookbub.com/books/quantum-tangle-by-chris-reher",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/quantum-tangle-by-chris-reher"
         }
       ],
       "sales": ""

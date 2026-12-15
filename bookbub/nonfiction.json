@@ -2,11 +2,41 @@
   "source": "BookBub Deals",
   "slug": "nonfiction",
   "category": "BookBub: General Nonfiction",
-  "updated_at": "2026-12-14T00:19:23.494097+00:00",
+  "updated_at": "2026-12-15T05:53:30.843283+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Lost States",
+      "author": "Michael J. Trinklein",
+      "authors": "Michael J. Trinklein",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "“A fascinating, funny book” ( The New Yorker ): We hardly talk about them today, but why didn’t proposed states like West Florida, Texlahoma, and Transylvania become reality? Learn what school left out in this read that’s “recommended for history, geography, and general trivia buffs” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "“A fascinating, funny book” ( The New Yorker ): We hardly talk about them today, but why didn’t proposed states like West Florida, Texlahoma, and Transylvania become reality? Learn what school left out in this read that’s “recommended for history, geography, and general trivia buffs” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "“A fascinating, funny book” ( The New Yorker ): We hardly talk about them today, but why didn’t proposed states like West Florida, Texlahoma, and Transylvania become reality? Learn what school left out in this read that’s “recommended for history, geography, and general trivia buffs” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796151926/pro_pbid_1043696.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796151926/pro_pbid_1043696.jpg",
+      "source_url": "https://www.bookbub.com/books/lost-states-by-michael-j-trinklein",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/lost-states-by-michael-j-trinklein"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +65,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -256,9 +286,9 @@
       "authors": "Arthur Herman",
       "publisher": "$2.99 (was $9.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "This “lively and informative” New York Times bestseller ( Library Journal ) chronicles the history of Scotland and its role in the making of our world today. “Herman’s book tells an exciting story with gusto… Its range and narrative verve make it an entertaining and illuminating read” ( The Sunday Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This “lively and informative” New York Times bestseller ( Library Journal ) chronicles the history of Scotland and its role in the making of our world today. “Herman’s book tells an exciting story with gusto… Its range and narrative verve make it an entertaining and illuminating read” ( The Sunday Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This “lively and informative” New York Times bestseller ( Library Journal ) chronicles the history of Scotland and its role in the making of our world today. “Herman’s book tells an exciting story with gusto… Its range and narrative verve make it an entertaining and illuminating read” ( The Sunday Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This “lively and informative” New York Times bestseller ( Library Journal ) chronicles the history of Scotland and its role in the making of our world today. “Herman’s book tells an exciting story with gusto… Its range and narrative verve make it an entertaining and illuminating read” ( The Sunday Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "This “lively and informative” New York Times bestseller ( Library Journal ) chronicles the history of Scotland and its role in the making of our world today. “Herman’s book tells an exciting story with gusto… Its range and narrative verve make it an entertaining and illuminating read” ( The Sunday Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "This “lively and informative” New York Times bestseller ( Library Journal ) chronicles the history of Scotland and its role in the making of our world today. “Herman’s book tells an exciting story with gusto… Its range and narrative verve make it an entertaining and illuminating read” ( The Sunday Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -270,36 +300,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/how-the-scots-invented-the-modern-world-by-arthur-herman"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Puzzler",
-      "author": "A.J. Jacobs, Greg Pliska",
-      "authors": "A.J. Jacobs, Greg Pliska",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "Do you love crossword puzzles, Wordle, or sudoku? In this “ridiculously entertaining” book ( Booklist ), a New York Times bestselling author breaks down the enduring power of puzzles and examines what they do for our brains. “Weirdly fascinating… A romp, both fun and funny” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Do you love crossword puzzles, Wordle, or sudoku? In this “ridiculously entertaining” book ( Booklist ), a New York Times bestselling author breaks down the enduring power of puzzles and examines what they do for our brains. “Weirdly fascinating… A romp, both fun and funny” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Do you love crossword puzzles, Wordle, or sudoku? In this “ridiculously entertaining” book ( Booklist ), a New York Times bestselling author breaks down the enduring power of puzzles and examines what they do for our brains. “Weirdly fascinating… A romp, both fun and funny” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795610578/pro_pbid_4900274.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795610578/pro_pbid_4900274.jpg",
-      "source_url": "https://www.bookbub.com/books/the-puzzler-by-a-j-jacobs-and-greg-pliska",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-puzzler-by-a-j-jacobs-and-greg-pliska"
         }
       ],
       "sales": ""
@@ -341,44 +341,14 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Moonwalking with Einstein",
-      "author": "Joshua Foer",
-      "authors": "Joshua Foer",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "“A terrific book” ( New Scientist ) with over 27,400 five-star Goodreads ratings: This New York Times bestseller shares the results of a yearlong search for memory mastery. “If you want to understand how we remember, and how we can all learn to remember better, then read this book” ( New York Times bestselling author Jonah Lehrer).\n\nAvailable on: Amazon",
-      "summary": "“A terrific book” ( New Scientist ) with over 27,400 five-star Goodreads ratings: This New York Times bestseller shares the results of a yearlong search for memory mastery. “If you want to understand how we remember, and how we can all learn to remember better, then read this book” ( New York Times bestselling author Jonah Lehrer).\n\nAvailable on: Amazon",
-      "blurb": "“A terrific book” ( New Scientist ) with over 27,400 five-star Goodreads ratings: This New York Times bestseller shares the results of a yearlong search for memory mastery. “If you want to understand how we remember, and how we can all learn to remember better, then read this book” ( New York Times bestselling author Jonah Lehrer).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063278/pro_pbid_1031382.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063278/pro_pbid_1031382.jpg",
-      "source_url": "https://www.bookbub.com/books/moonwalking-with-einstein-by-joshua-foer",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/moonwalking-with-einstein-by-joshua-foer"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "The Road to Character",
       "author": "David Brooks",
       "authors": "David Brooks",
       "publisher": "$1.99 (was $7.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "A #1 New York Times bestseller hailed as “a vital, uplifting read” ( Publishers Weekly ): A New York Times columnist shares his thoughts on resisting the worst of our natures to become more kind and honest. “Original and eye-opening” ( USA Today ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A #1 New York Times bestseller hailed as “a vital, uplifting read” ( Publishers Weekly ): A New York Times columnist shares his thoughts on resisting the worst of our natures to become more kind and honest. “Original and eye-opening” ( USA Today ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A #1 New York Times bestseller hailed as “a vital, uplifting read” ( Publishers Weekly ): A New York Times columnist shares his thoughts on resisting the worst of our natures to become more kind and honest. “Original and eye-opening” ( USA Today ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A #1 New York Times bestseller hailed as “a vital, uplifting read” ( Publishers Weekly ): A New York Times columnist shares his thoughts on resisting the worst of our natures to become more kind and honest. “Original and eye-opening” ( USA Today ).\n\nAvailable on: Amazon",
+      "summary": "A #1 New York Times bestseller hailed as “a vital, uplifting read” ( Publishers Weekly ): A New York Times columnist shares his thoughts on resisting the worst of our natures to become more kind and honest. “Original and eye-opening” ( USA Today ).\n\nAvailable on: Amazon",
+      "blurb": "A #1 New York Times bestseller hailed as “a vital, uplifting read” ( Publishers Weekly ): A New York Times columnist shares his thoughts on resisting the worst of our natures to become more kind and honest. “Original and eye-opening” ( USA Today ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -395,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -616,9 +586,9 @@
       "authors": "Rob Eastaway",
       "publisher": "$1.99 (was $19.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "Discover Shakespeare anew in this book that focuses on the math in the Bard’s plays, from one of Galileo’s discoveries in Cymbeline to division in Romeo and Juliet . “An entertaining look at what really counts in the tragedies, comedies, and histories” ( Boston Herald ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Discover Shakespeare anew in this book that focuses on the math in the Bard’s plays, from one of Galileo’s discoveries in Cymbeline to division in Romeo and Juliet . “An entertaining look at what really counts in the tragedies, comedies, and histories” ( Boston Herald ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Discover Shakespeare anew in this book that focuses on the math in the Bard’s plays, from one of Galileo’s discoveries in Cymbeline to division in Romeo and Juliet . “An entertaining look at what really counts in the tragedies, comedies, and histories” ( Boston Herald ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Discover Shakespeare anew in this book that focuses on the math in the Bard’s plays, from one of Galileo’s discoveries in Cymbeline to division in Romeo and Juliet . “An entertaining look at what really counts in the tragedies, comedies, and histories” ( Boston Herald ).\n\nAvailable on: Amazon",
+      "summary": "Discover Shakespeare anew in this book that focuses on the math in the Bard’s plays, from one of Galileo’s discoveries in Cymbeline to division in Romeo and Juliet . “An entertaining look at what really counts in the tragedies, comedies, and histories” ( Boston Herald ).\n\nAvailable on: Amazon",
+      "blurb": "Discover Shakespeare anew in this book that focuses on the math in the Bard’s plays, from one of Galileo’s discoveries in Cymbeline to division in Romeo and Juliet . “An entertaining look at what really counts in the tragedies, comedies, and histories” ( Boston Herald ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -635,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -690,36 +660,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-places-in-between-by-rory-stewart"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Looking for Spinoza",
-      "author": "Antonio Damasio",
-      "authors": "Antonio Damasio",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "From a renowned neuroscientist: This “electrifying” book ( Booklist starred review) is a fascinating exploration of the neurobiology behind human emotions. “Exceptionally engaging and profoundly gratifying” ( Nature ).\n\nAvailable on: Amazon",
-      "summary": "From a renowned neuroscientist: This “electrifying” book ( Booklist starred review) is a fascinating exploration of the neurobiology behind human emotions. “Exceptionally engaging and profoundly gratifying” ( Nature ).\n\nAvailable on: Amazon",
-      "blurb": "From a renowned neuroscientist: This “electrifying” book ( Booklist starred review) is a fascinating exploration of the neurobiology behind human emotions. “Exceptionally engaging and profoundly gratifying” ( Nature ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792166006/pro_pbid_394601.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792166006/pro_pbid_394601.jpg",
-      "source_url": "https://www.bookbub.com/books/looking-for-spinoza-by-antonio-damasio",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/looking-for-spinoza-by-antonio-damasio"
         }
       ],
       "sales": ""

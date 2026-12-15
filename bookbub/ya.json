@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "ya",
   "category": "BookBub: Teen & Young Adult",
-  "updated_at": "2026-12-14T00:19:23.494097+00:00",
+  "updated_at": "2026-12-15T05:53:30.843283+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Wrong Number, Right Guy",
+      "author": "Tyler Young",
+      "authors": "Tyler Young",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "Shy artist Eli prefers to keep his feelings and talent hidden — but when a wrong number sparks an anonymous yet unforgettable text conversation with charming athlete Nico, unlikely sparks fly. Can Nico convince Eli to submit to the school’s art showcase… and listen to his heart? An engaging 2026 release.\n\nAvailable on: Amazon",
+      "summary": "Shy artist Eli prefers to keep his feelings and talent hidden — but when a wrong number sparks an anonymous yet unforgettable text conversation with charming athlete Nico, unlikely sparks fly. Can Nico convince Eli to submit to the school’s art showcase… and listen to his heart? An engaging 2026 release.\n\nAvailable on: Amazon",
+      "blurb": "Shy artist Eli prefers to keep his feelings and talent hidden — but when a wrong number sparks an anonymous yet unforgettable text conversation with charming athlete Nico, unlikely sparks fly. Can Nico convince Eli to submit to the school’s art showcase… and listen to his heart? An engaging 2026 release.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1772248134/pro_pbid_7047103.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1772248134/pro_pbid_7047103.jpg",
+      "source_url": "https://www.bookbub.com/books/wrong-number-right-guy-by-tyler-young",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/wrong-number-right-guy-by-tyler-young"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Stealing Snow",
+      "author": "Danielle Paige",
+      "authors": "Danielle Paige",
+      "publisher": "$1.99 (was $12.39)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "“A magical, exciting adventure full of secrets, thieves, and witches, with a unique, fresh twist on an old legend” (Jennifer L. Armentrout): After years in a psychiatric hospital, Snow breaks free — and must decide who she can trust… “Hauntingly beautiful and dangerously seductive” (Kass Morgan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "“A magical, exciting adventure full of secrets, thieves, and witches, with a unique, fresh twist on an old legend” (Jennifer L. Armentrout): After years in a psychiatric hospital, Snow breaks free — and must decide who she can trust… “Hauntingly beautiful and dangerously seductive” (Kass Morgan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "“A magical, exciting adventure full of secrets, thieves, and witches, with a unique, fresh twist on an old legend” (Jennifer L. Armentrout): After years in a psychiatric hospital, Snow breaks free — and must decide who she can trust… “Hauntingly beautiful and dangerously seductive” (Kass Morgan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796653950/pro_pbid_3632591.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796653950/pro_pbid_3632591.jpg",
+      "source_url": "https://www.bookbub.com/books/stealing-snow-by-danielle-paige-2019-02-01",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/stealing-snow-by-danielle-paige-2019-02-01"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Pages of Time",
+      "author": "Damian Knight",
+      "authors": "Damian Knight",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "After a shocking tragedy leaves 16-year-old Sam in a coma, he wakes up with a strange new condition that sends him forward and backward in time. Can Sam learn to wield his new ability — and use it to prevent further destruction? An exciting time travel adventure!\n\nAvailable on: Amazon",
+      "summary": "After a shocking tragedy leaves 16-year-old Sam in a coma, he wakes up with a strange new condition that sends him forward and backward in time. Can Sam learn to wield his new ability — and use it to prevent further destruction? An exciting time travel adventure!\n\nAvailable on: Amazon",
+      "blurb": "After a shocking tragedy leaves 16-year-old Sam in a coma, he wakes up with a strange new condition that sends him forward and backward in time. Can Sam learn to wield his new ability — and use it to prevent further destruction? An exciting time travel adventure!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796209421/pro_pbid_3618654.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796209421/pro_pbid_3618654.jpg",
+      "source_url": "https://www.bookbub.com/books/the-pages-of-time-by-damian-knight",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-pages-of-time-by-damian-knight"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Journeys",
+      "author": "Jeanne Roland",
+      "authors": "Jeanne Roland",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "In 14th-century Ardennes, 15-year-old Marieke defies convention to enter the all-male archers’ guild at St. Sebastian disguised as a boy. There, she faces shifting politics, unforeseen barriers, and a blossoming romance in her hunt for the truth about her father’s death.\n\nAvailable on: Amazon",
+      "summary": "In 14th-century Ardennes, 15-year-old Marieke defies convention to enter the all-male archers’ guild at St. Sebastian disguised as a boy. There, she faces shifting politics, unforeseen barriers, and a blossoming romance in her hunt for the truth about her father’s death.\n\nAvailable on: Amazon",
+      "blurb": "In 14th-century Ardennes, 15-year-old Marieke defies convention to enter the all-male archers’ guild at St. Sebastian disguised as a boy. There, she faces shifting politics, unforeseen barriers, and a blossoming romance in her hunt for the truth about her father’s death.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743264062/pro_pbid_4962156.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743264062/pro_pbid_4962156.jpg",
+      "source_url": "https://www.bookbub.com/books/journeys-by-jeanne-roland",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/journeys-by-jeanne-roland"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Timecaster Chronicles: Volume One",
-      "author": "R.L. Perez",
-      "authors": "R.L. Perez",
-      "publisher": "$0.99 (was $9.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "After getting sucked into a time portal, Brielle wakes up in 18th-century Spain — where she makes enemies with a group of demons led by infuriating vampire Leo. But when her dark magic connects her to Lilith, the queen of the Underworld, Brielle must turn to Leo for help… A mesmerizing box set!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "After getting sucked into a time portal, Brielle wakes up in 18th-century Spain — where she makes enemies with a group of demons led by infuriating vampire Leo. But when her dark magic connects her to Lilith, the queen of the Underworld, Brielle must turn to Leo for help… A mesmerizing box set!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "After getting sucked into a time portal, Brielle wakes up in 18th-century Spain — where she makes enemies with a group of demons led by infuriating vampire Leo. But when her dark magic connects her to Lilith, the queen of the Underworld, Brielle must turn to Leo for help… A mesmerizing box set!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795124575/pro_pbid_4814978.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795124575/pro_pbid_4814978.jpg",
-      "source_url": "https://www.bookbub.com/books/timecaster-chronicles-volume-one-by-r-l-perez",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/timecaster-chronicles-volume-one-by-r-l-perez"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,38 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Timecaster Chronicles: Volume One",
+      "author": "R.L. Perez",
+      "authors": "R.L. Perez",
+      "publisher": "$0.99 (was $9.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "After getting sucked into a time portal, Brielle wakes up in 18th-century Spain — where she makes enemies with a group of demons led by infuriating vampire Leo. But when her dark magic connects her to Lilith, the queen of the Underworld, Brielle must turn to Leo for help… A mesmerizing box set!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "After getting sucked into a time portal, Brielle wakes up in 18th-century Spain — where she makes enemies with a group of demons led by infuriating vampire Leo. But when her dark magic connects her to Lilith, the queen of the Underworld, Brielle must turn to Leo for help… A mesmerizing box set!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "After getting sucked into a time portal, Brielle wakes up in 18th-century Spain — where she makes enemies with a group of demons led by infuriating vampire Leo. But when her dark magic connects her to Lilith, the queen of the Underworld, Brielle must turn to Leo for help… A mesmerizing box set!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795124575/pro_pbid_4814978.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795124575/pro_pbid_4814978.jpg",
+      "source_url": "https://www.bookbub.com/books/timecaster-chronicles-volume-one-by-r-l-perez",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/timecaster-chronicles-volume-one-by-r-l-perez"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -256,9 +376,9 @@
       "authors": "Karen M. McManus",
       "publisher": "$1.99 (was $5.99)",
       "category": "BookBub: Teen & Young Adult",
-      "description": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -275,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1140,126 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-kerrigan-kids-box-set-books-1-3-by-w-j-may"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 39,
-      "rank_str": "39",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Bloodless Assassin",
-      "author": "Celine Jeanjean",
-      "authors": "Celine Jeanjean",
-      "publisher": "Free! (was $6.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "To survive, Rory has honed herself into a clever pickpocket — but she has bigger dreams for herself. And when she learns an assassin’s secret, she blackmails him into teaching her to swordfight… This riveting fantasy is first in a series!\n\nAvailable on: Google, Kobo",
-      "summary": "To survive, Rory has honed herself into a clever pickpocket — but she has bigger dreams for herself. And when she learns an assassin’s secret, she blackmails him into teaching her to swordfight… This riveting fantasy is first in a series!\n\nAvailable on: Google, Kobo",
-      "blurb": "To survive, Rory has honed herself into a clever pickpocket — but she has bigger dreams for herself. And when she learns an assassin’s secret, she blackmails him into teaching her to swordfight… This riveting fantasy is first in a series!\n\nAvailable on: Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1762979169/pro_pbid_2381213.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1762979169/pro_pbid_2381213.jpg",
-      "source_url": "https://www.bookbub.com/books/the-bloodless-assassin-by-celine-jeanjean",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-bloodless-assassin-by-celine-jeanjean"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Healer’s Prophecy",
-      "author": "Karoline Ettinger",
-      "authors": "Karoline Ettinger",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "A dark fairy king plays a dangerous game, and 15-year-old Alina will be the one who either saves or dooms the realm in this enchanting novel that’s first in a trilogy!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A dark fairy king plays a dangerous game, and 15-year-old Alina will be the one who either saves or dooms the realm in this enchanting novel that’s first in a trilogy!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A dark fairy king plays a dangerous game, and 15-year-old Alina will be the one who either saves or dooms the realm in this enchanting novel that’s first in a trilogy!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760539830/pro_pbid_6377070.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760539830/pro_pbid_6377070.jpg",
-      "source_url": "https://www.bookbub.com/books/a-healer-s-prophecy-by-karoline-ettinger",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-healer-s-prophecy-by-karoline-ettinger"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Beginning’s End Box Set: Books 1–3",
-      "author": "W.J. May",
-      "authors": "W.J. May",
-      "publisher": "Free! (was $7.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "A gripping box set that takes place in an Arthurian-inspired world: After her village is attacked by a dragon, Kiera sets off alone in search of help. With the realm under threat, can she and her newfound friends create an alliance powerful enough to defeat the looming darkness?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A gripping box set that takes place in an Arthurian-inspired world: After her village is attacked by a dragon, Kiera sets off alone in search of help. With the realm under threat, can she and her newfound friends create an alliance powerful enough to defeat the looming darkness?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A gripping box set that takes place in an Arthurian-inspired world: After her village is attacked by a dragon, Kiera sets off alone in search of help. With the realm under threat, can she and her newfound friends create an alliance powerful enough to defeat the looming darkness?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1756223998/pro_pbid_5683969.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1756223998/pro_pbid_5683969.jpg",
-      "source_url": "https://www.bookbub.com/books/beginning-s-end-box-set-books-1-3-by-w-j-may",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/beginning-s-end-box-set-books-1-3-by-w-j-may"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "We Own the Sky",
-      "author": "Sara Crawford",
-      "authors": "Sara Crawford",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "An enchanting fantasy that’s first in a series! When teenage Sylvia meets a Muse named Vincent, he helps her unleash her musical creativity — and she finds herself falling in love. But the return of old Greek Muses threatens a war she might not survive…\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "An enchanting fantasy that’s first in a series! When teenage Sylvia meets a Muse named Vincent, he helps her unleash her musical creativity — and she finds herself falling in love. But the return of old Greek Muses threatens a war she might not survive…\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "An enchanting fantasy that’s first in a series! When teenage Sylvia meets a Muse named Vincent, he helps her unleash her musical creativity — and she finds herself falling in love. But the return of old Greek Muses threatens a war she might not survive…\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1755739931/pro_pbid_3971829.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1755739931/pro_pbid_3971829.jpg",
-      "source_url": "https://www.bookbub.com/books/we-own-the-sky-by-sara-crawford",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/we-own-the-sky-by-sara-crawford"
         }
       ],
       "sales": ""
