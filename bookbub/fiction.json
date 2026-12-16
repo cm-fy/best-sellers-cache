@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "fiction",
   "category": "BookBub: Literary Fiction",
-  "updated_at": "2026-12-15T05:53:30.843283+00:00",
+  "updated_at": "2026-12-16T04:00:03.543044+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Mrs. Dalloway",
+      "author": "Virginia Woolf",
+      "authors": "Virginia Woolf",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "“One of the most moving, revolutionary artworks of the 20th century” (Pulitzer Prize–winning author Michael Cunningham): One June day in the life of Mrs. Clarissa Dalloway begins ordinarily — and ends with a man’s death. “A standout work in a standout career” ( Literary Hub ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“One of the most moving, revolutionary artworks of the 20th century” (Pulitzer Prize–winning author Michael Cunningham): One June day in the life of Mrs. Clarissa Dalloway begins ordinarily — and ends with a man’s death. “A standout work in a standout career” ( Literary Hub ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“One of the most moving, revolutionary artworks of the 20th century” (Pulitzer Prize–winning author Michael Cunningham): One June day in the life of Mrs. Clarissa Dalloway begins ordinarily — and ends with a man’s death. “A standout work in a standout career” ( Literary Hub ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796939751/pro_pbid_6424962.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796939751/pro_pbid_6424962.jpg",
+      "source_url": "https://www.bookbub.com/books/mrs-dalloway-by-virginia-woolf-2024-12-31",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/mrs-dalloway-by-virginia-woolf-2024-12-31"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Mars Room",
+      "author": "Rachel Kushner",
+      "authors": "Rachel Kushner",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "This “page-turner” from “one of the most gifted novelists of her generation” ( The New York Times Book Review ) follows a young woman as she adjusts to life in a California prison. A New York Times bestseller and Booker Prize finalist that’s “surprisingly luminous” ( The Wall Street Journal ) and “nearly flawless” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “page-turner” from “one of the most gifted novelists of her generation” ( The New York Times Book Review ) follows a young woman as she adjusts to life in a California prison. A New York Times bestseller and Booker Prize finalist that’s “surprisingly luminous” ( The Wall Street Journal ) and “nearly flawless” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “page-turner” from “one of the most gifted novelists of her generation” ( The New York Times Book Review ) follows a young woman as she adjusts to life in a California prison. A New York Times bestseller and Booker Prize finalist that’s “surprisingly luminous” ( The Wall Street Journal ) and “nearly flawless” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796939827/pro_pbid_4064801.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796939827/pro_pbid_4064801.jpg",
+      "source_url": "https://www.bookbub.com/books/the-mars-room-by-rachel-kushner",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-mars-room-by-rachel-kushner"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Run",
+      "author": "Ann Patchett",
+      "authors": "Ann Patchett",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "From the author of Tom Lake comes a “luminous” New York Times bestseller ( Booklist ) hailed as “engaging, surprising, provocative” ( The Washington Post ). During a New England blizzard, a shocking accident sets a widower and his two sons on an unexpected course. “Makes the reader sad to come to the last page” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the author of Tom Lake comes a “luminous” New York Times bestseller ( Booklist ) hailed as “engaging, surprising, provocative” ( The Washington Post ). During a New England blizzard, a shocking accident sets a widower and his two sons on an unexpected course. “Makes the reader sad to come to the last page” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the author of Tom Lake comes a “luminous” New York Times bestseller ( Booklist ) hailed as “engaging, surprising, provocative” ( The Washington Post ). During a New England blizzard, a shocking accident sets a widower and his two sons on an unexpected course. “Makes the reader sad to come to the last page” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794256261/pro_pbid_258289.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794256261/pro_pbid_258289.jpg",
+      "source_url": "https://www.bookbub.com/books/run-by-ann-patchett",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/run-by-ann-patchett"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "A Deeper Love Inside",
+      "author": "Sister Souljah",
+      "authors": "Sister Souljah",
+      "publisher": "$2.99 (was $8.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "After Porsche Santiaga’s wealthy family falls apart, she refuses to accept her new life in foster care — and she’ll fight tooth and nail to reclaim her birthright. Moving and unforgettable, this New York Times bestselling novel “reads more like a memoir than fiction” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "After Porsche Santiaga’s wealthy family falls apart, she refuses to accept her new life in foster care — and she’ll fight tooth and nail to reclaim her birthright. Moving and unforgettable, this New York Times bestselling novel “reads more like a memoir than fiction” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "After Porsche Santiaga’s wealthy family falls apart, she refuses to accept her new life in foster care — and she’ll fight tooth and nail to reclaim her birthright. Moving and unforgettable, this New York Times bestselling novel “reads more like a memoir than fiction” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796939871/pro_pbid_550312.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796939871/pro_pbid_550312.jpg",
+      "source_url": "https://www.bookbub.com/books/a-deeper-love-inside-by-sister-souljah",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/a-deeper-love-inside-by-sister-souljah"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,38 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Zero Stars, Do Not Recommend",
-      "author": "MJ Wassmer",
-      "authors": "MJ Wassmer",
-      "publisher": "$1.99 (was $7.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "The White Lotus meets the apocalypse in this “must-read” caper that “keeps readers eagerly turning the pages” ( Booklist ). A glamorous vacation at an island resort goes wrong when the world is suddenly plunged into darkness! “Five Stars, Would Recommend” (Grady Hendrix, author of How to Sell a Haunted House ).\n\nAvailable on: Amazon, Barnes & Noble",
-      "summary": "The White Lotus meets the apocalypse in this “must-read” caper that “keeps readers eagerly turning the pages” ( Booklist ). A glamorous vacation at an island resort goes wrong when the world is suddenly plunged into darkness! “Five Stars, Would Recommend” (Grady Hendrix, author of How to Sell a Haunted House ).\n\nAvailable on: Amazon, Barnes & Noble",
-      "blurb": "The White Lotus meets the apocalypse in this “must-read” caper that “keeps readers eagerly turning the pages” ( Booklist ). A glamorous vacation at an island resort goes wrong when the world is suddenly plunged into darkness! “Five Stars, Would Recommend” (Grady Hendrix, author of How to Sell a Haunted House ).\n\nAvailable on: Amazon, Barnes & Noble",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742242852/pro_pbid_5861920.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742242852/pro_pbid_5861920.jpg",
-      "source_url": "https://www.bookbub.com/books/zero-stars-do-not-recommend-by-mj-wassmer-2024-08-07",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/zero-stars-do-not-recommend-by-mj-wassmer-2024-08-07"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -136,9 +226,9 @@
       "authors": "Gordon Merrick",
       "publisher": "$0.99 (was $6.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "A New York Times bestselling love story: If Charlie Mills can keep his wealthy grandmother happy, he’ll be set for life. But when he meets Peter Martin one summer, he must face the ultimate question: Could he throw it all away for love?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "A New York Times bestselling love story: If Charlie Mills can keep his wealthy grandmother happy, he’ll be set for life. But when he meets Peter Martin one summer, he must face the ultimate question: Could he throw it all away for love?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "A New York Times bestselling love story: If Charlie Mills can keep his wealthy grandmother happy, he’ll be set for life. But when he meets Peter Martin one summer, he must face the ultimate question: Could he throw it all away for love?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "description": "A New York Times bestselling love story: If Charlie Mills can keep his wealthy grandmother happy, he’ll be set for life. But when he meets Peter Martin one summer, he must face the ultimate question: Could he throw it all away for love?\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "A New York Times bestselling love story: If Charlie Mills can keep his wealthy grandmother happy, he’ll be set for life. But when he meets Peter Martin one summer, he must face the ultimate question: Could he throw it all away for love?\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "A New York Times bestselling love story: If Charlie Mills can keep his wealthy grandmother happy, he’ll be set for life. But when he meets Peter Martin one summer, he must face the ultimate question: Could he throw it all away for love?\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,68 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Pet",
-      "author": "Catherine Chidgey",
-      "authors": "Catherine Chidgey",
-      "publisher": "$1.99 (was $13.79)",
-      "category": "BookBub: Literary Fiction",
-      "description": "“Lovers of The Prime of Miss Jean Brodie and Donna Tartt’s The Secret History will want to read this compelling novel” ( Booklist ). In this Washington Post and New Yorker Best Book of 2023 hailed as a “revelation” ( Library Journal ), Justine and her classmates fall under the spell of a charming new teacher.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Lovers of The Prime of Miss Jean Brodie and Donna Tartt’s The Secret History will want to read this compelling novel” ( Booklist ). In this Washington Post and New Yorker Best Book of 2023 hailed as a “revelation” ( Library Journal ), Justine and her classmates fall under the spell of a charming new teacher.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Lovers of The Prime of Miss Jean Brodie and Donna Tartt’s The Secret History will want to read this compelling novel” ( Booklist ). In this Washington Post and New Yorker Best Book of 2023 hailed as a “revelation” ( Library Journal ), Justine and her classmates fall under the spell of a charming new teacher.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938969/pro_pbid_7106812.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938969/pro_pbid_7106812.jpg",
-      "source_url": "https://www.bookbub.com/books/pet-by-catherine-chidgey",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/pet-by-catherine-chidgey"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Coleman Hill",
-      "author": "Kim Coleman Foote",
-      "authors": "Kim Coleman Foote",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon",
-      "summary": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon",
-      "blurb": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938923/pro_pbid_5809408.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938923/pro_pbid_5809408.jpg",
-      "source_url": "https://www.bookbub.com/books/coleman-hill-by-kim-coleman-foote",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/coleman-hill-by-kim-coleman-foote"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +305,68 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 11,
+      "rank_str": "11",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Pet",
+      "author": "Catherine Chidgey",
+      "authors": "Catherine Chidgey",
+      "publisher": "$1.99 (was $13.79)",
+      "category": "BookBub: Literary Fiction",
+      "description": "“Lovers of The Prime of Miss Jean Brodie and Donna Tartt’s The Secret History will want to read this compelling novel” ( Booklist ). In this Washington Post and New Yorker Best Book of 2023 hailed as a “revelation” ( Library Journal ), Justine and her classmates fall under the spell of a charming new teacher.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Lovers of The Prime of Miss Jean Brodie and Donna Tartt’s The Secret History will want to read this compelling novel” ( Booklist ). In this Washington Post and New Yorker Best Book of 2023 hailed as a “revelation” ( Library Journal ), Justine and her classmates fall under the spell of a charming new teacher.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Lovers of The Prime of Miss Jean Brodie and Donna Tartt’s The Secret History will want to read this compelling novel” ( Booklist ). In this Washington Post and New Yorker Best Book of 2023 hailed as a “revelation” ( Library Journal ), Justine and her classmates fall under the spell of a charming new teacher.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938969/pro_pbid_7106812.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938969/pro_pbid_7106812.jpg",
+      "source_url": "https://www.bookbub.com/books/pet-by-catherine-chidgey",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/pet-by-catherine-chidgey"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 12,
+      "rank_str": "12",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Coleman Hill",
+      "author": "Kim Coleman Foote",
+      "authors": "Kim Coleman Foote",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon",
+      "summary": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon",
+      "blurb": "An “epic, beautiful” saga (Andrew Sean Greer): As Celia and Lucy, widows and friends from girlhood, lean on each other to raise their children, one impulsive act may tear them apart… “Once in a while, a writer comes along with a brilliance that stops the breath. Kim Coleman Foote is that writer” ( New York Times bestselling author Jacqueline Woodson).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938923/pro_pbid_5809408.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796938923/pro_pbid_5809408.jpg",
+      "source_url": "https://www.bookbub.com/books/coleman-hill-by-kim-coleman-foote",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/coleman-hill-by-kim-coleman-foote"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,38 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Dream State",
-      "author": "Eric Puchner",
-      "authors": "Eric Puchner",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403605/pro_pbid_6113932.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403605/pro_pbid_6113932.jpg",
-      "source_url": "https://www.bookbub.com/books/dream-state-by-eric-puchner",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/dream-state-by-eric-puchner"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,38 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Dream State",
+      "author": "Eric Puchner",
+      "authors": "Eric Puchner",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403605/pro_pbid_6113932.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403605/pro_pbid_6113932.jpg",
+      "source_url": "https://www.bookbub.com/books/dream-state-by-eric-puchner",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/dream-state-by-eric-puchner"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,38 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Love Elixir of Augusta Stern",
-      "author": "Lynda Cohen Loigman",
-      "authors": "Lynda Cohen Loigman",
-      "publisher": "$2.99 (was $11.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "This “sparkling… must-read” (Shelby Van Pelt, author of Remarkably Bright Creatures ) is “the happiest I have felt in years inside the world of a book” (Natalie Jenner)! On the verge of turning 80, Augusta Stern is starting a new life in a Florida senior community when a familiar face from her past unexpectedly reappears.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This “sparkling… must-read” (Shelby Van Pelt, author of Remarkably Bright Creatures ) is “the happiest I have felt in years inside the world of a book” (Natalie Jenner)! On the verge of turning 80, Augusta Stern is starting a new life in a Florida senior community when a familiar face from her past unexpectedly reappears.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This “sparkling… must-read” (Shelby Van Pelt, author of Remarkably Bright Creatures ) is “the happiest I have felt in years inside the world of a book” (Natalie Jenner)! On the verge of turning 80, Augusta Stern is starting a new life in a Florida senior community when a familiar face from her past unexpectedly reappears.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796140192/pro_pbid_5908575.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796140192/pro_pbid_5908575.jpg",
-      "source_url": "https://www.bookbub.com/books/the-love-elixir-of-augusta-stern-by-lynda-cohen-loigman",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-love-elixir-of-augusta-stern-by-lynda-cohen-loigman"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -616,9 +676,9 @@
       "authors": "Colleen Oakley",
       "publisher": "$1.99 (was $7.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon",
+      "summary": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon",
+      "blurb": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -635,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,38 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Remains of the Day",
-      "author": "Kazuo Ishiguro",
-      "authors": "Kazuo Ishiguro",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon",
-      "summary": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon",
-      "blurb": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796064179/pro_pbid_954090.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796064179/pro_pbid_954090.jpg",
-      "source_url": "https://www.bookbub.com/books/the-remains-of-the-day-by-kazuo-ishiguro-2019-03-24",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-remains-of-the-day-by-kazuo-ishiguro-2019-03-24"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -720,36 +750,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/songs-in-ordinary-time-by-mary-mcgarry-morris-2018-12-14"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Christmas at The New Yorker",
-      "author": "The New Yorker Magazine",
-      "authors": "The New Yorker Magazine",
-      "publisher": "$1.99 (was $6.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "This “whimsically delicious collection” ( Entertainment Weekly ) plumbs 75 years of The New Yorker ’s best Christmas stories, poems, and art from legends like John Updike, Vladimir Nabokov, and Charles Addams! “A timeless gift of fine literature that is destined to last beyond the holiday season” ( Booklist ).\n\nAvailable on: Amazon",
-      "summary": "This “whimsically delicious collection” ( Entertainment Weekly ) plumbs 75 years of The New Yorker ’s best Christmas stories, poems, and art from legends like John Updike, Vladimir Nabokov, and Charles Addams! “A timeless gift of fine literature that is destined to last beyond the holiday season” ( Booklist ).\n\nAvailable on: Amazon",
-      "blurb": "This “whimsically delicious collection” ( Entertainment Weekly ) plumbs 75 years of The New Yorker ’s best Christmas stories, poems, and art from legends like John Updike, Vladimir Nabokov, and Charles Addams! “A timeless gift of fine literature that is destined to last beyond the holiday season” ( Booklist ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658016/pro_pbid_1047119.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658016/pro_pbid_1047119.jpg",
-      "source_url": "https://www.bookbub.com/books/christmas-at-the-new-yorker-by-the-new-yorker-magazine",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/christmas-at-the-new-yorker-by-the-new-yorker-magazine"
         }
       ],
       "sales": ""
@@ -1036,9 +1036,9 @@
       "authors": "Tim Winton",
       "publisher": "$1.99 (was $12.96)",
       "category": "BookBub: Literary Fiction",
-      "description": "“One of those rare novels that warm the heart, as well as spark the imagination” ( Kirkus Reviews ): Two very different families — the libertine Pickles and God-fearing Lambs — are forced to live in one ramshackle mansion together. “Nothing short of magnificent” ( Time Out ), with over 11,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "“One of those rare novels that warm the heart, as well as spark the imagination” ( Kirkus Reviews ): Two very different families — the libertine Pickles and God-fearing Lambs — are forced to live in one ramshackle mansion together. “Nothing short of magnificent” ( Time Out ), with over 11,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "“One of those rare novels that warm the heart, as well as spark the imagination” ( Kirkus Reviews ): Two very different families — the libertine Pickles and God-fearing Lambs — are forced to live in one ramshackle mansion together. “Nothing short of magnificent” ( Time Out ), with over 11,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "description": "“One of those rare novels that warm the heart, as well as spark the imagination” ( Kirkus Reviews ): Two very different families — the libertine Pickles and God-fearing Lambs — are forced to live in one ramshackle mansion together. “Nothing short of magnificent” ( Time Out ), with over 11,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "“One of those rare novels that warm the heart, as well as spark the imagination” ( Kirkus Reviews ): Two very different families — the libertine Pickles and God-fearing Lambs — are forced to live in one ramshackle mansion together. “Nothing short of magnificent” ( Time Out ), with over 11,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "“One of those rare novels that warm the heart, as well as spark the imagination” ( Kirkus Reviews ): Two very different families — the libertine Pickles and God-fearing Lambs — are forced to live in one ramshackle mansion together. “Nothing short of magnificent” ( Time Out ), with over 11,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",

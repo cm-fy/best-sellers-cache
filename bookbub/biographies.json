@@ -2,11 +2,41 @@
   "source": "BookBub Deals",
   "slug": "biographies",
   "category": "BookBub: Biographies & Memoirs",
-  "updated_at": "2026-12-15T05:53:30.843283+00:00",
+  "updated_at": "2026-12-16T04:00:03.543044+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "A Doctor’s War",
+      "author": "Aidan MacCarthy",
+      "authors": "Aidan MacCarthy",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "See World War II through the eyes of Aidan MacCarthy — an RAF doctor who survived Dunkirk, became a prisoner of war in Japan, and witnessed the atomic bombing of Nagasaki. This “engrossing” memoir ( The Irish Times ) is “marked by the author’s ability to keep cool under adversity and by his admirable sense of humor and irony” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "See World War II through the eyes of Aidan MacCarthy — an RAF doctor who survived Dunkirk, became a prisoner of war in Japan, and witnessed the atomic bombing of Nagasaki. This “engrossing” memoir ( The Irish Times ) is “marked by the author’s ability to keep cool under adversity and by his admirable sense of humor and irony” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "See World War II through the eyes of Aidan MacCarthy — an RAF doctor who survived Dunkirk, became a prisoner of war in Japan, and witnessed the atomic bombing of Nagasaki. This “engrossing” memoir ( The Irish Times ) is “marked by the author’s ability to keep cool under adversity and by his admirable sense of humor and irony” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797262029/pro_pbid_4246291.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797262029/pro_pbid_4246291.jpg",
+      "source_url": "https://www.bookbub.com/books/a-doctor-s-war-by-aidan-maccarthy",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/a-doctor-s-war-by-aidan-maccarthy"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +65,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -556,9 +586,9 @@
       "authors": "Jeff Wells",
       "publisher": "$1.99 (was $9.78)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "In a memoir perfect for fans of James Herriot, a veterinarian opens a hilarious window into his unpredictable life working with animals — from a grumpy pygmy donkey to a male cat in labor! “Filled with heartfelt emotion and laugh-out-loud incidents” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In a memoir perfect for fans of James Herriot, a veterinarian opens a hilarious window into his unpredictable life working with animals — from a grumpy pygmy donkey to a male cat in labor! “Filled with heartfelt emotion and laugh-out-loud incidents” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In a memoir perfect for fans of James Herriot, a veterinarian opens a hilarious window into his unpredictable life working with animals — from a grumpy pygmy donkey to a male cat in labor! “Filled with heartfelt emotion and laugh-out-loud incidents” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In a memoir perfect for fans of James Herriot, a veterinarian opens a hilarious window into his unpredictable life working with animals — from a grumpy pygmy donkey to a male cat in labor! “Filled with heartfelt emotion and laugh-out-loud incidents” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "In a memoir perfect for fans of James Herriot, a veterinarian opens a hilarious window into his unpredictable life working with animals — from a grumpy pygmy donkey to a male cat in labor! “Filled with heartfelt emotion and laugh-out-loud incidents” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "In a memoir perfect for fans of James Herriot, a veterinarian opens a hilarious window into his unpredictable life working with animals — from a grumpy pygmy donkey to a male cat in labor! “Filled with heartfelt emotion and laugh-out-loud incidents” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -575,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -586,9 +616,9 @@
       "authors": "Lou Ann Walker",
       "publisher": "$1.99 (was $8.54)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "“A gem of a book” ( Glamour ): As a child of Deaf adults, Lou Ann Walker grew up moving between two very different cultures — and helping her parents navigate the hearing world. “Readers will come away from this book informed [and] deeply moved” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "“A gem of a book” ( Glamour ): As a child of Deaf adults, Lou Ann Walker grew up moving between two very different cultures — and helping her parents navigate the hearing world. “Readers will come away from this book informed [and] deeply moved” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "“A gem of a book” ( Glamour ): As a child of Deaf adults, Lou Ann Walker grew up moving between two very different cultures — and helping her parents navigate the hearing world. “Readers will come away from this book informed [and] deeply moved” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "description": "“A gem of a book” ( Glamour ): As a child of Deaf adults, Lou Ann Walker grew up moving between two very different cultures — and helping her parents navigate the hearing world. “Readers will come away from this book informed [and] deeply moved” ( People ).\n\nAvailable on: Amazon",
+      "summary": "“A gem of a book” ( Glamour ): As a child of Deaf adults, Lou Ann Walker grew up moving between two very different cultures — and helping her parents navigate the hearing world. “Readers will come away from this book informed [and] deeply moved” ( People ).\n\nAvailable on: Amazon",
+      "blurb": "“A gem of a book” ( Glamour ): As a child of Deaf adults, Lou Ann Walker grew up moving between two very different cultures — and helping her parents navigate the hearing world. “Readers will come away from this book informed [and] deeply moved” ( People ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

@@ -2,11 +2,221 @@
   "source": "BookBub Deals",
   "slug": "romance",
   "category": "BookBub: Contemporary Romance",
-  "updated_at": "2026-12-15T05:53:30.843283+00:00",
+  "updated_at": "2026-12-16T04:00:03.543044+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "If You Stayed",
+      "author": "Brittainy Cherry",
+      "authors": "Brittainy Cherry",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "“Fans of Colleen Hoover will love” this romance ( People )! Years after a near-fatal accident, Kierra’s first love becomes the architect for her new home. But Gabriel doesn’t remember her… “Cherry’s storytelling is brilliant and beautiful” (Lucy Score).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "“Fans of Colleen Hoover will love” this romance ( People )! Years after a near-fatal accident, Kierra’s first love becomes the architect for her new home. But Gabriel doesn’t remember her… “Cherry’s storytelling is brilliant and beautiful” (Lucy Score).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "“Fans of Colleen Hoover will love” this romance ( People )! Years after a near-fatal accident, Kierra’s first love becomes the architect for her new home. But Gabriel doesn’t remember her… “Cherry’s storytelling is brilliant and beautiful” (Lucy Score).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1755541644/pro_pbid_6134753.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1755541644/pro_pbid_6134753.jpg",
+      "source_url": "https://www.bookbub.com/books/if-you-stayed-by-brittainy-cherry",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/if-you-stayed-by-brittainy-cherry"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Wildfire",
+      "author": "Hannah Grace",
+      "authors": "Hannah Grace",
+      "publisher": "$2.99 (was $10.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "In this #1 New York Times bestseller with over 122,000 five-star Goodreads ratings, a one-night stand leaves Russ stunned — especially when Aurora slips out without revealing her full name. But after they’re reunited at the summer camp where they’re both counselors, the sparks keep flying! “Intoxicating… A perfect balance of heat, emotion, and fun” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this #1 New York Times bestseller with over 122,000 five-star Goodreads ratings, a one-night stand leaves Russ stunned — especially when Aurora slips out without revealing her full name. But after they’re reunited at the summer camp where they’re both counselors, the sparks keep flying! “Intoxicating… A perfect balance of heat, emotion, and fun” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this #1 New York Times bestseller with over 122,000 five-star Goodreads ratings, a one-night stand leaves Russ stunned — especially when Aurora slips out without revealing her full name. But after they’re reunited at the summer camp where they’re both counselors, the sparks keep flying! “Intoxicating… A perfect balance of heat, emotion, and fun” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743242440/pro_pbid_5660290.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743242440/pro_pbid_5660290.jpg",
+      "source_url": "https://www.bookbub.com/books/wildfire-by-hannah-grace",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/wildfire-by-hannah-grace"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Soldier’s Christmas Hope",
+      "author": "Clara Pines",
+      "authors": "Clara Pines",
+      "publisher": "$0.99 (was $5.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "When his brother abandons Nora and her orphaned niece and nephew, Army veteran River invites them to spend Christmas at his farm in cozy Trinity Falls. As old feelings deepen and new bonds form, they begin to feel like a family… A moving holiday romance.\n\nAvailable on: Amazon",
+      "summary": "When his brother abandons Nora and her orphaned niece and nephew, Army veteran River invites them to spend Christmas at his farm in cozy Trinity Falls. As old feelings deepen and new bonds form, they begin to feel like a family… A moving holiday romance.\n\nAvailable on: Amazon",
+      "blurb": "When his brother abandons Nora and her orphaned niece and nephew, Army veteran River invites them to spend Christmas at his farm in cozy Trinity Falls. As old feelings deepen and new bonds form, they begin to feel like a family… A moving holiday romance.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1752635416/pro_pbid_6682482.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1752635416/pro_pbid_6682482.jpg",
+      "source_url": "https://www.bookbub.com/books/soldier-s-christmas-hope-by-clara-pines",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/soldier-s-christmas-hope-by-clara-pines"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "On Dancer",
+      "author": "Annabeth Albert",
+      "authors": "Annabeth Albert",
+      "publisher": "$0.99 (was $6.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "When Rudy helps stage his hometown’s production of The Nutcracker , he reconnects with Alexander — the world-famous ballet dancer he’s had a crush on since he was 15. As late-night gaming sessions turn into something unexpected, the two men must decide whether their newfound romance can last beyond the magic of the holiday season.\n\nAvailable on: Amazon",
+      "summary": "When Rudy helps stage his hometown’s production of The Nutcracker , he reconnects with Alexander — the world-famous ballet dancer he’s had a crush on since he was 15. As late-night gaming sessions turn into something unexpected, the two men must decide whether their newfound romance can last beyond the magic of the holiday season.\n\nAvailable on: Amazon",
+      "blurb": "When Rudy helps stage his hometown’s production of The Nutcracker , he reconnects with Alexander — the world-famous ballet dancer he’s had a crush on since he was 15. As late-night gaming sessions turn into something unexpected, the two men must decide whether their newfound romance can last beyond the magic of the holiday season.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793654206/pro_pbid_6708194.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793654206/pro_pbid_6708194.jpg",
+      "source_url": "https://www.bookbub.com/books/on-dancer-by-annabeth-albert",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/on-dancer-by-annabeth-albert"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Winter Magic at Hollybrae Castle",
+      "author": "Jaimie Admans",
+      "authors": "Jaimie Admans",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "A wintry rom-com set in Scotland: When window dresser Lula signs on to decorate Hollybrae Castle for the holidays, her boss, Oliver, ropes her into posing as his wife as part of a ploy to save the property. Married life feels so right, but it’s all pretend… right?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A wintry rom-com set in Scotland: When window dresser Lula signs on to decorate Hollybrae Castle for the holidays, her boss, Oliver, ropes her into posing as his wife as part of a ploy to save the property. Married life feels so right, but it’s all pretend… right?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A wintry rom-com set in Scotland: When window dresser Lula signs on to decorate Hollybrae Castle for the holidays, her boss, Oliver, ropes her into posing as his wife as part of a ploy to save the property. Married life feels so right, but it’s all pretend… right?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793129881/pro_pbid_7324880.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793129881/pro_pbid_7324880.jpg",
+      "source_url": "https://www.bookbub.com/books/winter-magic-at-hollybrae-castle-by-jaimie-admans",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/winter-magic-at-hollybrae-castle-by-jaimie-admans"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The State We’re In",
+      "author": "Adele Parks",
+      "authors": "Adele Parks",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "From a #1 Sunday Times bestselling author: Jo is flying to stop her ex-fiancé’s wedding when she makes an unexpected connection with her seatmate, jaded but attractive Dean… “Sweet, sharp, and simply unforgettable” (Lisa Jewell), with over 1,500 five-star Goodreads ratings!\n\nAvailable on: Amazon",
+      "summary": "From a #1 Sunday Times bestselling author: Jo is flying to stop her ex-fiancé’s wedding when she makes an unexpected connection with her seatmate, jaded but attractive Dean… “Sweet, sharp, and simply unforgettable” (Lisa Jewell), with over 1,500 five-star Goodreads ratings!\n\nAvailable on: Amazon",
+      "blurb": "From a #1 Sunday Times bestselling author: Jo is flying to stop her ex-fiancé’s wedding when she makes an unexpected connection with her seatmate, jaded but attractive Dean… “Sweet, sharp, and simply unforgettable” (Lisa Jewell), with over 1,500 five-star Goodreads ratings!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791897683/pro_pbid_7306745.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791897683/pro_pbid_7306745.jpg",
+      "source_url": "https://www.bookbub.com/books/the-state-we-re-in-by-adele-parks-2026-12-15",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-state-we-re-in-by-adele-parks-2026-12-15"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Her Mistletoe Cowboy",
+      "author": "Alissa Callen",
+      "authors": "Alissa Callen",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "Nursing a broken heart, Ivy retreats to a remote Montana ranch house to spend Christmas alone, with a stray puppy for company. But the holidays have other plans when sparks fly with her handsome neighbor, former rodeo star Rhett, who just might steal her heart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Nursing a broken heart, Ivy retreats to a remote Montana ranch house to spend Christmas alone, with a stray puppy for company. But the holidays have other plans when sparks fly with her handsome neighbor, former rodeo star Rhett, who just might steal her heart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Nursing a broken heart, Ivy retreats to a remote Montana ranch house to spend Christmas alone, with a stray puppy for company. But the holidays have other plans when sparks fly with her handsome neighbor, former rodeo star Rhett, who just might steal her heart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796656717/pro_pbid_1019718.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796656717/pro_pbid_1019718.jpg",
+      "source_url": "https://www.bookbub.com/books/her-mistletoe-cowboy-by-alissa-callen",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/her-mistletoe-cowboy-by-alissa-callen"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,38 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Winter Whimsy at Golden Sands Bay",
-      "author": "Georgina Troy",
-      "authors": "Georgina Troy",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "Lexi is distraught after her father sells the fishermen’s cottages she lives in and rents out on the island of Jersey. When Oliver, the handsome new owner, offers Lexi her old job, she begrudgingly accepts — and discovers there’s more to him than meets the eye! A charming rom-com perfect for fans of Phillipa Ashley.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Lexi is distraught after her father sells the fishermen’s cottages she lives in and rents out on the island of Jersey. When Oliver, the handsome new owner, offers Lexi her old job, she begrudgingly accepts — and discovers there’s more to him than meets the eye! A charming rom-com perfect for fans of Phillipa Ashley.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Lexi is distraught after her father sells the fishermen’s cottages she lives in and rents out on the island of Jersey. When Oliver, the handsome new owner, offers Lexi her old job, she begrudgingly accepts — and discovers there’s more to him than meets the eye! A charming rom-com perfect for fans of Phillipa Ashley.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793129816/pro_pbid_5637857.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793129816/pro_pbid_5637857.jpg",
-      "source_url": "https://www.bookbub.com/books/winter-whimsy-at-golden-sands-bay-by-georgina-troy",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/winter-whimsy-at-golden-sands-bay-by-georgina-troy"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +395,38 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 14,
+      "rank_str": "14",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Winter Whimsy at Golden Sands Bay",
+      "author": "Georgina Troy",
+      "authors": "Georgina Troy",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "Lexi is distraught after her father sells the fishermen’s cottages she lives in and rents out on the island of Jersey. When Oliver, the handsome new owner, offers Lexi her old job, she begrudgingly accepts — and discovers there’s more to him than meets the eye! A charming rom-com perfect for fans of Phillipa Ashley.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Lexi is distraught after her father sells the fishermen’s cottages she lives in and rents out on the island of Jersey. When Oliver, the handsome new owner, offers Lexi her old job, she begrudgingly accepts — and discovers there’s more to him than meets the eye! A charming rom-com perfect for fans of Phillipa Ashley.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Lexi is distraught after her father sells the fishermen’s cottages she lives in and rents out on the island of Jersey. When Oliver, the handsome new owner, offers Lexi her old job, she begrudgingly accepts — and discovers there’s more to him than meets the eye! A charming rom-com perfect for fans of Phillipa Ashley.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793129816/pro_pbid_5637857.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793129816/pro_pbid_5637857.jpg",
+      "source_url": "https://www.bookbub.com/books/winter-whimsy-at-golden-sands-bay-by-georgina-troy",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/winter-whimsy-at-golden-sands-bay-by-georgina-troy"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,98 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Vixen’s Guide to Christmas",
-      "author": "Chelle Sloan",
-      "authors": "Chelle Sloan",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "When Kat and Grayson spent one unforgettable night together, they didn’t know they were business rivals… And things take a turn for the worse after they get snowed in with Christmas just around the corner! A hilarious romance that will keep you laughing through the holidays.\n\nAvailable on: Amazon",
-      "summary": "When Kat and Grayson spent one unforgettable night together, they didn’t know they were business rivals… And things take a turn for the worse after they get snowed in with Christmas just around the corner! A hilarious romance that will keep you laughing through the holidays.\n\nAvailable on: Amazon",
-      "blurb": "When Kat and Grayson spent one unforgettable night together, they didn’t know they were business rivals… And things take a turn for the worse after they get snowed in with Christmas just around the corner! A hilarious romance that will keep you laughing through the holidays.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1762348814/pro_pbid_6871975.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1762348814/pro_pbid_6871975.jpg",
-      "source_url": "https://www.bookbub.com/books/vixen-s-guide-to-christmas-by-chelle-sloan",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/vixen-s-guide-to-christmas-by-chelle-sloan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 11,
-      "rank_str": "11",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Wish You Were Here",
-      "author": "Renée Carlino",
-      "authors": "Renée Carlino",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "A USA Today bestseller that inspired a film directed by Julia Stiles! After a fateful encounter with mysterious painter Adam, driftless waitress Charlotte struggles to move on — so she sets out on a life-changing journey across the world in search of answers. Filled with “lovable and relatable characters” and “witty banter” ( New York Times bestselling author Karina Halle)!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A USA Today bestseller that inspired a film directed by Julia Stiles! After a fateful encounter with mysterious painter Adam, driftless waitress Charlotte struggles to move on — so she sets out on a life-changing journey across the world in search of answers. Filled with “lovable and relatable characters” and “witty banter” ( New York Times bestselling author Karina Halle)!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A USA Today bestseller that inspired a film directed by Julia Stiles! After a fateful encounter with mysterious painter Adam, driftless waitress Charlotte struggles to move on — so she sets out on a life-changing journey across the world in search of answers. Filled with “lovable and relatable characters” and “witty banter” ( New York Times bestselling author Karina Halle)!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796314797/pro_pbid_3629260.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796314797/pro_pbid_3629260.jpg",
-      "source_url": "https://www.bookbub.com/books/wish-you-were-here-by-renee-carlino",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/wish-you-were-here-by-renee-carlino"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 12,
-      "rank_str": "12",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Rose Harbor in Bloom",
-      "author": "Debbie Macomber",
-      "authors": "Debbie Macomber",
-      "publisher": "$2.99 (was $6.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758627945/pro_pbid_783020.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758627945/pro_pbid_783020.jpg",
-      "source_url": "https://www.bookbub.com/books/rose-harbor-in-bloom-by-debbie-macomber-2018-10-18",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/rose-harbor-in-bloom-by-debbie-macomber-2018-10-18"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +515,68 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 18,
+      "rank_str": "18",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Wish You Were Here",
+      "author": "Renée Carlino",
+      "authors": "Renée Carlino",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "A USA Today bestseller that inspired a film directed by Julia Stiles! After a fateful encounter with mysterious painter Adam, driftless waitress Charlotte struggles to move on — so she sets out on a life-changing journey across the world in search of answers. Filled with “lovable and relatable characters” and “witty banter” ( New York Times bestselling author Karina Halle)!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A USA Today bestseller that inspired a film directed by Julia Stiles! After a fateful encounter with mysterious painter Adam, driftless waitress Charlotte struggles to move on — so she sets out on a life-changing journey across the world in search of answers. Filled with “lovable and relatable characters” and “witty banter” ( New York Times bestselling author Karina Halle)!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A USA Today bestseller that inspired a film directed by Julia Stiles! After a fateful encounter with mysterious painter Adam, driftless waitress Charlotte struggles to move on — so she sets out on a life-changing journey across the world in search of answers. Filled with “lovable and relatable characters” and “witty banter” ( New York Times bestselling author Karina Halle)!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796314797/pro_pbid_3629260.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796314797/pro_pbid_3629260.jpg",
+      "source_url": "https://www.bookbub.com/books/wish-you-were-here-by-renee-carlino",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/wish-you-were-here-by-renee-carlino"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 19,
+      "rank_str": "19",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Rose Harbor in Bloom",
+      "author": "Debbie Macomber",
+      "authors": "Debbie Macomber",
+      "publisher": "$2.99 (was $6.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758627945/pro_pbid_783020.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758627945/pro_pbid_783020.jpg",
+      "source_url": "https://www.bookbub.com/books/rose-harbor-in-bloom-by-debbie-macomber-2018-10-18",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/rose-harbor-in-bloom-by-debbie-macomber-2018-10-18"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,38 +635,38 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Nightmare Before Kissmas",
-      "author": "Sara Raasch",
-      "authors": "Sara Raasch",
-      "publisher": "$2.99 (was $12.99)",
+      "title": "Snowed In at the Comfort Food Café",
+      "author": "Debbie Johnson",
+      "authors": "Debbie Johnson",
+      "publisher": "$0.99 (was $2.99)",
       "category": "BookBub: Contemporary Romance",
-      "description": "Coal, the Prince of Christmas, is dismayed to learn that his father, the reigning Santa, has arranged for him to marry his best friend. But when the Prince of Halloween arrives to compete for her hand, Coal comes face-to-face with a past mistake he can’t stop thinking about… “Delightful” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Coal, the Prince of Christmas, is dismayed to learn that his father, the reigning Santa, has arranged for him to marry his best friend. But when the Prince of Halloween arrives to compete for her hand, Coal comes face-to-face with a past mistake he can’t stop thinking about… “Delightful” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Coal, the Prince of Christmas, is dismayed to learn that his father, the reigning Santa, has arranged for him to marry his best friend. But when the Prince of Halloween arrives to compete for her hand, Coal comes face-to-face with a past mistake he can’t stop thinking about… “Delightful” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A brand-new wintry romance from a USA Today bestselling author: After Meredith Bailey puts in an offer for the Comfort Food Café, the owner invites her to come learn about the business firsthand! Kitchen work, the cozy village, and a handsome local vet in a Santa hat all take Meredith out of her comfort zone…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A brand-new wintry romance from a USA Today bestselling author: After Meredith Bailey puts in an offer for the Comfort Food Café, the owner invites her to come learn about the business firsthand! Kitchen work, the cozy village, and a handsome local vet in a Santa hat all take Meredith out of her comfort zone…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A brand-new wintry romance from a USA Today bestselling author: After Meredith Bailey puts in an offer for the Comfort Food Café, the owner invites her to come learn about the business firsthand! Kitchen work, the cozy village, and a handsome local vet in a Santa hat all take Meredith out of her comfort zone…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792587840/pro_pbid_6023230.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792587840/pro_pbid_6023230.jpg",
-      "source_url": "https://www.bookbub.com/books/the-nightmare-before-kissmas-by-sara-raasch-2025-01-10",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793983789/pro_pbid_6933304.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793983789/pro_pbid_6933304.jpg",
+      "source_url": "https://www.bookbub.com/books/snowed-in-at-the-comfort-food-cafe-by-debbie-johnson",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-nightmare-before-kissmas-by-sara-raasch-2025-01-10"
+          "url": "https://www.bookbub.com/books/snowed-in-at-the-comfort-food-cafe-by-debbie-johnson"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,38 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Jane and Dan at the End of the World",
-      "author": "Colleen Oakley",
-      "authors": "Colleen Oakley",
-      "publisher": "$1.99 (was $7.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134529/pro_pbid_6081562.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134529/pro_pbid_6081562.jpg",
-      "source_url": "https://www.bookbub.com/books/jane-and-dan-at-the-end-of-the-world-by-colleen-oakley",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/jane-and-dan-at-the-end-of-the-world-by-colleen-oakley"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +755,38 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 26,
+      "rank_str": "26",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Jane and Dan at the End of the World",
+      "author": "Colleen Oakley",
+      "authors": "Colleen Oakley",
+      "publisher": "$1.99 (was $7.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon",
+      "summary": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon",
+      "blurb": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134529/pro_pbid_6081562.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134529/pro_pbid_6081562.jpg",
+      "source_url": "https://www.bookbub.com/books/jane-and-dan-at-the-end-of-the-world-by-colleen-oakley",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/jane-and-dan-at-the-end-of-the-world-by-colleen-oakley"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,38 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Puppy Wishes & Candy Kisses",
-      "author": "Jennifer Faye",
-      "authors": "Jennifer Faye",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "While driving three puppies to a shelter in Maine, Candi gets lost in a snowstorm and is rescued by handsome widower Michael. As their unexpected encounter blossoms into a budding romance, Candi’s mistletoe kisses may inspire Michael to take a chance on love…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "While driving three puppies to a shelter in Maine, Candi gets lost in a snowstorm and is rescued by handsome widower Michael. As their unexpected encounter blossoms into a budding romance, Candi’s mistletoe kisses may inspire Michael to take a chance on love…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "While driving three puppies to a shelter in Maine, Candi gets lost in a snowstorm and is rescued by handsome widower Michael. As their unexpected encounter blossoms into a budding romance, Candi’s mistletoe kisses may inspire Michael to take a chance on love…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759758545/pro_pbid_6352456.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759758545/pro_pbid_6352456.jpg",
-      "source_url": "https://www.bookbub.com/books/puppy-wishes-candy-kisses-by-jennifer-faye",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/puppy-wishes-candy-kisses-by-jennifer-faye"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +965,38 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 33,
+      "rank_str": "33",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Puppy Wishes & Candy Kisses",
+      "author": "Jennifer Faye",
+      "authors": "Jennifer Faye",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "While driving three puppies to a shelter in Maine, Candi gets lost in a snowstorm and is rescued by handsome widower Michael. As their unexpected encounter blossoms into a budding romance, Candi’s mistletoe kisses may inspire Michael to take a chance on love…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "While driving three puppies to a shelter in Maine, Candi gets lost in a snowstorm and is rescued by handsome widower Michael. As their unexpected encounter blossoms into a budding romance, Candi’s mistletoe kisses may inspire Michael to take a chance on love…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "While driving three puppies to a shelter in Maine, Candi gets lost in a snowstorm and is rescued by handsome widower Michael. As their unexpected encounter blossoms into a budding romance, Candi’s mistletoe kisses may inspire Michael to take a chance on love…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759758545/pro_pbid_6352456.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759758545/pro_pbid_6352456.jpg",
+      "source_url": "https://www.bookbub.com/books/puppy-wishes-candy-kisses-by-jennifer-faye",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/puppy-wishes-candy-kisses-by-jennifer-faye"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,38 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Unwrapped",
-      "author": "Alexis Winter",
-      "authors": "Alexis Winter",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "When Ivy and her best friend decide to open their dream bakery, the last person Ivy expects to deal with is Asher — her high school crush and Chicago’s most tempting bachelor. But after some mistletoe stirs up old feelings, Ivy’s new business venture might also include love! A charming Christmas romance.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "When Ivy and her best friend decide to open their dream bakery, the last person Ivy expects to deal with is Asher — her high school crush and Chicago’s most tempting bachelor. But after some mistletoe stirs up old feelings, Ivy’s new business venture might also include love! A charming Christmas romance.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "When Ivy and her best friend decide to open their dream bakery, the last person Ivy expects to deal with is Asher — her high school crush and Chicago’s most tempting bachelor. But after some mistletoe stirs up old feelings, Ivy’s new business venture might also include love! A charming Christmas romance.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1730933805/pro_pbid_6377039.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1730933805/pro_pbid_6377039.jpg",
-      "source_url": "https://www.bookbub.com/books/unwrapped-by-alexis-winter",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/unwrapped-by-alexis-winter"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1145,38 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 39,
+      "rank_str": "39",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Unwrapped",
+      "author": "Alexis Winter",
+      "authors": "Alexis Winter",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "When Ivy and her best friend decide to open their dream bakery, the last person Ivy expects to deal with is Asher — her high school crush and Chicago’s most tempting bachelor. But after some mistletoe stirs up old feelings, Ivy’s new business venture might also include love! A charming Christmas romance.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "When Ivy and her best friend decide to open their dream bakery, the last person Ivy expects to deal with is Asher — her high school crush and Chicago’s most tempting bachelor. But after some mistletoe stirs up old feelings, Ivy’s new business venture might also include love! A charming Christmas romance.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "When Ivy and her best friend decide to open their dream bakery, the last person Ivy expects to deal with is Asher — her high school crush and Chicago’s most tempting bachelor. But after some mistletoe stirs up old feelings, Ivy’s new business venture might also include love! A charming Christmas romance.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1730933805/pro_pbid_6377039.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1730933805/pro_pbid_6377039.jpg",
+      "source_url": "https://www.bookbub.com/books/unwrapped-by-alexis-winter",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/unwrapped-by-alexis-winter"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1080,186 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/my-kind-of-christmas-by-robyn-carr"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 37,
-      "rank_str": "37",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Holiday at Mistletoe Cottage",
-      "author": "Nancy Robards Thompson",
-      "authors": "Nancy Robards Thompson",
-      "publisher": "$0.99 (was $8.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "Avery Anderson thought she’d left her hometown of Tinsley Cove — and the humiliation of her senior year — far behind her. But when she returns after years away, she runs into Forest McFadden, the guy who made her miserable in high school. He seems to have grown up in all the right ways… A heartwarming holiday romance!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Avery Anderson thought she’d left her hometown of Tinsley Cove — and the humiliation of her senior year — far behind her. But when she returns after years away, she runs into Forest McFadden, the guy who made her miserable in high school. He seems to have grown up in all the right ways… A heartwarming holiday romance!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Avery Anderson thought she’d left her hometown of Tinsley Cove — and the humiliation of her senior year — far behind her. But when she returns after years away, she runs into Forest McFadden, the guy who made her miserable in high school. He seems to have grown up in all the right ways… A heartwarming holiday romance!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796074812/pro_pbid_5649095.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796074812/pro_pbid_5649095.jpg",
-      "source_url": "https://www.bookbub.com/books/holiday-at-mistletoe-cottage-by-nancy-robards-thompson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/holiday-at-mistletoe-cottage-by-nancy-robards-thompson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 38,
-      "rank_str": "38",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Happy Ever After in Christmas",
-      "author": "Debbie Mason",
-      "authors": "Debbie Mason",
-      "publisher": "$3.99 (was $9.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "From a USA Today bestselling author: Jill has feelings for former pro hockey player Sawyer — who happens to be her brother’s best friend. But Sawyer must convince her he’s ready for something real… “Christmas, Colorado, will get you in the spirit for love all year long” (Jill Shalvis).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a USA Today bestselling author: Jill has feelings for former pro hockey player Sawyer — who happens to be her brother’s best friend. But Sawyer must convince her he’s ready for something real… “Christmas, Colorado, will get you in the spirit for love all year long” (Jill Shalvis).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a USA Today bestselling author: Jill has feelings for former pro hockey player Sawyer — who happens to be her brother’s best friend. But Sawyer must convince her he’s ready for something real… “Christmas, Colorado, will get you in the spirit for love all year long” (Jill Shalvis).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796064371/pro_pbid_1224355.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796064371/pro_pbid_1224355.jpg",
-      "source_url": "https://www.bookbub.com/books/happy-ever-after-in-christmas-by-debbie-mason",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/happy-ever-after-in-christmas-by-debbie-mason"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 39,
-      "rank_str": "39",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Behind the Lights",
-      "author": "TL Travis",
-      "authors": "TL Travis",
-      "publisher": "Free! (was $5.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "Having gone through plenty together as friends and bandmates, Joey and Stoli should be able to weather any storm. But a romance with a newcomer, some hurtful choices, and a lifelong secret will put their relationship to the test in this slow-burn M/M romance.\n\nAvailable on: Amazon, Kobo",
-      "summary": "Having gone through plenty together as friends and bandmates, Joey and Stoli should be able to weather any storm. But a romance with a newcomer, some hurtful choices, and a lifelong secret will put their relationship to the test in this slow-burn M/M romance.\n\nAvailable on: Amazon, Kobo",
-      "blurb": "Having gone through plenty together as friends and bandmates, Joey and Stoli should be able to weather any storm. But a romance with a newcomer, some hurtful choices, and a lifelong secret will put their relationship to the test in this slow-burn M/M romance.\n\nAvailable on: Amazon, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794860750/pro_pbid_4526883.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794860750/pro_pbid_4526883.jpg",
-      "source_url": "https://www.bookbub.com/books/behind-the-lights-by-tl-travis",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/behind-the-lights-by-tl-travis"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Seascapes and Vegas Mistakes",
-      "author": "Kay Lyons",
-      "authors": "Kay Lyons",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "Artist Isabel Shipley lets loose for one night in Vegas —and wakes up married to billionaire Everett Drake! She’s set on getting a hasty and quiet divorce from the hunky stranger, but he’s not willing to give up so easily… A fun romance that kicks off a series.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Artist Isabel Shipley lets loose for one night in Vegas —and wakes up married to billionaire Everett Drake! She’s set on getting a hasty and quiet divorce from the hunky stranger, but he’s not willing to give up so easily… A fun romance that kicks off a series.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Artist Isabel Shipley lets loose for one night in Vegas —and wakes up married to billionaire Everett Drake! She’s set on getting a hasty and quiet divorce from the hunky stranger, but he’s not willing to give up so easily… A fun romance that kicks off a series.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794481910/pro_pbid_5067358.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794481910/pro_pbid_5067358.jpg",
-      "source_url": "https://www.bookbub.com/books/seascapes-and-vegas-mistakes-by-kay-lyons",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/seascapes-and-vegas-mistakes-by-kay-lyons"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Playboy Doctor",
-      "author": "Sarah Morgan",
-      "authors": "Sarah Morgan",
-      "publisher": "$0.99 (was $6.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "From a USA Today bestselling and RITA Award–winning author: Playboy Seb is gorgeous and charming — and fellow doctor Joanna wants nothing to do with her former classmate. But Seb is determined to change her mind…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a USA Today bestselling and RITA Award–winning author: Playboy Seb is gorgeous and charming — and fellow doctor Joanna wants nothing to do with her former classmate. But Seb is determined to change her mind…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a USA Today bestselling and RITA Award–winning author: Playboy Seb is gorgeous and charming — and fellow doctor Joanna wants nothing to do with her former classmate. But Seb is determined to change her mind…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795616714/pro_pbid_813661.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795616714/pro_pbid_813661.jpg",
-      "source_url": "https://www.bookbub.com/books/the-playboy-doctor-by-sarah-morgan",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-playboy-doctor-by-sarah-morgan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Christmas at the Chalet",
-      "author": "Anita Hughes",
-      "authors": "Anita Hughes",
-      "publisher": "$1.99 (was $8.73)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "During Christmastime, bridal designer Felicity is delighted to show her latest collection at a gorgeous chalet — while model Nell is dealing with family drama as she plans her wedding. Will some holiday cheer transform their lives? “Breathtaking… Destined to create cravings for hot chocolate in front of a blazing fire” (Karen White).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "During Christmastime, bridal designer Felicity is delighted to show her latest collection at a gorgeous chalet — while model Nell is dealing with family drama as she plans her wedding. Will some holiday cheer transform their lives? “Breathtaking… Destined to create cravings for hot chocolate in front of a blazing fire” (Karen White).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "During Christmastime, bridal designer Felicity is delighted to show her latest collection at a gorgeous chalet — while model Nell is dealing with family drama as she plans her wedding. Will some holiday cheer transform their lives? “Breathtaking… Destined to create cravings for hot chocolate in front of a blazing fire” (Karen White).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796073648/pro_pbid_4086583.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796073648/pro_pbid_4086583.jpg",
-      "source_url": "https://www.bookbub.com/books/christmas-at-the-chalet-by-anita-hughes",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/christmas-at-the-chalet-by-anita-hughes"
         }
       ],
       "sales": ""

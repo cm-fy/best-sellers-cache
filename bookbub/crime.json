@@ -2,11 +2,161 @@
   "source": "BookBub Deals",
   "slug": "crime",
   "category": "BookBub: Crime Fiction",
-  "updated_at": "2026-12-15T05:53:30.843283+00:00",
+  "updated_at": "2026-12-16T04:00:03.543044+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Red Widow",
+      "author": "Alma Katsu",
+      "authors": "Alma Katsu",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "A New York Times Book Review Editors’ Choice: The acclaimed author of The Hunger draws upon her decades-long career at the CIA and NSA to craft this “fast-paced spy thriller” ( Booklist ) described as “equal parts Tinker, Tailor, Soldier, Spy and Killing Eve ” (S. A. Cosby).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times Book Review Editors’ Choice: The acclaimed author of The Hunger draws upon her decades-long career at the CIA and NSA to craft this “fast-paced spy thriller” ( Booklist ) described as “equal parts Tinker, Tailor, Soldier, Spy and Killing Eve ” (S. A. Cosby).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times Book Review Editors’ Choice: The acclaimed author of The Hunger draws upon her decades-long career at the CIA and NSA to craft this “fast-paced spy thriller” ( Booklist ) described as “equal parts Tinker, Tailor, Soldier, Spy and Killing Eve ” (S. A. Cosby).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259482/pro_pbid_4642442.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259482/pro_pbid_4642442.jpg",
+      "source_url": "https://www.bookbub.com/books/red-widow-by-alma-katsu",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/red-widow-by-alma-katsu"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Final Cut",
+      "author": "Catherine Coulter, J.T. Ellison",
+      "authors": "Catherine Coulter, J.T. Ellison",
+      "publisher": "$1.99 (was $7.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "A New York Times bestseller hailed upon publication as “one of the best thrillers of the year” (Associated Press): When a security expert is killed and one of the Crown Jewels whisked away, Scotland Yard inspector Nicholas Drummond joins with FBI agents Lacey Sherlock and Dillon Savich to catch an international killer. “Superb” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller hailed upon publication as “one of the best thrillers of the year” (Associated Press): When a security expert is killed and one of the Crown Jewels whisked away, Scotland Yard inspector Nicholas Drummond joins with FBI agents Lacey Sherlock and Dillon Savich to catch an international killer. “Superb” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller hailed upon publication as “one of the best thrillers of the year” (Associated Press): When a security expert is killed and one of the Crown Jewels whisked away, Scotland Yard inspector Nicholas Drummond joins with FBI agents Lacey Sherlock and Dillon Savich to catch an international killer. “Superb” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259528/pro_pbid_825531.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259528/pro_pbid_825531.jpg",
+      "source_url": "https://www.bookbub.com/books/the-final-cut-by-catherine-coulter-and-j-t-ellison",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-final-cut-by-catherine-coulter-and-j-t-ellison"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Dirty Little Secrets",
+      "author": "Liliana Hart",
+      "authors": "Liliana Hart",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "A USA Today bestseller with over 7,700 five-star ratings on Goodreads! As a serial killer terrorizes a small Virginia town, county coroner J.J. Graves must find the murderer before she becomes the next victim — or falls for one of the prime suspects.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A USA Today bestseller with over 7,700 five-star ratings on Goodreads! As a serial killer terrorizes a small Virginia town, county coroner J.J. Graves must find the murderer before she becomes the next victim — or falls for one of the prime suspects.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A USA Today bestseller with over 7,700 five-star ratings on Goodreads! As a serial killer terrorizes a small Virginia town, county coroner J.J. Graves must find the murderer before she becomes the next victim — or falls for one of the prime suspects.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795114705/pro_pbid_1564.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795114705/pro_pbid_1564.jpg",
+      "source_url": "https://www.bookbub.com/books/dirty-little-secrets-by-liliana-hart",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/dirty-little-secrets-by-liliana-hart"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "A Grave Denied",
+      "author": "Dana Stabenow",
+      "authors": "Dana Stabenow",
+      "publisher": "$0.99 (was $23.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "From an Edgar Award–winning author praised as “a fine storyteller” ( Publishers Weekly ): Private investigator Kate Shugak delves into local handyman Len Dreyer’s mysterious past after his frozen body is found bearing a shotgun wound in the Alaskan wilderness… With over 2,200 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From an Edgar Award–winning author praised as “a fine storyteller” ( Publishers Weekly ): Private investigator Kate Shugak delves into local handyman Len Dreyer’s mysterious past after his frozen body is found bearing a shotgun wound in the Alaskan wilderness… With over 2,200 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From an Edgar Award–winning author praised as “a fine storyteller” ( Publishers Weekly ): Private investigator Kate Shugak delves into local handyman Len Dreyer’s mysterious past after his frozen body is found bearing a shotgun wound in the Alaskan wilderness… With over 2,200 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794514867/pro_pbid_520723.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794514867/pro_pbid_520723.jpg",
+      "source_url": "https://www.bookbub.com/books/a-grave-denied-by-dana-stabenow",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/a-grave-denied-by-dana-stabenow"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The DCI Walker Collection: Books 4–6",
+      "author": "JJ Richards",
+      "authors": "JJ Richards",
+      "publisher": "Free! (was $9.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "DCI Walker is a respected investigator whose instincts are legendary. But he isn’t immune to the pressure of high-profile cases — especially when disturbing connections begin to emerge, and he’s not certain who he can trust… A gripping box set of crime thrillers!\n\nAvailable on: Amazon",
+      "summary": "DCI Walker is a respected investigator whose instincts are legendary. But he isn’t immune to the pressure of high-profile cases — especially when disturbing connections begin to emerge, and he’s not certain who he can trust… A gripping box set of crime thrillers!\n\nAvailable on: Amazon",
+      "blurb": "DCI Walker is a respected investigator whose instincts are legendary. But he isn’t immune to the pressure of high-profile cases — especially when disturbing connections begin to emerge, and he’s not certain who he can trust… A gripping box set of crime thrillers!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776263583/pro_pbid_7098700.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776263583/pro_pbid_7098700.jpg",
+      "source_url": "https://www.bookbub.com/books/the-dci-walker-collection-books-4-6-by-jj-richards",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-dci-walker-collection-books-4-6-by-jj-richards"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,38 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "One False Move",
-      "author": "Harlan Coben",
-      "authors": "Harlan Coben",
-      "publisher": "$2.99 (was $6.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657882/pro_pbid_198547.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657882/pro_pbid_198547.jpg",
-      "source_url": "https://www.bookbub.com/books/one-false-move-by-harlan-coben",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/one-false-move-by-harlan-coben"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,38 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "One False Move",
+      "author": "Harlan Coben",
+      "authors": "Harlan Coben",
+      "publisher": "$2.99 (was $6.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657882/pro_pbid_198547.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657882/pro_pbid_198547.jpg",
+      "source_url": "https://www.bookbub.com/books/one-false-move-by-harlan-coben",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/one-false-move-by-harlan-coben"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,38 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Daughter in the Cellar",
-      "author": "Yvette Davies",
-      "authors": "Yvette Davies",
-      "publisher": "$0.99 (was $3.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
-      "summary": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
-      "blurb": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845143/pro_pbid_7351431.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845143/pro_pbid_7351431.jpg",
-      "source_url": "https://www.bookbub.com/books/the-daughter-in-the-cellar-by-yvette-davies",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-daughter-in-the-cellar-by-yvette-davies"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +545,38 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Daughter in the Cellar",
+      "author": "Yvette Davies",
+      "authors": "Yvette Davies",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
+      "summary": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
+      "blurb": "A recent release! In this taut thriller, Florence notices an older woman with kind eyes watching her on the train. But the stranger’s motherly presence may hide something deeply sinister… and a seemingly innocent offer of a ride will land Florence in a waking nightmare she may not survive.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845143/pro_pbid_7351431.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845143/pro_pbid_7351431.jpg",
+      "source_url": "https://www.bookbub.com/books/the-daughter-in-the-cellar-by-yvette-davies",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-daughter-in-the-cellar-by-yvette-davies"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,38 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Unforgiven",
-      "author": "Annie Dyer",
-      "authors": "Annie Dyer",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "A recently released series starter: When a woman is found murdered in Manchester’s canal network, Detective Sergeant Mia McAllister investigates. As bodies pile up and anonymous messages offer baffling clues, Mia must uncover what connects the victims before the killer strikes again.\n\nAvailable on: Amazon",
-      "summary": "A recently released series starter: When a woman is found murdered in Manchester’s canal network, Detective Sergeant Mia McAllister investigates. As bodies pile up and anonymous messages offer baffling clues, Mia must uncover what connects the victims before the killer strikes again.\n\nAvailable on: Amazon",
-      "blurb": "A recently released series starter: When a woman is found murdered in Manchester’s canal network, Detective Sergeant Mia McAllister investigates. As bodies pile up and anonymous messages offer baffling clues, Mia must uncover what connects the victims before the killer strikes again.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1785421530/pro_pbid_7218853.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1785421530/pro_pbid_7218853.jpg",
-      "source_url": "https://www.bookbub.com/books/the-unforgiven-by-annie-dyer",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-unforgiven-by-annie-dyer"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,38 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Sophie Is Still Missing",
-      "author": "Joan Fallon",
-      "authors": "Joan Fallon",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "A series starter! Former Met officer Jacaranda Dunne trades London for the sun-drenched Spanish coast, hoping for a quieter life. But a desperate mother’s plea will drag her into the search for a missing girl… and the realization that her new home hides a dark underbelly of murder, crime, and corruption.\n\nAvailable on: Amazon",
-      "summary": "A series starter! Former Met officer Jacaranda Dunne trades London for the sun-drenched Spanish coast, hoping for a quieter life. But a desperate mother’s plea will drag her into the search for a missing girl… and the realization that her new home hides a dark underbelly of murder, crime, and corruption.\n\nAvailable on: Amazon",
-      "blurb": "A series starter! Former Met officer Jacaranda Dunne trades London for the sun-drenched Spanish coast, hoping for a quieter life. But a desperate mother’s plea will drag her into the search for a missing girl… and the realization that her new home hides a dark underbelly of murder, crime, and corruption.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794245107/pro_pbid_4965926.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794245107/pro_pbid_4965926.jpg",
-      "source_url": "https://www.bookbub.com/books/sophie-is-still-missing-by-joan-fallon",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/sophie-is-still-missing-by-joan-fallon"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,38 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "One of Us Is Lying",
-      "author": "Karen M. McManus",
-      "authors": "Karen M. McManus",
-      "publisher": "$1.99 (was $5.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "summary": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "blurb": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796722585/pro_pbid_3618037.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796722585/pro_pbid_3618037.jpg",
-      "source_url": "https://www.bookbub.com/books/one-of-us-is-lying-by-karen-m-mcmanus",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/one-of-us-is-lying-by-karen-m-mcmanus"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -810,66 +870,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 28,
-      "rank_str": "28",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Robert B. Parker’s Big Shot",
-      "author": "Christopher Farnsworth",
-      "authors": "Christopher Farnsworth",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "Wealthy hedge fund manager Ramsey Devlin uses his influence to undermine police chief Jesse Stone at every turn. But when Ramsey disappears, leaving behind bloodstains, Jesse becomes the prime suspect — and must prove his own innocence. A page-turner with over 1,700 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Wealthy hedge fund manager Ramsey Devlin uses his influence to undermine police chief Jesse Stone at every turn. But when Ramsey disappears, leaving behind bloodstains, Jesse becomes the prime suspect — and must prove his own innocence. A page-turner with over 1,700 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Wealthy hedge fund manager Ramsey Devlin uses his influence to undermine police chief Jesse Stone at every turn. But when Ramsey disappears, leaving behind bloodstains, Jesse becomes the prime suspect — and must prove his own innocence. A page-turner with over 1,700 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605352/pro_pbid_6593197.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605352/pro_pbid_6593197.jpg",
-      "source_url": "https://www.bookbub.com/books/robert-b-parker-s-big-shot-by-christopher-farnsworth",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/robert-b-parker-s-big-shot-by-christopher-farnsworth"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 29,
-      "rank_str": "29",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Golden Spiders",
-      "author": "Rex Stout",
-      "authors": "Rex Stout",
-      "publisher": "$1.99 (was $4.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "Brilliant private detective Nero Wolfe rarely does anything without good reason — which is why his assistant is shocked when he accepts a case for only a few dollars. But the truth of this strange case may test all of Nero’s skills… “It is always a treat to read a Nero Wolfe mystery” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Brilliant private detective Nero Wolfe rarely does anything without good reason — which is why his assistant is shocked when he accepts a case for only a few dollars. But the truth of this strange case may test all of Nero’s skills… “It is always a treat to read a Nero Wolfe mystery” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Brilliant private detective Nero Wolfe rarely does anything without good reason — which is why his assistant is shocked when he accepts a case for only a few dollars. But the truth of this strange case may test all of Nero’s skills… “It is always a treat to read a Nero Wolfe mystery” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1765470603/pro_pbid_108191.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1765470603/pro_pbid_108191.jpg",
-      "source_url": "https://www.bookbub.com/books/the-golden-spiders-by-rex-stout",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-golden-spiders-by-rex-stout"
         }
       ],
       "sales": ""
@@ -1186,9 +1186,9 @@
       "authors": "Ben H. Winters",
       "publisher": "$1.99 (was $9.99)",
       "category": "BookBub: Crime Fiction",
-      "description": "This Edgar Award–winning novel follows Detective Hank Palace — an honest policeman in a United States teetering on the brink of apocalypse — as he investigates a mysterious suicide while an asteroid races toward Earth. A captivating sci-fi mystery!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This Edgar Award–winning novel follows Detective Hank Palace — an honest policeman in a United States teetering on the brink of apocalypse — as he investigates a mysterious suicide while an asteroid races toward Earth. A captivating sci-fi mystery!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This Edgar Award–winning novel follows Detective Hank Palace — an honest policeman in a United States teetering on the brink of apocalypse — as he investigates a mysterious suicide while an asteroid races toward Earth. A captivating sci-fi mystery!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This Edgar Award–winning novel follows Detective Hank Palace — an honest policeman in a United States teetering on the brink of apocalypse — as he investigates a mysterious suicide while an asteroid races toward Earth. A captivating sci-fi mystery!\n\nAvailable on: Barnes & Noble, Google",
+      "summary": "This Edgar Award–winning novel follows Detective Hank Palace — an honest policeman in a United States teetering on the brink of apocalypse — as he investigates a mysterious suicide while an asteroid races toward Earth. A captivating sci-fi mystery!\n\nAvailable on: Barnes & Noble, Google",
+      "blurb": "This Edgar Award–winning novel follows Detective Hank Palace — an honest policeman in a United States teetering on the brink of apocalypse — as he investigates a mysterious suicide while an asteroid races toward Earth. A captivating sci-fi mystery!\n\nAvailable on: Barnes & Noble, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -1246,9 +1246,9 @@
       "authors": "Laurie R. King",
       "publisher": "$0.99 (was $20.99)",
       "category": "BookBub: Crime Fiction",
-      "description": "From an Edgar Grand Master and New York Times bestselling author: When an unhoused person is killed, Inspector Kate Martinelli suspects a strange man who speaks in quotations… “An inventive plot and strong characters make this story well worth reading” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From an Edgar Grand Master and New York Times bestselling author: When an unhoused person is killed, Inspector Kate Martinelli suspects a strange man who speaks in quotations… “An inventive plot and strong characters make this story well worth reading” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From an Edgar Grand Master and New York Times bestselling author: When an unhoused person is killed, Inspector Kate Martinelli suspects a strange man who speaks in quotations… “An inventive plot and strong characters make this story well worth reading” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From an Edgar Grand Master and New York Times bestselling author: When an unhoused person is killed, Inspector Kate Martinelli suspects a strange man who speaks in quotations… “An inventive plot and strong characters make this story well worth reading” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "From an Edgar Grand Master and New York Times bestselling author: When an unhoused person is killed, Inspector Kate Martinelli suspects a strange man who speaks in quotations… “An inventive plot and strong characters make this story well worth reading” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "From an Edgar Grand Master and New York Times bestselling author: When an unhoused person is killed, Inspector Kate Martinelli suspects a strange man who speaks in quotations… “An inventive plot and strong characters make this story well worth reading” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",

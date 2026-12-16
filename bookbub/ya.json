@@ -2,11 +2,41 @@
   "source": "BookBub Deals",
   "slug": "ya",
   "category": "BookBub: Teen & Young Adult",
-  "updated_at": "2026-12-15T05:53:30.843283+00:00",
+  "updated_at": "2026-12-16T04:00:03.543044+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Stealing Infinity",
+      "author": "Alyson Noël",
+      "authors": "Alyson Noël",
+      "publisher": "$0.99 (was $5.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "“A can’t-miss read” (Melissa de la Cruz) from a #1 New York Times bestselling author: After arriving at remote Gray Wolf Academy and meeting mysterious Braxton, Natasha realizes the school wants to use her for her precious, impossibly rare gift. “I couldn’t turn the page fast enough” ( New York Times bestselling author Mary E. Pearson).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“A can’t-miss read” (Melissa de la Cruz) from a #1 New York Times bestselling author: After arriving at remote Gray Wolf Academy and meeting mysterious Braxton, Natasha realizes the school wants to use her for her precious, impossibly rare gift. “I couldn’t turn the page fast enough” ( New York Times bestselling author Mary E. Pearson).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“A can’t-miss read” (Melissa de la Cruz) from a #1 New York Times bestselling author: After arriving at remote Gray Wolf Academy and meeting mysterious Braxton, Natasha realizes the school wants to use her for her precious, impossibly rare gift. “I couldn’t turn the page fast enough” ( New York Times bestselling author Mary E. Pearson).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796656420/pro_pbid_4882118.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796656420/pro_pbid_4882118.jpg",
+      "source_url": "https://www.bookbub.com/books/stealing-infinity-by-alyson-noel",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/stealing-infinity-by-alyson-noel"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +65,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -360,36 +390,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/if-i-fix-you-by-abigail-johnson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "One of Us Is Lying",
-      "author": "Karen M. McManus",
-      "authors": "Karen M. McManus",
-      "publisher": "$1.99 (was $5.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "summary": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "blurb": "A wildly popular #1 New York Times bestseller that was adapted into a TV show! Five students go to detention — but only four come out alive… “Absolutely no one does thrillers like Karen M. McManus” ( Paste ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796722585/pro_pbid_3618037.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796722585/pro_pbid_3618037.jpg",
-      "source_url": "https://www.bookbub.com/books/one-of-us-is-lying-by-karen-m-mcmanus",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/one-of-us-is-lying-by-karen-m-mcmanus"
         }
       ],
       "sales": ""

@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "bestsellers",
   "category": "BookBub: Bestsellers",
-  "updated_at": "2026-12-15T05:53:30.843283+00:00",
+  "updated_at": "2026-12-16T04:00:03.543044+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Run",
+      "author": "Ann Patchett",
+      "authors": "Ann Patchett",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "From the author of Tom Lake comes a “luminous” New York Times bestseller ( Booklist ) hailed as “engaging, surprising, provocative” ( The Washington Post ). During a New England blizzard, a shocking accident sets a widower and his two sons on an unexpected course. “Makes the reader sad to come to the last page” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the author of Tom Lake comes a “luminous” New York Times bestseller ( Booklist ) hailed as “engaging, surprising, provocative” ( The Washington Post ). During a New England blizzard, a shocking accident sets a widower and his two sons on an unexpected course. “Makes the reader sad to come to the last page” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the author of Tom Lake comes a “luminous” New York Times bestseller ( Booklist ) hailed as “engaging, surprising, provocative” ( The Washington Post ). During a New England blizzard, a shocking accident sets a widower and his two sons on an unexpected course. “Makes the reader sad to come to the last page” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794256261/pro_pbid_258289.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794256261/pro_pbid_258289.jpg",
+      "source_url": "https://www.bookbub.com/books/run-by-ann-patchett",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/run-by-ann-patchett"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Final Cut",
+      "author": "Catherine Coulter, J.T. Ellison",
+      "authors": "Catherine Coulter, J.T. Ellison",
+      "publisher": "$1.99 (was $7.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "A New York Times bestseller hailed upon publication as “one of the best thrillers of the year” (Associated Press): When a security expert is killed and one of the Crown Jewels whisked away, Scotland Yard inspector Nicholas Drummond joins with FBI agents Lacey Sherlock and Dillon Savich to catch an international killer. “Superb” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller hailed upon publication as “one of the best thrillers of the year” (Associated Press): When a security expert is killed and one of the Crown Jewels whisked away, Scotland Yard inspector Nicholas Drummond joins with FBI agents Lacey Sherlock and Dillon Savich to catch an international killer. “Superb” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller hailed upon publication as “one of the best thrillers of the year” (Associated Press): When a security expert is killed and one of the Crown Jewels whisked away, Scotland Yard inspector Nicholas Drummond joins with FBI agents Lacey Sherlock and Dillon Savich to catch an international killer. “Superb” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259528/pro_pbid_825531.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259528/pro_pbid_825531.jpg",
+      "source_url": "https://www.bookbub.com/books/the-final-cut-by-catherine-coulter-and-j-t-ellison",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-final-cut-by-catherine-coulter-and-j-t-ellison"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Little Deadly Secrets",
+      "author": "Pamela Crane",
+      "authors": "Pamela Crane",
+      "publisher": "$1.99 (was $8.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "“One of the most chilling opening scenes I’ve ever read” (Wendy Corsi Staub): Mackenzie, Robin, and Lily have always been inseparable. But when their secrets rise to the surface, it’ll put their friendship to the ultimate test… A gripping domestic thriller from a USA Today bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“One of the most chilling opening scenes I’ve ever read” (Wendy Corsi Staub): Mackenzie, Robin, and Lily have always been inseparable. But when their secrets rise to the surface, it’ll put their friendship to the ultimate test… A gripping domestic thriller from a USA Today bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“One of the most chilling opening scenes I’ve ever read” (Wendy Corsi Staub): Mackenzie, Robin, and Lily have always been inseparable. But when their secrets rise to the surface, it’ll put their friendship to the ultimate test… A gripping domestic thriller from a USA Today bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797260098/pro_pbid_4662216.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797260098/pro_pbid_4662216.jpg",
+      "source_url": "https://www.bookbub.com/books/little-deadly-secrets-by-pamela-crane",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/little-deadly-secrets-by-pamela-crane"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,38 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Heartbreaking Work of Staggering Genius",
-      "author": "Dave Eggers",
-      "authors": "Dave Eggers",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
-      "source_url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,38 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "A Heartbreaking Work of Staggering Genius",
+      "author": "Dave Eggers",
+      "authors": "Dave Eggers",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
+      "source_url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,38 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Love Elixir of Augusta Stern",
-      "author": "Lynda Cohen Loigman",
-      "authors": "Lynda Cohen Loigman",
-      "publisher": "$2.99 (was $11.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "This “sparkling… must-read” (Shelby Van Pelt, author of Remarkably Bright Creatures ) is “the happiest I have felt in years inside the world of a book” (Natalie Jenner)! On the verge of turning 80, Augusta Stern is starting a new life in a Florida senior community when a familiar face from her past unexpectedly reappears.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This “sparkling… must-read” (Shelby Van Pelt, author of Remarkably Bright Creatures ) is “the happiest I have felt in years inside the world of a book” (Natalie Jenner)! On the verge of turning 80, Augusta Stern is starting a new life in a Florida senior community when a familiar face from her past unexpectedly reappears.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This “sparkling… must-read” (Shelby Van Pelt, author of Remarkably Bright Creatures ) is “the happiest I have felt in years inside the world of a book” (Natalie Jenner)! On the verge of turning 80, Augusta Stern is starting a new life in a Florida senior community when a familiar face from her past unexpectedly reappears.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796140192/pro_pbid_5908575.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796140192/pro_pbid_5908575.jpg",
-      "source_url": "https://www.bookbub.com/books/the-love-elixir-of-augusta-stern-by-lynda-cohen-loigman",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-love-elixir-of-augusta-stern-by-lynda-cohen-loigman"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -556,9 +616,9 @@
       "authors": "Colleen Oakley",
       "publisher": "$1.99 (was $7.99)",
       "category": "BookBub: Bestsellers",
-      "description": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon",
+      "summary": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon",
+      "blurb": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,38 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Remains of the Day",
-      "author": "Kazuo Ishiguro",
-      "authors": "Kazuo Ishiguro",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon",
-      "summary": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon",
-      "blurb": "Hailed upon publication as “one of the best books of the decade” ( The Boston Globe ), this “intricate and dazzling novel” ( The New York Times ) from a Nobel Prize–winning author follows a loyal butler as he reflects on his life at a sprawling English estate. “Brilliant and quietly devastating” ( Newsweek ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796064179/pro_pbid_954090.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796064179/pro_pbid_954090.jpg",
-      "source_url": "https://www.bookbub.com/books/the-remains-of-the-day-by-kazuo-ishiguro-2019-03-24",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-remains-of-the-day-by-kazuo-ishiguro-2019-03-24"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1020,36 +1050,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/something-blue-by-emily-giffin"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 35,
-      "rank_str": "35",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Busman’s Honeymoon",
-      "author": "Dorothy L. Sayers",
-      "authors": "Dorothy L. Sayers",
-      "publisher": "$0.99 (was $11.40)",
-      "category": "BookBub: Bestsellers",
-      "description": "Lord Peter Wimsey and his new bride, Harriet, must cut their honeymoon short when they stumble upon a murder. With suspects cropping up at every turn, can they catch the killer? “Lord Peter can hardly be spared from the ranks of the great detectives of the printed page” ( The New York Times ).\n\nAvailable on: Amazon",
-      "summary": "Lord Peter Wimsey and his new bride, Harriet, must cut their honeymoon short when they stumble upon a murder. With suspects cropping up at every turn, can they catch the killer? “Lord Peter can hardly be spared from the ranks of the great detectives of the printed page” ( The New York Times ).\n\nAvailable on: Amazon",
-      "blurb": "Lord Peter Wimsey and his new bride, Harriet, must cut their honeymoon short when they stumble upon a murder. With suspects cropping up at every turn, can they catch the killer? “Lord Peter can hardly be spared from the ranks of the great detectives of the printed page” ( The New York Times ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1762687845/pro_pbid_200431.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1762687845/pro_pbid_200431.jpg",
-      "source_url": "https://www.bookbub.com/books/busman-s-honeymoon-by-dorothy-l-sayers",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/busman-s-honeymoon-by-dorothy-l-sayers"
         }
       ],
       "sales": ""
