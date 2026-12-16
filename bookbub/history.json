@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "history",
   "category": "BookBub: History",
-  "updated_at": "2026-12-16T04:00:03.543044+00:00",
+  "updated_at": "2026-12-16T19:14:03.168651+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Boy Who Vanished",
+      "author": "Ernest Fontheim, Fred Rosenbaum",
+      "authors": "Ernest Fontheim, Fred Rosenbaum",
+      "publisher": "$5.99 (was $12.99)",
+      "category": "BookBub: History",
+      "description": "“Both tense and tender,” this miraculous true story “of surviving against incredible odds isn’t easy to shake” ( Publishers Weekly ). With Berlin in the grip of the Nazis, a young Jewish student enacted an audacious plan to pose as part of an Aryan family. “You will read this book, cover to cover, in one sitting” (Heather Dune Macadam, author of 999 ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Both tense and tender,” this miraculous true story “of surviving against incredible odds isn’t easy to shake” ( Publishers Weekly ). With Berlin in the grip of the Nazis, a young Jewish student enacted an audacious plan to pose as part of an Aryan family. “You will read this book, cover to cover, in one sitting” (Heather Dune Macadam, author of 999 ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Both tense and tender,” this miraculous true story “of surviving against incredible odds isn’t easy to shake” ( Publishers Weekly ). With Berlin in the grip of the Nazis, a young Jewish student enacted an audacious plan to pose as part of an Aryan family. “You will read this book, cover to cover, in one sitting” (Heather Dune Macadam, author of 999 ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259515/pro_pbid_7053553.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259515/pro_pbid_7053553.jpg",
+      "source_url": "https://www.bookbub.com/books/the-boy-who-vanished-by-ernest-fontheim-and-fred-rosenbaum",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-boy-who-vanished-by-ernest-fontheim-and-fred-rosenbaum"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Hymns of the Republic",
+      "author": "S. C. Gwynne",
+      "authors": "S. C. Gwynne",
+      "publisher": "$2.99 (was $15.99)",
+      "category": "BookBub: History",
+      "description": "“A masterwork of history” (Pulitzer Prize–winning author Lawrence Wright) from a New York Times bestselling author: Follow the tumultuous, bloody events of the final year of the American Civil War. “Deeply researched and yet written like the best kind of fiction… It stopped me in my tracks” (Sebastian Junger).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“A masterwork of history” (Pulitzer Prize–winning author Lawrence Wright) from a New York Times bestselling author: Follow the tumultuous, bloody events of the final year of the American Civil War. “Deeply researched and yet written like the best kind of fiction… It stopped me in my tracks” (Sebastian Junger).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“A masterwork of history” (Pulitzer Prize–winning author Lawrence Wright) from a New York Times bestselling author: Follow the tumultuous, bloody events of the final year of the American Civil War. “Deeply researched and yet written like the best kind of fiction… It stopped me in my tracks” (Sebastian Junger).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796743382/pro_pbid_4329839.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796743382/pro_pbid_4329839.jpg",
+      "source_url": "https://www.bookbub.com/books/hymns-of-the-republic-by-s-c-gwynne",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/hymns-of-the-republic-by-s-c-gwynne"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Light in the Dark",
+      "author": "Robert Marshall",
+      "authors": "Robert Marshall",
+      "publisher": "$1.99 (was $7.99)",
+      "category": "BookBub: History",
+      "description": "As the Nazis swept through Europe, a small group of Jewish Poles fled to the sewers, where they lived for 14 months — with a single sanitation worker as their sole connection to the outside world. This gripping volume tells their extraordinary true story of survival.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "As the Nazis swept through Europe, a small group of Jewish Poles fled to the sewers, where they lived for 14 months — with a single sanitation worker as their sole connection to the outside world. This gripping volume tells their extraordinary true story of survival.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "As the Nazis swept through Europe, a small group of Jewish Poles fled to the sewers, where they lived for 14 months — with a single sanitation worker as their sole connection to the outside world. This gripping volume tells their extraordinary true story of survival.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796743470/pro_pbid_4971971.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796743470/pro_pbid_4971971.jpg",
+      "source_url": "https://www.bookbub.com/books/light-in-the-dark-by-robert-marshall",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/light-in-the-dark-by-robert-marshall"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Murderland",
-      "author": "Caroline Fraser",
-      "authors": "Caroline Fraser",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: History",
-      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
-      "source_url": "https://www.bookbub.com/books/murderland-by-caroline-fraser",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/murderland-by-caroline-fraser"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,38 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Murderland",
+      "author": "Caroline Fraser",
+      "authors": "Caroline Fraser",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: History",
+      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
+      "source_url": "https://www.bookbub.com/books/murderland-by-caroline-fraser",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/murderland-by-caroline-fraser"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,38 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "President Garfield: From Radical to Unifier",
-      "author": "C. W. Goodyear",
-      "authors": "C. W. Goodyear",
-      "publisher": "$2.99 (was $16.99)",
-      "category": "BookBub: History",
-      "description": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
-      "source_url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,38 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "President Garfield: From Radical to Unifier",
+      "author": "C. W. Goodyear",
+      "authors": "C. W. Goodyear",
+      "publisher": "$2.99 (was $16.99)",
+      "category": "BookBub: History",
+      "description": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
+      "source_url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -676,9 +766,9 @@
       "authors": "Alistair Moffat",
       "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: History",
-      "description": "For more than 100 years, the volatile borderlands between Scotland and England were in thrall to parties of lawless raiders from both countries. Discover the dramatic story of the 16th-century reivers in this “most compelling, thought-provoking, and entertaining history” ( The Herald ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "For more than 100 years, the volatile borderlands between Scotland and England were in thrall to parties of lawless raiders from both countries. Discover the dramatic story of the 16th-century reivers in this “most compelling, thought-provoking, and entertaining history” ( The Herald ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "For more than 100 years, the volatile borderlands between Scotland and England were in thrall to parties of lawless raiders from both countries. Discover the dramatic story of the 16th-century reivers in this “most compelling, thought-provoking, and entertaining history” ( The Herald ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "For more than 100 years, the volatile borderlands between Scotland and England were in thrall to parties of lawless raiders from both countries. Discover the dramatic story of the 16th-century reivers in this “most compelling, thought-provoking, and entertaining history” ( The Herald ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "summary": "For more than 100 years, the volatile borderlands between Scotland and England were in thrall to parties of lawless raiders from both countries. Discover the dramatic story of the 16th-century reivers in this “most compelling, thought-provoking, and entertaining history” ( The Herald ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "blurb": "For more than 100 years, the volatile borderlands between Scotland and England were in thrall to parties of lawless raiders from both countries. Discover the dramatic story of the 16th-century reivers in this “most compelling, thought-provoking, and entertaining history” ( The Herald ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

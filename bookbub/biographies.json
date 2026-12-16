@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "biographies",
   "category": "BookBub: Biographies & Memoirs",
-  "updated_at": "2026-12-16T04:00:03.543044+00:00",
+  "updated_at": "2026-12-16T19:14:03.168651+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Fictional Selves",
+      "author": "Kyle MacLachlan",
+      "authors": "Kyle MacLachlan",
+      "publisher": "$6.99 (was $13.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "Hailed as a “standout memoir” ( BookPage ), there’s nothing else out there like this “quirky and wonderfully self-effacing” New York Times bestseller ( USA Today ). Follow the path of an offbeat actor’s singular career, which started when he was plucked from obscurity and made the star of a David Lynch production! “Entertaining and enlightening” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Hailed as a “standout memoir” ( BookPage ), there’s nothing else out there like this “quirky and wonderfully self-effacing” New York Times bestseller ( USA Today ). Follow the path of an offbeat actor’s singular career, which started when he was plucked from obscurity and made the star of a David Lynch production! “Entertaining and enlightening” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Hailed as a “standout memoir” ( BookPage ), there’s nothing else out there like this “quirky and wonderfully self-effacing” New York Times bestseller ( USA Today ). Follow the path of an offbeat actor’s singular career, which started when he was plucked from obscurity and made the star of a David Lynch production! “Entertaining and enlightening” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259298/pro_pbid_6988024.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259298/pro_pbid_6988024.jpg",
+      "source_url": "https://www.bookbub.com/books/fictional-selves-by-kyle-maclachlan",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/fictional-selves-by-kyle-maclachlan"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Boy Who Vanished",
+      "author": "Ernest Fontheim, Fred Rosenbaum",
+      "authors": "Ernest Fontheim, Fred Rosenbaum",
+      "publisher": "$5.99 (was $12.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "“Both tense and tender,” this miraculous true story “of surviving against incredible odds isn’t easy to shake” ( Publishers Weekly ). With Berlin in the grip of the Nazis, a young Jewish student enacted an audacious plan to pose as part of an Aryan family. “You will read this book, cover to cover, in one sitting” (Heather Dune Macadam, author of 999 ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Both tense and tender,” this miraculous true story “of surviving against incredible odds isn’t easy to shake” ( Publishers Weekly ). With Berlin in the grip of the Nazis, a young Jewish student enacted an audacious plan to pose as part of an Aryan family. “You will read this book, cover to cover, in one sitting” (Heather Dune Macadam, author of 999 ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Both tense and tender,” this miraculous true story “of surviving against incredible odds isn’t easy to shake” ( Publishers Weekly ). With Berlin in the grip of the Nazis, a young Jewish student enacted an audacious plan to pose as part of an Aryan family. “You will read this book, cover to cover, in one sitting” (Heather Dune Macadam, author of 999 ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259515/pro_pbid_7053553.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259515/pro_pbid_7053553.jpg",
+      "source_url": "https://www.bookbub.com/books/the-boy-who-vanished-by-ernest-fontheim-and-fred-rosenbaum",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-boy-who-vanished-by-ernest-fontheim-and-fred-rosenbaum"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Possibility Dogs",
+      "author": "Susannah Charleson",
+      "authors": "Susannah Charleson",
+      "publisher": "$1.99 (was $11.59)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "A New York Times bestselling author who trains rescues to become psychiatric service dogs shares stories of how these canines assist and comfort those who need it most. “You don’t have to be an animal lover to be moved by this beautifully written and impassioned account” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "A New York Times bestselling author who trains rescues to become psychiatric service dogs shares stories of how these canines assist and comfort those who need it most. “You don’t have to be an animal lover to be moved by this beautifully written and impassioned account” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "A New York Times bestselling author who trains rescues to become psychiatric service dogs shares stories of how these canines assist and comfort those who need it most. “You don’t have to be an animal lover to be moved by this beautifully written and impassioned account” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797263045/pro_pbid_583036.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797263045/pro_pbid_583036.jpg",
+      "source_url": "https://www.bookbub.com/books/the-possibility-dogs-by-susannah-charleson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-possibility-dogs-by-susannah-charleson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Light in the Dark",
+      "author": "Robert Marshall",
+      "authors": "Robert Marshall",
+      "publisher": "$1.99 (was $7.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "As the Nazis swept through Europe, a small group of Jewish Poles fled to the sewers, where they lived for 14 months — with a single sanitation worker as their sole connection to the outside world. This gripping volume tells their extraordinary true story of survival.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "As the Nazis swept through Europe, a small group of Jewish Poles fled to the sewers, where they lived for 14 months — with a single sanitation worker as their sole connection to the outside world. This gripping volume tells their extraordinary true story of survival.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "As the Nazis swept through Europe, a small group of Jewish Poles fled to the sewers, where they lived for 14 months — with a single sanitation worker as their sole connection to the outside world. This gripping volume tells their extraordinary true story of survival.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796743470/pro_pbid_4971971.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796743470/pro_pbid_4971971.jpg",
+      "source_url": "https://www.bookbub.com/books/light-in-the-dark-by-robert-marshall",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/light-in-the-dark-by-robert-marshall"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,38 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "All My Patients Have Tales",
-      "author": "Jeff Wells",
-      "authors": "Jeff Wells",
-      "publisher": "$1.99 (was $9.78)",
-      "category": "BookBub: Biographies & Memoirs",
-      "description": "In a memoir perfect for fans of James Herriot, a veterinarian opens a hilarious window into his unpredictable life working with animals — from a grumpy pygmy donkey to a male cat in labor! “Filled with heartfelt emotion and laugh-out-loud incidents” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "In a memoir perfect for fans of James Herriot, a veterinarian opens a hilarious window into his unpredictable life working with animals — from a grumpy pygmy donkey to a male cat in labor! “Filled with heartfelt emotion and laugh-out-loud incidents” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "In a memoir perfect for fans of James Herriot, a veterinarian opens a hilarious window into his unpredictable life working with animals — from a grumpy pygmy donkey to a male cat in labor! “Filled with heartfelt emotion and laugh-out-loud incidents” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796156538/pro_pbid_523466.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796156538/pro_pbid_523466.jpg",
-      "source_url": "https://www.bookbub.com/books/all-my-patients-have-tales-by-jeff-wells",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/all-my-patients-have-tales-by-jeff-wells"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

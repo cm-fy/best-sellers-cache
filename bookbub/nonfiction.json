@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "nonfiction",
   "category": "BookBub: General Nonfiction",
-  "updated_at": "2026-12-16T04:00:03.543044+00:00",
+  "updated_at": "2026-12-16T19:14:03.168651+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Fictional Selves",
+      "author": "Kyle MacLachlan",
+      "authors": "Kyle MacLachlan",
+      "publisher": "$6.99 (was $13.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Hailed as a “standout memoir” ( BookPage ), there’s nothing else out there like this “quirky and wonderfully self-effacing” New York Times bestseller ( USA Today ). Follow the path of an offbeat actor’s singular career, which started when he was plucked from obscurity and made the star of a David Lynch production! “Entertaining and enlightening” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Hailed as a “standout memoir” ( BookPage ), there’s nothing else out there like this “quirky and wonderfully self-effacing” New York Times bestseller ( USA Today ). Follow the path of an offbeat actor’s singular career, which started when he was plucked from obscurity and made the star of a David Lynch production! “Entertaining and enlightening” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Hailed as a “standout memoir” ( BookPage ), there’s nothing else out there like this “quirky and wonderfully self-effacing” New York Times bestseller ( USA Today ). Follow the path of an offbeat actor’s singular career, which started when he was plucked from obscurity and made the star of a David Lynch production! “Entertaining and enlightening” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259298/pro_pbid_6988024.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259298/pro_pbid_6988024.jpg",
+      "source_url": "https://www.bookbub.com/books/fictional-selves-by-kyle-maclachlan",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/fictional-selves-by-kyle-maclachlan"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Eating the Dinosaur",
+      "author": "Chuck Klosterman",
+      "authors": "Chuck Klosterman",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "New York Times bestselling author Chuck Klosterman, “Generation X’s definitive chronicler of culture” ( GQ ), gives his thoughts on everything from college football and time travel to Lady Gaga and the Unabomber in this wide-ranging collection of essays. “Funny, irreverent, and fascinating — Klosterman at his best” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "New York Times bestselling author Chuck Klosterman, “Generation X’s definitive chronicler of culture” ( GQ ), gives his thoughts on everything from college football and time travel to Lady Gaga and the Unabomber in this wide-ranging collection of essays. “Funny, irreverent, and fascinating — Klosterman at his best” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "New York Times bestselling author Chuck Klosterman, “Generation X’s definitive chronicler of culture” ( GQ ), gives his thoughts on everything from college football and time travel to Lady Gaga and the Unabomber in this wide-ranging collection of essays. “Funny, irreverent, and fascinating — Klosterman at his best” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795115097/pro_pbid_603118.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795115097/pro_pbid_603118.jpg",
+      "source_url": "https://www.bookbub.com/books/eating-the-dinosaur-by-chuck-klosterman",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/eating-the-dinosaur-by-chuck-klosterman"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,38 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Heartbreaking Work of Staggering Genius",
-      "author": "Dave Eggers",
-      "authors": "Dave Eggers",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
-      "source_url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +185,38 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "A Heartbreaking Work of Staggering Genius",
+      "author": "Dave Eggers",
+      "authors": "Dave Eggers",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
+      "source_url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,38 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Lend Me Your Ears",
-      "author": "William Safire",
-      "authors": "William Safire",
-      "publisher": "$1.99 (was $20.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658321/pro_pbid_14695.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658321/pro_pbid_14695.jpg",
-      "source_url": "https://www.bookbub.com/books/lend-me-your-ears-by-william-safire-and-william-safire",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/lend-me-your-ears-by-william-safire-and-william-safire"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +275,38 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Lend Me Your Ears",
+      "author": "William Safire",
+      "authors": "William Safire",
+      "publisher": "$1.99 (was $20.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658321/pro_pbid_14695.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658321/pro_pbid_14695.jpg",
+      "source_url": "https://www.bookbub.com/books/lend-me-your-ears-by-william-safire-and-william-safire",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/lend-me-your-ears-by-william-safire-and-william-safire"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -496,9 +556,9 @@
       "authors": "O, The Oprah Magazine",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "The editors of O, The Oprah Magazine have gathered penetrating wisdom from historical figures, spiritual leaders, Nobel Prize winners, and other notable names in this inspiring book of life lessons. Featuring contributions from Maya Angelou, Eckhart Tolle, Elie Wiesel, and more!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "The editors of O, The Oprah Magazine have gathered penetrating wisdom from historical figures, spiritual leaders, Nobel Prize winners, and other notable names in this inspiring book of life lessons. Featuring contributions from Maya Angelou, Eckhart Tolle, Elie Wiesel, and more!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "The editors of O, The Oprah Magazine have gathered penetrating wisdom from historical figures, spiritual leaders, Nobel Prize winners, and other notable names in this inspiring book of life lessons. Featuring contributions from Maya Angelou, Eckhart Tolle, Elie Wiesel, and more!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "The editors of O, The Oprah Magazine have gathered penetrating wisdom from historical figures, spiritual leaders, Nobel Prize winners, and other notable names in this inspiring book of life lessons. Featuring contributions from Maya Angelou, Eckhart Tolle, Elie Wiesel, and more!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "The editors of O, The Oprah Magazine have gathered penetrating wisdom from historical figures, spiritual leaders, Nobel Prize winners, and other notable names in this inspiring book of life lessons. Featuring contributions from Maya Angelou, Eckhart Tolle, Elie Wiesel, and more!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "The editors of O, The Oprah Magazine have gathered penetrating wisdom from historical figures, spiritual leaders, Nobel Prize winners, and other notable names in this inspiring book of life lessons. Featuring contributions from Maya Angelou, Eckhart Tolle, Elie Wiesel, and more!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -515,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

@@ -2,11 +2,221 @@
   "source": "BookBub Deals",
   "slug": "bestsellers",
   "category": "BookBub: Bestsellers",
-  "updated_at": "2026-12-16T04:00:03.543044+00:00",
+  "updated_at": "2026-12-16T19:14:03.168651+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Hardcore Twenty-Four",
+      "author": "Janet Evanovich",
+      "authors": "Janet Evanovich",
+      "publisher": "$2.99 (was $7.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "A #1 New York Times bestseller in a series that’s “always perfect for the beach” ( People ): As headless bodies begin appearing across her town, can Stephanie Plum get to the bottom of the troubling case?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A #1 New York Times bestseller in a series that’s “always perfect for the beach” ( People ): As headless bodies begin appearing across her town, can Stephanie Plum get to the bottom of the troubling case?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A #1 New York Times bestseller in a series that’s “always perfect for the beach” ( People ): As headless bodies begin appearing across her town, can Stephanie Plum get to the bottom of the troubling case?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611996/pro_pbid_3631784.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611996/pro_pbid_3631784.jpg",
+      "source_url": "https://www.bookbub.com/books/hardcore-twenty-four-by-janet-evanovich",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/hardcore-twenty-four-by-janet-evanovich"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Under Story",
+      "author": "Chloe Benjamin",
+      "authors": "Chloe Benjamin",
+      "publisher": "$6.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259057/pro_pbid_6961553.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259057/pro_pbid_6961553.jpg",
+      "source_url": "https://www.bookbub.com/books/under-story-by-chloe-benjamin-2026-09-01",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/under-story-by-chloe-benjamin-2026-09-01"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Contact",
+      "author": "Carl Sagan",
+      "authors": "Carl Sagan",
+      "publisher": "$2.99 (was $13.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "From a Pulitzer Prize–winning author comes the dramatic saga of a team of scientists who travel deep into space in search of extraterrestrial life! “An exciting intellectual adventure and science fiction of a high order” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a Pulitzer Prize–winning author comes the dramatic saga of a team of scientists who travel deep into space in search of extraterrestrial life! “An exciting intellectual adventure and science fiction of a high order” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a Pulitzer Prize–winning author comes the dramatic saga of a team of scientists who travel deep into space in search of extraterrestrial life! “An exciting intellectual adventure and science fiction of a high order” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743242477/pro_pbid_3646162.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743242477/pro_pbid_3646162.jpg",
+      "source_url": "https://www.bookbub.com/books/contact-by-carl-sagan",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/contact-by-carl-sagan"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Merry Christmas, Alex Cross",
+      "author": "James Patterson",
+      "authors": "James Patterson",
+      "publisher": "$2.99 (was $9.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "Detective Alex Cross just wants to celebrate the holidays with his family — but on Christmas Eve, a high-stakes hostage situation will force Cross to risk everything he loves… A high-octane #1 New York Times bestseller from one of the most popular authors in the world. “Patterson is in a class by himself” ( Vanity Fair ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Detective Alex Cross just wants to celebrate the holidays with his family — but on Christmas Eve, a high-stakes hostage situation will force Cross to risk everything he loves… A high-octane #1 New York Times bestseller from one of the most popular authors in the world. “Patterson is in a class by himself” ( Vanity Fair ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Detective Alex Cross just wants to celebrate the holidays with his family — but on Christmas Eve, a high-stakes hostage situation will force Cross to risk everything he loves… A high-octane #1 New York Times bestseller from one of the most popular authors in the world. “Patterson is in a class by himself” ( Vanity Fair ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797274131/pro_pbid_420899.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797274131/pro_pbid_420899.jpg",
+      "source_url": "https://www.bookbub.com/books/merry-christmas-alex-cross-by-james-patterson-2018-09-03",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/merry-christmas-alex-cross-by-james-patterson-2018-09-03"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Boleyn Inheritance",
+      "author": "Philippa Gregory",
+      "authors": "Philippa Gregory",
+      "publisher": "$2.99 (was $16.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "A New York Times bestseller from “the queen of royal fiction” ( USA Today ) who brought us The Other Boleyn Girl ! Three ambitious women — Jane Boleyn, Katherine Howard, and Anne of Cleves — vie for love, freedom, and security in King Henry VIII’s court. With over 26,900 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller from “the queen of royal fiction” ( USA Today ) who brought us The Other Boleyn Girl ! Three ambitious women — Jane Boleyn, Katherine Howard, and Anne of Cleves — vie for love, freedom, and security in King Henry VIII’s court. With over 26,900 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller from “the queen of royal fiction” ( USA Today ) who brought us The Other Boleyn Girl ! Three ambitious women — Jane Boleyn, Katherine Howard, and Anne of Cleves — vie for love, freedom, and security in King Henry VIII’s court. With over 26,900 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796743321/pro_pbid_349484.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796743321/pro_pbid_349484.jpg",
+      "source_url": "https://www.bookbub.com/books/the-boleyn-inheritance-by-philippa-gregory-2018-10-24",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-boleyn-inheritance-by-philippa-gregory-2018-10-24"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Leaving Time",
+      "author": "Jodi Picoult",
+      "authors": "Jodi Picoult",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "With over 74,000 five-star Goodreads ratings, this #1 New York Times bestseller “delivers a powerhouse ending” ( Booklist )! Ten years after Alice — an expert on elephants — disappears, her daughter, Jenna, searches Alice’s old journals for answers… “May be [Picoult’s] finest work yet” ( Bookreporter ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "With over 74,000 five-star Goodreads ratings, this #1 New York Times bestseller “delivers a powerhouse ending” ( Booklist )! Ten years after Alice — an expert on elephants — disappears, her daughter, Jenna, searches Alice’s old journals for answers… “May be [Picoult’s] finest work yet” ( Bookreporter ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "With over 74,000 five-star Goodreads ratings, this #1 New York Times bestseller “delivers a powerhouse ending” ( Booklist )! Ten years after Alice — an expert on elephants — disappears, her daughter, Jenna, searches Alice’s old journals for answers… “May be [Picoult’s] finest work yet” ( Bookreporter ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797262795/pro_pbid_808803.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797262795/pro_pbid_808803.jpg",
+      "source_url": "https://www.bookbub.com/books/leaving-time-by-jodi-picoult-2019-03-15",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/leaving-time-by-jodi-picoult-2019-03-15"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Taking Eve",
+      "author": "Iris Johansen",
+      "authors": "Iris Johansen",
+      "publisher": "$1.99 (was $23.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "From a #1 New York Times bestselling author: After losing her daughter, forensic sculptor Eve Duncan has dedicated her life to helping others with missing children. But one struggling father will go to any lengths — legal or otherwise — for Eve’s help. With over 3,500 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a #1 New York Times bestselling author: After losing her daughter, forensic sculptor Eve Duncan has dedicated her life to helping others with missing children. But one struggling father will go to any lengths — legal or otherwise — for Eve’s help. With over 3,500 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a #1 New York Times bestselling author: After losing her daughter, forensic sculptor Eve Duncan has dedicated her life to helping others with missing children. But one struggling father will go to any lengths — legal or otherwise — for Eve’s help. With over 3,500 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797272410/pro_pbid_581915.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797272410/pro_pbid_581915.jpg",
+      "source_url": "https://www.bookbub.com/books/taking-eve-by-iris-johansen",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/taking-eve-by-iris-johansen"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Ohio",
-      "author": "Stephen Markley",
-      "authors": "Stephen Markley",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "In this “extraordinary” novel ( The New York Times Book Review ) that “pulls the reader in and never lets go” (NPR), four very different former classmates return to their hometown on the same night — where their stories collide in a shocking act… “A book that has stayed with me ever since I put it down” (Seth Meyers).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this “extraordinary” novel ( The New York Times Book Review ) that “pulls the reader in and never lets go” (NPR), four very different former classmates return to their hometown on the same night — where their stories collide in a shocking act… “A book that has stayed with me ever since I put it down” (Seth Meyers).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this “extraordinary” novel ( The New York Times Book Review ) that “pulls the reader in and never lets go” (NPR), four very different former classmates return to their hometown on the same night — where their stories collide in a shocking act… “A book that has stayed with me ever since I put it down” (Seth Meyers).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086241/pro_pbid_4064304.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086241/pro_pbid_4064304.jpg",
-      "source_url": "https://www.bookbub.com/books/ohio-by-stephen-markley",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ohio-by-stephen-markley"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +335,38 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 12,
+      "rank_str": "12",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Ohio",
+      "author": "Stephen Markley",
+      "authors": "Stephen Markley",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "In this “extraordinary” novel ( The New York Times Book Review ) that “pulls the reader in and never lets go” (NPR), four very different former classmates return to their hometown on the same night — where their stories collide in a shocking act… “A book that has stayed with me ever since I put it down” (Seth Meyers).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this “extraordinary” novel ( The New York Times Book Review ) that “pulls the reader in and never lets go” (NPR), four very different former classmates return to their hometown on the same night — where their stories collide in a shocking act… “A book that has stayed with me ever since I put it down” (Seth Meyers).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this “extraordinary” novel ( The New York Times Book Review ) that “pulls the reader in and never lets go” (NPR), four very different former classmates return to their hometown on the same night — where their stories collide in a shocking act… “A book that has stayed with me ever since I put it down” (Seth Meyers).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086241/pro_pbid_4064304.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086241/pro_pbid_4064304.jpg",
+      "source_url": "https://www.bookbub.com/books/ohio-by-stephen-markley",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/ohio-by-stephen-markley"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -173,8 +383,8 @@
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796660611/pro_pbid_7381377.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796660611/pro_pbid_7381377.jpg",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434861/pro_pbid_7381377.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434861/pro_pbid_7381377.jpg",
       "source_url": "https://www.bookbub.com/books/adam-eve-by-jeffrey-archer",
       "buyLinks": [
         {
@@ -185,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,38 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Murderland",
-      "author": "Caroline Fraser",
-      "authors": "Caroline Fraser",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
-      "source_url": "https://www.bookbub.com/books/murderland-by-caroline-fraser",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/murderland-by-caroline-fraser"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +455,38 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Murderland",
+      "author": "Caroline Fraser",
+      "authors": "Caroline Fraser",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
+      "source_url": "https://www.bookbub.com/books/murderland-by-caroline-fraser",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/murderland-by-caroline-fraser"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,38 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "One False Move",
-      "author": "Harlan Coben",
-      "authors": "Harlan Coben",
-      "publisher": "$2.99 (was $6.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657882/pro_pbid_198547.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657882/pro_pbid_198547.jpg",
-      "source_url": "https://www.bookbub.com/books/one-false-move-by-harlan-coben",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/one-false-move-by-harlan-coben"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +545,38 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 19,
+      "rank_str": "19",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "One False Move",
+      "author": "Harlan Coben",
+      "authors": "Harlan Coben",
+      "publisher": "$2.99 (was $6.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657882/pro_pbid_198547.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657882/pro_pbid_198547.jpg",
+      "source_url": "https://www.bookbub.com/books/one-false-move-by-harlan-coben",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/one-false-move-by-harlan-coben"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,38 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Rose Harbor in Bloom",
-      "author": "Debbie Macomber",
-      "authors": "Debbie Macomber",
-      "publisher": "$2.99 (was $6.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758627945/pro_pbid_783020.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758627945/pro_pbid_783020.jpg",
-      "source_url": "https://www.bookbub.com/books/rose-harbor-in-bloom-by-debbie-macomber-2018-10-18",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/rose-harbor-in-bloom-by-debbie-macomber-2018-10-18"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +665,38 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 23,
+      "rank_str": "23",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Rose Harbor in Bloom",
+      "author": "Debbie Macomber",
+      "authors": "Debbie Macomber",
+      "publisher": "$2.99 (was $6.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758627945/pro_pbid_783020.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758627945/pro_pbid_783020.jpg",
+      "source_url": "https://www.bookbub.com/books/rose-harbor-in-bloom-by-debbie-macomber-2018-10-18",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/rose-harbor-in-bloom-by-debbie-macomber-2018-10-18"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,38 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Everything, Everything",
-      "author": "Nicola Yoon",
-      "authors": "Nicola Yoon",
-      "publisher": "$1.99 (was $6.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605235/pro_pbid_826331.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605235/pro_pbid_826331.jpg",
-      "source_url": "https://www.bookbub.com/books/everything-everything-by-nicola-yoon",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/everything-everything-by-nicola-yoon"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -556,9 +736,9 @@
       "authors": "Elizabeth Strout",
       "publisher": "$2.99 (was $8.99)",
       "category": "BookBub: Bestsellers",
-      "description": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon",
+      "summary": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon",
+      "blurb": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -575,8 +755,38 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 26,
+      "rank_str": "26",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Everything, Everything",
+      "author": "Nicola Yoon",
+      "authors": "Nicola Yoon",
+      "publisher": "$1.99 (was $6.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
+      "summary": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
+      "blurb": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605235/pro_pbid_826331.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605235/pro_pbid_826331.jpg",
+      "source_url": "https://www.bookbub.com/books/everything-everything-by-nicola-yoon",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/everything-everything-by-nicola-yoon"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -586,9 +796,9 @@
       "authors": "John D. MacDonald",
       "publisher": "$2.99 (was $8.99)",
       "category": "BookBub: Bestsellers",
-      "description": "From “a mesmerizing storyteller” (Stephen King): When starlet Lysa Dean is blackmailed, she goes to Detective Travis McGee for help. But Travis isn’t prepared for the case to turn to murder… “John D. MacDonald is a shining example for all of us in the field. Talk about the best” (Mary Higgins Clark).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From “a mesmerizing storyteller” (Stephen King): When starlet Lysa Dean is blackmailed, she goes to Detective Travis McGee for help. But Travis isn’t prepared for the case to turn to murder… “John D. MacDonald is a shining example for all of us in the field. Talk about the best” (Mary Higgins Clark).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From “a mesmerizing storyteller” (Stephen King): When starlet Lysa Dean is blackmailed, she goes to Detective Travis McGee for help. But Travis isn’t prepared for the case to turn to murder… “John D. MacDonald is a shining example for all of us in the field. Talk about the best” (Mary Higgins Clark).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From “a mesmerizing storyteller” (Stephen King): When starlet Lysa Dean is blackmailed, she goes to Detective Travis McGee for help. But Travis isn’t prepared for the case to turn to murder… “John D. MacDonald is a shining example for all of us in the field. Talk about the best” (Mary Higgins Clark).\n\nAvailable on: Amazon",
+      "summary": "From “a mesmerizing storyteller” (Stephen King): When starlet Lysa Dean is blackmailed, she goes to Detective Travis McGee for help. But Travis isn’t prepared for the case to turn to murder… “John D. MacDonald is a shining example for all of us in the field. Talk about the best” (Mary Higgins Clark).\n\nAvailable on: Amazon",
+      "blurb": "From “a mesmerizing storyteller” (Stephen King): When starlet Lysa Dean is blackmailed, she goes to Detective Travis McGee for help. But Travis isn’t prepared for the case to turn to murder… “John D. MacDonald is a shining example for all of us in the field. Talk about the best” (Mary Higgins Clark).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -605,38 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Jane and Dan at the End of the World",
-      "author": "Colleen Oakley",
-      "authors": "Colleen Oakley",
-      "publisher": "$1.99 (was $7.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon",
-      "summary": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon",
-      "blurb": "This USA Today bestseller is “my favorite book of the year” (Shelby Van Pelt, author of Remarkably Bright Creatures )! Struggling writer Jane is out to dinner when her night is interrupted by a shocking hostage situation — that’s completely identical to the pages of her failed novel! “If you read one book this year, make it this one” (Annabel Monaghan).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134529/pro_pbid_6081562.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134529/pro_pbid_6081562.jpg",
-      "source_url": "https://www.bookbub.com/books/jane-and-dan-at-the-end-of-the-world-by-colleen-oakley",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/jane-and-dan-at-the-end-of-the-world-by-colleen-oakley"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,38 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Alienist",
-      "author": "Caleb Carr",
-      "authors": "Caleb Carr",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "A #1 New York Times bestseller and “first-rate tale” ( Entertainment Weekly ): When a boy is murdered in 1890s New York, a reporter and a psychologist must track down the killer before he strikes again… “High-spirited, charged-up, and unfailingly smart” ( Los Angeles Times ), with over 70,000 five-star Goodreads ratings.\n\nAvailable on: Amazon",
-      "summary": "A #1 New York Times bestseller and “first-rate tale” ( Entertainment Weekly ): When a boy is murdered in 1890s New York, a reporter and a psychologist must track down the killer before he strikes again… “High-spirited, charged-up, and unfailingly smart” ( Los Angeles Times ), with over 70,000 five-star Goodreads ratings.\n\nAvailable on: Amazon",
-      "blurb": "A #1 New York Times bestseller and “first-rate tale” ( Entertainment Weekly ): When a boy is murdered in 1890s New York, a reporter and a psychologist must track down the killer before he strikes again… “High-spirited, charged-up, and unfailingly smart” ( Los Angeles Times ), with over 70,000 five-star Goodreads ratings.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1750154754/pro_pbid_1057977.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1750154754/pro_pbid_1057977.jpg",
-      "source_url": "https://www.bookbub.com/books/the-alienist-by-caleb-carr-2019-03-20",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-alienist-by-caleb-carr-2019-03-20"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,38 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Something Blue",
-      "author": "Emily Giffin",
-      "authors": "Emily Giffin",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "A “page-turning, heartbreakingly honest” New York Times bestseller ( Entertainment Weekly ) with over 74,000 five-star Goodreads ratings: After her seemingly perfect life shatters, pregnant Darcy embarks on a journey to find herself — and her happily ever after. “A thrill to read” ( The Washington Post ).\n\nAvailable on: Amazon",
-      "summary": "A “page-turning, heartbreakingly honest” New York Times bestseller ( Entertainment Weekly ) with over 74,000 five-star Goodreads ratings: After her seemingly perfect life shatters, pregnant Darcy embarks on a journey to find herself — and her happily ever after. “A thrill to read” ( The Washington Post ).\n\nAvailable on: Amazon",
-      "blurb": "A “page-turning, heartbreakingly honest” New York Times bestseller ( Entertainment Weekly ) with over 74,000 five-star Goodreads ratings: After her seemingly perfect life shatters, pregnant Darcy embarks on a journey to find herself — and her happily ever after. “A thrill to read” ( The Washington Post ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795185348/pro_pbid_496699.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795185348/pro_pbid_496699.jpg",
-      "source_url": "https://www.bookbub.com/books/something-blue-by-emily-giffin",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/something-blue-by-emily-giffin"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
