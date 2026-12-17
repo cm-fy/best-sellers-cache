@@ -2,11 +2,41 @@
   "source": "BookBub Deals",
   "slug": "history",
   "category": "BookBub: History",
-  "updated_at": "2026-12-16T19:14:03.168651+00:00",
+  "updated_at": "2026-12-17T15:29:36.711633+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Spectacle",
+      "author": "Pamela Newkirk",
+      "authors": "Pamela Newkirk",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: History",
+      "description": "In the early 1900s, a young Congolese man named Ota Benga was put on display in a cage at New York’s Zoological Gardens. This NAACP Image Award winner and “must-read social history” ( Chicago Tribune ) offers an “explosive, heartbreaking” account (James McBride) of Benga’s experiences.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In the early 1900s, a young Congolese man named Ota Benga was put on display in a cage at New York’s Zoological Gardens. This NAACP Image Award winner and “must-read social history” ( Chicago Tribune ) offers an “explosive, heartbreaking” account (James McBride) of Benga’s experiences.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In the early 1900s, a young Congolese man named Ota Benga was put on display in a cage at New York’s Zoological Gardens. This NAACP Image Award winner and “must-read social history” ( Chicago Tribune ) offers an “explosive, heartbreaking” account (James McBride) of Benga’s experiences.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797284412/pro_pbid_438729.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797284412/pro_pbid_438729.jpg",
+      "source_url": "https://www.bookbub.com/books/spectacle-by-pamela-newkirk",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/spectacle-by-pamela-newkirk"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +65,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -180,36 +210,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/lost-states-by-michael-j-trinklein"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Wonder Drug",
-      "author": "Jennifer Vanderbes",
-      "authors": "Jennifer Vanderbes",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: History",
-      "description": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611336/pro_pbid_5150194.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611336/pro_pbid_5150194.jpg",
-      "source_url": "https://www.bookbub.com/books/wonder-drug-by-jennifer-vanderbes-2023-08-15",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/wonder-drug-by-jennifer-vanderbes-2023-08-15"
         }
       ],
       "sales": ""
@@ -251,6 +251,36 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "Wonder Drug",
+      "author": "Jennifer Vanderbes",
+      "authors": "Jennifer Vanderbes",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: History",
+      "description": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611336/pro_pbid_5150194.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611336/pro_pbid_5150194.jpg",
+      "source_url": "https://www.bookbub.com/books/wonder-drug-by-jennifer-vanderbes-2023-08-15",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/wonder-drug-by-jennifer-vanderbes-2023-08-15"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "The Searchers",
       "author": "Glenn Frankel",
       "authors": "Glenn Frankel",
@@ -275,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -706,9 +736,9 @@
       "authors": "David McWilliams",
       "publisher": "$2.99 (was $16.99)",
       "category": "BookBub: History",
-      "description": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -725,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1080,36 +1110,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-story-of-china-by-michael-wood"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 37,
-      "rank_str": "37",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Patton’s Third Army at War",
-      "author": "George Forty",
-      "authors": "George Forty",
-      "publisher": "$1.99 (was $17.99)",
-      "category": "BookBub: History",
-      "description": "During World War II, General George S. Patton’s Third Army advanced across Europe, leading the Allies against Nazi forces. Intertwining eyewitness accounts, photographs, and maps, this detailed military history chronicles the daily operations, strategies, and key battles of a legendary fighting formation.\n\nAvailable on: Amazon",
-      "summary": "During World War II, General George S. Patton’s Third Army advanced across Europe, leading the Allies against Nazi forces. Intertwining eyewitness accounts, photographs, and maps, this detailed military history chronicles the daily operations, strategies, and key battles of a legendary fighting formation.\n\nAvailable on: Amazon",
-      "blurb": "During World War II, General George S. Patton’s Third Army advanced across Europe, leading the Allies against Nazi forces. Intertwining eyewitness accounts, photographs, and maps, this detailed military history chronicles the daily operations, strategies, and key battles of a legendary fighting formation.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794492071/pro_pbid_3739421.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794492071/pro_pbid_3739421.jpg",
-      "source_url": "https://www.bookbub.com/books/patton-s-third-army-at-war-by-george-forty",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/patton-s-third-army-at-war-by-george-forty"
         }
       ],
       "sales": ""

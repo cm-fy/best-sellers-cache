@@ -2,11 +2,221 @@
   "source": "BookBub Deals",
   "slug": "free",
   "category": "BookBub: Free Ebooks",
-  "updated_at": "2026-12-16T19:14:03.168651+00:00",
+  "updated_at": "2026-12-17T15:29:36.711633+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Bite the Woman That Feeds",
+      "author": "Penelope Barsetti",
+      "authors": "Penelope Barsetti",
+      "publisher": "Free! (was $7.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "With over 4,700 five-star ratings on Goodreads: When starving vampires at the border demand the healthiest citizens to feed on, Larisa’s former betrothed sacrifices her to them. Kingsnake, the King of the Vampires, hates her on sight — until he gets a taste of her blood…\n\nAvailable on: Amazon",
+      "summary": "With over 4,700 five-star ratings on Goodreads: When starving vampires at the border demand the healthiest citizens to feed on, Larisa’s former betrothed sacrifices her to them. Kingsnake, the King of the Vampires, hates her on sight — until he gets a taste of her blood…\n\nAvailable on: Amazon",
+      "blurb": "With over 4,700 five-star ratings on Goodreads: When starving vampires at the border demand the healthiest citizens to feed on, Larisa’s former betrothed sacrifices her to them. Kingsnake, the King of the Vampires, hates her on sight — until he gets a taste of her blood…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794764644/pro_pbid_5767716.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794764644/pro_pbid_5767716.jpg",
+      "source_url": "https://www.bookbub.com/books/bite-the-woman-that-feeds-by-penelope-barsetti",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/bite-the-woman-that-feeds-by-penelope-barsetti"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Scandalous Diary of Lily Layton",
+      "author": "Stacy Reid",
+      "authors": "Stacy Reid",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "A high-heat Regency romance from a USA Today bestselling author: Lily Layton keeps her secret desires confined to the pages of her diary — until she loses it. Oliver Carlyle, Marquess of Ambrose, reads the scandalous pages… and discovers a woman who might just be his carnal match. But how to find her?\n\nAvailable on: Amazon",
+      "summary": "A high-heat Regency romance from a USA Today bestselling author: Lily Layton keeps her secret desires confined to the pages of her diary — until she loses it. Oliver Carlyle, Marquess of Ambrose, reads the scandalous pages… and discovers a woman who might just be his carnal match. But how to find her?\n\nAvailable on: Amazon",
+      "blurb": "A high-heat Regency romance from a USA Today bestselling author: Lily Layton keeps her secret desires confined to the pages of her diary — until she loses it. Oliver Carlyle, Marquess of Ambrose, reads the scandalous pages… and discovers a woman who might just be his carnal match. But how to find her?\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1718889814/pro_pbid_5990506.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1718889814/pro_pbid_5990506.jpg",
+      "source_url": "https://www.bookbub.com/books/the-scandalous-diary-of-lily-layton-by-stacy-reid-2026-11-11",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-scandalous-diary-of-lily-layton-by-stacy-reid-2026-11-11"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Memories Live Here",
+      "author": "Marc Sheinbaum",
+      "authors": "Marc Sheinbaum",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "In Silicon Valley, Josh Brodsky is on the verge of a world-changing invention: using AI to bring back people from the past. But his work takes a startling personal turn when the discovery of his dead mother’s diaries finally puts within reach the answers to Josh’s questions about his own past…\n\nAvailable on: Amazon",
+      "summary": "In Silicon Valley, Josh Brodsky is on the verge of a world-changing invention: using AI to bring back people from the past. But his work takes a startling personal turn when the discovery of his dead mother’s diaries finally puts within reach the answers to Josh’s questions about his own past…\n\nAvailable on: Amazon",
+      "blurb": "In Silicon Valley, Josh Brodsky is on the verge of a world-changing invention: using AI to bring back people from the past. But his work takes a startling personal turn when the discovery of his dead mother’s diaries finally puts within reach the answers to Josh’s questions about his own past…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355505/pro_pbid_7335179.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355505/pro_pbid_7335179.jpg",
+      "source_url": "https://www.bookbub.com/books/memories-live-here-by-marc-sheinbaum",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/memories-live-here-by-marc-sheinbaum"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Christmas One Night Stand",
+      "author": "L. Steele",
+      "authors": "L. Steele",
+      "publisher": "Free! (was $6.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Zara and Hunter couldn’t be any more different, but their hatred erupts into passion one fateful night over the holidays. Their roller-coaster relationship proves far from settled when she finds out her hookup is her new boss — and that she’s pregnant…\n\nAvailable on: Amazon",
+      "summary": "Zara and Hunter couldn’t be any more different, but their hatred erupts into passion one fateful night over the holidays. Their roller-coaster relationship proves far from settled when she finds out her hookup is her new boss — and that she’s pregnant…\n\nAvailable on: Amazon",
+      "blurb": "Zara and Hunter couldn’t be any more different, but their hatred erupts into passion one fateful night over the holidays. Their roller-coaster relationship proves far from settled when she finds out her hookup is her new boss — and that she’s pregnant…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759065737/pro_pbid_5146867.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759065737/pro_pbid_5146867.jpg",
+      "source_url": "https://www.bookbub.com/books/the-christmas-one-night-stand-by-l-steele",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-christmas-one-night-stand-by-l-steele"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Revenge You Seek",
+      "author": "Tracy Lorraine",
+      "authors": "Tracy Lorraine",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Scarlett broke Kane’s heart years ago, and he never forgot it. Now that they’re both starting at the same university, he intends to get revenge… but could the alpha’s devious plan lead to an unexpectedly hot attraction? A sizzling bully romance with over 2,200 five-star Amazon ratings!\n\nAvailable on: Amazon",
+      "summary": "Scarlett broke Kane’s heart years ago, and he never forgot it. Now that they’re both starting at the same university, he intends to get revenge… but could the alpha’s devious plan lead to an unexpectedly hot attraction? A sizzling bully romance with over 2,200 five-star Amazon ratings!\n\nAvailable on: Amazon",
+      "blurb": "Scarlett broke Kane’s heart years ago, and he never forgot it. Now that they’re both starting at the same university, he intends to get revenge… but could the alpha’s devious plan lead to an unexpectedly hot attraction? A sizzling bully romance with over 2,200 five-star Amazon ratings!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796831845/pro_pbid_4804013.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796831845/pro_pbid_4804013.jpg",
+      "source_url": "https://www.bookbub.com/books/the-revenge-you-seek-by-tracy-lorraine",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-revenge-you-seek-by-tracy-lorraine"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Chains",
+      "author": "Shandi Boyes",
+      "authors": "Shandi Boyes",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "First in a series of sensual erotic romances! While digging into the world of BDSM, Cleo gets overwhelmed and makes a run for it. But she accidentally gets into the wrong car, where she finds herself face-to-face with sexy Marcus — and at the mercy of her own desires…\n\nAvailable on: Amazon",
+      "summary": "First in a series of sensual erotic romances! While digging into the world of BDSM, Cleo gets overwhelmed and makes a run for it. But she accidentally gets into the wrong car, where she finds herself face-to-face with sexy Marcus — and at the mercy of her own desires…\n\nAvailable on: Amazon",
+      "blurb": "First in a series of sensual erotic romances! While digging into the world of BDSM, Cleo gets overwhelmed and makes a run for it. But she accidentally gets into the wrong car, where she finds herself face-to-face with sexy Marcus — and at the mercy of her own desires…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795204714/pro_pbid_4052926.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795204714/pro_pbid_4052926.jpg",
+      "source_url": "https://www.bookbub.com/books/chains-by-shandi-boyes",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/chains-by-shandi-boyes"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Take Me Please, Cowboy",
+      "author": "Jane Porter",
+      "authors": "Jane Porter",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "When artist Ansley arrives in Montana to help her ailing uncle, cocky rodeo champion Rye immediately catches her eye. Though their attraction is undeniable, the two couldn’t be more different — but resisting temptation might prove impossible… A sizzling western romance from a USA Today bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "When artist Ansley arrives in Montana to help her ailing uncle, cocky rodeo champion Rye immediately catches her eye. Though their attraction is undeniable, the two couldn’t be more different — but resisting temptation might prove impossible… A sizzling western romance from a USA Today bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "When artist Ansley arrives in Montana to help her ailing uncle, cocky rodeo champion Rye immediately catches her eye. Though their attraction is undeniable, the two couldn’t be more different — but resisting temptation might prove impossible… A sizzling western romance from a USA Today bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1773687110/pro_pbid_5804291.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1773687110/pro_pbid_5804291.jpg",
+      "source_url": "https://www.bookbub.com/books/take-me-please-cowboy-by-jane-porter-2025-02-05",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/take-me-please-cowboy-by-jane-porter-2025-02-05"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,38 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Sing Me Awake",
-      "author": "R.A. Raine",
-      "authors": "R.A. Raine",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "First in a captivating why-choose romantasy series: Soon after temple slave Dove discovers an ancient fae song — the last hope to save her starving people — she falls into the custody of immortal shifter Gideon. Now she must fight for her kingdom, her freedom, and her heart’s desire…\n\nAvailable on: Amazon",
-      "summary": "First in a captivating why-choose romantasy series: Soon after temple slave Dove discovers an ancient fae song — the last hope to save her starving people — she falls into the custody of immortal shifter Gideon. Now she must fight for her kingdom, her freedom, and her heart’s desire…\n\nAvailable on: Amazon",
-      "blurb": "First in a captivating why-choose romantasy series: Soon after temple slave Dove discovers an ancient fae song — the last hope to save her starving people — she falls into the custody of immortal shifter Gideon. Now she must fight for her kingdom, her freedom, and her heart’s desire…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442336/pro_pbid_7360997.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442336/pro_pbid_7360997.jpg",
-      "source_url": "https://www.bookbub.com/books/sing-me-awake-by-r-a-raine",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/sing-me-awake-by-r-a-raine"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +515,38 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 18,
+      "rank_str": "18",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Sing Me Awake",
+      "author": "R.A. Raine",
+      "authors": "R.A. Raine",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "First in a captivating why-choose romantasy series: Soon after temple slave Dove discovers an ancient fae song — the last hope to save her starving people — she falls into the custody of immortal shifter Gideon. Now she must fight for her kingdom, her freedom, and her heart’s desire…\n\nAvailable on: Amazon",
+      "summary": "First in a captivating why-choose romantasy series: Soon after temple slave Dove discovers an ancient fae song — the last hope to save her starving people — she falls into the custody of immortal shifter Gideon. Now she must fight for her kingdom, her freedom, and her heart’s desire…\n\nAvailable on: Amazon",
+      "blurb": "First in a captivating why-choose romantasy series: Soon after temple slave Dove discovers an ancient fae song — the last hope to save her starving people — she falls into the custody of immortal shifter Gideon. Now she must fight for her kingdom, her freedom, and her heart’s desire…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442336/pro_pbid_7360997.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442336/pro_pbid_7360997.jpg",
+      "source_url": "https://www.bookbub.com/books/sing-me-awake-by-r-a-raine",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/sing-me-awake-by-r-a-raine"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,38 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Her Mistletoe Cowboy",
-      "author": "Alissa Callen",
-      "authors": "Alissa Callen",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Nursing a broken heart, Ivy retreats to a remote Montana ranch house to spend Christmas alone, with a stray puppy for company. But the holidays have other plans when sparks fly with her handsome neighbor, former rodeo star Rhett, who just might steal her heart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Nursing a broken heart, Ivy retreats to a remote Montana ranch house to spend Christmas alone, with a stray puppy for company. But the holidays have other plans when sparks fly with her handsome neighbor, former rodeo star Rhett, who just might steal her heart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Nursing a broken heart, Ivy retreats to a remote Montana ranch house to spend Christmas alone, with a stray puppy for company. But the holidays have other plans when sparks fly with her handsome neighbor, former rodeo star Rhett, who just might steal her heart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796656717/pro_pbid_1019718.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796656717/pro_pbid_1019718.jpg",
-      "source_url": "https://www.bookbub.com/books/her-mistletoe-cowboy-by-alissa-callen",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/her-mistletoe-cowboy-by-alissa-callen"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,38 +905,38 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Reaper’s Pack",
-      "author": "Rhea Watson",
-      "authors": "Rhea Watson",
-      "publisher": "Free! (was $6.99)",
+      "title": "Her Mistletoe Cowboy",
+      "author": "Alissa Callen",
+      "authors": "Alissa Callen",
+      "publisher": "Free! (was $3.99)",
       "category": "BookBub: Free Ebooks",
-      "description": "To manage her new territory, grim reaper Hazel needs a pack of loyal hellhound shifters — and she’s drawn to an infuriatingly handsome trio. But as defiance gives way to sizzling desire, forging an unbreakable bond becomes a matter of life and death… With over 2,200 five-star Goodreads ratings!\n\nAvailable on: Amazon",
-      "summary": "To manage her new territory, grim reaper Hazel needs a pack of loyal hellhound shifters — and she’s drawn to an infuriatingly handsome trio. But as defiance gives way to sizzling desire, forging an unbreakable bond becomes a matter of life and death… With over 2,200 five-star Goodreads ratings!\n\nAvailable on: Amazon",
-      "blurb": "To manage her new territory, grim reaper Hazel needs a pack of loyal hellhound shifters — and she’s drawn to an infuriatingly handsome trio. But as defiance gives way to sizzling desire, forging an unbreakable bond becomes a matter of life and death… With over 2,200 five-star Goodreads ratings!\n\nAvailable on: Amazon",
+      "description": "Nursing a broken heart, Ivy retreats to a remote Montana ranch house to spend Christmas alone, with a stray puppy for company. But the holidays have other plans when sparks fly with her handsome neighbor, former rodeo star Rhett, who just might steal her heart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Nursing a broken heart, Ivy retreats to a remote Montana ranch house to spend Christmas alone, with a stray puppy for company. But the holidays have other plans when sparks fly with her handsome neighbor, former rodeo star Rhett, who just might steal her heart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Nursing a broken heart, Ivy retreats to a remote Montana ranch house to spend Christmas alone, with a stray puppy for company. But the holidays have other plans when sparks fly with her handsome neighbor, former rodeo star Rhett, who just might steal her heart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795196578/pro_pbid_4585922.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795196578/pro_pbid_4585922.jpg",
-      "source_url": "https://www.bookbub.com/books/reaper-s-pack-by-rhea-watson",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796656717/pro_pbid_1019718.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796656717/pro_pbid_1019718.jpg",
+      "source_url": "https://www.bookbub.com/books/her-mistletoe-cowboy-by-alissa-callen",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/reaper-s-pack-by-rhea-watson"
+          "url": "https://www.bookbub.com/books/her-mistletoe-cowboy-by-alissa-callen"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,38 +965,38 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Extinction Protocol",
-      "author": "Marc Landau",
-      "authors": "Marc Landau",
-      "publisher": "Free! (was $4.99)",
+      "title": "Reaper’s Pack",
+      "author": "Rhea Watson",
+      "authors": "Rhea Watson",
+      "publisher": "Free! (was $6.99)",
       "category": "BookBub: Free Ebooks",
-      "description": "When Rogue, who is part girl, part machine, escapes from the lab where she was being held, she crosses paths with veteran Harkly, who lives on the fringes of his dystopian society. Helping Rogue is an act of war — will Harkly take a stand against the state that will do anything to reclaim her? A gritty, futuristic read.\n\nAvailable on: Amazon",
-      "summary": "When Rogue, who is part girl, part machine, escapes from the lab where she was being held, she crosses paths with veteran Harkly, who lives on the fringes of his dystopian society. Helping Rogue is an act of war — will Harkly take a stand against the state that will do anything to reclaim her? A gritty, futuristic read.\n\nAvailable on: Amazon",
-      "blurb": "When Rogue, who is part girl, part machine, escapes from the lab where she was being held, she crosses paths with veteran Harkly, who lives on the fringes of his dystopian society. Helping Rogue is an act of war — will Harkly take a stand against the state that will do anything to reclaim her? A gritty, futuristic read.\n\nAvailable on: Amazon",
+      "description": "To manage her new territory, grim reaper Hazel needs a pack of loyal hellhound shifters — and she’s drawn to an infuriatingly handsome trio. But as defiance gives way to sizzling desire, forging an unbreakable bond becomes a matter of life and death… With over 2,200 five-star Goodreads ratings!\n\nAvailable on: Amazon",
+      "summary": "To manage her new territory, grim reaper Hazel needs a pack of loyal hellhound shifters — and she’s drawn to an infuriatingly handsome trio. But as defiance gives way to sizzling desire, forging an unbreakable bond becomes a matter of life and death… With over 2,200 five-star Goodreads ratings!\n\nAvailable on: Amazon",
+      "blurb": "To manage her new territory, grim reaper Hazel needs a pack of loyal hellhound shifters — and she’s drawn to an infuriatingly handsome trio. But as defiance gives way to sizzling desire, forging an unbreakable bond becomes a matter of life and death… With over 2,200 five-star Goodreads ratings!\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795196509/pro_pbid_4763232.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795196509/pro_pbid_4763232.jpg",
-      "source_url": "https://www.bookbub.com/books/extinction-protocol-by-marc-landau",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795196578/pro_pbid_4585922.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795196578/pro_pbid_4585922.jpg",
+      "source_url": "https://www.bookbub.com/books/reaper-s-pack-by-rhea-watson",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/extinction-protocol-by-marc-landau"
+          "url": "https://www.bookbub.com/books/reaper-s-pack-by-rhea-watson"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,38 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Choices We Made",
-      "author": "Andy Kutler",
-      "authors": "Andy Kutler",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Near the end of World War II, American soldier Luke is sent on a dangerous mission in Nazi territory near the Czechoslovakian border. As Soviet forces close in, he and his team race to save POWs and priceless horses on a farm in this gripping tale inspired by true events.\n\nAvailable on: Amazon",
-      "summary": "Near the end of World War II, American soldier Luke is sent on a dangerous mission in Nazi territory near the Czechoslovakian border. As Soviet forces close in, he and his team race to save POWs and priceless horses on a farm in this gripping tale inspired by true events.\n\nAvailable on: Amazon",
-      "blurb": "Near the end of World War II, American soldier Luke is sent on a dangerous mission in Nazi territory near the Czechoslovakian border. As Soviet forces close in, he and his team race to save POWs and priceless horses on a farm in this gripping tale inspired by true events.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790809131/pro_pbid_7291139.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790809131/pro_pbid_7291139.jpg",
-      "source_url": "https://www.bookbub.com/books/the-choices-we-made-by-andy-kutler",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-choices-we-made-by-andy-kutler"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,68 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The MIT Murders",
-      "author": "Stephen L Bruneau",
-      "authors": "Stephen L Bruneau",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "As Boston homicide detective Dimase Augustin investigates two grisly murders, he has several chilling revelations: This is the work of a serial killer, both dead women were members of the same book club — and none of their remaining cohort are safe… An installment of a gripping crime series!\n\nAvailable on: Amazon",
-      "summary": "As Boston homicide detective Dimase Augustin investigates two grisly murders, he has several chilling revelations: This is the work of a serial killer, both dead women were members of the same book club — and none of their remaining cohort are safe… An installment of a gripping crime series!\n\nAvailable on: Amazon",
-      "blurb": "As Boston homicide detective Dimase Augustin investigates two grisly murders, he has several chilling revelations: This is the work of a serial killer, both dead women were members of the same book club — and none of their remaining cohort are safe… An installment of a gripping crime series!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796661034/pro_pbid_6969061.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796661034/pro_pbid_6969061.jpg",
-      "source_url": "https://www.bookbub.com/books/the-mit-murders-by-stephen-l-bruneau-2026-12-11",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-mit-murders-by-stephen-l-bruneau-2026-12-11"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 37,
-      "rank_str": "37",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Substitute",
-      "author": "Mickey Miller",
-      "authors": "Mickey Miller",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Peyton, a Super Bowl–winning football star, has an unlikely new job as a substitute teacher. But when he finds a connection with his sexy next-door neighbor, Maddy, their magnetic attraction might make it hard for him to concentrate on his lessons!\n\nAvailable on: Amazon",
-      "summary": "Peyton, a Super Bowl–winning football star, has an unlikely new job as a substitute teacher. But when he finds a connection with his sexy next-door neighbor, Maddy, their magnetic attraction might make it hard for him to concentrate on his lessons!\n\nAvailable on: Amazon",
-      "blurb": "Peyton, a Super Bowl–winning football star, has an unlikely new job as a substitute teacher. But when he finds a connection with his sexy next-door neighbor, Maddy, their magnetic attraction might make it hard for him to concentrate on his lessons!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796102705/pro_pbid_4300075.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796102705/pro_pbid_4300075.jpg",
-      "source_url": "https://www.bookbub.com/books/the-substitute-by-mickey-miller",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-substitute-by-mickey-miller"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,121 +1235,31 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Dared by a Rogue",
-      "author": "Alyssa Clarke",
-      "authors": "Alyssa Clarke",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "When Cillian, Viscount Sallis, broke her heart, Lady Jenna Hawkins swore she’d never forgive him. But years later, Cillian returns — and he’s determined to make amends. Will Jenna find the courage to risk her heart once more? A swoony, steamy Regency romance!\n\nAvailable on: Amazon",
-      "summary": "When Cillian, Viscount Sallis, broke her heart, Lady Jenna Hawkins swore she’d never forgive him. But years later, Cillian returns — and he’s determined to make amends. Will Jenna find the courage to risk her heart once more? A swoony, steamy Regency romance!\n\nAvailable on: Amazon",
-      "blurb": "When Cillian, Viscount Sallis, broke her heart, Lady Jenna Hawkins swore she’d never forgive him. But years later, Cillian returns — and he’s determined to make amends. Will Jenna find the courage to risk her heart once more? A swoony, steamy Regency romance!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742637629/pro_pbid_5908779.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742637629/pro_pbid_5908779.jpg",
-      "source_url": "https://www.bookbub.com/books/dared-by-a-rogue-by-alyssa-clarke",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/dared-by-a-rogue-by-alyssa-clarke"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Witch Within: Volume I",
-      "author": "Cerridwen Maeve",
-      "authors": "Cerridwen Maeve",
-      "publisher": "Free! (was $9.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Discover the personal empowerment and connection with the natural world you can feel while practicing witchcraft. This guide explores common tools, various traditions in witchcraft and Wicca, beginner friendly techniques, and much more!\n\nAvailable on: Amazon",
-      "summary": "Discover the personal empowerment and connection with the natural world you can feel while practicing witchcraft. This guide explores common tools, various traditions in witchcraft and Wicca, beginner friendly techniques, and much more!\n\nAvailable on: Amazon",
-      "blurb": "Discover the personal empowerment and connection with the natural world you can feel while practicing witchcraft. This guide explores common tools, various traditions in witchcraft and Wicca, beginner friendly techniques, and much more!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795554364/pro_pbid_6145037.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795554364/pro_pbid_6145037.jpg",
-      "source_url": "https://www.bookbub.com/books/the-witch-within-volume-i-by-cerridwen-maeve",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-witch-within-volume-i-by-cerridwen-maeve"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Rebel Without a Claus",
-      "author": "Katana Collins",
-      "authors": "Katana Collins",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "From a USA Today bestselling author: Back home to help run her family’s festive inn, Christmas-loving Eve is forced to work alongside Luke — the grumpy reindeer farmer and certified town grinch. When a snowstorm leaves them stranded, will a dash of holiday magic turn enemies into lovers?\n\nAvailable on: Amazon",
-      "summary": "From a USA Today bestselling author: Back home to help run her family’s festive inn, Christmas-loving Eve is forced to work alongside Luke — the grumpy reindeer farmer and certified town grinch. When a snowstorm leaves them stranded, will a dash of holiday magic turn enemies into lovers?\n\nAvailable on: Amazon",
-      "blurb": "From a USA Today bestselling author: Back home to help run her family’s festive inn, Christmas-loving Eve is forced to work alongside Luke — the grumpy reindeer farmer and certified town grinch. When a snowstorm leaves them stranded, will a dash of holiday magic turn enemies into lovers?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270367/pro_pbid_6842172.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270367/pro_pbid_6842172.jpg",
-      "source_url": "https://www.bookbub.com/books/rebel-without-a-claus-by-katana-collins",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/rebel-without-a-claus-by-katana-collins"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 42,
       "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Christmas Watch",
-      "author": "Petie McCarty",
-      "authors": "Petie McCarty",
-      "publisher": "Free! (was $1.99)",
+      "title": "The MIT Murders",
+      "author": "Stephen L Bruneau",
+      "authors": "Stephen L Bruneau",
+      "publisher": "Free! (was $2.99)",
       "category": "BookBub: Free Ebooks",
-      "description": "Child psychologist Rachel Kelly is working with a six-year-old patient — one who claims to talk to fallen angels known as Watchers. And when a stalker takes her young clients hostage, she’ll need the help of Lieutenant Jake Dillon and the mysterious Watchers to keep them safe…\n\nAvailable on: Amazon",
-      "summary": "Child psychologist Rachel Kelly is working with a six-year-old patient — one who claims to talk to fallen angels known as Watchers. And when a stalker takes her young clients hostage, she’ll need the help of Lieutenant Jake Dillon and the mysterious Watchers to keep them safe…\n\nAvailable on: Amazon",
-      "blurb": "Child psychologist Rachel Kelly is working with a six-year-old patient — one who claims to talk to fallen angels known as Watchers. And when a stalker takes her young clients hostage, she’ll need the help of Lieutenant Jake Dillon and the mysterious Watchers to keep them safe…\n\nAvailable on: Amazon",
+      "description": "As Boston homicide detective Dimase Augustin investigates two grisly murders, he has several chilling revelations: This is the work of a serial killer, both dead women were members of the same book club — and none of their remaining cohort are safe… An installment of a gripping crime series!\n\nAvailable on: Amazon",
+      "summary": "As Boston homicide detective Dimase Augustin investigates two grisly murders, he has several chilling revelations: This is the work of a serial killer, both dead women were members of the same book club — and none of their remaining cohort are safe… An installment of a gripping crime series!\n\nAvailable on: Amazon",
+      "blurb": "As Boston homicide detective Dimase Augustin investigates two grisly murders, he has several chilling revelations: This is the work of a serial killer, both dead women were members of the same book club — and none of their remaining cohort are safe… An installment of a gripping crime series!\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270386/pro_pbid_6656873.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270386/pro_pbid_6656873.jpg",
-      "source_url": "https://www.bookbub.com/books/christmas-watch-by-petie-mccarty",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796661034/pro_pbid_6969061.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796661034/pro_pbid_6969061.jpg",
+      "source_url": "https://www.bookbub.com/books/the-mit-murders-by-stephen-l-bruneau-2026-12-11",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/christmas-watch-by-petie-mccarty"
+          "url": "https://www.bookbub.com/books/the-mit-murders-by-stephen-l-bruneau-2026-12-11"
         }
       ],
       "sales": ""

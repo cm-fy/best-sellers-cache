@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "ya",
   "category": "BookBub: Teen & Young Adult",
-  "updated_at": "2026-12-16T19:14:03.168651+00:00",
+  "updated_at": "2026-12-17T15:29:36.711633+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Second Chance Summer",
+      "author": "Morgan Matson",
+      "authors": "Morgan Matson",
+      "publisher": "$1.99 (was $10.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "From a New York Times bestselling author: After her father is diagnosed with terminal cancer, Taylor and her family decide to spend one last summer together at their lake house. She doesn’t expect to find her former best friend there, too — or her first boyfriend… “Jenny Han’s and Sarah Dessen’s fans will gobble this up” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author: After her father is diagnosed with terminal cancer, Taylor and her family decide to spend one last summer together at their lake house. She doesn’t expect to find her former best friend there, too — or her first boyfriend… “Jenny Han’s and Sarah Dessen’s fans will gobble this up” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author: After her father is diagnosed with terminal cancer, Taylor and her family decide to spend one last summer together at their lake house. She doesn’t expect to find her former best friend there, too — or her first boyfriend… “Jenny Han’s and Sarah Dessen’s fans will gobble this up” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830070/pro_pbid_654714.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830070/pro_pbid_654714.jpg",
+      "source_url": "https://www.bookbub.com/books/second-chance-summer-by-morgan-matson-2018-04-08",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/second-chance-summer-by-morgan-matson-2018-04-08"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Sword of the Rightful King",
+      "author": "Jane Yolen",
+      "authors": "Jane Yolen",
+      "publisher": "$1.99 (was $7.59)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830143/pro_pbid_363541.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830143/pro_pbid_363541.jpg",
+      "source_url": "https://www.bookbub.com/books/sword-of-the-rightful-king-by-jane-yolen",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/sword-of-the-rightful-king-by-jane-yolen"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,38 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Journeys",
-      "author": "Jeanne Roland",
-      "authors": "Jeanne Roland",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "In 14th-century Ardennes, 15-year-old Marieke defies convention to enter the all-male archers’ guild at St. Sebastian disguised as a boy. There, she faces shifting politics, unforeseen barriers, and a blossoming romance in her hunt for the truth about her father’s death.\n\nAvailable on: Amazon",
-      "summary": "In 14th-century Ardennes, 15-year-old Marieke defies convention to enter the all-male archers’ guild at St. Sebastian disguised as a boy. There, she faces shifting politics, unforeseen barriers, and a blossoming romance in her hunt for the truth about her father’s death.\n\nAvailable on: Amazon",
-      "blurb": "In 14th-century Ardennes, 15-year-old Marieke defies convention to enter the all-male archers’ guild at St. Sebastian disguised as a boy. There, she faces shifting politics, unforeseen barriers, and a blossoming romance in her hunt for the truth about her father’s death.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743264062/pro_pbid_4962156.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743264062/pro_pbid_4962156.jpg",
-      "source_url": "https://www.bookbub.com/books/journeys-by-jeanne-roland",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/journeys-by-jeanne-roland"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -390,36 +420,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-society-of-imaginary-friends-by-kristen-pham"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 14,
-      "rank_str": "14",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Everything, Everything",
-      "author": "Nicola Yoon",
-      "authors": "Nicola Yoon",
-      "publisher": "$1.99 (was $6.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "summary": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "blurb": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605235/pro_pbid_826331.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605235/pro_pbid_826331.jpg",
-      "source_url": "https://www.bookbub.com/books/everything-everything-by-nicola-yoon",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/everything-everything-by-nicola-yoon"
         }
       ],
       "sales": ""

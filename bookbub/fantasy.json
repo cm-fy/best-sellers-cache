@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "fantasy",
   "category": "BookBub: Fantasy",
-  "updated_at": "2026-12-16T19:14:03.168651+00:00",
+  "updated_at": "2026-12-17T15:29:36.711633+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Curse of Feathers",
-      "author": "Kimberly Bea",
-      "authors": "Kimberly Bea",
-      "publisher": "$5.99 (was $14.96)",
+      "title": "Lords and Ladies",
+      "author": "Terry Pratchett",
+      "authors": "Terry Pratchett",
+      "publisher": "$1.99 (was $9.99)",
       "category": "BookBub: Fantasy",
-      "description": "“Handcrafted for grown-ups who are ready to be immersed in wonder” ( USA Today bestselling author Paula Lafferty), this enchanting November release “conjures a breathtaking woodland atmosphere” ( Publishers Weekly ). When her widowed father’s new wife transforms her six brothers into swans, Elisa must use her gift for magic to break the thorny curse.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Handcrafted for grown-ups who are ready to be immersed in wonder” ( USA Today bestselling author Paula Lafferty), this enchanting November release “conjures a breathtaking woodland atmosphere” ( Publishers Weekly ). When her widowed father’s new wife transforms her six brothers into swans, Elisa must use her gift for magic to break the thorny curse.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Handcrafted for grown-ups who are ready to be immersed in wonder” ( USA Today bestselling author Paula Lafferty), this enchanting November release “conjures a breathtaking woodland atmosphere” ( Publishers Weekly ). When her widowed father’s new wife transforms her six brothers into swans, Elisa must use her gift for magic to break the thorny curse.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "An uproarious fantasy from a New York Times bestselling author hailed as “incredibly funny” and “compulsively readable” ( The Times ): Will the magic and mischief of a midsummer’s night spoil the royal wedding of King Verence and witch Magrat? “Pratchett’s Discworld books have made millions of people happy” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An uproarious fantasy from a New York Times bestselling author hailed as “incredibly funny” and “compulsively readable” ( The Times ): Will the magic and mischief of a midsummer’s night spoil the royal wedding of King Verence and witch Magrat? “Pratchett’s Discworld books have made millions of people happy” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An uproarious fantasy from a New York Times bestselling author hailed as “incredibly funny” and “compulsively readable” ( The Times ): Will the magic and mischief of a midsummer’s night spoil the royal wedding of King Verence and witch Magrat? “Pratchett’s Discworld books have made millions of people happy” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259378/pro_pbid_7371254.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259378/pro_pbid_7371254.jpg",
-      "source_url": "https://www.bookbub.com/books/the-curse-of-feathers-by-kimberly-bea",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612222/pro_pbid_261958.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612222/pro_pbid_261958.jpg",
+      "source_url": "https://www.bookbub.com/books/lords-and-ladies-by-terry-pratchett",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-curse-of-feathers-by-kimberly-bea"
+          "url": "https://www.bookbub.com/books/lords-and-ladies-by-terry-pratchett"
         }
       ],
       "sales": ""
@@ -37,6 +37,66 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Brokedown Palace",
+      "author": "Steven Brust",
+      "authors": "Steven Brust",
+      "publisher": "$1.99 (was $19.99)",
+      "category": "BookBub: Fantasy",
+      "description": "From a New York Times bestselling author who “might just be America’s best fantasy writer” (Tad Williams): In a crumbling castle, four brothers — each with their virtues and vices — clash over their home’s state and kingdom’s future.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author who “might just be America’s best fantasy writer” (Tad Williams): In a crumbling castle, four brothers — each with their virtues and vices — clash over their home’s state and kingdom’s future.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author who “might just be America’s best fantasy writer” (Tad Williams): In a crumbling castle, four brothers — each with their virtues and vices — clash over their home’s state and kingdom’s future.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796152408/pro_pbid_613847.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796152408/pro_pbid_613847.jpg",
+      "source_url": "https://www.bookbub.com/books/brokedown-palace-by-steven-brust",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/brokedown-palace-by-steven-brust"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Sword of the Rightful King",
+      "author": "Jane Yolen",
+      "authors": "Jane Yolen",
+      "publisher": "$1.99 (was $7.59)",
+      "category": "BookBub: Fantasy",
+      "description": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830143/pro_pbid_363541.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830143/pro_pbid_363541.jpg",
+      "source_url": "https://www.bookbub.com/books/sword-of-the-rightful-king-by-jane-yolen",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/sword-of-the-rightful-king-by-jane-yolen"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -53,8 +113,8 @@
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259057/pro_pbid_6961553.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259057/pro_pbid_6961553.jpg",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797505641/pro_pbid_6961553.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797505641/pro_pbid_6961553.jpg",
       "source_url": "https://www.bookbub.com/books/under-story-by-chloe-benjamin-2026-09-01",
       "buyLinks": [
         {
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,38 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Repenter",
-      "author": "James McGowan",
-      "authors": "James McGowan",
-      "publisher": "$1.99 (was $4.99)",
-      "category": "BookBub: Fantasy",
-      "description": "Ruthless pyromancer Ashe has no interest in being a hero — but when his long-lost daughter requests for help, he finds himself fighting to save a war-torn world. This series starter is “an epic, deliberately paced tale of magic, valor, and loyalty” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "summary": "Ruthless pyromancer Ashe has no interest in being a hero — but when his long-lost daughter requests for help, he finds himself fighting to save a war-torn world. This series starter is “an epic, deliberately paced tale of magic, valor, and loyalty” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "blurb": "Ruthless pyromancer Ashe has no interest in being a hero — but when his long-lost daughter requests for help, he finds himself fighting to save a war-torn world. This series starter is “an epic, deliberately paced tale of magic, valor, and loyalty” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792302022/pro_pbid_7312587.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792302022/pro_pbid_7312587.jpg",
-      "source_url": "https://www.bookbub.com/books/repenter-by-james-mcgowan",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/repenter-by-james-mcgowan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +245,38 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Repenter",
+      "author": "James McGowan",
+      "authors": "James McGowan",
+      "publisher": "$1.99 (was $4.99)",
+      "category": "BookBub: Fantasy",
+      "description": "Ruthless pyromancer Ashe has no interest in being a hero — but when his long-lost daughter requests for help, he finds himself fighting to save a war-torn world. This series starter is “an epic, deliberately paced tale of magic, valor, and loyalty” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "summary": "Ruthless pyromancer Ashe has no interest in being a hero — but when his long-lost daughter requests for help, he finds himself fighting to save a war-torn world. This series starter is “an epic, deliberately paced tale of magic, valor, and loyalty” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "blurb": "Ruthless pyromancer Ashe has no interest in being a hero — but when his long-lost daughter requests for help, he finds himself fighting to save a war-torn world. This series starter is “an epic, deliberately paced tale of magic, valor, and loyalty” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792302022/pro_pbid_7312587.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792302022/pro_pbid_7312587.jpg",
+      "source_url": "https://www.bookbub.com/books/repenter-by-james-mcgowan",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/repenter-by-james-mcgowan"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,38 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Zendragon",
-      "author": "Gordon Preston",
-      "authors": "Gordon Preston",
-      "publisher": "Free! (was $8.00)",
-      "category": "BookBub: Fantasy",
-      "description": "In a world of demons and dragons, blademaster Winteru joins an order of mystical martial artists. From protecting a young girl who could shift the balance of power to closing a magical portal, Winteru must confront formidable enemies in this action-packed series starter.\n\nAvailable on: Amazon",
-      "summary": "In a world of demons and dragons, blademaster Winteru joins an order of mystical martial artists. From protecting a young girl who could shift the balance of power to closing a magical portal, Winteru must confront formidable enemies in this action-packed series starter.\n\nAvailable on: Amazon",
-      "blurb": "In a world of demons and dragons, blademaster Winteru joins an order of mystical martial artists. From protecting a young girl who could shift the balance of power to closing a magical portal, Winteru must confront formidable enemies in this action-packed series starter.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794922606/pro_pbid_6678517.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794922606/pro_pbid_6678517.jpg",
-      "source_url": "https://www.bookbub.com/books/zendragon-by-gordon-preston",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/zendragon-by-gordon-preston"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,68 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Demon’s Bluff",
-      "author": "Kim Harrison",
-      "authors": "Kim Harrison",
-      "publisher": "$2.99 (was $9.99)",
-      "category": "BookBub: Fantasy",
-      "description": "The latest entry in a #1 New York Times bestselling series: To undo a curse, Rachel must travel back in time — but when her spell goes awry, she’s thrust into a treacherous journey she might not survive… “I wouldn’t miss a Kim Harrison book for anything” (Charlaine Harris).\n\nAvailable on: Amazon",
-      "summary": "The latest entry in a #1 New York Times bestselling series: To undo a curse, Rachel must travel back in time — but when her spell goes awry, she’s thrust into a treacherous journey she might not survive… “I wouldn’t miss a Kim Harrison book for anything” (Charlaine Harris).\n\nAvailable on: Amazon",
-      "blurb": "The latest entry in a #1 New York Times bestselling series: To undo a curse, Rachel must travel back in time — but when her spell goes awry, she’s thrust into a treacherous journey she might not survive… “I wouldn’t miss a Kim Harrison book for anything” (Charlaine Harris).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1754992952/pro_pbid_5932460.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1754992952/pro_pbid_5932460.jpg",
-      "source_url": "https://www.bookbub.com/books/demon-s-bluff-by-kim-harrison",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/demon-s-bluff-by-kim-harrison"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 18,
       "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "We Burned So Bright",
-      "author": "TJ Klune",
-      "authors": "TJ Klune",
-      "publisher": "$6.99 (was $13.99)",
-      "category": "BookBub: Fantasy",
-      "description": "The author of The House in the Cerulean Sea has crafted a New York Times bestselling “masterpiece” ( Daily Mail ) that’s sure to touch hearts with its “warm and cozy story” ( Booklist ). The end of the world in sight, an elderly couple embarks on one last road trip to settle unfinished business! Travel with them from Maine to the Pacific Northwest in this “beautiful” ( Publishers Weekly ) and “powerful” novel ( People ).\n\nAvailable on: Amazon",
-      "summary": "The author of The House in the Cerulean Sea has crafted a New York Times bestselling “masterpiece” ( Daily Mail ) that’s sure to touch hearts with its “warm and cozy story” ( Booklist ). The end of the world in sight, an elderly couple embarks on one last road trip to settle unfinished business! Travel with them from Maine to the Pacific Northwest in this “beautiful” ( Publishers Weekly ) and “powerful” novel ( People ).\n\nAvailable on: Amazon",
-      "blurb": "The author of The House in the Cerulean Sea has crafted a New York Times bestselling “masterpiece” ( Daily Mail ) that’s sure to touch hearts with its “warm and cozy story” ( Booklist ). The end of the world in sight, an elderly couple embarks on one last road trip to settle unfinished business! Travel with them from Maine to the Pacific Northwest in this “beautiful” ( Publishers Weekly ) and “powerful” novel ( People ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758718372/pro_pbid_6573773.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758718372/pro_pbid_6573773.jpg",
-      "source_url": "https://www.bookbub.com/books/we-burned-so-bright-by-tj-klune-2025-04-22",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/we-burned-so-bright-by-tj-klune-2025-04-22"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,38 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Legends 3",
-      "author": "Collected Authors",
-      "authors": "Collected Authors",
-      "publisher": "$1.99 (was $17.99)",
-      "category": "BookBub: Fantasy",
-      "description": "From Ursula K. Le Guin’s Earthsea to Terry Pratchett’s Discworld, embark on epic journeys through beloved fantasy worlds in this page-turning anthology of novellas from “masters of the genre” ( Booklist ).\n\nAvailable on: Amazon",
-      "summary": "From Ursula K. Le Guin’s Earthsea to Terry Pratchett’s Discworld, embark on epic journeys through beloved fantasy worlds in this page-turning anthology of novellas from “masters of the genre” ( Booklist ).\n\nAvailable on: Amazon",
-      "blurb": "From Ursula K. Le Guin’s Earthsea to Terry Pratchett’s Discworld, embark on epic journeys through beloved fantasy worlds in this page-turning anthology of novellas from “masters of the genre” ( Booklist ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794835147/pro_pbid_7351150.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794835147/pro_pbid_7351150.jpg",
-      "source_url": "https://www.bookbub.com/books/legends-3-by-ursula-k-le-guin-and-robert-silverberg",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/legends-3-by-ursula-k-le-guin-and-robert-silverberg"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1200,66 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/born-of-water-by-autumn-m-birt"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 41,
+      "rank_str": "41",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Heir to Magic",
+      "author": "Adam K. Watts",
+      "authors": "Adam K. Watts",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Fantasy",
+      "description": "After a portal spell gone wrong strands Mira in a magical realm, she becomes caught amid a brewing uprising. And soon, she learns its fate rests in her hands… First in a series featuring found family and magical adventures!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "After a portal spell gone wrong strands Mira in a magical realm, she becomes caught amid a brewing uprising. And soon, she learns its fate rests in her hands… First in a series featuring found family and magical adventures!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "After a portal spell gone wrong strands Mira in a magical realm, she becomes caught amid a brewing uprising. And soon, she learns its fate rests in her hands… First in a series featuring found family and magical adventures!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1787759582/pro_pbid_4964544.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1787759582/pro_pbid_4964544.jpg",
+      "source_url": "https://www.bookbub.com/books/heir-to-magic-by-adam-k-watts",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/heir-to-magic-by-adam-k-watts"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Brews and Clues",
+      "author": "A.N. Payton",
+      "authors": "A.N. Payton",
+      "publisher": "$0.99 (was $2.99)",
+      "category": "BookBub: Fantasy",
+      "description": "The first book in an enchanting fantasy mystery series: Far from her troubled history, Rae runs a magical potion wagon in Hallow’s Promise. But when she’s drawn into a murder investigation linked to her past, Rae must decide what she’s willing to risk to protect the life she’s rebuilt.\n\nAvailable on: Amazon",
+      "summary": "The first book in an enchanting fantasy mystery series: Far from her troubled history, Rae runs a magical potion wagon in Hallow’s Promise. But when she’s drawn into a murder investigation linked to her past, Rae must decide what she’s willing to risk to protect the life she’s rebuilt.\n\nAvailable on: Amazon",
+      "blurb": "The first book in an enchanting fantasy mystery series: Far from her troubled history, Rae runs a magical potion wagon in Hallow’s Promise. But when she’s drawn into a murder investigation linked to her past, Rae must decide what she’s willing to risk to protect the life she’s rebuilt.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779165398/pro_pbid_7137058.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779165398/pro_pbid_7137058.jpg",
+      "source_url": "https://www.bookbub.com/books/brews-and-clues-by-a-n-payton-2026-05-28",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/brews-and-clues-by-a-n-payton-2026-05-28"
         }
       ],
       "sales": ""

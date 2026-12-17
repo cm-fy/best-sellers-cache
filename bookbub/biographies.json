@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "biographies",
   "category": "BookBub: Biographies & Memoirs",
-  "updated_at": "2026-12-16T19:14:03.168651+00:00",
+  "updated_at": "2026-12-17T15:29:36.711633+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Spectacle",
+      "author": "Pamela Newkirk",
+      "authors": "Pamela Newkirk",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "In the early 1900s, a young Congolese man named Ota Benga was put on display in a cage at New York’s Zoological Gardens. This NAACP Image Award winner and “must-read social history” ( Chicago Tribune ) offers an “explosive, heartbreaking” account (James McBride) of Benga’s experiences.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In the early 1900s, a young Congolese man named Ota Benga was put on display in a cage at New York’s Zoological Gardens. This NAACP Image Award winner and “must-read social history” ( Chicago Tribune ) offers an “explosive, heartbreaking” account (James McBride) of Benga’s experiences.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In the early 1900s, a young Congolese man named Ota Benga was put on display in a cage at New York’s Zoological Gardens. This NAACP Image Award winner and “must-read social history” ( Chicago Tribune ) offers an “explosive, heartbreaking” account (James McBride) of Benga’s experiences.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797284412/pro_pbid_438729.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797284412/pro_pbid_438729.jpg",
+      "source_url": "https://www.bookbub.com/books/spectacle-by-pamela-newkirk",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/spectacle-by-pamela-newkirk"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Wait for Me!",
+      "author": "Deborah Mitford",
+      "authors": "Deborah Mitford",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "“Charming, captivating, and at times wickedly funny” ( Time ): The youngest of the famed Mitford sisters shares her colorful life story in this “tantalizing” autobiography that “teem[s] with memories of love, war, betrayal, heartbreak, housekeeping, and frolic” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Charming, captivating, and at times wickedly funny” ( Time ): The youngest of the famed Mitford sisters shares her colorful life story in this “tantalizing” autobiography that “teem[s] with memories of love, war, betrayal, heartbreak, housekeeping, and frolic” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Charming, captivating, and at times wickedly funny” ( Time ): The youngest of the famed Mitford sisters shares her colorful life story in this “tantalizing” autobiography that “teem[s] with memories of love, war, betrayal, heartbreak, housekeeping, and frolic” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797284101/pro_pbid_349934.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797284101/pro_pbid_349934.jpg",
+      "source_url": "https://www.bookbub.com/books/wait-for-me-by-deborah-mitford",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/wait-for-me-by-deborah-mitford"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -23,8 +83,8 @@
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259298/pro_pbid_6988024.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259298/pro_pbid_6988024.jpg",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797505284/pro_pbid_6988024.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797505284/pro_pbid_6988024.jpg",
       "source_url": "https://www.bookbub.com/books/fictional-selves-by-kyle-maclachlan",
       "buyLinks": [
         {
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,38 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Playing Doctor: Part Two",
-      "author": "John Lawrence",
-      "authors": "John Lawrence",
-      "publisher": "Free! (was $6.99)",
-      "category": "BookBub: Biographies & Memoirs",
-      "description": "Follow a doctor in training through his wild residency in this sidesplitting memoir that captures the chaos of hospital life! “I stayed up far too late, often crying with laughter, reading about the medical mishaps and blunders” (#1 New York Times bestselling author Lauren Weisberger).\n\nAvailable on: Amazon",
-      "summary": "Follow a doctor in training through his wild residency in this sidesplitting memoir that captures the chaos of hospital life! “I stayed up far too late, often crying with laughter, reading about the medical mishaps and blunders” (#1 New York Times bestselling author Lauren Weisberger).\n\nAvailable on: Amazon",
-      "blurb": "Follow a doctor in training through his wild residency in this sidesplitting memoir that captures the chaos of hospital life! “I stayed up far too late, often crying with laughter, reading about the medical mishaps and blunders” (#1 New York Times bestselling author Lauren Weisberger).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1784769442/pro_pbid_5054207.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1784769442/pro_pbid_5054207.jpg",
-      "source_url": "https://www.bookbub.com/books/playing-doctor-part-two-by-john-lawrence",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/playing-doctor-part-two-by-john-lawrence"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -646,9 +676,9 @@
       "authors": "Zalmen Gradowski",
       "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "At Auschwitz, Zalmen Gradowski was forced to perform the unthinkable task of leading his fellow prisoners into the gas chambers. This harrowing firsthand account, found buried in the death camp following liberation, is “an act of witness that rises now and then to biblical heights of eloquence” (Nobel Prize–winning author J. M. Coetzee).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "At Auschwitz, Zalmen Gradowski was forced to perform the unthinkable task of leading his fellow prisoners into the gas chambers. This harrowing firsthand account, found buried in the death camp following liberation, is “an act of witness that rises now and then to biblical heights of eloquence” (Nobel Prize–winning author J. M. Coetzee).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "At Auschwitz, Zalmen Gradowski was forced to perform the unthinkable task of leading his fellow prisoners into the gas chambers. This harrowing firsthand account, found buried in the death camp following liberation, is “an act of witness that rises now and then to biblical heights of eloquence” (Nobel Prize–winning author J. M. Coetzee).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "At Auschwitz, Zalmen Gradowski was forced to perform the unthinkable task of leading his fellow prisoners into the gas chambers. This harrowing firsthand account, found buried in the death camp following liberation, is “an act of witness that rises now and then to biblical heights of eloquence” (Nobel Prize–winning author J. M. Coetzee).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "At Auschwitz, Zalmen Gradowski was forced to perform the unthinkable task of leading his fellow prisoners into the gas chambers. This harrowing firsthand account, found buried in the death camp following liberation, is “an act of witness that rises now and then to biblical heights of eloquence” (Nobel Prize–winning author J. M. Coetzee).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "At Auschwitz, Zalmen Gradowski was forced to perform the unthinkable task of leading his fellow prisoners into the gas chambers. This harrowing firsthand account, found buried in the death camp following liberation, is “an act of witness that rises now and then to biblical heights of eloquence” (Nobel Prize–winning author J. M. Coetzee).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -665,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

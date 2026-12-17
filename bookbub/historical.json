@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "historical",
   "category": "BookBub: Historical Fiction",
-  "updated_at": "2026-12-16T19:14:03.168651+00:00",
+  "updated_at": "2026-12-17T15:29:36.711633+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Second Mrs. Astor",
+      "author": "Shana Abé",
+      "authors": "Shana Abé",
+      "publisher": "$0.99 (was $8.33)",
+      "category": "BookBub: Historical Fiction",
+      "description": "After enduring a courtship riddled with media scrutiny, John Jacob Astor and Madeleine Force enjoy a glamorous honeymoon — and plan to return to the US on the Titanic . “One of the most beautifully written books I’ve ever had the pleasure to read… Phenomenal” ( New York Times bestselling author Ellen Marie Wiseman).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "After enduring a courtship riddled with media scrutiny, John Jacob Astor and Madeleine Force enjoy a glamorous honeymoon — and plan to return to the US on the Titanic . “One of the most beautifully written books I’ve ever had the pleasure to read… Phenomenal” ( New York Times bestselling author Ellen Marie Wiseman).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "After enduring a courtship riddled with media scrutiny, John Jacob Astor and Madeleine Force enjoy a glamorous honeymoon — and plan to return to the US on the Titanic . “One of the most beautifully written books I’ve ever had the pleasure to read… Phenomenal” ( New York Times bestselling author Ellen Marie Wiseman).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604938/pro_pbid_4744719.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604938/pro_pbid_4744719.jpg",
+      "source_url": "https://www.bookbub.com/books/the-second-mrs-astor-by-shana-abe",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-second-mrs-astor-by-shana-abe"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Elizabeth’s Mountain",
+      "author": "Lucille Guarino",
+      "authors": "Lucille Guarino",
+      "publisher": "$0.99 (was $6.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "An absorbing dual-timeline novel: When Amanda moves in to care for her ailing grandmother and her beloved home in the Blue Ridge Mountains, she learns Elizabeth’s heartbreaking story of love and loss from a much earlier time…\n\nAvailable on: Amazon",
+      "summary": "An absorbing dual-timeline novel: When Amanda moves in to care for her ailing grandmother and her beloved home in the Blue Ridge Mountains, she learns Elizabeth’s heartbreaking story of love and loss from a much earlier time…\n\nAvailable on: Amazon",
+      "blurb": "An absorbing dual-timeline novel: When Amanda moves in to care for her ailing grandmother and her beloved home in the Blue Ridge Mountains, she learns Elizabeth’s heartbreaking story of love and loss from a much earlier time…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797284574/pro_pbid_5897047.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797284574/pro_pbid_5897047.jpg",
+      "source_url": "https://www.bookbub.com/books/elizabeth-s-mountain-by-lucille-guarino",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/elizabeth-s-mountain-by-lucille-guarino"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -210,66 +270,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/a-hundred-summers-by-beatriz-williams-2019-02-26"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Choices We Made",
-      "author": "Andy Kutler",
-      "authors": "Andy Kutler",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "Near the end of World War II, American soldier Luke is sent on a dangerous mission in Nazi territory near the Czechoslovakian border. As Soviet forces close in, he and his team race to save POWs and priceless horses on a farm in this gripping tale inspired by true events.\n\nAvailable on: Amazon",
-      "summary": "Near the end of World War II, American soldier Luke is sent on a dangerous mission in Nazi territory near the Czechoslovakian border. As Soviet forces close in, he and his team race to save POWs and priceless horses on a farm in this gripping tale inspired by true events.\n\nAvailable on: Amazon",
-      "blurb": "Near the end of World War II, American soldier Luke is sent on a dangerous mission in Nazi territory near the Czechoslovakian border. As Soviet forces close in, he and his team race to save POWs and priceless horses on a farm in this gripping tale inspired by true events.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790809131/pro_pbid_7291139.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790809131/pro_pbid_7291139.jpg",
-      "source_url": "https://www.bookbub.com/books/the-choices-we-made-by-andy-kutler",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-choices-we-made-by-andy-kutler"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Journeys",
-      "author": "Jeanne Roland",
-      "authors": "Jeanne Roland",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "In 14th-century Ardennes, 15-year-old Marieke defies convention to enter the all-male archers’ guild at St. Sebastian disguised as a boy. There, she faces shifting politics, unforeseen barriers, and a blossoming romance in her hunt for the truth about her father’s death.\n\nAvailable on: Amazon",
-      "summary": "In 14th-century Ardennes, 15-year-old Marieke defies convention to enter the all-male archers’ guild at St. Sebastian disguised as a boy. There, she faces shifting politics, unforeseen barriers, and a blossoming romance in her hunt for the truth about her father’s death.\n\nAvailable on: Amazon",
-      "blurb": "In 14th-century Ardennes, 15-year-old Marieke defies convention to enter the all-male archers’ guild at St. Sebastian disguised as a boy. There, she faces shifting politics, unforeseen barriers, and a blossoming romance in her hunt for the truth about her father’s death.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743264062/pro_pbid_4962156.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743264062/pro_pbid_4962156.jpg",
-      "source_url": "https://www.bookbub.com/books/journeys-by-jeanne-roland",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/journeys-by-jeanne-roland"
         }
       ],
       "sales": ""
@@ -401,36 +401,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Wayfinder",
-      "author": "Adam Johnson",
-      "authors": "Adam Johnson",
-      "publisher": "$2.99 (was $12.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "From a National Book Award and Pulitzer Prize–winning author comes one of the top 10 best books of 2025 according to The Wall Street Journal and The Washington Post ! The arrival of a mysterious stranger on her remote island thrusts young Kōrero into a life-changing journey. “Good enough, wondrous enough… to be passed down, like legend” ( The Wall Street Journal ).\n\nAvailable on: Amazon",
-      "summary": "From a National Book Award and Pulitzer Prize–winning author comes one of the top 10 best books of 2025 according to The Wall Street Journal and The Washington Post ! The arrival of a mysterious stranger on her remote island thrusts young Kōrero into a life-changing journey. “Good enough, wondrous enough… to be passed down, like legend” ( The Wall Street Journal ).\n\nAvailable on: Amazon",
-      "blurb": "From a National Book Award and Pulitzer Prize–winning author comes one of the top 10 best books of 2025 according to The Wall Street Journal and The Washington Post ! The arrival of a mysterious stranger on her remote island thrusts young Kōrero into a life-changing journey. “Good enough, wondrous enough… to be passed down, like legend” ( The Wall Street Journal ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792431611/pro_pbid_6413257.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792431611/pro_pbid_6413257.jpg",
-      "source_url": "https://www.bookbub.com/books/the-wayfinder-by-adam-johnson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-wayfinder-by-adam-johnson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 15,
-      "rank_str": "15",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "The Paris Hours",
       "author": "Alex George",
       "authors": "Alex George",
@@ -455,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "bestsellers",
   "category": "BookBub: Bestsellers",
-  "updated_at": "2026-12-16T19:14:03.168651+00:00",
+  "updated_at": "2026-12-17T15:29:36.711633+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Last Chairlift",
+      "author": "John Irving",
+      "authors": "John Irving",
+      "publisher": "$2.99 (was $16.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "From the author of A Prayer for Owen Meany , who “it is impossible to imagine the American literary landscape without” ( Time ): At the hotel where his parents met, Adam delves into his eccentric family’s past — and discovers secrets sweeping across decades. “Powerfully cinematic… I’d swear I saw it rather than read it” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the author of A Prayer for Owen Meany , who “it is impossible to imagine the American literary landscape without” ( Time ): At the hotel where his parents met, Adam delves into his eccentric family’s past — and discovers secrets sweeping across decades. “Powerfully cinematic… I’d swear I saw it rather than read it” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the author of A Prayer for Owen Meany , who “it is impossible to imagine the American literary landscape without” ( Time ): At the hotel where his parents met, Adam delves into his eccentric family’s past — and discovers secrets sweeping across decades. “Powerfully cinematic… I’d swear I saw it rather than read it” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086193/pro_pbid_4963685.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086193/pro_pbid_4963685.jpg",
+      "source_url": "https://www.bookbub.com/books/the-last-chairlift-by-john-irving-2022-02-09",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-last-chairlift-by-john-irving-2022-02-09"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Skinwalkers",
+      "author": "Tony Hillerman",
+      "authors": "Tony Hillerman",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "A “superb” page-turner ( The Washington Post ) from a New York Times bestselling author: As a series of gruesome murders plague their reservation, Navajo tribal police lieutenant Joe Leaphorn and officer Jim Chee uncover a connection to a dark, seemingly impossible legend…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “superb” page-turner ( The Washington Post ) from a New York Times bestselling author: As a series of gruesome murders plague their reservation, Navajo tribal police lieutenant Joe Leaphorn and officer Jim Chee uncover a connection to a dark, seemingly impossible legend…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “superb” page-turner ( The Washington Post ) from a New York Times bestselling author: As a series of gruesome murders plague their reservation, Navajo tribal police lieutenant Joe Leaphorn and officer Jim Chee uncover a connection to a dark, seemingly impossible legend…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355469/pro_pbid_258410.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355469/pro_pbid_258410.jpg",
+      "source_url": "https://www.bookbub.com/books/skinwalkers-by-tony-hillerman-2018-12-01",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/skinwalkers-by-tony-hillerman-2018-12-01"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Under Story",
+      "author": "Chloe Benjamin",
+      "authors": "Chloe Benjamin",
+      "publisher": "$6.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797505641/pro_pbid_6961553.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797505641/pro_pbid_6961553.jpg",
+      "source_url": "https://www.bookbub.com/books/under-story-by-chloe-benjamin-2026-09-01",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/under-story-by-chloe-benjamin-2026-09-01"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,38 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Under Story",
-      "author": "Chloe Benjamin",
-      "authors": "Chloe Benjamin",
-      "publisher": "$6.99 (was $14.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259057/pro_pbid_6961553.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259057/pro_pbid_6961553.jpg",
-      "source_url": "https://www.bookbub.com/books/under-story-by-chloe-benjamin-2026-09-01",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/under-story-by-chloe-benjamin-2026-09-01"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,38 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Heartbreaking Work of Staggering Genius",
-      "author": "Dave Eggers",
-      "authors": "Dave Eggers",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
-      "source_url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,61 +515,31 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Look Closer",
-      "author": "David Ellis",
-      "authors": "David Ellis",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657841/pro_pbid_4940895.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657841/pro_pbid_4940895.jpg",
-      "source_url": "https://www.bookbub.com/books/look-closer-by-david-ellis",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/look-closer-by-david-ellis"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 18,
       "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Abandon",
-      "author": "Blake Crouch",
-      "authors": "Blake Crouch",
-      "publisher": "$2.99 (was $7.99)",
+      "title": "A Heartbreaking Work of Staggering Genius",
+      "author": "Dave Eggers",
+      "authors": "Dave Eggers",
+      "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: Bestsellers",
-      "description": "In this haunting tale from the New York Times bestselling author of Dark Matter , a ragtag crew investigates what happened on Christmas Day in 1893 — when every living soul in an isolated mining town vanished… “Terrific” (Lee Child), with over 7,100 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this haunting tale from the New York Times bestselling author of Dark Matter , a ragtag crew investigates what happened on Christmas Day in 1893 — when every living soul in an isolated mining town vanished… “Terrific” (Lee Child), with over 7,100 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this haunting tale from the New York Times bestselling author of Dark Matter , a ragtag crew investigates what happened on Christmas Day in 1893 — when every living soul in an isolated mining town vanished… “Terrific” (Lee Child), with over 7,100 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657802/pro_pbid_5050815.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657802/pro_pbid_5050815.jpg",
-      "source_url": "https://www.bookbub.com/books/abandon-by-blake-crouch-2022-04-04",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
+      "source_url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/abandon-by-blake-crouch-2022-04-04"
+          "url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers"
         }
       ],
       "sales": ""
@@ -581,6 +581,66 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "Look Closer",
+      "author": "David Ellis",
+      "authors": "David Ellis",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“ Look Closer should be somebody’s very influential book club selection and then sell a million copies. It’s that good” (James Patterson). Simon and Vicky seem like they have it all… but is one of them a killer? “The fun is figuring out what parts of the story — if any — should be trusted” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657841/pro_pbid_4940895.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657841/pro_pbid_4940895.jpg",
+      "source_url": "https://www.bookbub.com/books/look-closer-by-david-ellis",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/look-closer-by-david-ellis"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 21,
+      "rank_str": "21",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Abandon",
+      "author": "Blake Crouch",
+      "authors": "Blake Crouch",
+      "publisher": "$2.99 (was $7.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "In this haunting tale from the New York Times bestselling author of Dark Matter , a ragtag crew investigates what happened on Christmas Day in 1893 — when every living soul in an isolated mining town vanished… “Terrific” (Lee Child), with over 7,100 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this haunting tale from the New York Times bestselling author of Dark Matter , a ragtag crew investigates what happened on Christmas Day in 1893 — when every living soul in an isolated mining town vanished… “Terrific” (Lee Child), with over 7,100 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this haunting tale from the New York Times bestselling author of Dark Matter , a ragtag crew investigates what happened on Christmas Day in 1893 — when every living soul in an isolated mining town vanished… “Terrific” (Lee Child), with over 7,100 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657802/pro_pbid_5050815.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657802/pro_pbid_5050815.jpg",
+      "source_url": "https://www.bookbub.com/books/abandon-by-blake-crouch-2022-04-04",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/abandon-by-blake-crouch-2022-04-04"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 22,
+      "rank_str": "22",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "The Yiddish Policemen’s Union",
       "author": "Michael Chabon",
       "authors": "Michael Chabon",
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -646,9 +706,9 @@
       "authors": "Eric Puchner",
       "publisher": "$1.99 (was $13.99)",
       "category": "BookBub: Bestsellers",
-      "description": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon",
+      "summary": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon",
+      "blurb": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -665,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -676,9 +736,9 @@
       "authors": "Debbie Macomber",
       "publisher": "$2.99 (was $6.99)",
       "category": "BookBub: Bestsellers",
-      "description": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon",
+      "summary": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon",
+      "blurb": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -695,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,98 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Burgess Boys",
-      "author": "Elizabeth Strout",
-      "authors": "Elizabeth Strout",
-      "publisher": "$2.99 (was $8.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon",
-      "summary": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon",
-      "blurb": "From the Pulitzer Prize–winning author of Olive Kitteridge comes a book hailed upon publication as “her best yet” ( The Boston Globe ). Haunted by their father’s death, the Burgess brothers leave their tiny Maine hometown behind — until a family crisis forces them to return… An “ambitious” and “intimate” New York Times bestseller ( Time ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1754992857/pro_pbid_762005.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1754992857/pro_pbid_762005.jpg",
-      "source_url": "https://www.bookbub.com/books/the-burgess-boys-by-elizabeth-strout-2019-03-07",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-burgess-boys-by-elizabeth-strout-2019-03-07"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Everything, Everything",
-      "author": "Nicola Yoon",
-      "authors": "Nicola Yoon",
-      "publisher": "$1.99 (was $6.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "summary": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "blurb": "An “extraordinary” #1 New York Times bestseller (Jodi Picoult) that was adapted into a hit film! Living with a disease that makes her allergic to the outdoors, Maddy takes her greatest risk — befriending the boy next door. With over 244,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605235/pro_pbid_826331.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605235/pro_pbid_826331.jpg",
-      "source_url": "https://www.bookbub.com/books/everything-everything-by-nicola-yoon",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/everything-everything-by-nicola-yoon"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 27,
       "rank_str": "27",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Quick Red Fox",
-      "author": "John D. MacDonald",
-      "authors": "John D. MacDonald",
-      "publisher": "$2.99 (was $8.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "From “a mesmerizing storyteller” (Stephen King): When starlet Lysa Dean is blackmailed, she goes to Detective Travis McGee for help. But Travis isn’t prepared for the case to turn to murder… “John D. MacDonald is a shining example for all of us in the field. Talk about the best” (Mary Higgins Clark).\n\nAvailable on: Amazon",
-      "summary": "From “a mesmerizing storyteller” (Stephen King): When starlet Lysa Dean is blackmailed, she goes to Detective Travis McGee for help. But Travis isn’t prepared for the case to turn to murder… “John D. MacDonald is a shining example for all of us in the field. Talk about the best” (Mary Higgins Clark).\n\nAvailable on: Amazon",
-      "blurb": "From “a mesmerizing storyteller” (Stephen King): When starlet Lysa Dean is blackmailed, she goes to Detective Travis McGee for help. But Travis isn’t prepared for the case to turn to murder… “John D. MacDonald is a shining example for all of us in the field. Talk about the best” (Mary Higgins Clark).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611042/pro_pbid_1050614.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611042/pro_pbid_1050614.jpg",
-      "source_url": "https://www.bookbub.com/books/the-quick-red-fox-by-john-d-macdonald",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-quick-red-fox-by-john-d-macdonald"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 28,
-      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1066,9 +1036,9 @@
       "authors": "Robin Sloan",
       "publisher": "$2.99 (was $11.99)",
       "category": "BookBub: Bestsellers",
-      "description": "A New York Times bestseller with over 49,000 five-star Goodreads ratings: Clay begins working at a mysterious bookstore with a strange clientele — and discovers its secrets reach far beyond the shop’s walls. “There’s so much large-hearted magic in this book” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller with over 49,000 five-star Goodreads ratings: Clay begins working at a mysterious bookstore with a strange clientele — and discovers its secrets reach far beyond the shop’s walls. “There’s so much large-hearted magic in this book” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller with over 49,000 five-star Goodreads ratings: Clay begins working at a mysterious bookstore with a strange clientele — and discovers its secrets reach far beyond the shop’s walls. “There’s so much large-hearted magic in this book” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A New York Times bestseller with over 49,000 five-star Goodreads ratings: Clay begins working at a mysterious bookstore with a strange clientele — and discovers its secrets reach far beyond the shop’s walls. “There’s so much large-hearted magic in this book” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "summary": "A New York Times bestseller with over 49,000 five-star Goodreads ratings: Clay begins working at a mysterious bookstore with a strange clientele — and discovers its secrets reach far beyond the shop’s walls. “There’s so much large-hearted magic in this book” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "blurb": "A New York Times bestseller with over 49,000 five-star Goodreads ratings: Clay begins working at a mysterious bookstore with a strange clientele — and discovers its secrets reach far beyond the shop’s walls. “There’s so much large-hearted magic in this book” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -1085,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
