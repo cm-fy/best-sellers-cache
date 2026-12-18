@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "fiction",
   "category": "BookBub: Literary Fiction",
-  "updated_at": "2026-12-17T15:29:36.711633+00:00",
+  "updated_at": "2026-12-18T15:29:50.400118+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Second Mrs. Astor",
-      "author": "Shana Abé",
-      "authors": "Shana Abé",
-      "publisher": "$0.99 (was $8.33)",
+      "title": "Fallen for France",
+      "author": "Elizabeth Letts",
+      "authors": "Elizabeth Letts",
+      "publisher": "$1.99 (was $13.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "After enduring a courtship riddled with media scrutiny, John Jacob Astor and Madeleine Force enjoy a glamorous honeymoon — and plan to return to the US on the Titanic . “One of the most beautifully written books I’ve ever had the pleasure to read… Phenomenal” ( New York Times bestselling author Ellen Marie Wiseman).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "After enduring a courtship riddled with media scrutiny, John Jacob Astor and Madeleine Force enjoy a glamorous honeymoon — and plan to return to the US on the Titanic . “One of the most beautifully written books I’ve ever had the pleasure to read… Phenomenal” ( New York Times bestselling author Ellen Marie Wiseman).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "After enduring a courtship riddled with media scrutiny, John Jacob Astor and Madeleine Force enjoy a glamorous honeymoon — and plan to return to the US on the Titanic . “One of the most beautifully written books I’ve ever had the pleasure to read… Phenomenal” ( New York Times bestselling author Ellen Marie Wiseman).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604938/pro_pbid_4744719.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604938/pro_pbid_4744719.jpg",
-      "source_url": "https://www.bookbub.com/books/the-second-mrs-astor-by-shana-abe",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356425/pro_pbid_6934762.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356425/pro_pbid_6934762.jpg",
+      "source_url": "https://www.bookbub.com/books/fallen-for-france-by-elizabeth-letts",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-second-mrs-astor-by-shana-abe"
+          "url": "https://www.bookbub.com/books/fallen-for-france-by-elizabeth-letts"
         }
       ],
       "sales": ""
@@ -37,6 +37,66 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Silence of the Choir",
+      "author": "Mohamed Mbougar Sarr",
+      "authors": "Mohamed Mbougar Sarr",
+      "publisher": "$1.99 (was $9.80)",
+      "category": "BookBub: Literary Fiction",
+      "description": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797293459/pro_pbid_7106815.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797293459/pro_pbid_7106815.jpg",
+      "source_url": "https://www.bookbub.com/books/the-silence-of-the-choir-by-mohamed-mbougar-sarr",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-silence-of-the-choir-by-mohamed-mbougar-sarr"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Meeting New People",
+      "author": "Daniel M. Lavery",
+      "authors": "Daniel M. Lavery",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "“Thanks to [its] sharp-tongued heroine,” fiftysomething Barbara, who’s on a quest to find her 10th — and hopefully last — best friend, this 2026 release from the author of Women’s Hotel “leaves a mark” ( Publishers Weekly ). “I found myself nearly crying with the desire to hold onto this book as long as I could” (Kevin Wilson).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Thanks to [its] sharp-tongued heroine,” fiftysomething Barbara, who’s on a quest to find her 10th — and hopefully last — best friend, this 2026 release from the author of Women’s Hotel “leaves a mark” ( Publishers Weekly ). “I found myself nearly crying with the desire to hold onto this book as long as I could” (Kevin Wilson).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Thanks to [its] sharp-tongued heroine,” fiftysomething Barbara, who’s on a quest to find her 10th — and hopefully last — best friend, this 2026 release from the author of Women’s Hotel “leaves a mark” ( Publishers Weekly ). “I found myself nearly crying with the desire to hold onto this book as long as I could” (Kevin Wilson).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604672/pro_pbid_6753992.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604672/pro_pbid_6753992.jpg",
+      "source_url": "https://www.bookbub.com/books/meeting-new-people-by-daniel-m-lavery",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/meeting-new-people-by-daniel-m-lavery"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -85,18 +145,18 @@
       "num_pages": "",
       "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797264008/pro_pbid_1035498.jpg",
       "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797264008/pro_pbid_1035498.jpg",
-      "source_url": "https://www.bookbub.com/books/my-lover-s-lover-by-maggie-o-farrell-2026-12-17",
+      "source_url": "https://www.bookbub.com/books/my-lover-s-lover-by-maggie-o-farrell-2026-12-18",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/my-lover-s-lover-by-maggie-o-farrell-2026-12-17"
+          "url": "https://www.bookbub.com/books/my-lover-s-lover-by-maggie-o-farrell-2026-12-18"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -150,66 +210,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/children-of-the-wild-by-kevin-powers"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Under Story",
-      "author": "Chloe Benjamin",
-      "authors": "Chloe Benjamin",
-      "publisher": "$6.99 (was $14.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797505641/pro_pbid_6961553.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797505641/pro_pbid_6961553.jpg",
-      "source_url": "https://www.bookbub.com/books/under-story-by-chloe-benjamin-2026-09-01",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/under-story-by-chloe-benjamin-2026-09-01"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Three Musketeers",
-      "author": "Alexandre Dumas",
-      "authors": "Alexandre Dumas",
-      "publisher": "$1.99 (was $6.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "A “wonderful” classic (Umberto Eco) from the author of The Count of Monte Cristo : Follow the adventures of four friends — D’Artagnan and the three Musketeers, Athos, Porthos, and Aramis — as they defend the queen amidst political turmoil in 17th-century France. “Engrossing and often hilarious” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A “wonderful” classic (Umberto Eco) from the author of The Count of Monte Cristo : Follow the adventures of four friends — D’Artagnan and the three Musketeers, Athos, Porthos, and Aramis — as they defend the queen amidst political turmoil in 17th-century France. “Engrossing and often hilarious” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A “wonderful” classic (Umberto Eco) from the author of The Count of Monte Cristo : Follow the adventures of four friends — D’Artagnan and the three Musketeers, Athos, Porthos, and Aramis — as they defend the queen amidst political turmoil in 17th-century France. “Engrossing and often hilarious” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797272334/pro_pbid_1871954.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797272334/pro_pbid_1871954.jpg",
-      "source_url": "https://www.bookbub.com/books/the-three-musketeers-by-alexandre-dumas-25a1f004-a80b-4c33-8798-42a0d6a84bf3",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-three-musketeers-by-alexandre-dumas-25a1f004-a80b-4c33-8798-42a0d6a84bf3"
         }
       ],
       "sales": ""
@@ -251,25 +251,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Mrs. Dalloway",
-      "author": "Virginia Woolf",
-      "authors": "Virginia Woolf",
-      "publisher": "$1.99 (was $11.99)",
+      "title": "The Three Musketeers",
+      "author": "Alexandre Dumas",
+      "authors": "Alexandre Dumas",
+      "publisher": "$1.99 (was $6.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "“One of the most moving, revolutionary artworks of the 20th century” (Pulitzer Prize–winning author Michael Cunningham): One June day in the life of Mrs. Clarissa Dalloway begins ordinarily — and ends with a man’s death. “A standout work in a standout career” ( Literary Hub ).\n\nAvailable on: Amazon",
-      "summary": "“One of the most moving, revolutionary artworks of the 20th century” (Pulitzer Prize–winning author Michael Cunningham): One June day in the life of Mrs. Clarissa Dalloway begins ordinarily — and ends with a man’s death. “A standout work in a standout career” ( Literary Hub ).\n\nAvailable on: Amazon",
-      "blurb": "“One of the most moving, revolutionary artworks of the 20th century” (Pulitzer Prize–winning author Michael Cunningham): One June day in the life of Mrs. Clarissa Dalloway begins ordinarily — and ends with a man’s death. “A standout work in a standout career” ( Literary Hub ).\n\nAvailable on: Amazon",
+      "description": "A “wonderful” classic (Umberto Eco) from the author of The Count of Monte Cristo : Follow the adventures of four friends — D’Artagnan and the three Musketeers, Athos, Porthos, and Aramis — as they defend the queen amidst political turmoil in 17th-century France. “Engrossing and often hilarious” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “wonderful” classic (Umberto Eco) from the author of The Count of Monte Cristo : Follow the adventures of four friends — D’Artagnan and the three Musketeers, Athos, Porthos, and Aramis — as they defend the queen amidst political turmoil in 17th-century France. “Engrossing and often hilarious” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “wonderful” classic (Umberto Eco) from the author of The Count of Monte Cristo : Follow the adventures of four friends — D’Artagnan and the three Musketeers, Athos, Porthos, and Aramis — as they defend the queen amidst political turmoil in 17th-century France. “Engrossing and often hilarious” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796939751/pro_pbid_6424962.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796939751/pro_pbid_6424962.jpg",
-      "source_url": "https://www.bookbub.com/books/mrs-dalloway-by-virginia-woolf-2024-12-31",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797272334/pro_pbid_1871954.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797272334/pro_pbid_1871954.jpg",
+      "source_url": "https://www.bookbub.com/books/the-three-musketeers-by-alexandre-dumas-25a1f004-a80b-4c33-8798-42a0d6a84bf3",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/mrs-dalloway-by-virginia-woolf-2024-12-31"
+          "url": "https://www.bookbub.com/books/the-three-musketeers-by-alexandre-dumas-25a1f004-a80b-4c33-8798-42a0d6a84bf3"
         }
       ],
       "sales": ""
@@ -461,25 +461,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "What Remains Wild",
-      "author": "Chris Navarro",
-      "authors": "Chris Navarro",
-      "publisher": "Free! (was $4.99)",
+      "title": "A Heartbreaking Work of Staggering Genius",
+      "author": "Dave Eggers",
+      "authors": "Dave Eggers",
+      "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "This moving novel of grief and second chances is a new release. In the wake of a tragic accident, rodeo cowboy Clint is filled with regret. But connecting with a wild mustang at a Wyoming farm may lead him to the understanding he seeks…\n\nAvailable on: Amazon",
-      "summary": "This moving novel of grief and second chances is a new release. In the wake of a tragic accident, rodeo cowboy Clint is filled with regret. But connecting with a wild mustang at a Wyoming farm may lead him to the understanding he seeks…\n\nAvailable on: Amazon",
-      "blurb": "This moving novel of grief and second chances is a new release. In the wake of a tragic accident, rodeo cowboy Clint is filled with regret. But connecting with a wild mustang at a Wyoming farm may lead him to the understanding he seeks…\n\nAvailable on: Amazon",
+      "description": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270448/pro_pbid_7366963.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270448/pro_pbid_7366963.jpg",
-      "source_url": "https://www.bookbub.com/books/what-remains-wild-by-chris-navarro",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
+      "source_url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/what-remains-wild-by-chris-navarro"
+          "url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers"
         }
       ],
       "sales": ""
@@ -521,36 +521,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "A Heartbreaking Work of Staggering Genius",
-      "author": "Dave Eggers",
-      "authors": "Dave Eggers",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
-      "source_url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "Where the Line Bleeds",
       "author": "Jesmyn Ward",
       "authors": "Jesmyn Ward",
@@ -575,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -586,9 +556,9 @@
       "authors": "Tessa Yang",
       "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon",
+      "summary": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon",
+      "blurb": "A “uniquely enchanting” 2026 release ( Entertainment Weekly ): Reclusive marine biologist Jo visits a Maine island to study a giant, seemingly improbable jellyfish… “Perfection, sure to leave readers feeling satiated and impassioned, with sticking power that lasts long after the book’s close” ( Library Journal starred review).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -605,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,38 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Dream State",
-      "author": "Eric Puchner",
-      "authors": "Eric Puchner",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon",
-      "summary": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon",
-      "blurb": "This Oprah’s Book Club pick and New York Times bestseller with a TV adaptation in the works is “an absolute masterpiece” (Elin Hilderbrand)! At a lakeside Montana wedding, one fateful decision will echo across five decades. “A transporting wonder… One of the most touching and satisfying [endings] I’ve read in years” ( The Washington Post ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403605/pro_pbid_6113932.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796403605/pro_pbid_6113932.jpg",
-      "source_url": "https://www.bookbub.com/books/dream-state-by-eric-puchner",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/dream-state-by-eric-puchner"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1006,9 +946,9 @@
       "authors": "Robin Sloan",
       "publisher": "$2.99 (was $11.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "A New York Times bestseller with over 49,000 five-star Goodreads ratings: Clay begins working at a mysterious bookstore with a strange clientele — and discovers its secrets reach far beyond the shop’s walls. “There’s so much large-hearted magic in this book” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "summary": "A New York Times bestseller with over 49,000 five-star Goodreads ratings: Clay begins working at a mysterious bookstore with a strange clientele — and discovers its secrets reach far beyond the shop’s walls. “There’s so much large-hearted magic in this book” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "blurb": "A New York Times bestseller with over 49,000 five-star Goodreads ratings: Clay begins working at a mysterious bookstore with a strange clientele — and discovers its secrets reach far beyond the shop’s walls. “There’s so much large-hearted magic in this book” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "description": "A New York Times bestseller with over 49,000 five-star Goodreads ratings: Clay begins working at a mysterious bookstore with a strange clientele — and discovers its secrets reach far beyond the shop’s walls. “There’s so much large-hearted magic in this book” (NPR).\n\nAvailable on: Amazon",
+      "summary": "A New York Times bestseller with over 49,000 five-star Goodreads ratings: Clay begins working at a mysterious bookstore with a strange clientele — and discovers its secrets reach far beyond the shop’s walls. “There’s so much large-hearted magic in this book” (NPR).\n\nAvailable on: Amazon",
+      "blurb": "A New York Times bestseller with over 49,000 five-star Goodreads ratings: Clay begins working at a mysterious bookstore with a strange clientele — and discovers its secrets reach far beyond the shop’s walls. “There’s so much large-hearted magic in this book” (NPR).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -1025,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1036,9 +976,9 @@
       "authors": "Aminatta Forna",
       "publisher": "$1.99 (was $8.45)",
       "category": "BookBub: Literary Fiction",
-      "description": "In this “gorgeous” NPR Best Book of the Year ( The Boston Globe ), a British family fixes up a dilapidated cottage in a Croatian village. Meanwhile, unbeknownst to them, their arrival has triggered the unraveling of local secrets… “Highly recommended and likely to find appreciation among fans of Khaled Hosseini” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "summary": "In this “gorgeous” NPR Best Book of the Year ( The Boston Globe ), a British family fixes up a dilapidated cottage in a Croatian village. Meanwhile, unbeknownst to them, their arrival has triggered the unraveling of local secrets… “Highly recommended and likely to find appreciation among fans of Khaled Hosseini” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "blurb": "In this “gorgeous” NPR Best Book of the Year ( The Boston Globe ), a British family fixes up a dilapidated cottage in a Croatian village. Meanwhile, unbeknownst to them, their arrival has triggered the unraveling of local secrets… “Highly recommended and likely to find appreciation among fans of Khaled Hosseini” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "description": "In this “gorgeous” NPR Best Book of the Year ( The Boston Globe ), a British family fixes up a dilapidated cottage in a Croatian village. Meanwhile, unbeknownst to them, their arrival has triggered the unraveling of local secrets… “Highly recommended and likely to find appreciation among fans of Khaled Hosseini” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "In this “gorgeous” NPR Best Book of the Year ( The Boston Globe ), a British family fixes up a dilapidated cottage in a Croatian village. Meanwhile, unbeknownst to them, their arrival has triggered the unraveling of local secrets… “Highly recommended and likely to find appreciation among fans of Khaled Hosseini” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "In this “gorgeous” NPR Best Book of the Year ( The Boston Globe ), a British family fixes up a dilapidated cottage in a Croatian village. Meanwhile, unbeknownst to them, their arrival has triggered the unraveling of local secrets… “Highly recommended and likely to find appreciation among fans of Khaled Hosseini” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -1055,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1066,9 +1006,9 @@
       "authors": "Aatish Taseer",
       "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "This “timeless, masterful epic” ( Kirkus Reviews starred review) spanning three timelines is a book “you can’t put down” ( People )! When Skanda travels to Delhi to fulfill her late father’s last wish, the story of her parents’ past unravels… “Intensely engrossing” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "This “timeless, masterful epic” ( Kirkus Reviews starred review) spanning three timelines is a book “you can’t put down” ( People )! When Skanda travels to Delhi to fulfill her late father’s last wish, the story of her parents’ past unravels… “Intensely engrossing” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "This “timeless, masterful epic” ( Kirkus Reviews starred review) spanning three timelines is a book “you can’t put down” ( People )! When Skanda travels to Delhi to fulfill her late father’s last wish, the story of her parents’ past unravels… “Intensely engrossing” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "description": "This “timeless, masterful epic” ( Kirkus Reviews starred review) spanning three timelines is a book “you can’t put down” ( People )! When Skanda travels to Delhi to fulfill her late father’s last wish, the story of her parents’ past unravels… “Intensely engrossing” ( Financial Times ).\n\nAvailable on: Amazon",
+      "summary": "This “timeless, masterful epic” ( Kirkus Reviews starred review) spanning three timelines is a book “you can’t put down” ( People )! When Skanda travels to Delhi to fulfill her late father’s last wish, the story of her parents’ past unravels… “Intensely engrossing” ( Financial Times ).\n\nAvailable on: Amazon",
+      "blurb": "This “timeless, masterful epic” ( Kirkus Reviews starred review) spanning three timelines is a book “you can’t put down” ( People )! When Skanda travels to Delhi to fulfill her late father’s last wish, the story of her parents’ past unravels… “Intensely engrossing” ( Financial Times ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -1085,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1096,9 +1036,9 @@
       "authors": "Maria Dahvana Headley",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "description": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon",
+      "summary": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon",
+      "blurb": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -1115,38 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Cloudstreet",
-      "author": "Tim Winton",
-      "authors": "Tim Winton",
-      "publisher": "$1.99 (was $12.96)",
-      "category": "BookBub: Literary Fiction",
-      "description": "“One of those rare novels that warm the heart, as well as spark the imagination” ( Kirkus Reviews ): Two very different families — the libertine Pickles and God-fearing Lambs — are forced to live in one ramshackle mansion together. “Nothing short of magnificent” ( Time Out ), with over 11,000 five-star Goodreads ratings!\n\nAvailable on: Barnes & Noble, Kobo",
-      "summary": "“One of those rare novels that warm the heart, as well as spark the imagination” ( Kirkus Reviews ): Two very different families — the libertine Pickles and God-fearing Lambs — are forced to live in one ramshackle mansion together. “Nothing short of magnificent” ( Time Out ), with over 11,000 five-star Goodreads ratings!\n\nAvailable on: Barnes & Noble, Kobo",
-      "blurb": "“One of those rare novels that warm the heart, as well as spark the imagination” ( Kirkus Reviews ): Two very different families — the libertine Pickles and God-fearing Lambs — are forced to live in one ramshackle mansion together. “Nothing short of magnificent” ( Time Out ), with over 11,000 five-star Goodreads ratings!\n\nAvailable on: Barnes & Noble, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792165935/pro_pbid_97465.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792165935/pro_pbid_97465.jpg",
-      "source_url": "https://www.bookbub.com/books/cloudstreet-by-tim-winton",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/cloudstreet-by-tim-winton"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1170,96 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-vanishing-act-of-esme-lennox-by-maggie-o-farrell"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 40,
+      "rank_str": "40",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Crazy Blood",
+      "author": "T. Jefferson Parker",
+      "authors": "T. Jefferson Parker",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "In this “stunning” novel ( New York Times bestselling author Lisa See), two half brothers return to the Sierra Nevada ski resort town founded by their father — opening a dark wound from their past… “An intricate and atmospheric family drama reminiscent of the works of T.C. Boyle and John Steinbeck” ( Library Journal ).\n\nAvailable on: Amazon",
+      "summary": "In this “stunning” novel ( New York Times bestselling author Lisa See), two half brothers return to the Sierra Nevada ski resort town founded by their father — opening a dark wound from their past… “An intricate and atmospheric family drama reminiscent of the works of T.C. Boyle and John Steinbeck” ( Library Journal ).\n\nAvailable on: Amazon",
+      "blurb": "In this “stunning” novel ( New York Times bestselling author Lisa See), two half brothers return to the Sierra Nevada ski resort town founded by their father — opening a dark wound from their past… “An intricate and atmospheric family drama reminiscent of the works of T.C. Boyle and John Steinbeck” ( Library Journal ).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795211749/pro_pbid_1213192.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795211749/pro_pbid_1213192.jpg",
+      "source_url": "https://www.bookbub.com/books/crazy-blood-by-t-jefferson-parker",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/crazy-blood-by-t-jefferson-parker"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 41,
+      "rank_str": "41",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Leave It to Psmith",
+      "author": "P. G. Wodehouse",
+      "authors": "P. G. Wodehouse",
+      "publisher": "$1.99 (was $6.88)",
+      "category": "BookBub: Literary Fiction",
+      "description": "Ronald Psmith is smitten with lovely Eve Halliday — and when his emotions get the better of him, a grand farce ensues! He decides to pose as a poet in this hysterical classic from “the funniest writer ever to have put words on paper” (Hugh Laurie).\n\nAvailable on: Amazon",
+      "summary": "Ronald Psmith is smitten with lovely Eve Halliday — and when his emotions get the better of him, a grand farce ensues! He decides to pose as a poet in this hysterical classic from “the funniest writer ever to have put words on paper” (Hugh Laurie).\n\nAvailable on: Amazon",
+      "blurb": "Ronald Psmith is smitten with lovely Eve Halliday — and when his emotions get the better of him, a grand farce ensues! He decides to pose as a poet in this hysterical classic from “the funniest writer ever to have put words on paper” (Hugh Laurie).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790789441/pro_pbid_27810.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790789441/pro_pbid_27810.jpg",
+      "source_url": "https://www.bookbub.com/books/leave-it-to-psmith-by-p-g-wodehouse",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/leave-it-to-psmith-by-p-g-wodehouse"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Keeper of Stories",
+      "author": "Sally Page",
+      "authors": "Sally Page",
+      "publisher": "$1.99 (was $4.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "A “clever, funny, and charming” read (Katie Fforde) with over 22,000 five-star Goodreads ratings! House cleaner Janice collects tales from her eccentric clients — but when she starts working for Mrs. B, the prickly ninetysomething insists on hearing Janice’s own story. “A treasure of a book” (Phaedra Patrick).\n\nAvailable on: Amazon",
+      "summary": "A “clever, funny, and charming” read (Katie Fforde) with over 22,000 five-star Goodreads ratings! House cleaner Janice collects tales from her eccentric clients — but when she starts working for Mrs. B, the prickly ninetysomething insists on hearing Janice’s own story. “A treasure of a book” (Phaedra Patrick).\n\nAvailable on: Amazon",
+      "blurb": "A “clever, funny, and charming” read (Katie Fforde) with over 22,000 five-star Goodreads ratings! House cleaner Janice collects tales from her eccentric clients — but when she starts working for Mrs. B, the prickly ninetysomething insists on hearing Janice’s own story. “A treasure of a book” (Phaedra Patrick).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760361903/pro_pbid_5128821.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760361903/pro_pbid_5128821.jpg",
+      "source_url": "https://www.bookbub.com/books/the-keeper-of-stories-by-sally-page-2023-02-02",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-keeper-of-stories-by-sally-page-2023-02-02"
         }
       ],
       "sales": ""

@@ -2,11 +2,41 @@
   "source": "BookBub Deals",
   "slug": "ya",
   "category": "BookBub: Teen & Young Adult",
-  "updated_at": "2026-12-17T15:29:36.711633+00:00",
+  "updated_at": "2026-12-18T15:29:50.400118+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Appaloosa Summer",
+      "author": "Tudor Robins",
+      "authors": "Tudor Robins",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "Meg is devastated after losing her beloved horse — so she uproots her life to spend the summer on a quaint island. There, she meets Jared, who’s mourning his father’s tragic death. Together, can they help each other heal? A touching, heartfelt read.\n\nAvailable on: Amazon",
+      "summary": "Meg is devastated after losing her beloved horse — so she uproots her life to spend the summer on a quaint island. There, she meets Jared, who’s mourning his father’s tragic death. Together, can they help each other heal? A touching, heartfelt read.\n\nAvailable on: Amazon",
+      "blurb": "Meg is devastated after losing her beloved horse — so she uproots her life to spend the summer on a quaint island. There, she meets Jared, who’s mourning his father’s tragic death. Together, can they help each other heal? A touching, heartfelt read.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796209352/pro_pbid_16473.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796209352/pro_pbid_16473.jpg",
+      "source_url": "https://www.bookbub.com/books/appaloosa-summer-by-tudor-robins",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/appaloosa-summer-by-tudor-robins"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +65,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -60,36 +90,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/sword-of-the-rightful-king-by-jane-yolen"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 3,
-      "rank_str": "3",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Game On",
-      "author": "H. L. Burke",
-      "authors": "H. L. Burke",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
-      "summary": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
-      "blurb": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442257/pro_pbid_6419730.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442257/pro_pbid_6419730.jpg",
-      "source_url": "https://www.bookbub.com/books/game-on-by-h-l-burke",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/game-on-by-h-l-burke"
         }
       ],
       "sales": ""
@@ -131,6 +131,36 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "Game On",
+      "author": "H. L. Burke",
+      "authors": "H. L. Burke",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
+      "summary": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
+      "blurb": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442257/pro_pbid_6419730.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442257/pro_pbid_6419730.jpg",
+      "source_url": "https://www.bookbub.com/books/game-on-by-h-l-burke",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/game-on-by-h-l-burke"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "Stealing Infinity",
       "author": "Alyson Noël",
       "authors": "Alyson Noël",
@@ -155,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -210,36 +240,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/stealing-snow-by-danielle-paige-2019-02-01"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Pages of Time",
-      "author": "Damian Knight",
-      "authors": "Damian Knight",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "After a shocking tragedy leaves 16-year-old Sam in a coma, he wakes up with a strange new condition that sends him forward and backward in time. Can Sam learn to wield his new ability — and use it to prevent further destruction? An exciting time travel adventure!\n\nAvailable on: Amazon",
-      "summary": "After a shocking tragedy leaves 16-year-old Sam in a coma, he wakes up with a strange new condition that sends him forward and backward in time. Can Sam learn to wield his new ability — and use it to prevent further destruction? An exciting time travel adventure!\n\nAvailable on: Amazon",
-      "blurb": "After a shocking tragedy leaves 16-year-old Sam in a coma, he wakes up with a strange new condition that sends him forward and backward in time. Can Sam learn to wield his new ability — and use it to prevent further destruction? An exciting time travel adventure!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796209421/pro_pbid_3618654.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796209421/pro_pbid_3618654.jpg",
-      "source_url": "https://www.bookbub.com/books/the-pages-of-time-by-damian-knight",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-pages-of-time-by-damian-knight"
         }
       ],
       "sales": ""
@@ -496,9 +496,9 @@
       "authors": "Intisar Khanani",
       "publisher": "$1.99 (was $10.25)",
       "category": "BookBub: Teen & Young Adult",
-      "description": "“Alluring” ( Booklist ): After a magical attack, Princess Alyrra’s identity is switched with another woman’s — and she must decide whether to assume her throne or start a new life. A spellbinding fairy tale retelling for “fans of fantasy and slow-burn romance” ( Kirkus Reviews ), with over 5,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Alluring” ( Booklist ): After a magical attack, Princess Alyrra’s identity is switched with another woman’s — and she must decide whether to assume her throne or start a new life. A spellbinding fairy tale retelling for “fans of fantasy and slow-burn romance” ( Kirkus Reviews ), with over 5,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Alluring” ( Booklist ): After a magical attack, Princess Alyrra’s identity is switched with another woman’s — and she must decide whether to assume her throne or start a new life. A spellbinding fairy tale retelling for “fans of fantasy and slow-burn romance” ( Kirkus Reviews ), with over 5,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“Alluring” ( Booklist ): After a magical attack, Princess Alyrra’s identity is switched with another woman’s — and she must decide whether to assume her throne or start a new life. A spellbinding fairy tale retelling for “fans of fantasy and slow-burn romance” ( Kirkus Reviews ), with over 5,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "“Alluring” ( Booklist ): After a magical attack, Princess Alyrra’s identity is switched with another woman’s — and she must decide whether to assume her throne or start a new life. A spellbinding fairy tale retelling for “fans of fantasy and slow-burn romance” ( Kirkus Reviews ), with over 5,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "“Alluring” ( Booklist ): After a magical attack, Princess Alyrra’s identity is switched with another woman’s — and she must decide whether to assume her throne or start a new life. A spellbinding fairy tale retelling for “fans of fantasy and slow-burn romance” ( Kirkus Reviews ), with over 5,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",

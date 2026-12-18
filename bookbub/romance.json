@@ -2,11 +2,221 @@
   "source": "BookBub Deals",
   "slug": "romance",
   "category": "BookBub: Contemporary Romance",
-  "updated_at": "2026-12-17T15:29:36.711633+00:00",
+  "updated_at": "2026-12-18T15:29:50.400118+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Shots You Take",
+      "author": "Rachel Reid",
+      "authors": "Rachel Reid",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "An unputdownable romance from the author of Heated Rivalry : Former hockey star Riley is grieving the loss of his dad when Adam — the man who broke his heart 10 years ago — arrives in Avery River, Nova Scotia, with big plans to win him back. Can Riley open his heart to give Adam a second chance?\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "An unputdownable romance from the author of Heated Rivalry : Former hockey star Riley is grieving the loss of his dad when Adam — the man who broke his heart 10 years ago — arrives in Avery River, Nova Scotia, with big plans to win him back. Can Riley open his heart to give Adam a second chance?\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "An unputdownable romance from the author of Heated Rivalry : Former hockey star Riley is grieving the loss of his dad when Adam — the man who broke his heart 10 years ago — arrives in Avery River, Nova Scotia, with big plans to win him back. Can Riley open his heart to give Adam a second chance?\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612294/pro_pbid_5995375.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612294/pro_pbid_5995375.jpg",
+      "source_url": "https://www.bookbub.com/books/the-shots-you-take-by-rachel-reid",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-shots-you-take-by-rachel-reid"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Waiting for Nick",
+      "author": "Nora Roberts",
+      "authors": "Nora Roberts",
+      "publisher": "$0.99 (was $11.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "From a #1 New York Times bestselling author hailed as “America’s favorite writer” ( The New Yorker ): Frederica has always loved Nick, but he’s only ever treated her like a little sister — until he sees the woman she’s become… With over 4,300 five-star Goodreads ratings!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "From a #1 New York Times bestselling author hailed as “America’s favorite writer” ( The New Yorker ): Frederica has always loved Nick, but he’s only ever treated her like a little sister — until he sees the woman she’s become… With over 4,300 five-star Goodreads ratings!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "From a #1 New York Times bestselling author hailed as “America’s favorite writer” ( The New Yorker ): Frederica has always loved Nick, but he’s only ever treated her like a little sister — until he sees the woman she’s become… With over 4,300 five-star Goodreads ratings!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796151241/pro_pbid_69899.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796151241/pro_pbid_69899.jpg",
+      "source_url": "https://www.bookbub.com/books/waiting-for-nick-by-nora-roberts",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/waiting-for-nick-by-nora-roberts"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Christmas Single Bells",
+      "author": "Michelle Dayton",
+      "authors": "Michelle Dayton",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "Determined to save her struggling small town and win her longtime crush’s heart, Jane Zielinski sets out to make her own Christmas-themed reality TV dating series — but when her former best friend arrives with handsome Nate Wright in tow, Single Bells takes an unexpected turn! A hilarious holiday rom-com.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Determined to save her struggling small town and win her longtime crush’s heart, Jane Zielinski sets out to make her own Christmas-themed reality TV dating series — but when her former best friend arrives with handsome Nate Wright in tow, Single Bells takes an unexpected turn! A hilarious holiday rom-com.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Determined to save her struggling small town and win her longtime crush’s heart, Jane Zielinski sets out to make her own Christmas-themed reality TV dating series — but when her former best friend arrives with handsome Nate Wright in tow, Single Bells takes an unexpected turn! A hilarious holiday rom-com.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604821/pro_pbid_5095161.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604821/pro_pbid_5095161.jpg",
+      "source_url": "https://www.bookbub.com/books/christmas-single-bells-by-michelle-dayton",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/christmas-single-bells-by-michelle-dayton"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Not Quite Perfect",
+      "author": "Gretchen Galway",
+      "authors": "Gretchen Galway",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "April’s never in one place for too long, while Zack has kept his nose to the grindstone for years. When the total opposites meet, they both realize they’re ready for something different! “Every time I read a Gretchen Galway romantic comedy I know I’m in for hours of laughs, love, and charm” ( New York Times bestselling author Julia Kent).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "April’s never in one place for too long, while Zack has kept his nose to the grindstone for years. When the total opposites meet, they both realize they’re ready for something different! “Every time I read a Gretchen Galway romantic comedy I know I’m in for hours of laughs, love, and charm” ( New York Times bestselling author Julia Kent).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "April’s never in one place for too long, while Zack has kept his nose to the grindstone for years. When the total opposites meet, they both realize they’re ready for something different! “Every time I read a Gretchen Galway romantic comedy I know I’m in for hours of laughs, love, and charm” ( New York Times bestselling author Julia Kent).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1732579326/pro_pbid_1075959.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1732579326/pro_pbid_1075959.jpg",
+      "source_url": "https://www.bookbub.com/books/not-quite-perfect-by-gretchen-galway",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/not-quite-perfect-by-gretchen-galway"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "My Lucky Night",
+      "author": "Olivia Spring",
+      "authors": "Olivia Spring",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "A “delightful holiday rom-com” ( New York Times bestselling author Lucy Score): Cassie has never loved Christmas, and this year is no different — especially when her boss demands she shop for him. But things are looking up after a chance meeting with Frenchman Nicolas, who agrees to help her in exchange for something in return…\n\nAvailable on: Amazon",
+      "summary": "A “delightful holiday rom-com” ( New York Times bestselling author Lucy Score): Cassie has never loved Christmas, and this year is no different — especially when her boss demands she shop for him. But things are looking up after a chance meeting with Frenchman Nicolas, who agrees to help her in exchange for something in return…\n\nAvailable on: Amazon",
+      "blurb": "A “delightful holiday rom-com” ( New York Times bestselling author Lucy Score): Cassie has never loved Christmas, and this year is no different — especially when her boss demands she shop for him. But things are looking up after a chance meeting with Frenchman Nicolas, who agrees to help her in exchange for something in return…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794252293/pro_pbid_4953236.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794252293/pro_pbid_4953236.jpg",
+      "source_url": "https://www.bookbub.com/books/my-lucky-night-by-olivia-spring",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/my-lucky-night-by-olivia-spring"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Tanner",
+      "author": "Samantha Skye",
+      "authors": "Samantha Skye",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "After losing her job and fiancé, Victoria finds herself at the run-down farmhouse she’s inherited from an estranged aunt. Fixing it up will be the perfect fresh start — if she can tolerate her grumpy billionaire neighbor… This age-gap romance kick-starts a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "After losing her job and fiancé, Victoria finds herself at the run-down farmhouse she’s inherited from an estranged aunt. Fixing it up will be the perfect fresh start — if she can tolerate her grumpy billionaire neighbor… This age-gap romance kick-starts a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "After losing her job and fiancé, Victoria finds herself at the run-down farmhouse she’s inherited from an estranged aunt. Fixing it up will be the perfect fresh start — if she can tolerate her grumpy billionaire neighbor… This age-gap romance kick-starts a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779365787/pro_pbid_6197130.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779365787/pro_pbid_6197130.jpg",
+      "source_url": "https://www.bookbub.com/books/tanner-by-samantha-skye",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/tanner-by-samantha-skye"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Snow Globe",
+      "author": "Sheila Roberts",
+      "authors": "Sheila Roberts",
+      "publisher": "$0.99 (was $23.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "From a USA Today bestselling author: When Kiley purchases an antique snow globe one Christmas, she and her two best friends have no idea how much love and magic it will bring into their lives. “Roberts’s witty and effervescently funny novel will warm hearts… A great escape” ( RT Book Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a USA Today bestselling author: When Kiley purchases an antique snow globe one Christmas, she and her two best friends have no idea how much love and magic it will bring into their lives. “Roberts’s witty and effervescently funny novel will warm hearts… A great escape” ( RT Book Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a USA Today bestselling author: When Kiley purchases an antique snow globe one Christmas, she and her two best friends have no idea how much love and magic it will bring into their lives. “Roberts’s witty and effervescently funny novel will warm hearts… A great escape” ( RT Book Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796832408/pro_pbid_284947.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796832408/pro_pbid_284947.jpg",
+      "source_url": "https://www.bookbub.com/books/the-snow-globe-by-sheila-roberts-2020-12-24",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-snow-globe-by-sheila-roberts-2020-12-24"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,38 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Dolly All the Time",
-      "author": "Annabel Monaghan",
-      "authors": "Annabel Monaghan",
-      "publisher": "$6.99 (was $12.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "From the author of Nora Goes Off Script comes a highly anticipated instant New York Times bestseller and NPR Best Book of 2026 hailed as “an absolute treat… I wish I could read it again for the first time” (Catherine Newman, author of Sandwich ). Back in her New England hometown to help her dad, single mom Dolly might just fix up her own life! “It’s exceptional” (Rosie Walsh, author of The Love of My Life ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the author of Nora Goes Off Script comes a highly anticipated instant New York Times bestseller and NPR Best Book of 2026 hailed as “an absolute treat… I wish I could read it again for the first time” (Catherine Newman, author of Sandwich ). Back in her New England hometown to help her dad, single mom Dolly might just fix up her own life! “It’s exceptional” (Rosie Walsh, author of The Love of My Life ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the author of Nora Goes Off Script comes a highly anticipated instant New York Times bestseller and NPR Best Book of 2026 hailed as “an absolute treat… I wish I could read it again for the first time” (Catherine Newman, author of Sandwich ). Back in her New England hometown to help her dad, single mom Dolly might just fix up her own life! “It’s exceptional” (Rosie Walsh, author of The Love of My Life ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793741705/pro_pbid_6748074.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793741705/pro_pbid_6748074.jpg",
-      "source_url": "https://www.bookbub.com/books/dolly-all-the-time-by-annabel-monaghan",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/dolly-all-the-time-by-annabel-monaghan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,128 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Their White-Hot Christmas",
-      "author": "Jules Bennett",
-      "authors": "Jules Bennett",
-      "publisher": "$0.99 (was $8.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "Desperate to escape her troubles, life coach Kira Lee heads to a dude ranch for the holidays — but sexy ranch owner Paxton Hart hates Christmas! A slow-burn romance from a USA Today bestselling author who “writes wonderfully romantic, emotional stories… guaranteed to grip your heart” ( New York Times bestselling author Lori Foster).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Desperate to escape her troubles, life coach Kira Lee heads to a dude ranch for the holidays — but sexy ranch owner Paxton Hart hates Christmas! A slow-burn romance from a USA Today bestselling author who “writes wonderfully romantic, emotional stories… guaranteed to grip your heart” ( New York Times bestselling author Lori Foster).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Desperate to escape her troubles, life coach Kira Lee heads to a dude ranch for the holidays — but sexy ranch owner Paxton Hart hates Christmas! A slow-burn romance from a USA Today bestselling author who “writes wonderfully romantic, emotional stories… guaranteed to grip your heart” ( New York Times bestselling author Lori Foster).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796743666/pro_pbid_5664374.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796743666/pro_pbid_5664374.jpg",
-      "source_url": "https://www.bookbub.com/books/their-white-hot-christmas-by-jules-bennett",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/their-white-hot-christmas-by-jules-bennett"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Lifeline",
-      "author": "Tom Ellen",
-      "authors": "Tom Ellen",
-      "publisher": "$0.99 (was $9.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "A “magical and beautiful” romance (Josie Silver): Will and Annie both feel a little lost… But when Annie contacts Will’s anonymous crisis line, their unexpected connection sparks a series of life-changing phone calls. Could they lead to more? “Captivating, romantic, and real — I loved it” (Holly Miller, author of The Sight of You ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A “magical and beautiful” romance (Josie Silver): Will and Annie both feel a little lost… But when Annie contacts Will’s anonymous crisis line, their unexpected connection sparks a series of life-changing phone calls. Could they lead to more? “Captivating, romantic, and real — I loved it” (Holly Miller, author of The Sight of You ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A “magical and beautiful” romance (Josie Silver): Will and Annie both feel a little lost… But when Annie contacts Will’s anonymous crisis line, their unexpected connection sparks a series of life-changing phone calls. Could they lead to more? “Captivating, romantic, and real — I loved it” (Holly Miller, author of The Sight of You ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797368132/pro_pbid_4945839.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797368132/pro_pbid_4945839.jpg",
-      "source_url": "https://www.bookbub.com/books/the-lifeline-by-tom-ellen",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-lifeline-by-tom-ellen"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Vixen and Her Best Friend",
-      "author": "Serenity Woods",
-      "authors": "Serenity Woods",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "A charming holiday romance from a USA Today bestselling author: In this contemporary romance series starter, Mitch Sullivan returns to Evermore Island to sell his family’s bookshop — where he reunites with Vix Winter, the woman he’s secretly loved for six years. Single mom Vix is drawn to Mitch, but can she risk her heart again for a chance at happiness?\n\nAvailable on: Amazon",
-      "summary": "A charming holiday romance from a USA Today bestselling author: In this contemporary romance series starter, Mitch Sullivan returns to Evermore Island to sell his family’s bookshop — where he reunites with Vix Winter, the woman he’s secretly loved for six years. Single mom Vix is drawn to Mitch, but can she risk her heart again for a chance at happiness?\n\nAvailable on: Amazon",
-      "blurb": "A charming holiday romance from a USA Today bestselling author: In this contemporary romance series starter, Mitch Sullivan returns to Evermore Island to sell his family’s bookshop — where he reunites with Vix Winter, the woman he’s secretly loved for six years. Single mom Vix is drawn to Mitch, but can she risk her heart again for a chance at happiness?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791576473/pro_pbid_7303052.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791576473/pro_pbid_7303052.jpg",
-      "source_url": "https://www.bookbub.com/books/vixen-and-her-best-friend-by-serenity-woods",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/vixen-and-her-best-friend-by-serenity-woods"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 11,
-      "rank_str": "11",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Return to Santa",
-      "author": "Ivy Sinclair",
-      "authors": "Ivy Sinclair",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "A sweet and festive brand-new release! Mitch is only in his hometown of Evergreen Hills for the holiday season. But a growing connection with his best friend’s beautiful younger sister, Brooke, might just convince him to stay…\n\nAvailable on: Amazon",
-      "summary": "A sweet and festive brand-new release! Mitch is only in his hometown of Evergreen Hills for the holiday season. But a growing connection with his best friend’s beautiful younger sister, Brooke, might just convince him to stay…\n\nAvailable on: Amazon",
-      "blurb": "A sweet and festive brand-new release! Mitch is only in his hometown of Evergreen Hills for the holiday season. But a growing connection with his best friend’s beautiful younger sister, Brooke, might just convince him to stay…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442396/pro_pbid_7377025.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442396/pro_pbid_7377025.jpg",
-      "source_url": "https://www.bookbub.com/books/return-to-santa-by-ivy-sinclair",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/return-to-santa-by-ivy-sinclair"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,38 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Vixen and Her Best Friend",
+      "author": "Serenity Woods",
+      "authors": "Serenity Woods",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "A charming holiday romance from a USA Today bestselling author: In this contemporary romance series starter, Mitch Sullivan returns to Evermore Island to sell his family’s bookshop — where he reunites with Vix Winter, the woman he’s secretly loved for six years. Single mom Vix is drawn to Mitch, but can she risk her heart again for a chance at happiness?\n\nAvailable on: Amazon",
+      "summary": "A charming holiday romance from a USA Today bestselling author: In this contemporary romance series starter, Mitch Sullivan returns to Evermore Island to sell his family’s bookshop — where he reunites with Vix Winter, the woman he’s secretly loved for six years. Single mom Vix is drawn to Mitch, but can she risk her heart again for a chance at happiness?\n\nAvailable on: Amazon",
+      "blurb": "A charming holiday romance from a USA Today bestselling author: In this contemporary romance series starter, Mitch Sullivan returns to Evermore Island to sell his family’s bookshop — where he reunites with Vix Winter, the woman he’s secretly loved for six years. Single mom Vix is drawn to Mitch, but can she risk her heart again for a chance at happiness?\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791576473/pro_pbid_7303052.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791576473/pro_pbid_7303052.jpg",
+      "source_url": "https://www.bookbub.com/books/vixen-and-her-best-friend-by-serenity-woods",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/vixen-and-her-best-friend-by-serenity-woods"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,98 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Lifeline",
+      "author": "Tom Ellen",
+      "authors": "Tom Ellen",
+      "publisher": "$0.99 (was $9.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "A “magical and beautiful” romance (Josie Silver): Will and Annie both feel a little lost… But when Annie contacts Will’s anonymous crisis line, their unexpected connection sparks a series of life-changing phone calls. Could they lead to more? “Captivating, romantic, and real — I loved it” (Holly Miller, author of The Sight of You ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “magical and beautiful” romance (Josie Silver): Will and Annie both feel a little lost… But when Annie contacts Will’s anonymous crisis line, their unexpected connection sparks a series of life-changing phone calls. Could they lead to more? “Captivating, romantic, and real — I loved it” (Holly Miller, author of The Sight of You ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “magical and beautiful” romance (Josie Silver): Will and Annie both feel a little lost… But when Annie contacts Will’s anonymous crisis line, their unexpected connection sparks a series of life-changing phone calls. Could they lead to more? “Captivating, romantic, and real — I loved it” (Holly Miller, author of The Sight of You ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797368132/pro_pbid_4945839.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797368132/pro_pbid_4945839.jpg",
+      "source_url": "https://www.bookbub.com/books/the-lifeline-by-tom-ellen",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-lifeline-by-tom-ellen"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 18,
+      "rank_str": "18",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Their White-Hot Christmas",
+      "author": "Jules Bennett",
+      "authors": "Jules Bennett",
+      "publisher": "$0.99 (was $8.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "Desperate to escape her troubles, life coach Kira Lee heads to a dude ranch for the holidays — but sexy ranch owner Paxton Hart hates Christmas! A slow-burn romance from a USA Today bestselling author who “writes wonderfully romantic, emotional stories… guaranteed to grip your heart” ( New York Times bestselling author Lori Foster).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Desperate to escape her troubles, life coach Kira Lee heads to a dude ranch for the holidays — but sexy ranch owner Paxton Hart hates Christmas! A slow-burn romance from a USA Today bestselling author who “writes wonderfully romantic, emotional stories… guaranteed to grip your heart” ( New York Times bestselling author Lori Foster).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Desperate to escape her troubles, life coach Kira Lee heads to a dude ranch for the holidays — but sexy ranch owner Paxton Hart hates Christmas! A slow-burn romance from a USA Today bestselling author who “writes wonderfully romantic, emotional stories… guaranteed to grip your heart” ( New York Times bestselling author Lori Foster).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796743666/pro_pbid_5664374.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796743666/pro_pbid_5664374.jpg",
+      "source_url": "https://www.bookbub.com/books/their-white-hot-christmas-by-jules-bennett",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/their-white-hot-christmas-by-jules-bennett"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 19,
+      "rank_str": "19",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Return to Santa",
+      "author": "Ivy Sinclair",
+      "authors": "Ivy Sinclair",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "A sweet and festive brand-new release! Mitch is only in his hometown of Evergreen Hills for the holiday season. But a growing connection with his best friend’s beautiful younger sister, Brooke, might just convince him to stay…\n\nAvailable on: Amazon",
+      "summary": "A sweet and festive brand-new release! Mitch is only in his hometown of Evergreen Hills for the holiday season. But a growing connection with his best friend’s beautiful younger sister, Brooke, might just convince him to stay…\n\nAvailable on: Amazon",
+      "blurb": "A sweet and festive brand-new release! Mitch is only in his hometown of Evergreen Hills for the holiday season. But a growing connection with his best friend’s beautiful younger sister, Brooke, might just convince him to stay…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442396/pro_pbid_7377025.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442396/pro_pbid_7377025.jpg",
+      "source_url": "https://www.bookbub.com/books/return-to-santa-by-ivy-sinclair",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/return-to-santa-by-ivy-sinclair"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -616,9 +796,9 @@
       "authors": "Debra Holt",
       "publisher": "$0.99 (was $4.99)",
       "category": "BookBub: Contemporary Romance",
-      "description": "Sixteen years ago, MacKenna left cowboy Matteo at the altar, utterly heartbroken. When the pair are unexpectedly named co-guardians of two children, can they ignore their shared past and give the kids a Christmas to remember? A heartwarming romance!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "summary": "Sixteen years ago, MacKenna left cowboy Matteo at the altar, utterly heartbroken. When the pair are unexpectedly named co-guardians of two children, can they ignore their shared past and give the kids a Christmas to remember? A heartwarming romance!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "blurb": "Sixteen years ago, MacKenna left cowboy Matteo at the altar, utterly heartbroken. When the pair are unexpectedly named co-guardians of two children, can they ignore their shared past and give the kids a Christmas to remember? A heartwarming romance!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "description": "Sixteen years ago, MacKenna left cowboy Matteo at the altar, utterly heartbroken. When the pair are unexpectedly named co-guardians of two children, can they ignore their shared past and give the kids a Christmas to remember? A heartwarming romance!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Sixteen years ago, MacKenna left cowboy Matteo at the altar, utterly heartbroken. When the pair are unexpectedly named co-guardians of two children, can they ignore their shared past and give the kids a Christmas to remember? A heartwarming romance!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Sixteen years ago, MacKenna left cowboy Matteo at the altar, utterly heartbroken. When the pair are unexpectedly named co-guardians of two children, can they ignore their shared past and give the kids a Christmas to remember? A heartwarming romance!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -635,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,38 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Very Merry Mistake",
-      "author": "Lyra Parish",
-      "authors": "Lyra Parish",
-      "publisher": "Free! (was $5.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "When city girl Claire gets stranded in the Christmas-themed town of Merryville, lumberjack Jake comes to the rescue by offering her a place to stay. The outside may be frosty, but the opposites’ attraction is heating up in this series starter with over 3,200 five-star Goodreads ratings!\n\nAvailable on: Amazon",
-      "summary": "When city girl Claire gets stranded in the Christmas-themed town of Merryville, lumberjack Jake comes to the rescue by offering her a place to stay. The outside may be frosty, but the opposites’ attraction is heating up in this series starter with over 3,200 five-star Goodreads ratings!\n\nAvailable on: Amazon",
-      "blurb": "When city girl Claire gets stranded in the Christmas-themed town of Merryville, lumberjack Jake comes to the rescue by offering her a place to stay. The outside may be frosty, but the opposites’ attraction is heating up in this series starter with over 3,200 five-star Goodreads ratings!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795110786/pro_pbid_5869619.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795110786/pro_pbid_5869619.jpg",
-      "source_url": "https://www.bookbub.com/books/a-very-merry-mistake-by-lyra-parish",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-very-merry-mistake-by-lyra-parish"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,68 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Astrid Parker Doesn’t Fail",
-      "author": "Ashley Herring Blake",
-      "authors": "Ashley Herring Blake",
-      "publisher": "$1.99 (was $7.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "From the author of Delilah Green Doesn’t Care ! Interior designer Astrid Parker is thrilled to accept a job renovating a historic inn, but it doesn’t take long for her to go head-to-head with Jordan Everwood, lead carpenter and granddaughter of the current owner… “Steamy, emotional, and charming” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "summary": "From the author of Delilah Green Doesn’t Care ! Interior designer Astrid Parker is thrilled to accept a job renovating a historic inn, but it doesn’t take long for her to go head-to-head with Jordan Everwood, lead carpenter and granddaughter of the current owner… “Steamy, emotional, and charming” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "blurb": "From the author of Delilah Green Doesn’t Care ! Interior designer Astrid Parker is thrilled to accept a job renovating a historic inn, but it doesn’t take long for her to go head-to-head with Jordan Everwood, lead carpenter and granddaughter of the current owner… “Steamy, emotional, and charming” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605453/pro_pbid_5027040.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605453/pro_pbid_5027040.jpg",
-      "source_url": "https://www.bookbub.com/books/astrid-parker-doesn-t-fail-by-ashley-herring-blake-2026-12-11",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/astrid-parker-doesn-t-fail-by-ashley-herring-blake-2026-12-11"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 29,
-      "rank_str": "29",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Rose Harbor in Bloom",
-      "author": "Debbie Macomber",
-      "authors": "Debbie Macomber",
-      "publisher": "$2.99 (was $6.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon",
-      "summary": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon",
-      "blurb": "A “cozy, heartwarming” #1 New York Times bestseller ( Booklist ) with over 6,400 five-star Goodreads ratings: Widow Jo Marie has spring plans for her inn in quaint Cedar Cove, but she finds her time more occupied by her guests… and the possibility of new love in her future!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758627945/pro_pbid_783020.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758627945/pro_pbid_783020.jpg",
-      "source_url": "https://www.bookbub.com/books/rose-harbor-in-bloom-by-debbie-macomber-2018-10-18",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/rose-harbor-in-bloom-by-debbie-macomber-2018-10-18"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1170,96 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/christmas-at-the-ritz-by-julie-caplin"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Puppy Wishes & Candy Kisses",
-      "author": "Jennifer Faye",
-      "authors": "Jennifer Faye",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "While driving three puppies to a shelter in Maine, Candi gets lost in a snowstorm and is rescued by handsome widower Michael. As their unexpected encounter blossoms into a budding romance, Candi’s mistletoe kisses may inspire Michael to take a chance on love…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "While driving three puppies to a shelter in Maine, Candi gets lost in a snowstorm and is rescued by handsome widower Michael. As their unexpected encounter blossoms into a budding romance, Candi’s mistletoe kisses may inspire Michael to take a chance on love…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "While driving three puppies to a shelter in Maine, Candi gets lost in a snowstorm and is rescued by handsome widower Michael. As their unexpected encounter blossoms into a budding romance, Candi’s mistletoe kisses may inspire Michael to take a chance on love…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759758545/pro_pbid_6352456.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759758545/pro_pbid_6352456.jpg",
-      "source_url": "https://www.bookbub.com/books/puppy-wishes-candy-kisses-by-jennifer-faye",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/puppy-wishes-candy-kisses-by-jennifer-faye"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Mistletoe Miracles",
-      "author": "Jodi Thomas",
-      "authors": "Jodi Thomas",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "From the series that inspired a hit Netflix show: In Ransom Canyon, love can be found in unexpected places — and this romance proves that love can be found where you least expect it… A festive entry in a New York Times bestselling series that will “warm readers with its huge heart and gentle souls” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the series that inspired a hit Netflix show: In Ransom Canyon, love can be found in unexpected places — and this romance proves that love can be found where you least expect it… A festive entry in a New York Times bestselling series that will “warm readers with its huge heart and gentle souls” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the series that inspired a hit Netflix show: In Ransom Canyon, love can be found in unexpected places — and this romance proves that love can be found where you least expect it… A festive entry in a New York Times bestselling series that will “warm readers with its huge heart and gentle souls” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796308482/pro_pbid_4057076.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796308482/pro_pbid_4057076.jpg",
-      "source_url": "https://www.bookbub.com/books/mistletoe-miracles-by-jodi-thomas",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/mistletoe-miracles-by-jodi-thomas"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Cowboy’s Return",
-      "author": "Jamie Dallas",
-      "authors": "Jamie Dallas",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "Thanks to his father’s will, Colton must return home to live on the family ranch for a year before he can inherit the property. He and his brothers decide to start fixing it up — which brings the one who got away back into Colton’s life… A romantic standalone in a series starring the Hartman brothers!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Thanks to his father’s will, Colton must return home to live on the family ranch for a year before he can inherit the property. He and his brothers decide to start fixing it up — which brings the one who got away back into Colton’s life… A romantic standalone in a series starring the Hartman brothers!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Thanks to his father’s will, Colton must return home to live on the family ranch for a year before he can inherit the property. He and his brothers decide to start fixing it up — which brings the one who got away back into Colton’s life… A romantic standalone in a series starring the Hartman brothers!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1734606018/pro_pbid_4846314.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1734606018/pro_pbid_4846314.jpg",
-      "source_url": "https://www.bookbub.com/books/the-cowboy-s-return-by-jamie-dallas",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-cowboy-s-return-by-jamie-dallas"
         }
       ],
       "sales": ""

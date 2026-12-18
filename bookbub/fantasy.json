@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "fantasy",
   "category": "BookBub: Fantasy",
-  "updated_at": "2026-12-17T15:29:36.711633+00:00",
+  "updated_at": "2026-12-18T15:29:50.400118+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Dead Beat",
+      "author": "Jim Butcher",
+      "authors": "Jim Butcher",
+      "publisher": "$2.99 (was $9.99)",
+      "category": "BookBub: Fantasy",
+      "description": "When a killer vampire threatens to destroy someone paranormal investigator Harry Dresden holds dear, he has no choice but to do the monster’s bidding in a Chicago crawling with supernatural creatures and necromancers. “A tricky plot complete with against-the-clock pacing… and plenty of magic” ( Library Journal ).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "When a killer vampire threatens to destroy someone paranormal investigator Harry Dresden holds dear, he has no choice but to do the monster’s bidding in a Chicago crawling with supernatural creatures and necromancers. “A tricky plot complete with against-the-clock pacing… and plenty of magic” ( Library Journal ).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "When a killer vampire threatens to destroy someone paranormal investigator Harry Dresden holds dear, he has no choice but to do the monster’s bidding in a Chicago crawling with supernatural creatures and necromancers. “A tricky plot complete with against-the-clock pacing… and plenty of magic” ( Library Journal ).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612510/pro_pbid_1030043.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612510/pro_pbid_1030043.jpg",
+      "source_url": "https://www.bookbub.com/books/dead-beat-by-jim-butcher",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/dead-beat-by-jim-butcher"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Dragon Actually",
+      "author": "G.A. Aiken",
+      "authors": "G.A. Aiken",
+      "publisher": "$0.99 (was $9.99)",
+      "category": "BookBub: Fantasy",
+      "description": "Surly dragon prince Fearghus just wants to be left alone in his cave — but the arrival of warrior Annwyl will awaken his fiery instincts… The first in a “hot, hot series” ( Library Journal ), this rollicking fantasy romance from a New York Times bestselling author has over 11,700 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Surly dragon prince Fearghus just wants to be left alone in his cave — but the arrival of warrior Annwyl will awaken his fiery instincts… The first in a “hot, hot series” ( Library Journal ), this rollicking fantasy romance from a New York Times bestselling author has over 11,700 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Surly dragon prince Fearghus just wants to be left alone in his cave — but the arrival of warrior Annwyl will awaken his fiery instincts… The first in a “hot, hot series” ( Library Journal ), this rollicking fantasy romance from a New York Times bestselling author has over 11,700 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751104867/pro_pbid_820233.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751104867/pro_pbid_820233.jpg",
+      "source_url": "https://www.bookbub.com/books/dragon-actually-by-g-a-aiken",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/dragon-actually-by-g-a-aiken"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Long Dream: The Complete Series",
+      "author": "C M Debell",
+      "authors": "C M Debell",
+      "publisher": "$0.99 (was $5.99)",
+      "category": "BookBub: Fantasy",
+      "description": "A complete fantasy series: Thousands of years after the dragons disappear, mage Aarin begins a quest to revive their magic. But the journey is filled with danger — and hindered by an ancient enemy…\n\nAvailable on: Amazon",
+      "summary": "A complete fantasy series: Thousands of years after the dragons disappear, mage Aarin begins a quest to revive their magic. But the journey is filled with danger — and hindered by an ancient enemy…\n\nAvailable on: Amazon",
+      "blurb": "A complete fantasy series: Thousands of years after the dragons disappear, mage Aarin begins a quest to revive their magic. But the journey is filled with danger — and hindered by an ancient enemy…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1765312224/pro_pbid_6037535.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1765312224/pro_pbid_6037535.jpg",
+      "source_url": "https://www.bookbub.com/books/the-long-dream-the-complete-series-by-c-m-debell",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-long-dream-the-complete-series-by-c-m-debell"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Under Story",
-      "author": "Chloe Benjamin",
-      "authors": "Chloe Benjamin",
-      "publisher": "$6.99 (was $14.99)",
-      "category": "BookBub: Fantasy",
-      "description": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This Good Morning America Book Club pick from the New York Times bestselling author of The Immortalists has won over everyone from Geraldine Brooks to Ann Napolitano, who calls it “phenomenal, and one of the best books I’ve read in years.” A lonely woman is working at an isolated research base in Antarctica when a strange light phenomenon transforms her world… “If this masterpiece has a flaw, it’s that at 500 pages it feels too short” (Anthony Marra).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797505641/pro_pbid_6961553.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797505641/pro_pbid_6961553.jpg",
-      "source_url": "https://www.bookbub.com/books/under-story-by-chloe-benjamin-2026-09-01",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/under-story-by-chloe-benjamin-2026-09-01"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -136,9 +196,9 @@
       "authors": "Tad Williams",
       "publisher": "$0.99 (was $9.99)",
       "category": "BookBub: Fantasy",
-      "description": "From a New York Times bestselling author, with over 2,900 five-star Goodreads ratings: When grief-stricken rock star Theo Vilmos retreats to an isolated cabin, he discovers a mysterious, handwritten manuscript — and an astonishing new faerie world! “Unforgettable… His best work to date” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a New York Times bestselling author, with over 2,900 five-star Goodreads ratings: When grief-stricken rock star Theo Vilmos retreats to an isolated cabin, he discovers a mysterious, handwritten manuscript — and an astonishing new faerie world! “Unforgettable… His best work to date” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a New York Times bestselling author, with over 2,900 five-star Goodreads ratings: When grief-stricken rock star Theo Vilmos retreats to an isolated cabin, he discovers a mysterious, handwritten manuscript — and an astonishing new faerie world! “Unforgettable… His best work to date” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From a New York Times bestselling author, with over 2,900 five-star Goodreads ratings: When grief-stricken rock star Theo Vilmos retreats to an isolated cabin, he discovers a mysterious, handwritten manuscript — and an astonishing new faerie world! “Unforgettable… His best work to date” ( Library Journal ).\n\nAvailable on: Amazon",
+      "summary": "From a New York Times bestselling author, with over 2,900 five-star Goodreads ratings: When grief-stricken rock star Theo Vilmos retreats to an isolated cabin, he discovers a mysterious, handwritten manuscript — and an astonishing new faerie world! “Unforgettable… His best work to date” ( Library Journal ).\n\nAvailable on: Amazon",
+      "blurb": "From a New York Times bestselling author, with over 2,900 five-star Goodreads ratings: When grief-stricken rock star Theo Vilmos retreats to an isolated cabin, he discovers a mysterious, handwritten manuscript — and an astonishing new faerie world! “Unforgettable… His best work to date” ( Library Journal ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,38 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Black Bane",
-      "author": "Lucy Lyons",
-      "authors": "Lucy Lyons",
-      "publisher": "$0.99 (was $3.99)",
-      "category": "BookBub: Fantasy",
-      "description": "Immune to magic, Kailas Darkchar doesn’t trust the old priest who offers her a bag of gold to retrieve his god’s bones from the dark, cursed forest. Fleeing, she accepts help from a golden-eyed stranger — but Kailas will be forced to risk her safety and her soul if she’s going to protect the world from the encroaching darkness…\n\nAvailable on: Amazon",
-      "summary": "Immune to magic, Kailas Darkchar doesn’t trust the old priest who offers her a bag of gold to retrieve his god’s bones from the dark, cursed forest. Fleeing, she accepts help from a golden-eyed stranger — but Kailas will be forced to risk her safety and her soul if she’s going to protect the world from the encroaching darkness…\n\nAvailable on: Amazon",
-      "blurb": "Immune to magic, Kailas Darkchar doesn’t trust the old priest who offers her a bag of gold to retrieve his god’s bones from the dark, cursed forest. Fleeing, she accepts help from a golden-eyed stranger — but Kailas will be forced to risk her safety and her soul if she’s going to protect the world from the encroaching darkness…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794405653/pro_pbid_7008669.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794405653/pro_pbid_7008669.jpg",
-      "source_url": "https://www.bookbub.com/books/the-black-bane-by-lucy-lyons",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-black-bane-by-lucy-lyons"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -646,9 +676,9 @@
       "authors": "Maria Dahvana Headley",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: Fantasy",
-      "description": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "description": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon",
+      "summary": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon",
+      "blurb": "“Lyrical” ( Library Journal ): The lives of two mothers — one from wealthy Herot Hall, the other from outside the gated community — collide when their children run off together. “A darkly electric reinterpretation of Beowulf ” ( Booklist starred review ) from a New York Times bestselling author.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -665,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1230,36 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/heir-to-magic-by-adam-k-watts"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Brews and Clues",
-      "author": "A.N. Payton",
-      "authors": "A.N. Payton",
-      "publisher": "$0.99 (was $2.99)",
-      "category": "BookBub: Fantasy",
-      "description": "The first book in an enchanting fantasy mystery series: Far from her troubled history, Rae runs a magical potion wagon in Hallow’s Promise. But when she’s drawn into a murder investigation linked to her past, Rae must decide what she’s willing to risk to protect the life she’s rebuilt.\n\nAvailable on: Amazon",
-      "summary": "The first book in an enchanting fantasy mystery series: Far from her troubled history, Rae runs a magical potion wagon in Hallow’s Promise. But when she’s drawn into a murder investigation linked to her past, Rae must decide what she’s willing to risk to protect the life she’s rebuilt.\n\nAvailable on: Amazon",
-      "blurb": "The first book in an enchanting fantasy mystery series: Far from her troubled history, Rae runs a magical potion wagon in Hallow’s Promise. But when she’s drawn into a murder investigation linked to her past, Rae must decide what she’s willing to risk to protect the life she’s rebuilt.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779165398/pro_pbid_7137058.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779165398/pro_pbid_7137058.jpg",
-      "source_url": "https://www.bookbub.com/books/brews-and-clues-by-a-n-payton-2026-05-28",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/brews-and-clues-by-a-n-payton-2026-05-28"
         }
       ],
       "sales": ""
