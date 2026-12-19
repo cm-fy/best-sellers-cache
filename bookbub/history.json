@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "history",
   "category": "BookBub: History",
-  "updated_at": "2026-12-18T15:29:50.400118+00:00",
+  "updated_at": "2026-12-19T11:23:56.681271+00:00",
   "books": [
     {
       "rank": 1,
@@ -256,9 +256,9 @@
       "authors": "Jennifer Vanderbes",
       "publisher": "$2.99 (was $14.99)",
       "category": "BookBub: History",
-      "description": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "summary": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "blurb": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -551,36 +551,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Fire in the Lake",
-      "author": "Frances FitzGerald",
-      "authors": "Frances FitzGerald",
-      "publisher": "$1.99 (was $11.49)",
-      "category": "BookBub: History",
-      "description": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
-      "source_url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 20,
-      "rank_str": "20",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "President Garfield: From Radical to Unifier",
       "author": "C. W. Goodyear",
       "authors": "C. W. Goodyear",
@@ -600,6 +570,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 20,
+      "rank_str": "20",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Fire in the Lake",
+      "author": "Frances FitzGerald",
+      "authors": "Frances FitzGerald",
+      "publisher": "$1.99 (was $11.49)",
+      "category": "BookBub: History",
+      "description": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
+      "source_url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald"
         }
       ],
       "sales": ""
@@ -676,9 +676,9 @@
       "authors": "Stephen L. Carter",
       "publisher": "$1.99 (was $10.92)",
       "category": "BookBub: History",
-      "description": "A “hidden gem of African American history” ( Publishers Weekly ): Eunice Carter was one of New York’s first Black prosecutors, credited with playing a critical role in bringing down notorious Charles “Lucky” Luciano. In this riveting read, her grandson — a New York Times bestselling author — shares her incredible story.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "A “hidden gem of African American history” ( Publishers Weekly ): Eunice Carter was one of New York’s first Black prosecutors, credited with playing a critical role in bringing down notorious Charles “Lucky” Luciano. In this riveting read, her grandson — a New York Times bestselling author — shares her incredible story.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "A “hidden gem of African American history” ( Publishers Weekly ): Eunice Carter was one of New York’s first Black prosecutors, credited with playing a critical role in bringing down notorious Charles “Lucky” Luciano. In this riveting read, her grandson — a New York Times bestselling author — shares her incredible story.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "description": "A “hidden gem of African American history” ( Publishers Weekly ): Eunice Carter was one of New York’s first Black prosecutors, credited with playing a critical role in bringing down notorious Charles “Lucky” Luciano. In this riveting read, her grandson — a New York Times bestselling author — shares her incredible story.\n\nAvailable on: Amazon",
+      "summary": "A “hidden gem of African American history” ( Publishers Weekly ): Eunice Carter was one of New York’s first Black prosecutors, credited with playing a critical role in bringing down notorious Charles “Lucky” Luciano. In this riveting read, her grandson — a New York Times bestselling author — shares her incredible story.\n\nAvailable on: Amazon",
+      "blurb": "A “hidden gem of African American history” ( Publishers Weekly ): Eunice Carter was one of New York’s first Black prosecutors, credited with playing a critical role in bringing down notorious Charles “Lucky” Luciano. In this riveting read, her grandson — a New York Times bestselling author — shares her incredible story.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -706,9 +706,9 @@
       "authors": "Derek Leebaert",
       "publisher": "$1.99 (was $12.99)",
       "category": "BookBub: History",
-      "description": "This “riveting” read ( The Wall Street Journal ) examines the postwar struggle for dominance between the waning British Empire and the increasingly powerful United States. “Rich with revealing details, anecdotes, and brilliantly wrought portraits of the key personalities” (Pulitzer Prize–winning author Liaquat Ahamed).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "summary": "This “riveting” read ( The Wall Street Journal ) examines the postwar struggle for dominance between the waning British Empire and the increasingly powerful United States. “Rich with revealing details, anecdotes, and brilliantly wrought portraits of the key personalities” (Pulitzer Prize–winning author Liaquat Ahamed).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "blurb": "This “riveting” read ( The Wall Street Journal ) examines the postwar struggle for dominance between the waning British Empire and the increasingly powerful United States. “Rich with revealing details, anecdotes, and brilliantly wrought portraits of the key personalities” (Pulitzer Prize–winning author Liaquat Ahamed).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "description": "This “riveting” read ( The Wall Street Journal ) examines the postwar struggle for dominance between the waning British Empire and the increasingly powerful United States. “Rich with revealing details, anecdotes, and brilliantly wrought portraits of the key personalities” (Pulitzer Prize–winning author Liaquat Ahamed).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "This “riveting” read ( The Wall Street Journal ) examines the postwar struggle for dominance between the waning British Empire and the increasingly powerful United States. “Rich with revealing details, anecdotes, and brilliantly wrought portraits of the key personalities” (Pulitzer Prize–winning author Liaquat Ahamed).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "This “riveting” read ( The Wall Street Journal ) examines the postwar struggle for dominance between the waning British Empire and the increasingly powerful United States. “Rich with revealing details, anecdotes, and brilliantly wrought portraits of the key personalities” (Pulitzer Prize–winning author Liaquat Ahamed).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -727,36 +727,6 @@
     {
       "rank": 25,
       "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The History of Money",
-      "author": "David McWilliams",
-      "authors": "David McWilliams",
-      "publisher": "$2.99 (was $16.99)",
-      "category": "BookBub: History",
-      "description": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Barnes & Noble, Kobo",
-      "summary": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Barnes & Noble, Kobo",
-      "blurb": "A 2025 release: In this “cracking book that is as enjoyable as it is readable” (Peter Frankopan, author of The Silk Roads ), an economist explores the history of money and its evolving role in human civilization across thousands of years. “The rare economics book that reads like a thriller” ( New York Post ).\n\nAvailable on: Barnes & Noble, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739203506/pro_pbid_6413252.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739203506/pro_pbid_6413252.jpg",
-      "source_url": "https://www.bookbub.com/books/the-history-of-money-by-david-mcwilliams",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-history-of-money-by-david-mcwilliams"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

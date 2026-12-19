@@ -2,11 +2,41 @@
   "source": "BookBub Deals",
   "slug": "free",
   "category": "BookBub: Free Ebooks",
-  "updated_at": "2026-12-18T15:29:50.400118+00:00",
+  "updated_at": "2026-12-19T11:23:56.681271+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Part-Time Elves",
+      "author": "Maureen Driscoll",
+      "authors": "Maureen Driscoll",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "For two days each year, Harry and Kelly work as part-time elves in the North Pole before losing their memories. But this year, Harry remembers everything, and he’s vowed to find Kelly — and woo her for real. A delightful romp with heaps of holiday magic!\n\nAvailable on: Amazon",
+      "summary": "For two days each year, Harry and Kelly work as part-time elves in the North Pole before losing their memories. But this year, Harry remembers everything, and he’s vowed to find Kelly — and woo her for real. A delightful romp with heaps of holiday magic!\n\nAvailable on: Amazon",
+      "blurb": "For two days each year, Harry and Kelly work as part-time elves in the North Pole before losing their memories. But this year, Harry remembers everything, and he’s vowed to find Kelly — and woo her for real. A delightful romp with heaps of holiday magic!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1774710904/pro_pbid_5035511.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1774710904/pro_pbid_5035511.jpg",
+      "source_url": "https://www.bookbub.com/books/part-time-elves-by-maureen-driscoll",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/part-time-elves-by-maureen-driscoll"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +65,98 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Southern Comforts",
+      "author": "Nan Dixon",
+      "authors": "Nan Dixon",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Aspiring restauranteur Abby honors her family’s wishes while running their bed-and-breakfast in a genteel old manor in Savannah, Georgia. When sparks fly between her and handsome billionaire Grayson, she knows better than to get involved with a guest — but he might just be worth breaking every rule! A swoon-worthy brand-new release.\n\nAvailable on: Amazon",
+      "summary": "Aspiring restauranteur Abby honors her family’s wishes while running their bed-and-breakfast in a genteel old manor in Savannah, Georgia. When sparks fly between her and handsome billionaire Grayson, she knows better than to get involved with a guest — but he might just be worth breaking every rule! A swoon-worthy brand-new release.\n\nAvailable on: Amazon",
+      "blurb": "Aspiring restauranteur Abby honors her family’s wishes while running their bed-and-breakfast in a genteel old manor in Savannah, Georgia. When sparks fly between her and handsome billionaire Grayson, she knows better than to get involved with a guest — but he might just be worth breaking every rule! A swoon-worthy brand-new release.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597294/pro_pbid_7340721.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597294/pro_pbid_7340721.jpg",
+      "source_url": "https://www.bookbub.com/books/southern-comforts-by-nan-dixon-2026-12-18",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/southern-comforts-by-nan-dixon-2026-12-18"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Fly, Sparrow, Fly",
+      "author": "A. K. Frailey",
+      "authors": "A. K. Frailey",
+      "publisher": "Free! (was $6.00)",
+      "category": "BookBub: Free Ebooks",
+      "description": "In the wake of a family tragedy, Rhona takes in her grieving niece, Syn, who’s awaiting the results of a DNA test. The support of their small community and a newfound appreciation for nature’s beauty slowly guide them toward comfort and healing in this moving coming-of-age novel.\n\nAvailable on: Amazon",
+      "summary": "In the wake of a family tragedy, Rhona takes in her grieving niece, Syn, who’s awaiting the results of a DNA test. The support of their small community and a newfound appreciation for nature’s beauty slowly guide them toward comfort and healing in this moving coming-of-age novel.\n\nAvailable on: Amazon",
+      "blurb": "In the wake of a family tragedy, Rhona takes in her grieving niece, Syn, who’s awaiting the results of a DNA test. The support of their small community and a newfound appreciation for nature’s beauty slowly guide them toward comfort and healing in this moving coming-of-age novel.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597058/pro_pbid_7021420.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597058/pro_pbid_7021420.jpg",
+      "source_url": "https://www.bookbub.com/books/fly-sparrow-fly-by-a-k-frailey",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/fly-sparrow-fly-by-a-k-frailey"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Churchill’s Freudian Slip",
+      "author": "Hugh Finch",
+      "authors": "Hugh Finch",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "As World War II erupts, a young Austrian Jewish woman working undercover in New York City must sabotage a Nazi propaganda plot before it reaches millions of homes across the United States. Help comes from an unlikely source as Naomi races against time in this thrilling historical novel.\n\nAvailable on: Amazon",
+      "summary": "As World War II erupts, a young Austrian Jewish woman working undercover in New York City must sabotage a Nazi propaganda plot before it reaches millions of homes across the United States. Help comes from an unlikely source as Naomi races against time in this thrilling historical novel.\n\nAvailable on: Amazon",
+      "blurb": "As World War II erupts, a young Austrian Jewish woman working undercover in New York City must sabotage a Nazi propaganda plot before it reaches millions of homes across the United States. Help comes from an unlikely source as Naomi races against time in this thrilling historical novel.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597107/pro_pbid_7360956.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597107/pro_pbid_7360956.jpg",
+      "source_url": "https://www.bookbub.com/books/churchill-s-freudian-slip-by-hugh-finch",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/churchill-s-freudian-slip-by-hugh-finch"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,68 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Touched by Madness",
+      "author": "Nicole Leclercq",
+      "authors": "Nicole Leclercq",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Erin Holland would have been an ordinary human — if it weren’t for the four voices that live in her head. Desperate for peace, she strikes a bargain with a sexy, ruthless vampire… but their irresistible bond may be the most dangerous thing of all.\n\nAvailable on: Amazon",
+      "summary": "Erin Holland would have been an ordinary human — if it weren’t for the four voices that live in her head. Desperate for peace, she strikes a bargain with a sexy, ruthless vampire… but their irresistible bond may be the most dangerous thing of all.\n\nAvailable on: Amazon",
+      "blurb": "Erin Holland would have been an ordinary human — if it weren’t for the four voices that live in her head. Desperate for peace, she strikes a bargain with a sexy, ruthless vampire… but their irresistible bond may be the most dangerous thing of all.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597250/pro_pbid_4487450.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597250/pro_pbid_4487450.jpg",
+      "source_url": "https://www.bookbub.com/books/touched-by-madness-by-nicole-leclercq",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/touched-by-madness-by-nicole-leclercq"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Atlanteans",
+      "author": "Alex Bos",
+      "authors": "Alex Bos",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "When a cruise goes terribly wrong, Carlo Bianchi awakens in the deep-sea kingdom of Atlantis, having been surgically modified to breathe underwater — the first triumph from a brilliant Atlantean surgeon with a plan to save humanity. Because on the surface, humans are headed for extinction…\n\nAvailable on: Amazon",
+      "summary": "When a cruise goes terribly wrong, Carlo Bianchi awakens in the deep-sea kingdom of Atlantis, having been surgically modified to breathe underwater — the first triumph from a brilliant Atlantean surgeon with a plan to save humanity. Because on the surface, humans are headed for extinction…\n\nAvailable on: Amazon",
+      "blurb": "When a cruise goes terribly wrong, Carlo Bianchi awakens in the deep-sea kingdom of Atlantis, having been surgically modified to breathe underwater — the first triumph from a brilliant Atlantean surgeon with a plan to save humanity. Because on the surface, humans are headed for extinction…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597031/pro_pbid_7372496.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597031/pro_pbid_7372496.jpg",
+      "source_url": "https://www.bookbub.com/books/the-atlanteans-by-alex-bos",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-atlanteans-by-alex-bos"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "100 Days in the Secret Place",
-      "author": "Gene Edwards",
-      "authors": "Gene Edwards",
-      "publisher": "Free! (was $9.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "In the 17th century, three legendary Christian leaders arrived at wisdom that can still impact your life today. This selection of their writings will take you on a profound, 100-day voyage of prayer, meditation, and spiritual insight.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "summary": "In the 17th century, three legendary Christian leaders arrived at wisdom that can still impact your life today. This selection of their writings will take you on a profound, 100-day voyage of prayer, meditation, and spiritual insight.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "blurb": "In the 17th century, three legendary Christian leaders arrived at wisdom that can still impact your life today. This selection of their writings will take you on a profound, 100-day voyage of prayer, meditation, and spiritual insight.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1732579268/pro_pbid_715633.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1732579268/pro_pbid_715633.jpg",
-      "source_url": "https://www.bookbub.com/books/100-days-in-the-secret-place-by-gene-edwards",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/100-days-in-the-secret-place-by-gene-edwards"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +305,98 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 11,
+      "rank_str": "11",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "100 Days in the Secret Place",
+      "author": "Gene Edwards",
+      "authors": "Gene Edwards",
+      "publisher": "Free! (was $9.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "In the 17th century, three legendary Christian leaders arrived at wisdom that can still impact your life today. This selection of their writings will take you on a profound, 100-day voyage of prayer, meditation, and spiritual insight.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "In the 17th century, three legendary Christian leaders arrived at wisdom that can still impact your life today. This selection of their writings will take you on a profound, 100-day voyage of prayer, meditation, and spiritual insight.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "In the 17th century, three legendary Christian leaders arrived at wisdom that can still impact your life today. This selection of their writings will take you on a profound, 100-day voyage of prayer, meditation, and spiritual insight.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1732579268/pro_pbid_715633.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1732579268/pro_pbid_715633.jpg",
+      "source_url": "https://www.bookbub.com/books/100-days-in-the-secret-place-by-gene-edwards",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/100-days-in-the-secret-place-by-gene-edwards"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 12,
+      "rank_str": "12",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Scarlett and the Kiss Thief",
+      "author": "Ivy Smoak",
+      "authors": "Ivy Smoak",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Scarlett has been hopelessly in love with her best friend, Axel, for ages — but she’s certain he only sees her as a friend. When a stolen moment with a masked stranger leads to her first kiss, Scarlett vows to unveil his identity… and she may be in for a surprise. A swoon-worthy romance with over 2,600 five-star Goodreads ratings.\n\nAvailable on: Amazon",
+      "summary": "Scarlett has been hopelessly in love with her best friend, Axel, for ages — but she’s certain he only sees her as a friend. When a stolen moment with a masked stranger leads to her first kiss, Scarlett vows to unveil his identity… and she may be in for a surprise. A swoon-worthy romance with over 2,600 five-star Goodreads ratings.\n\nAvailable on: Amazon",
+      "blurb": "Scarlett has been hopelessly in love with her best friend, Axel, for ages — but she’s certain he only sees her as a friend. When a stolen moment with a masked stranger leads to her first kiss, Scarlett vows to unveil his identity… and she may be in for a surprise. A swoon-worthy romance with over 2,600 five-star Goodreads ratings.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797596997/pro_pbid_5107254.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797596997/pro_pbid_5107254.jpg",
+      "source_url": "https://www.bookbub.com/books/scarlett-and-the-kiss-thief-by-ivy-smoak",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/scarlett-and-the-kiss-thief-by-ivy-smoak"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 13,
+      "rank_str": "13",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "City of Beasts",
+      "author": "A.N. Sage",
+      "authors": "A.N. Sage",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "In Hedge End, cursed gems turn people into monsters — including Clara’s parents. When another tragedy strikes in her home, she’ll need to trust notorious thief Willoughby to guide her through the city’s magical underworld to find answers… A 2025 release that opens a series!\n\nAvailable on: Amazon",
+      "summary": "In Hedge End, cursed gems turn people into monsters — including Clara’s parents. When another tragedy strikes in her home, she’ll need to trust notorious thief Willoughby to guide her through the city’s magical underworld to find answers… A 2025 release that opens a series!\n\nAvailable on: Amazon",
+      "blurb": "In Hedge End, cursed gems turn people into monsters — including Clara’s parents. When another tragedy strikes in her home, she’ll need to trust notorious thief Willoughby to guide her through the city’s magical underworld to find answers… A 2025 release that opens a series!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597017/pro_pbid_6581339.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597017/pro_pbid_6581339.jpg",
+      "source_url": "https://www.bookbub.com/books/city-of-beasts-by-a-n-sage",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/city-of-beasts-by-a-n-sage"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +425,68 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 15,
+      "rank_str": "15",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Highland Fire",
+      "author": "Tanya Anne Crosby",
+      "authors": "Tanya Anne Crosby",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "From a USA Today bestselling author comes a captivating read with over 3,700 five-star Goodreads ratings: Highlander Aidan’s enemies offer him marriage to healer Lìleas as a symbol of peace. He doesn’t know if he can trust her, but one thing is certain — he can’t resist her…\n\nAvailable on: Amazon",
+      "summary": "From a USA Today bestselling author comes a captivating read with over 3,700 five-star Goodreads ratings: Highlander Aidan’s enemies offer him marriage to healer Lìleas as a symbol of peace. He doesn’t know if he can trust her, but one thing is certain — he can’t resist her…\n\nAvailable on: Amazon",
+      "blurb": "From a USA Today bestselling author comes a captivating read with over 3,700 five-star Goodreads ratings: Highlander Aidan’s enemies offer him marriage to healer Lìleas as a symbol of peace. He doesn’t know if he can trust her, but one thing is certain — he can’t resist her…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796414708/pro_pbid_12666.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796414708/pro_pbid_12666.jpg",
+      "source_url": "https://www.bookbub.com/books/highland-fire-by-tanya-anne-crosby",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/highland-fire-by-tanya-anne-crosby"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Town I Call Home",
+      "author": "Veronica Mixon",
+      "authors": "Veronica Mixon",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "An unputdownable small-town mystery that kicks off a series! After his childhood friend is accused of murder, attorney Jackson Taylor returns to the community where he grew up. But the case may reveal the unimaginable secrets of those closest to him…\n\nAvailable on: Amazon",
+      "summary": "An unputdownable small-town mystery that kicks off a series! After his childhood friend is accused of murder, attorney Jackson Taylor returns to the community where he grew up. But the case may reveal the unimaginable secrets of those closest to him…\n\nAvailable on: Amazon",
+      "blurb": "An unputdownable small-town mystery that kicks off a series! After his childhood friend is accused of murder, attorney Jackson Taylor returns to the community where he grew up. But the case may reveal the unimaginable secrets of those closest to him…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1777400988/pro_pbid_4962874.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1777400988/pro_pbid_4962874.jpg",
+      "source_url": "https://www.bookbub.com/books/the-town-i-call-home-by-veronica-mixon",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-town-i-call-home-by-veronica-mixon"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +515,38 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 18,
+      "rank_str": "18",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Meet Me in Paris",
+      "author": "Juliette Sobanet",
+      "authors": "Juliette Sobanet",
+      "publisher": "Free! (was $9.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "When romance novelist Juliette Sobanet made the heart-wrenching choice to divorce her husband, she decided her new happily ever after might as well begin in Paris. This raw memoir will transport you to the City of Lights — where Juliette would find self-discovery, a love affair, and second chances.\n\nAvailable on: Amazon",
+      "summary": "When romance novelist Juliette Sobanet made the heart-wrenching choice to divorce her husband, she decided her new happily ever after might as well begin in Paris. This raw memoir will transport you to the City of Lights — where Juliette would find self-discovery, a love affair, and second chances.\n\nAvailable on: Amazon",
+      "blurb": "When romance novelist Juliette Sobanet made the heart-wrenching choice to divorce her husband, she decided her new happily ever after might as well begin in Paris. This raw memoir will transport you to the City of Lights — where Juliette would find self-discovery, a love affair, and second chances.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1754944800/pro_pbid_1462062.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1754944800/pro_pbid_1462062.jpg",
+      "source_url": "https://www.bookbub.com/books/meet-me-in-paris-by-juliette-sobanet",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/meet-me-in-paris-by-juliette-sobanet"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -295,18 +625,18 @@
       "num_pages": "",
       "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1718889814/pro_pbid_5990506.jpg",
       "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1718889814/pro_pbid_5990506.jpg",
-      "source_url": "https://www.bookbub.com/books/the-scandalous-diary-of-lily-layton-by-stacy-reid-2026-11-11",
+      "source_url": "https://www.bookbub.com/books/the-scandalous-diary-of-lily-layton-by-stacy-reid",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-scandalous-diary-of-lily-layton-by-stacy-reid-2026-11-11"
+          "url": "https://www.bookbub.com/books/the-scandalous-diary-of-lily-layton-by-stacy-reid"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,68 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Christmas One Night Stand",
-      "author": "L. Steele",
-      "authors": "L. Steele",
-      "publisher": "Free! (was $6.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Zara and Hunter couldn’t be any more different, but their hatred erupts into passion one fateful night over the holidays. Their roller-coaster relationship proves far from settled when she finds out her hookup is her new boss — and that she’s pregnant…\n\nAvailable on: Amazon",
-      "summary": "Zara and Hunter couldn’t be any more different, but their hatred erupts into passion one fateful night over the holidays. Their roller-coaster relationship proves far from settled when she finds out her hookup is her new boss — and that she’s pregnant…\n\nAvailable on: Amazon",
-      "blurb": "Zara and Hunter couldn’t be any more different, but their hatred erupts into passion one fateful night over the holidays. Their roller-coaster relationship proves far from settled when she finds out her hookup is her new boss — and that she’s pregnant…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759065737/pro_pbid_5146867.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1759065737/pro_pbid_5146867.jpg",
-      "source_url": "https://www.bookbub.com/books/the-christmas-one-night-stand-by-l-steele",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-christmas-one-night-stand-by-l-steele"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Revenge You Seek",
-      "author": "Tracy Lorraine",
-      "authors": "Tracy Lorraine",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Scarlett broke Kane’s heart years ago, and he never forgot it. Now that they’re both starting at the same university, he intends to get revenge… but could the alpha’s devious plan lead to an unexpectedly hot attraction? A sizzling bully romance with over 2,200 five-star Amazon ratings!\n\nAvailable on: Amazon",
-      "summary": "Scarlett broke Kane’s heart years ago, and he never forgot it. Now that they’re both starting at the same university, he intends to get revenge… but could the alpha’s devious plan lead to an unexpectedly hot attraction? A sizzling bully romance with over 2,200 five-star Amazon ratings!\n\nAvailable on: Amazon",
-      "blurb": "Scarlett broke Kane’s heart years ago, and he never forgot it. Now that they’re both starting at the same university, he intends to get revenge… but could the alpha’s devious plan lead to an unexpectedly hot attraction? A sizzling bully romance with over 2,200 five-star Amazon ratings!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796831845/pro_pbid_4804013.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796831845/pro_pbid_4804013.jpg",
-      "source_url": "https://www.bookbub.com/books/the-revenge-you-seek-by-tracy-lorraine",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-revenge-you-seek-by-tracy-lorraine"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +695,38 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 24,
+      "rank_str": "24",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Revenge You Seek",
+      "author": "Tracy Lorraine",
+      "authors": "Tracy Lorraine",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Scarlett broke Kane’s heart years ago, and he never forgot it. Now that they’re both starting at the same university, he intends to get revenge… but could the alpha’s devious plan lead to an unexpectedly hot attraction? A sizzling bully romance with over 2,200 five-star Amazon ratings!\n\nAvailable on: Amazon",
+      "summary": "Scarlett broke Kane’s heart years ago, and he never forgot it. Now that they’re both starting at the same university, he intends to get revenge… but could the alpha’s devious plan lead to an unexpectedly hot attraction? A sizzling bully romance with over 2,200 five-star Amazon ratings!\n\nAvailable on: Amazon",
+      "blurb": "Scarlett broke Kane’s heart years ago, and he never forgot it. Now that they’re both starting at the same university, he intends to get revenge… but could the alpha’s devious plan lead to an unexpectedly hot attraction? A sizzling bully romance with over 2,200 five-star Amazon ratings!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796831845/pro_pbid_4804013.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796831845/pro_pbid_4804013.jpg",
+      "source_url": "https://www.bookbub.com/books/the-revenge-you-seek-by-tracy-lorraine",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-revenge-you-seek-by-tracy-lorraine"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,38 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Other Daughter",
-      "author": "Heidi Field",
-      "authors": "Heidi Field",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Shiv has long tried to leave her troubled family — and with her son thriving, the future seems bright for once. But when her uncle appears with a daughter nobody knew he had, she’s drawn back into a dark web of secrets and danger…\n\nAvailable on: Amazon",
-      "summary": "Shiv has long tried to leave her troubled family — and with her son thriving, the future seems bright for once. But when her uncle appears with a daughter nobody knew he had, she’s drawn back into a dark web of secrets and danger…\n\nAvailable on: Amazon",
-      "blurb": "Shiv has long tried to leave her troubled family — and with her son thriving, the future seems bright for once. But when her uncle appears with a daughter nobody knew he had, she’s drawn back into a dark web of secrets and danger…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790003779/pro_pbid_7279346.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790003779/pro_pbid_7279346.jpg",
-      "source_url": "https://www.bookbub.com/books/the-other-daughter-by-heidi-field",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-other-daughter-by-heidi-field"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +845,38 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 29,
+      "rank_str": "29",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Other Daughter",
+      "author": "Heidi Field",
+      "authors": "Heidi Field",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Shiv has long tried to leave her troubled family — and with her son thriving, the future seems bright for once. But when her uncle appears with a daughter nobody knew he had, she’s drawn back into a dark web of secrets and danger…\n\nAvailable on: Amazon",
+      "summary": "Shiv has long tried to leave her troubled family — and with her son thriving, the future seems bright for once. But when her uncle appears with a daughter nobody knew he had, she’s drawn back into a dark web of secrets and danger…\n\nAvailable on: Amazon",
+      "blurb": "Shiv has long tried to leave her troubled family — and with her son thriving, the future seems bright for once. But when her uncle appears with a daughter nobody knew he had, she’s drawn back into a dark web of secrets and danger…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790003779/pro_pbid_7279346.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790003779/pro_pbid_7279346.jpg",
+      "source_url": "https://www.bookbub.com/books/the-other-daughter-by-heidi-field",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-other-daughter-by-heidi-field"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,38 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Jibberjack, Fibberjack",
-      "author": "Stefanie Gamarra, Marta Pilosio",
-      "authors": "Stefanie Gamarra, Marta Pilosio",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "After a string of strange occurrences in the chatty town of Rumorridge, everyone assumes the worst. But Frida is determined to sleuth her way to the truth! “A playful and timely tale” that “teach[es] children to question authority, examine evidence, and think critically” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon",
-      "summary": "After a string of strange occurrences in the chatty town of Rumorridge, everyone assumes the worst. But Frida is determined to sleuth her way to the truth! “A playful and timely tale” that “teach[es] children to question authority, examine evidence, and think critically” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon",
-      "blurb": "After a string of strange occurrences in the chatty town of Rumorridge, everyone assumes the worst. But Frida is determined to sleuth her way to the truth! “A playful and timely tale” that “teach[es] children to question authority, examine evidence, and think critically” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796923179/pro_pbid_6780073.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796923179/pro_pbid_6780073.jpg",
-      "source_url": "https://www.bookbub.com/books/jibberjack-fibberjack-by-stefanie-gamarra-and-marta-pilosio",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/jibberjack-fibberjack-by-stefanie-gamarra-and-marta-pilosio"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,128 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Game On",
-      "author": "H. L. Burke",
-      "authors": "H. L. Burke",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
-      "summary": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
-      "blurb": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442257/pro_pbid_6419730.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442257/pro_pbid_6419730.jpg",
-      "source_url": "https://www.bookbub.com/books/game-on-by-h-l-burke",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/game-on-by-h-l-burke"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Apocalypse 1626: Part I",
-      "author": "Harry Han",
-      "authors": "Harry Han",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A sweeping tale based on true events: On the morning of May 30, 1626, a sudden explosion flattens Beijing, killing thousands and sending shockwaves across the empire. As the ruling Ming Dynasty nears collapse, will clues from a dusty diary reveal the cause of the blast?\n\nAvailable on: Amazon",
-      "summary": "A sweeping tale based on true events: On the morning of May 30, 1626, a sudden explosion flattens Beijing, killing thousands and sending shockwaves across the empire. As the ruling Ming Dynasty nears collapse, will clues from a dusty diary reveal the cause of the blast?\n\nAvailable on: Amazon",
-      "blurb": "A sweeping tale based on true events: On the morning of May 30, 1626, a sudden explosion flattens Beijing, killing thousands and sending shockwaves across the empire. As the ruling Ming Dynasty nears collapse, will clues from a dusty diary reveal the cause of the blast?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442287/pro_pbid_6751332.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442287/pro_pbid_6751332.jpg",
-      "source_url": "https://www.bookbub.com/books/apocalypse-1626-part-i-by-harry-han",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/apocalypse-1626-part-i-by-harry-han"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 27,
-      "rank_str": "27",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Darting of the Eyes",
-      "author": "Jim Davidson",
-      "authors": "Jim Davidson",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Murder, deception, and dangerous secrets emerge as crime consultants Chris and Sophia Hamilton follow the trail of a stolen religious masterpiece from Boston to Europe. With shady FBI agents and suspects around every corner, can they catch a thief before a priceless work disappears forever?\n\nAvailable on: Amazon",
-      "summary": "Murder, deception, and dangerous secrets emerge as crime consultants Chris and Sophia Hamilton follow the trail of a stolen religious masterpiece from Boston to Europe. With shady FBI agents and suspects around every corner, can they catch a thief before a priceless work disappears forever?\n\nAvailable on: Amazon",
-      "blurb": "Murder, deception, and dangerous secrets emerge as crime consultants Chris and Sophia Hamilton follow the trail of a stolen religious masterpiece from Boston to Europe. With shady FBI agents and suspects around every corner, can they catch a thief before a priceless work disappears forever?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442449/pro_pbid_7319044.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442449/pro_pbid_7319044.jpg",
-      "source_url": "https://www.bookbub.com/books/darting-of-the-eyes-by-jim-davidson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/darting-of-the-eyes-by-jim-davidson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 28,
-      "rank_str": "28",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Parisian Bred",
-      "author": "Robert J. Morrow",
-      "authors": "Robert J. Morrow",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A new release! Ex–CIA operative Arthur Hart learns a French entrepreneur is planning an offshore space elevator that’s earning worldwide interest… but nothing is as it seems. Soon enough, Hart finds himself mired in an international conspiracy and battling terrorist threats in this high-octane adventure.\n\nAvailable on: Amazon",
-      "summary": "A new release! Ex–CIA operative Arthur Hart learns a French entrepreneur is planning an offshore space elevator that’s earning worldwide interest… but nothing is as it seems. Soon enough, Hart finds himself mired in an international conspiracy and battling terrorist threats in this high-octane adventure.\n\nAvailable on: Amazon",
-      "blurb": "A new release! Ex–CIA operative Arthur Hart learns a French entrepreneur is planning an offshore space elevator that’s earning worldwide interest… but nothing is as it seems. Soon enough, Hart finds himself mired in an international conspiracy and battling terrorist threats in this high-octane adventure.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442430/pro_pbid_7369186.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442430/pro_pbid_7369186.jpg",
-      "source_url": "https://www.bookbub.com/books/parisian-bred-by-robert-j-morrow",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/parisian-bred-by-robert-j-morrow"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +1025,98 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 35,
+      "rank_str": "35",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Parisian Bred",
+      "author": "Robert J. Morrow",
+      "authors": "Robert J. Morrow",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "A new release! Ex–CIA operative Arthur Hart learns a French entrepreneur is planning an offshore space elevator that’s earning worldwide interest… but nothing is as it seems. Soon enough, Hart finds himself mired in an international conspiracy and battling terrorist threats in this high-octane adventure.\n\nAvailable on: Amazon",
+      "summary": "A new release! Ex–CIA operative Arthur Hart learns a French entrepreneur is planning an offshore space elevator that’s earning worldwide interest… but nothing is as it seems. Soon enough, Hart finds himself mired in an international conspiracy and battling terrorist threats in this high-octane adventure.\n\nAvailable on: Amazon",
+      "blurb": "A new release! Ex–CIA operative Arthur Hart learns a French entrepreneur is planning an offshore space elevator that’s earning worldwide interest… but nothing is as it seems. Soon enough, Hart finds himself mired in an international conspiracy and battling terrorist threats in this high-octane adventure.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442430/pro_pbid_7369186.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442430/pro_pbid_7369186.jpg",
+      "source_url": "https://www.bookbub.com/books/parisian-bred-by-robert-j-morrow",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/parisian-bred-by-robert-j-morrow"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 36,
+      "rank_str": "36",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Apocalypse 1626: Part I",
+      "author": "Harry Han",
+      "authors": "Harry Han",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "A sweeping tale based on true events: On the morning of May 30, 1626, a sudden explosion flattens Beijing, killing thousands and sending shockwaves across the empire. As the ruling Ming Dynasty nears collapse, will clues from a dusty diary reveal the cause of the blast?\n\nAvailable on: Amazon",
+      "summary": "A sweeping tale based on true events: On the morning of May 30, 1626, a sudden explosion flattens Beijing, killing thousands and sending shockwaves across the empire. As the ruling Ming Dynasty nears collapse, will clues from a dusty diary reveal the cause of the blast?\n\nAvailable on: Amazon",
+      "blurb": "A sweeping tale based on true events: On the morning of May 30, 1626, a sudden explosion flattens Beijing, killing thousands and sending shockwaves across the empire. As the ruling Ming Dynasty nears collapse, will clues from a dusty diary reveal the cause of the blast?\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442287/pro_pbid_6751332.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442287/pro_pbid_6751332.jpg",
+      "source_url": "https://www.bookbub.com/books/apocalypse-1626-part-i-by-harry-han",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/apocalypse-1626-part-i-by-harry-han"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 37,
+      "rank_str": "37",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Game On",
+      "author": "H. L. Burke",
+      "authors": "H. L. Burke",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
+      "summary": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
+      "blurb": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442257/pro_pbid_6419730.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442257/pro_pbid_6419730.jpg",
+      "source_url": "https://www.bookbub.com/books/game-on-by-h-l-burke",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/game-on-by-h-l-burke"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1020,246 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/sound-of-a-furious-sky-by-h-n-wake"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 35,
-      "rank_str": "35",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Deception You Weave",
-      "author": "Tracy Lorraine",
-      "authors": "Tracy Lorraine",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "When Kane finds out the secret Letty has been hiding, she knows his quest for revenge could destroy her. But his viciousness also awakens their mutual desire… With over 2,100 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
-      "summary": "When Kane finds out the secret Letty has been hiding, she knows his quest for revenge could destroy her. But his viciousness also awakens their mutual desire… With over 2,100 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
-      "blurb": "When Kane finds out the secret Letty has been hiding, she knows his quest for revenge could destroy her. But his viciousness also awakens their mutual desire… With over 2,100 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758543665/pro_pbid_4818887.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758543665/pro_pbid_4818887.jpg",
-      "source_url": "https://www.bookbub.com/books/the-deception-you-weave-by-tracy-lorraine",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-deception-you-weave-by-tracy-lorraine"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 36,
-      "rank_str": "36",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Luna",
-      "author": "Letty Frame",
-      "authors": "Letty Frame",
-      "publisher": "Free! (was $5.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "When Lottie moves to Lupine Valley, she makes a shocking discovery: She’s a werewolf — and she has multiple strong, sexy fated mates! Have they bitten off more than they can chew? Lottie embraces wild passion and her own extraordinary power in a steamy paranormal romance with over 1,700 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "summary": "When Lottie moves to Lupine Valley, she makes a shocking discovery: She’s a werewolf — and she has multiple strong, sexy fated mates! Have they bitten off more than they can chew? Lottie embraces wild passion and her own extraordinary power in a steamy paranormal romance with over 1,700 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "blurb": "When Lottie moves to Lupine Valley, she makes a shocking discovery: She’s a werewolf — and she has multiple strong, sexy fated mates! Have they bitten off more than they can chew? Lottie embraces wild passion and her own extraordinary power in a steamy paranormal romance with over 1,700 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1770658521/pro_pbid_4665366.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1770658521/pro_pbid_4665366.jpg",
-      "source_url": "https://www.bookbub.com/books/luna-by-letty-frame",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/luna-by-letty-frame"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 37,
-      "rank_str": "37",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Dirty Little Secrets",
-      "author": "Liliana Hart",
-      "authors": "Liliana Hart",
-      "publisher": "Free! (was $5.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A USA Today bestseller with over 7,700 five-star ratings on Goodreads! As a serial killer terrorizes a small Virginia town, county coroner J.J. Graves must find the murderer before she becomes the next victim — or falls for one of the prime suspects.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A USA Today bestseller with over 7,700 five-star ratings on Goodreads! As a serial killer terrorizes a small Virginia town, county coroner J.J. Graves must find the murderer before she becomes the next victim — or falls for one of the prime suspects.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A USA Today bestseller with over 7,700 five-star ratings on Goodreads! As a serial killer terrorizes a small Virginia town, county coroner J.J. Graves must find the murderer before she becomes the next victim — or falls for one of the prime suspects.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795114705/pro_pbid_1564.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795114705/pro_pbid_1564.jpg",
-      "source_url": "https://www.bookbub.com/books/dirty-little-secrets-by-liliana-hart",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/dirty-little-secrets-by-liliana-hart"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 38,
-      "rank_str": "38",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Delayed Admission",
-      "author": "Heather Renee",
-      "authors": "Heather Renee",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Reagan’s glowing hands were a sign she only understands after the handsome stranger Enzo saves her from a threatening shadow creature. Now she’s enrolled at Shadow Veil Academy, wondering why her parents never told her magic is real — and dealing with a new darkness…\n\nAvailable on: Amazon",
-      "summary": "Reagan’s glowing hands were a sign she only understands after the handsome stranger Enzo saves her from a threatening shadow creature. Now she’s enrolled at Shadow Veil Academy, wondering why her parents never told her magic is real — and dealing with a new darkness…\n\nAvailable on: Amazon",
-      "blurb": "Reagan’s glowing hands were a sign she only understands after the handsome stranger Enzo saves her from a threatening shadow creature. Now she’s enrolled at Shadow Veil Academy, wondering why her parents never told her magic is real — and dealing with a new darkness…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795116070/pro_pbid_4376443.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795116070/pro_pbid_4376443.jpg",
-      "source_url": "https://www.bookbub.com/books/delayed-admission-by-heather-renee",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/delayed-admission-by-heather-renee"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 39,
-      "rank_str": "39",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Her Mistletoe Cowboy",
-      "author": "Alissa Callen",
-      "authors": "Alissa Callen",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Nursing a broken heart, Ivy retreats to a remote Montana ranch house to spend Christmas alone, with a stray puppy for company. But the holidays have other plans when sparks fly with her handsome neighbor, former rodeo star Rhett, who just might steal her heart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Nursing a broken heart, Ivy retreats to a remote Montana ranch house to spend Christmas alone, with a stray puppy for company. But the holidays have other plans when sparks fly with her handsome neighbor, former rodeo star Rhett, who just might steal her heart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Nursing a broken heart, Ivy retreats to a remote Montana ranch house to spend Christmas alone, with a stray puppy for company. But the holidays have other plans when sparks fly with her handsome neighbor, former rodeo star Rhett, who just might steal her heart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796656717/pro_pbid_1019718.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796656717/pro_pbid_1019718.jpg",
-      "source_url": "https://www.bookbub.com/books/her-mistletoe-cowboy-by-alissa-callen",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/her-mistletoe-cowboy-by-alissa-callen"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Robot Christmas",
-      "author": "Cameron Coral",
-      "authors": "Cameron Coral",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Block the CleanerBot is determined to host the perfect Christmas Eve celebration — but when a mysterious stranger arrives in the midst of a massive snowstorm, he learns that interrupted plans can turn into miracles… A cozy tale of postapocalyptic hope!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Block the CleanerBot is determined to host the perfect Christmas Eve celebration — but when a mysterious stranger arrives in the midst of a massive snowstorm, he learns that interrupted plans can turn into miracles… A cozy tale of postapocalyptic hope!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Block the CleanerBot is determined to host the perfect Christmas Eve celebration — but when a mysterious stranger arrives in the midst of a massive snowstorm, he learns that interrupted plans can turn into miracles… A cozy tale of postapocalyptic hope!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794522360/pro_pbid_6958663.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794522360/pro_pbid_6958663.jpg",
-      "source_url": "https://www.bookbub.com/books/a-robot-christmas-by-cameron-coral",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-robot-christmas-by-cameron-coral"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Reaper’s Pack",
-      "author": "Rhea Watson",
-      "authors": "Rhea Watson",
-      "publisher": "Free! (was $6.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "To manage her new territory, grim reaper Hazel needs a pack of loyal hellhound shifters — and she’s drawn to an infuriatingly handsome trio. But as defiance gives way to sizzling desire, forging an unbreakable bond becomes a matter of life and death… With over 2,200 five-star Goodreads ratings!\n\nAvailable on: Amazon",
-      "summary": "To manage her new territory, grim reaper Hazel needs a pack of loyal hellhound shifters — and she’s drawn to an infuriatingly handsome trio. But as defiance gives way to sizzling desire, forging an unbreakable bond becomes a matter of life and death… With over 2,200 five-star Goodreads ratings!\n\nAvailable on: Amazon",
-      "blurb": "To manage her new territory, grim reaper Hazel needs a pack of loyal hellhound shifters — and she’s drawn to an infuriatingly handsome trio. But as defiance gives way to sizzling desire, forging an unbreakable bond becomes a matter of life and death… With over 2,200 five-star Goodreads ratings!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795196578/pro_pbid_4585922.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795196578/pro_pbid_4585922.jpg",
-      "source_url": "https://www.bookbub.com/books/reaper-s-pack-by-rhea-watson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/reaper-s-pack-by-rhea-watson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The DCI Walker Collection: Books 4–6",
-      "author": "JJ Richards",
-      "authors": "JJ Richards",
-      "publisher": "Free! (was $9.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "DCI Walker is a respected investigator whose instincts are legendary. But he isn’t immune to the pressure of high-profile cases — especially when disturbing connections begin to emerge, and he’s not certain who he can trust… A gripping box set of crime thrillers!\n\nAvailable on: Amazon",
-      "summary": "DCI Walker is a respected investigator whose instincts are legendary. But he isn’t immune to the pressure of high-profile cases — especially when disturbing connections begin to emerge, and he’s not certain who he can trust… A gripping box set of crime thrillers!\n\nAvailable on: Amazon",
-      "blurb": "DCI Walker is a respected investigator whose instincts are legendary. But he isn’t immune to the pressure of high-profile cases — especially when disturbing connections begin to emerge, and he’s not certain who he can trust… A gripping box set of crime thrillers!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776263583/pro_pbid_7098700.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776263583/pro_pbid_7098700.jpg",
-      "source_url": "https://www.bookbub.com/books/the-dci-walker-collection-books-4-6-by-jj-richards",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-dci-walker-collection-books-4-6-by-jj-richards"
         }
       ],
       "sales": ""

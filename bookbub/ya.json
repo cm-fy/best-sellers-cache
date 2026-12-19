@@ -2,11 +2,41 @@
   "source": "BookBub Deals",
   "slug": "ya",
   "category": "BookBub: Teen & Young Adult",
-  "updated_at": "2026-12-18T15:29:50.400118+00:00",
+  "updated_at": "2026-12-19T11:23:56.681271+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Scarlett and the Kiss Thief",
+      "author": "Ivy Smoak",
+      "authors": "Ivy Smoak",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "Scarlett has been hopelessly in love with her best friend, Axel, for ages — but she’s certain he only sees her as a friend. When a stolen moment with a masked stranger leads to her first kiss, Scarlett vows to unveil his identity… and she may be in for a surprise. A swoon-worthy romance with over 2,600 five-star Goodreads ratings.\n\nAvailable on: Amazon",
+      "summary": "Scarlett has been hopelessly in love with her best friend, Axel, for ages — but she’s certain he only sees her as a friend. When a stolen moment with a masked stranger leads to her first kiss, Scarlett vows to unveil his identity… and she may be in for a surprise. A swoon-worthy romance with over 2,600 five-star Goodreads ratings.\n\nAvailable on: Amazon",
+      "blurb": "Scarlett has been hopelessly in love with her best friend, Axel, for ages — but she’s certain he only sees her as a friend. When a stolen moment with a masked stranger leads to her first kiss, Scarlett vows to unveil his identity… and she may be in for a surprise. A swoon-worthy romance with over 2,600 five-star Goodreads ratings.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797596997/pro_pbid_5107254.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797596997/pro_pbid_5107254.jpg",
+      "source_url": "https://www.bookbub.com/books/scarlett-and-the-kiss-thief-by-ivy-smoak",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/scarlett-and-the-kiss-thief-by-ivy-smoak"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -30,36 +60,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/appaloosa-summer-by-tudor-robins"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 2,
-      "rank_str": "2",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Second Chance Summer",
-      "author": "Morgan Matson",
-      "authors": "Morgan Matson",
-      "publisher": "$1.99 (was $10.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "From a New York Times bestselling author: After her father is diagnosed with terminal cancer, Taylor and her family decide to spend one last summer together at their lake house. She doesn’t expect to find her former best friend there, too — or her first boyfriend… “Jenny Han’s and Sarah Dessen’s fans will gobble this up” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a New York Times bestselling author: After her father is diagnosed with terminal cancer, Taylor and her family decide to spend one last summer together at their lake house. She doesn’t expect to find her former best friend there, too — or her first boyfriend… “Jenny Han’s and Sarah Dessen’s fans will gobble this up” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a New York Times bestselling author: After her father is diagnosed with terminal cancer, Taylor and her family decide to spend one last summer together at their lake house. She doesn’t expect to find her former best friend there, too — or her first boyfriend… “Jenny Han’s and Sarah Dessen’s fans will gobble this up” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830070/pro_pbid_654714.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830070/pro_pbid_654714.jpg",
-      "source_url": "https://www.bookbub.com/books/second-chance-summer-by-morgan-matson-2018-04-08",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/second-chance-summer-by-morgan-matson-2018-04-08"
         }
       ],
       "sales": ""
@@ -101,6 +101,36 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "Second Chance Summer",
+      "author": "Morgan Matson",
+      "authors": "Morgan Matson",
+      "publisher": "$1.99 (was $10.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "From a New York Times bestselling author: After her father is diagnosed with terminal cancer, Taylor and her family decide to spend one last summer together at their lake house. She doesn’t expect to find her former best friend there, too — or her first boyfriend… “Jenny Han’s and Sarah Dessen’s fans will gobble this up” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author: After her father is diagnosed with terminal cancer, Taylor and her family decide to spend one last summer together at their lake house. She doesn’t expect to find her former best friend there, too — or her first boyfriend… “Jenny Han’s and Sarah Dessen’s fans will gobble this up” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author: After her father is diagnosed with terminal cancer, Taylor and her family decide to spend one last summer together at their lake house. She doesn’t expect to find her former best friend there, too — or her first boyfriend… “Jenny Han’s and Sarah Dessen’s fans will gobble this up” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830070/pro_pbid_654714.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830070/pro_pbid_654714.jpg",
+      "source_url": "https://www.bookbub.com/books/second-chance-summer-by-morgan-matson-2018-04-08",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/second-chance-summer-by-morgan-matson-2018-04-08"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "Rise of the Sea Witch",
       "author": "Stacey Rourke",
       "authors": "Stacey Rourke",
@@ -125,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -180,36 +210,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/stealing-infinity-by-alyson-noel"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Wrong Number, Right Guy",
-      "author": "Tyler Young",
-      "authors": "Tyler Young",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "Shy artist Eli prefers to keep his feelings and talent hidden — but when a wrong number sparks an anonymous yet unforgettable text conversation with charming athlete Nico, unlikely sparks fly. Can Nico convince Eli to submit to the school’s art showcase… and listen to his heart? An engaging 2026 release.\n\nAvailable on: Amazon",
-      "summary": "Shy artist Eli prefers to keep his feelings and talent hidden — but when a wrong number sparks an anonymous yet unforgettable text conversation with charming athlete Nico, unlikely sparks fly. Can Nico convince Eli to submit to the school’s art showcase… and listen to his heart? An engaging 2026 release.\n\nAvailable on: Amazon",
-      "blurb": "Shy artist Eli prefers to keep his feelings and talent hidden — but when a wrong number sparks an anonymous yet unforgettable text conversation with charming athlete Nico, unlikely sparks fly. Can Nico convince Eli to submit to the school’s art showcase… and listen to his heart? An engaging 2026 release.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1772248134/pro_pbid_7047103.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1772248134/pro_pbid_7047103.jpg",
-      "source_url": "https://www.bookbub.com/books/wrong-number-right-guy-by-tyler-young",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/wrong-number-right-guy-by-tyler-young"
         }
       ],
       "sales": ""
@@ -496,9 +496,9 @@
       "authors": "Intisar Khanani",
       "publisher": "$1.99 (was $10.25)",
       "category": "BookBub: Teen & Young Adult",
-      "description": "“Alluring” ( Booklist ): After a magical attack, Princess Alyrra’s identity is switched with another woman’s — and she must decide whether to assume her throne or start a new life. A spellbinding fairy tale retelling for “fans of fantasy and slow-burn romance” ( Kirkus Reviews ), with over 5,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "“Alluring” ( Booklist ): After a magical attack, Princess Alyrra’s identity is switched with another woman’s — and she must decide whether to assume her throne or start a new life. A spellbinding fairy tale retelling for “fans of fantasy and slow-burn romance” ( Kirkus Reviews ), with over 5,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "“Alluring” ( Booklist ): After a magical attack, Princess Alyrra’s identity is switched with another woman’s — and she must decide whether to assume her throne or start a new life. A spellbinding fairy tale retelling for “fans of fantasy and slow-burn romance” ( Kirkus Reviews ), with over 5,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "description": "“Alluring” ( Booklist ): After a magical attack, Princess Alyrra’s identity is switched with another woman’s — and she must decide whether to assume her throne or start a new life. A spellbinding fairy tale retelling for “fans of fantasy and slow-burn romance” ( Kirkus Reviews ), with over 5,000 five-star Goodreads ratings!\n\nAvailable on: Amazon",
+      "summary": "“Alluring” ( Booklist ): After a magical attack, Princess Alyrra’s identity is switched with another woman’s — and she must decide whether to assume her throne or start a new life. A spellbinding fairy tale retelling for “fans of fantasy and slow-burn romance” ( Kirkus Reviews ), with over 5,000 five-star Goodreads ratings!\n\nAvailable on: Amazon",
+      "blurb": "“Alluring” ( Booklist ): After a magical attack, Princess Alyrra’s identity is switched with another woman’s — and she must decide whether to assume her throne or start a new life. A spellbinding fairy tale retelling for “fans of fantasy and slow-burn romance” ( Kirkus Reviews ), with over 5,000 five-star Goodreads ratings!\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",

@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "thrillers",
   "category": "BookBub: Thrillers",
-  "updated_at": "2026-12-18T15:29:50.400118+00:00",
+  "updated_at": "2026-12-19T11:23:56.681271+00:00",
   "books": [
     {
       "rank": 1,
@@ -16,9 +16,9 @@
       "authors": "Charlie Donlea",
       "publisher": "$1.99 (was $16.11)",
       "category": "BookBub: Thrillers",
-      "description": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon",
+      "summary": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon",
+      "blurb": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -131,6 +131,36 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "The Town I Call Home",
+      "author": "Veronica Mixon",
+      "authors": "Veronica Mixon",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Thrillers",
+      "description": "An unputdownable small-town mystery that kicks off a series! After his childhood friend is accused of murder, attorney Jackson Taylor returns to the community where he grew up. But the case may reveal the unimaginable secrets of those closest to him…\n\nAvailable on: Amazon",
+      "summary": "An unputdownable small-town mystery that kicks off a series! After his childhood friend is accused of murder, attorney Jackson Taylor returns to the community where he grew up. But the case may reveal the unimaginable secrets of those closest to him…\n\nAvailable on: Amazon",
+      "blurb": "An unputdownable small-town mystery that kicks off a series! After his childhood friend is accused of murder, attorney Jackson Taylor returns to the community where he grew up. But the case may reveal the unimaginable secrets of those closest to him…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1777400988/pro_pbid_4962874.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1777400988/pro_pbid_4962874.jpg",
+      "source_url": "https://www.bookbub.com/books/the-town-i-call-home-by-veronica-mixon",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-town-i-call-home-by-veronica-mixon"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "Skinwalkers",
       "author": "Tony Hillerman",
       "authors": "Tony Hillerman",
@@ -155,68 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Dark Humor",
-      "author": "Matt Goldman",
-      "authors": "Matt Goldman",
-      "publisher": "$0.99 (was $2.99)",
-      "category": "BookBub: Thrillers",
-      "description": "Driven by revenge, private investigator Nils Shapiro — “sure to become a fan favorite” (Harlan Coben) — hunts drug kingpin Sammy Sykes, the man responsible for his wife’s death. But taking the law into his own hands may put everything at risk… “I want more of Nils Shapiro” (Lee Child).\n\nAvailable on: Amazon",
-      "summary": "Driven by revenge, private investigator Nils Shapiro — “sure to become a fan favorite” (Harlan Coben) — hunts drug kingpin Sammy Sykes, the man responsible for his wife’s death. But taking the law into his own hands may put everything at risk… “I want more of Nils Shapiro” (Lee Child).\n\nAvailable on: Amazon",
-      "blurb": "Driven by revenge, private investigator Nils Shapiro — “sure to become a fan favorite” (Harlan Coben) — hunts drug kingpin Sammy Sykes, the man responsible for his wife’s death. But taking the law into his own hands may put everything at risk… “I want more of Nils Shapiro” (Lee Child).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355630/pro_pbid_7351448.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355630/pro_pbid_7351448.jpg",
-      "source_url": "https://www.bookbub.com/books/dark-humor-by-matt-goldman-2026-12-15",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/dark-humor-by-matt-goldman-2026-12-15"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 7,
       "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Ultimatum",
-      "author": "Dick Wolf",
-      "authors": "Dick Wolf",
-      "publisher": "$0.99 (was $14.99)",
-      "category": "BookBub: Thrillers",
-      "description": "From the New York Times bestselling creator of Law & Order : When he sets out to catch a serial sniper, Detective Jeremy Fisk must face a killer who’s intent on holding an entire city hostage… “Wolf has proven he’s a master storyteller in any form” (Michael Connelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the New York Times bestselling creator of Law & Order : When he sets out to catch a serial sniper, Detective Jeremy Fisk must face a killer who’s intent on holding an entire city hostage… “Wolf has proven he’s a master storyteller in any form” (Michael Connelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the New York Times bestselling creator of Law & Order : When he sets out to catch a serial sniper, Detective Jeremy Fisk must face a killer who’s intent on holding an entire city hostage… “Wolf has proven he’s a master storyteller in any form” (Michael Connelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355395/pro_pbid_523858.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355395/pro_pbid_523858.jpg",
-      "source_url": "https://www.bookbub.com/books/the-ultimatum-by-dick-wolf",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-ultimatum-by-dick-wolf"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,31 +215,61 @@
       "sales": ""
     },
     {
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Ultimatum",
+      "author": "Dick Wolf",
+      "authors": "Dick Wolf",
+      "publisher": "$0.99 (was $14.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From the New York Times bestselling creator of Law & Order : When he sets out to catch a serial sniper, Detective Jeremy Fisk must face a killer who’s intent on holding an entire city hostage… “Wolf has proven he’s a master storyteller in any form” (Michael Connelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the New York Times bestselling creator of Law & Order : When he sets out to catch a serial sniper, Detective Jeremy Fisk must face a killer who’s intent on holding an entire city hostage… “Wolf has proven he’s a master storyteller in any form” (Michael Connelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the New York Times bestselling creator of Law & Order : When he sets out to catch a serial sniper, Detective Jeremy Fisk must face a killer who’s intent on holding an entire city hostage… “Wolf has proven he’s a master storyteller in any form” (Michael Connelly).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355395/pro_pbid_523858.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355395/pro_pbid_523858.jpg",
+      "source_url": "https://www.bookbub.com/books/the-ultimatum-by-dick-wolf",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-ultimatum-by-dick-wolf"
+        }
+      ],
+      "sales": ""
+    },
+    {
       "rank": 9,
       "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Hardcore Twenty-Four",
-      "author": "Janet Evanovich",
-      "authors": "Janet Evanovich",
-      "publisher": "$2.99 (was $7.99)",
+      "title": "Dark Humor",
+      "author": "Matt Goldman",
+      "authors": "Matt Goldman",
+      "publisher": "$0.99 (was $2.99)",
       "category": "BookBub: Thrillers",
-      "description": "A #1 New York Times bestseller in a series that’s “always perfect for the beach” ( People ): As headless bodies begin appearing across her town, can Stephanie Plum get to the bottom of the troubling case?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A #1 New York Times bestseller in a series that’s “always perfect for the beach” ( People ): As headless bodies begin appearing across her town, can Stephanie Plum get to the bottom of the troubling case?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A #1 New York Times bestseller in a series that’s “always perfect for the beach” ( People ): As headless bodies begin appearing across her town, can Stephanie Plum get to the bottom of the troubling case?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Driven by revenge, private investigator Nils Shapiro — “sure to become a fan favorite” (Harlan Coben) — hunts drug kingpin Sammy Sykes, the man responsible for his wife’s death. But taking the law into his own hands may put everything at risk… “I want more of Nils Shapiro” (Lee Child).\n\nAvailable on: Amazon",
+      "summary": "Driven by revenge, private investigator Nils Shapiro — “sure to become a fan favorite” (Harlan Coben) — hunts drug kingpin Sammy Sykes, the man responsible for his wife’s death. But taking the law into his own hands may put everything at risk… “I want more of Nils Shapiro” (Lee Child).\n\nAvailable on: Amazon",
+      "blurb": "Driven by revenge, private investigator Nils Shapiro — “sure to become a fan favorite” (Harlan Coben) — hunts drug kingpin Sammy Sykes, the man responsible for his wife’s death. But taking the law into his own hands may put everything at risk… “I want more of Nils Shapiro” (Lee Child).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611996/pro_pbid_3631784.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611996/pro_pbid_3631784.jpg",
-      "source_url": "https://www.bookbub.com/books/hardcore-twenty-four-by-janet-evanovich",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355630/pro_pbid_7351448.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355630/pro_pbid_7351448.jpg",
+      "source_url": "https://www.bookbub.com/books/dark-humor-by-matt-goldman-2026-12-15",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/hardcore-twenty-four-by-janet-evanovich"
+          "url": "https://www.bookbub.com/books/dark-humor-by-matt-goldman-2026-12-15"
         }
       ],
       "sales": ""
@@ -311,25 +311,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "We Chase Shadows",
-      "author": "Richard Osman",
-      "authors": "Richard Osman",
-      "publisher": "$6.99 (was $13.99)",
+      "title": "Hardcore Twenty-Four",
+      "author": "Janet Evanovich",
+      "authors": "Janet Evanovich",
+      "publisher": "$2.99 (was $7.99)",
       "category": "BookBub: Thrillers",
-      "description": "The author of the beloved Thursday Murder Club series “has a whole new cast of characters for you to adore” ( The Washington Post ) in this recent release NPR loves: “The only un-fun thing about Osman’s books is having to wait for the next one to come out.” When a body is found on the steps of an Italian villa with a mysterious attached note, a retired private eye and his thrill-seeking daughter-in-law are on the case.\n\nAvailable on: Amazon",
-      "summary": "The author of the beloved Thursday Murder Club series “has a whole new cast of characters for you to adore” ( The Washington Post ) in this recent release NPR loves: “The only un-fun thing about Osman’s books is having to wait for the next one to come out.” When a body is found on the steps of an Italian villa with a mysterious attached note, a retired private eye and his thrill-seeking daughter-in-law are on the case.\n\nAvailable on: Amazon",
-      "blurb": "The author of the beloved Thursday Murder Club series “has a whole new cast of characters for you to adore” ( The Washington Post ) in this recent release NPR loves: “The only un-fun thing about Osman’s books is having to wait for the next one to come out.” When a body is found on the steps of an Italian villa with a mysterious attached note, a retired private eye and his thrill-seeking daughter-in-law are on the case.\n\nAvailable on: Amazon",
+      "description": "A #1 New York Times bestseller in a series that’s “always perfect for the beach” ( People ): As headless bodies begin appearing across her town, can Stephanie Plum get to the bottom of the troubling case?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A #1 New York Times bestseller in a series that’s “always perfect for the beach” ( People ): As headless bodies begin appearing across her town, can Stephanie Plum get to the bottom of the troubling case?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A #1 New York Times bestseller in a series that’s “always perfect for the beach” ( People ): As headless bodies begin appearing across her town, can Stephanie Plum get to the bottom of the troubling case?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783966762/pro_pbid_7024563.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783966762/pro_pbid_7024563.jpg",
-      "source_url": "https://www.bookbub.com/books/we-chase-shadows-by-richard-osman",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611996/pro_pbid_3631784.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611996/pro_pbid_3631784.jpg",
+      "source_url": "https://www.bookbub.com/books/hardcore-twenty-four-by-janet-evanovich",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/we-chase-shadows-by-richard-osman"
+          "url": "https://www.bookbub.com/books/hardcore-twenty-four-by-janet-evanovich"
         }
       ],
       "sales": ""
@@ -641,36 +641,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The DCI Walker Collection: Books 4–6",
-      "author": "JJ Richards",
-      "authors": "JJ Richards",
-      "publisher": "Free! (was $9.99)",
-      "category": "BookBub: Thrillers",
-      "description": "DCI Walker is a respected investigator whose instincts are legendary. But he isn’t immune to the pressure of high-profile cases — especially when disturbing connections begin to emerge, and he’s not certain who he can trust… A gripping box set of crime thrillers!\n\nAvailable on: Amazon",
-      "summary": "DCI Walker is a respected investigator whose instincts are legendary. But he isn’t immune to the pressure of high-profile cases — especially when disturbing connections begin to emerge, and he’s not certain who he can trust… A gripping box set of crime thrillers!\n\nAvailable on: Amazon",
-      "blurb": "DCI Walker is a respected investigator whose instincts are legendary. But he isn’t immune to the pressure of high-profile cases — especially when disturbing connections begin to emerge, and he’s not certain who he can trust… A gripping box set of crime thrillers!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776263583/pro_pbid_7098700.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776263583/pro_pbid_7098700.jpg",
-      "source_url": "https://www.bookbub.com/books/the-dci-walker-collection-books-4-6-by-jj-richards",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-dci-walker-collection-books-4-6-by-jj-richards"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 23,
-      "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "Battle Mountain",
       "author": "C. J. Box",
       "authors": "C. J. Box",
@@ -695,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,68 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "One False Move",
-      "author": "Harlan Coben",
-      "authors": "Harlan Coben",
-      "publisher": "$2.99 (was $6.99)",
-      "category": "BookBub: Thrillers",
-      "description": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon",
-      "summary": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon",
-      "blurb": "From a #1 New York Times bestselling author hailed as “one of the all-time greats” (Gillian Flynn): When Myron Bolitar agrees to protect a star athlete, he finds danger coming at him from all sides… “Fast-moving, funny — an altogether good read” ( Los Angeles Times ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657882/pro_pbid_198547.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657882/pro_pbid_198547.jpg",
-      "source_url": "https://www.bookbub.com/books/one-false-move-by-harlan-coben",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/one-false-move-by-harlan-coben"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 31,
-      "rank_str": "31",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Abandon",
-      "author": "Blake Crouch",
-      "authors": "Blake Crouch",
-      "publisher": "$2.99 (was $7.99)",
-      "category": "BookBub: Thrillers",
-      "description": "In this haunting tale from the New York Times bestselling author of Dark Matter , a ragtag crew investigates what happened on Christmas Day in 1893 — when every living soul in an isolated mining town vanished… “Terrific” (Lee Child), with over 7,100 five-star Goodreads ratings.\n\nAvailable on: Amazon",
-      "summary": "In this haunting tale from the New York Times bestselling author of Dark Matter , a ragtag crew investigates what happened on Christmas Day in 1893 — when every living soul in an isolated mining town vanished… “Terrific” (Lee Child), with over 7,100 five-star Goodreads ratings.\n\nAvailable on: Amazon",
-      "blurb": "In this haunting tale from the New York Times bestselling author of Dark Matter , a ragtag crew investigates what happened on Christmas Day in 1893 — when every living soul in an isolated mining town vanished… “Terrific” (Lee Child), with over 7,100 five-star Goodreads ratings.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657802/pro_pbid_5050815.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657802/pro_pbid_5050815.jpg",
-      "source_url": "https://www.bookbub.com/books/abandon-by-blake-crouch-2022-04-04",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/abandon-by-blake-crouch-2022-04-04"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1170,96 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/my-wife-is-missing-by-d-j-palmer"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 40,
+      "rank_str": "40",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Crush Depth",
+      "author": "Joe Buff",
+      "authors": "Joe Buff",
+      "publisher": "$0.99 (was $14.99)",
+      "category": "BookBub: Thrillers",
+      "description": "An unputdownable deep-sea thriller from an author who “out-Clancys Tom Clancy” ( Kirkus Reviews ): When an enemy submarine packed with deadly weapons threatens the United States, can Captain Jeffrey Fuller fix the damaged USS Challenger in time to defend his country?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An unputdownable deep-sea thriller from an author who “out-Clancys Tom Clancy” ( Kirkus Reviews ): When an enemy submarine packed with deadly weapons threatens the United States, can Captain Jeffrey Fuller fix the damaged USS Challenger in time to defend his country?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An unputdownable deep-sea thriller from an author who “out-Clancys Tom Clancy” ( Kirkus Reviews ): When an enemy submarine packed with deadly weapons threatens the United States, can Captain Jeffrey Fuller fix the damaged USS Challenger in time to defend his country?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063355/pro_pbid_283001.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796063355/pro_pbid_283001.jpg",
+      "source_url": "https://www.bookbub.com/books/crush-depth-by-joe-buff",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/crush-depth-by-joe-buff"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 41,
+      "rank_str": "41",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Pirate Alley",
+      "author": "Stephen Coonts",
+      "authors": "Stephen Coonts",
+      "publisher": "$0.99 (was $24.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From a New York Times bestselling author: When dangerous pirates capture a cruise ship, Jake Grafton must negotiate with their leader while Tommy Carmellini leads an undercover rescue operation. Can they prevent an all-out war? “Full of action and anchored by a pair of strong protagonists” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "From a New York Times bestselling author: When dangerous pirates capture a cruise ship, Jake Grafton must negotiate with their leader while Tommy Carmellini leads an undercover rescue operation. Can they prevent an all-out war? “Full of action and anchored by a pair of strong protagonists” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "From a New York Times bestselling author: When dangerous pirates capture a cruise ship, Jake Grafton must negotiate with their leader while Tommy Carmellini leads an undercover rescue operation. Can they prevent an all-out war? “Full of action and anchored by a pair of strong protagonists” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061686/pro_pbid_515558.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061686/pro_pbid_515558.jpg",
+      "source_url": "https://www.bookbub.com/books/pirate-alley-by-stephen-coonts-2018-12-13",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/pirate-alley-by-stephen-coonts-2018-12-13"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Stone Monkey",
+      "author": "Jeffery Deaver",
+      "authors": "Jeffery Deaver",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From a New York Times bestselling author: Criminologist Lincoln Rhyme and NYPD officer Amelia Sachs are recruited by the FBI to track down an infamous human smuggler, prompting a desperate race through New York’s Chinatown to save two families who have escaped his clutches. “Page-turning suspense” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author: Criminologist Lincoln Rhyme and NYPD officer Amelia Sachs are recruited by the FBI to track down an infamous human smuggler, prompting a desperate race through New York’s Chinatown to save two families who have escaped his clutches. “Page-turning suspense” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author: Criminologist Lincoln Rhyme and NYPD officer Amelia Sachs are recruited by the FBI to track down an infamous human smuggler, prompting a desperate race through New York’s Chinatown to save two families who have escaped his clutches. “Page-turning suspense” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061637/pro_pbid_716094.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796061637/pro_pbid_716094.jpg",
+      "source_url": "https://www.bookbub.com/books/the-stone-monkey-by-jeffery-deaver-2018-03-25",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-stone-monkey-by-jeffery-deaver-2018-03-25"
         }
       ],
       "sales": ""

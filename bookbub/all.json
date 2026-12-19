@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "all",
   "category": "BookBub: All Ebook Deals",
-  "updated_at": "2026-12-18T15:29:50.400118+00:00",
+  "updated_at": "2026-12-19T11:23:56.681271+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Fallen for France",
-      "author": "Elizabeth Letts",
-      "authors": "Elizabeth Letts",
+      "title": "Here We Go Again",
+      "author": "Betty White",
+      "authors": "Betty White",
       "publisher": "$1.99 (was $13.99)",
       "category": "BookBub: All Ebook Deals",
-      "description": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "summary": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "blurb": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "description": "“Entertaining and insightful” ( Library Journal ): In this charming memoir from the late, beloved TV star, Emmy Award–winning actor Betty White serves up delightful stories from her long Hollywood career and off-screen life. “A chatty, readable account… with inspiring cheerfulness” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Entertaining and insightful” ( Library Journal ): In this charming memoir from the late, beloved TV star, Emmy Award–winning actor Betty White serves up delightful stories from her long Hollywood career and off-screen life. “A chatty, readable account… with inspiring cheerfulness” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Entertaining and insightful” ( Library Journal ): In this charming memoir from the late, beloved TV star, Emmy Award–winning actor Betty White serves up delightful stories from her long Hollywood career and off-screen life. “A chatty, readable account… with inspiring cheerfulness” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356425/pro_pbid_6934762.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356425/pro_pbid_6934762.jpg",
-      "source_url": "https://www.bookbub.com/books/fallen-for-france-by-elizabeth-letts",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1734174023/pro_pbid_58986.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1734174023/pro_pbid_58986.jpg",
+      "source_url": "https://www.bookbub.com/books/here-we-go-again-by-betty-white",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fallen-for-france-by-elizabeth-letts"
+          "url": "https://www.bookbub.com/books/here-we-go-again-by-betty-white"
         }
       ],
       "sales": ""
@@ -71,14 +71,74 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "It Came from Del Rio",
+      "author": "Stephen Graham Jones",
+      "authors": "Stephen Graham Jones",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: All Ebook Deals",
+      "description": "From the New York Times bestselling and Bram Stoker Award–winning author of The Only Good Indians : To secure a future for his daughter, Dodd agrees to a dangerous job — and is transformed into a deadly monster… “Stephen Graham Jones can’t miss” ( New York Times bestselling author Christopher Golden).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the New York Times bestselling and Bram Stoker Award–winning author of The Only Good Indians : To secure a future for his daughter, Dodd agrees to a dangerous job — and is transformed into a deadly monster… “Stephen Graham Jones can’t miss” ( New York Times bestselling author Christopher Golden).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the New York Times bestselling and Bram Stoker Award–winning author of The Only Good Indians : To secure a future for his daughter, Dodd agrees to a dangerous job — and is transformed into a deadly monster… “Stephen Graham Jones can’t miss” ( New York Times bestselling author Christopher Golden).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797294865/pro_pbid_6165603.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797294865/pro_pbid_6165603.jpg",
+      "source_url": "https://www.bookbub.com/books/it-came-from-del-rio-by-stephen-graham-jones",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/it-came-from-del-rio-by-stephen-graham-jones"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Silence of the Choir",
+      "author": "Mohamed Mbougar Sarr",
+      "authors": "Mohamed Mbougar Sarr",
+      "publisher": "$1.99 (was $9.80)",
+      "category": "BookBub: All Ebook Deals",
+      "description": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797293459/pro_pbid_7106815.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797293459/pro_pbid_7106815.jpg",
+      "source_url": "https://www.bookbub.com/books/the-silence-of-the-choir-by-mohamed-mbougar-sarr",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-silence-of-the-choir-by-mohamed-mbougar-sarr"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "Those Empty Eyes",
       "author": "Charlie Donlea",
       "authors": "Charlie Donlea",
       "publisher": "$1.99 (was $16.11)",
       "category": "BookBub: All Ebook Deals",
-      "description": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon",
+      "summary": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon",
+      "blurb": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,38 +185,38 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Shots You Take",
-      "author": "Rachel Reid",
-      "authors": "Rachel Reid",
+      "title": "Fallen for France",
+      "author": "Elizabeth Letts",
+      "authors": "Elizabeth Letts",
       "publisher": "$1.99 (was $13.99)",
       "category": "BookBub: All Ebook Deals",
-      "description": "An unputdownable romance from the author of Heated Rivalry : Former hockey star Riley is grieving the loss of his dad when Adam — the man who broke his heart 10 years ago — arrives in Avery River, Nova Scotia, with big plans to win him back. Can Riley open his heart to give Adam a second chance?\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "summary": "An unputdownable romance from the author of Heated Rivalry : Former hockey star Riley is grieving the loss of his dad when Adam — the man who broke his heart 10 years ago — arrives in Avery River, Nova Scotia, with big plans to win him back. Can Riley open his heart to give Adam a second chance?\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "blurb": "An unputdownable romance from the author of Heated Rivalry : Former hockey star Riley is grieving the loss of his dad when Adam — the man who broke his heart 10 years ago — arrives in Avery River, Nova Scotia, with big plans to win him back. Can Riley open his heart to give Adam a second chance?\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "description": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612294/pro_pbid_5995375.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612294/pro_pbid_5995375.jpg",
-      "source_url": "https://www.bookbub.com/books/the-shots-you-take-by-rachel-reid",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356425/pro_pbid_6934762.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356425/pro_pbid_6934762.jpg",
+      "source_url": "https://www.bookbub.com/books/fallen-for-france-by-elizabeth-letts",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-shots-you-take-by-rachel-reid"
+          "url": "https://www.bookbub.com/books/fallen-for-france-by-elizabeth-letts"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,91 +245,31 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "It Came from Del Rio",
-      "author": "Stephen Graham Jones",
-      "authors": "Stephen Graham Jones",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: All Ebook Deals",
-      "description": "From the New York Times bestselling and Bram Stoker Award–winning author of The Only Good Indians : To secure a future for his daughter, Dodd agrees to a dangerous job — and is transformed into a deadly monster… “Stephen Graham Jones can’t miss” ( New York Times bestselling author Christopher Golden).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the New York Times bestselling and Bram Stoker Award–winning author of The Only Good Indians : To secure a future for his daughter, Dodd agrees to a dangerous job — and is transformed into a deadly monster… “Stephen Graham Jones can’t miss” ( New York Times bestselling author Christopher Golden).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the New York Times bestselling and Bram Stoker Award–winning author of The Only Good Indians : To secure a future for his daughter, Dodd agrees to a dangerous job — and is transformed into a deadly monster… “Stephen Graham Jones can’t miss” ( New York Times bestselling author Christopher Golden).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797294865/pro_pbid_6165603.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797294865/pro_pbid_6165603.jpg",
-      "source_url": "https://www.bookbub.com/books/it-came-from-del-rio-by-stephen-graham-jones",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/it-came-from-del-rio-by-stephen-graham-jones"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Here We Go Again",
-      "author": "Betty White",
-      "authors": "Betty White",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: All Ebook Deals",
-      "description": "“Entertaining and insightful” ( Library Journal ): In this charming memoir from the late, beloved TV star, Emmy Award–winning actor Betty White serves up delightful stories from her long Hollywood career and off-screen life. “A chatty, readable account… with inspiring cheerfulness” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Entertaining and insightful” ( Library Journal ): In this charming memoir from the late, beloved TV star, Emmy Award–winning actor Betty White serves up delightful stories from her long Hollywood career and off-screen life. “A chatty, readable account… with inspiring cheerfulness” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Entertaining and insightful” ( Library Journal ): In this charming memoir from the late, beloved TV star, Emmy Award–winning actor Betty White serves up delightful stories from her long Hollywood career and off-screen life. “A chatty, readable account… with inspiring cheerfulness” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1734174023/pro_pbid_58986.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1734174023/pro_pbid_58986.jpg",
-      "source_url": "https://www.bookbub.com/books/here-we-go-again-by-betty-white",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/here-we-go-again-by-betty-white"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 9,
       "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Silence of the Choir",
-      "author": "Mohamed Mbougar Sarr",
-      "authors": "Mohamed Mbougar Sarr",
-      "publisher": "$1.99 (was $9.80)",
+      "title": "The Shots You Take",
+      "author": "Rachel Reid",
+      "authors": "Rachel Reid",
+      "publisher": "$1.99 (was $13.99)",
       "category": "BookBub: All Ebook Deals",
-      "description": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "An unputdownable romance from the author of Heated Rivalry : Former hockey star Riley is grieving the loss of his dad when Adam — the man who broke his heart 10 years ago — arrives in Avery River, Nova Scotia, with big plans to win him back. Can Riley open his heart to give Adam a second chance?\n\nAvailable on: Amazon",
+      "summary": "An unputdownable romance from the author of Heated Rivalry : Former hockey star Riley is grieving the loss of his dad when Adam — the man who broke his heart 10 years ago — arrives in Avery River, Nova Scotia, with big plans to win him back. Can Riley open his heart to give Adam a second chance?\n\nAvailable on: Amazon",
+      "blurb": "An unputdownable romance from the author of Heated Rivalry : Former hockey star Riley is grieving the loss of his dad when Adam — the man who broke his heart 10 years ago — arrives in Avery River, Nova Scotia, with big plans to win him back. Can Riley open his heart to give Adam a second chance?\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797293459/pro_pbid_7106815.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797293459/pro_pbid_7106815.jpg",
-      "source_url": "https://www.bookbub.com/books/the-silence-of-the-choir-by-mohamed-mbougar-sarr",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612294/pro_pbid_5995375.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612294/pro_pbid_5995375.jpg",
+      "source_url": "https://www.bookbub.com/books/the-shots-you-take-by-rachel-reid",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-silence-of-the-choir-by-mohamed-mbougar-sarr"
+          "url": "https://www.bookbub.com/books/the-shots-you-take-by-rachel-reid"
         }
       ],
       "sales": ""
@@ -461,36 +461,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Why We Do What We Do",
-      "author": "Edward L. Deci, Richard Flaste",
-      "authors": "Edward L. Deci, Richard Flaste",
-      "publisher": "$1.99 (was $17.99)",
-      "category": "BookBub: All Ebook Deals",
-      "description": "“One of the most incisive… and important thinkers in psychology today” ( New York Times bestselling author Daniel Goleman) explores how to find and foster true self-motivation. “An insightful and provocative meditation on how people can become more genuinely engaged and successful in pursuing their goals” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“One of the most incisive… and important thinkers in psychology today” ( New York Times bestselling author Daniel Goleman) explores how to find and foster true self-motivation. “An insightful and provocative meditation on how people can become more genuinely engaged and successful in pursuing their goals” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“One of the most incisive… and important thinkers in psychology today” ( New York Times bestselling author Daniel Goleman) explores how to find and foster true self-motivation. “An insightful and provocative meditation on how people can become more genuinely engaged and successful in pursuing their goals” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356532/pro_pbid_7250643.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356532/pro_pbid_7250643.jpg",
-      "source_url": "https://www.bookbub.com/books/why-we-do-what-we-do-by-edward-l-deci-and-richard-flaste",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/why-we-do-what-we-do-by-edward-l-deci-and-richard-flaste"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 17,
-      "rank_str": "17",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "Breathwork",
       "author": "Ashley Roberts",
       "authors": "Ashley Roberts",
@@ -515,38 +485,38 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Waiting for Nick",
-      "author": "Nora Roberts",
-      "authors": "Nora Roberts",
-      "publisher": "$0.99 (was $11.99)",
+      "title": "Why We Do What We Do",
+      "author": "Edward L. Deci, Richard Flaste",
+      "authors": "Edward L. Deci, Richard Flaste",
+      "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: All Ebook Deals",
-      "description": "From a #1 New York Times bestselling author hailed as “America’s favorite writer” ( The New Yorker ): Frederica has always loved Nick, but he’s only ever treated her like a little sister — until he sees the woman she’s become… With over 4,300 five-star Goodreads ratings!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "summary": "From a #1 New York Times bestselling author hailed as “America’s favorite writer” ( The New Yorker ): Frederica has always loved Nick, but he’s only ever treated her like a little sister — until he sees the woman she’s become… With over 4,300 five-star Goodreads ratings!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "blurb": "From a #1 New York Times bestselling author hailed as “America’s favorite writer” ( The New Yorker ): Frederica has always loved Nick, but he’s only ever treated her like a little sister — until he sees the woman she’s become… With over 4,300 five-star Goodreads ratings!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "description": "“One of the most incisive… and important thinkers in psychology today” ( New York Times bestselling author Daniel Goleman) explores how to find and foster true self-motivation. “An insightful and provocative meditation on how people can become more genuinely engaged and successful in pursuing their goals” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“One of the most incisive… and important thinkers in psychology today” ( New York Times bestselling author Daniel Goleman) explores how to find and foster true self-motivation. “An insightful and provocative meditation on how people can become more genuinely engaged and successful in pursuing their goals” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“One of the most incisive… and important thinkers in psychology today” ( New York Times bestselling author Daniel Goleman) explores how to find and foster true self-motivation. “An insightful and provocative meditation on how people can become more genuinely engaged and successful in pursuing their goals” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796151241/pro_pbid_69899.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796151241/pro_pbid_69899.jpg",
-      "source_url": "https://www.bookbub.com/books/waiting-for-nick-by-nora-roberts",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356532/pro_pbid_7250643.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356532/pro_pbid_7250643.jpg",
+      "source_url": "https://www.bookbub.com/books/why-we-do-what-we-do-by-edward-l-deci-and-richard-flaste",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/waiting-for-nick-by-nora-roberts"
+          "url": "https://www.bookbub.com/books/why-we-do-what-we-do-by-edward-l-deci-and-richard-flaste"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -810,6 +780,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/skin-and-bones-by-tom-bale-2026-12-15"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 27,
+      "rank_str": "27",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Family Secrets Collection",
+      "author": "Angela Arney",
+      "authors": "Angela Arney",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: All Ebook Deals",
+      "description": "In this captivating box set, three women across England find their worlds upended by loss, betrayal, and family secrets — but they discover the strength to rebuild their lives and search for hope amid the darkness!\n\nAvailable on: Amazon",
+      "summary": "In this captivating box set, three women across England find their worlds upended by loss, betrayal, and family secrets — but they discover the strength to rebuild their lives and search for hope amid the darkness!\n\nAvailable on: Amazon",
+      "blurb": "In this captivating box set, three women across England find their worlds upended by loss, betrayal, and family secrets — but they discover the strength to rebuild their lives and search for hope amid the darkness!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845434/pro_pbid_7351451.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845434/pro_pbid_7351451.jpg",
+      "source_url": "https://www.bookbub.com/books/the-family-secrets-collection-by-angela-arney",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-family-secrets-collection-by-angela-arney"
         }
       ],
       "sales": ""
@@ -851,25 +851,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Family Secrets Collection",
-      "author": "Angela Arney",
-      "authors": "Angela Arney",
-      "publisher": "$0.99 (was $3.99)",
+      "title": "A Christmas Quilt to Die For",
+      "author": "Gin Jones, Elizabeth Ashby",
+      "authors": "Gin Jones, Elizabeth Ashby",
+      "publisher": "$0.99 (was $4.99)",
       "category": "BookBub: All Ebook Deals",
-      "description": "In this captivating box set, three women across England find their worlds upended by loss, betrayal, and family secrets — but they discover the strength to rebuild their lives and search for hope amid the darkness!\n\nAvailable on: Amazon",
-      "summary": "In this captivating box set, three women across England find their worlds upended by loss, betrayal, and family secrets — but they discover the strength to rebuild their lives and search for hope amid the darkness!\n\nAvailable on: Amazon",
-      "blurb": "In this captivating box set, three women across England find their worlds upended by loss, betrayal, and family secrets — but they discover the strength to rebuild their lives and search for hope amid the darkness!\n\nAvailable on: Amazon",
+      "description": "When quilt appraiser Keely Fairchild volunteers at a Christmas event hosted by the Danger Cove Quilt Guild and the historical museum, she finds herself in the middle of a murder investigation! Who stabbed an innocent victim in the museum parking lot — and can Keely uncover the truth?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "When quilt appraiser Keely Fairchild volunteers at a Christmas event hosted by the Danger Cove Quilt Guild and the historical museum, she finds herself in the middle of a murder investigation! Who stabbed an innocent victim in the museum parking lot — and can Keely uncover the truth?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "When quilt appraiser Keely Fairchild volunteers at a Christmas event hosted by the Danger Cove Quilt Guild and the historical museum, she finds herself in the middle of a murder investigation! Who stabbed an innocent victim in the museum parking lot — and can Keely uncover the truth?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845434/pro_pbid_7351451.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845434/pro_pbid_7351451.jpg",
-      "source_url": "https://www.bookbub.com/books/the-family-secrets-collection-by-angela-arney",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797357215/pro_pbid_6913953.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797357215/pro_pbid_6913953.jpg",
+      "source_url": "https://www.bookbub.com/books/a-christmas-quilt-to-die-for-by-gin-jones-and-elizabeth-ashby",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-family-secrets-collection-by-angela-arney"
+          "url": "https://www.bookbub.com/books/a-christmas-quilt-to-die-for-by-gin-jones-and-elizabeth-ashby"
         }
       ],
       "sales": ""
@@ -911,66 +911,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "A Christmas Quilt to Die For",
-      "author": "Gin Jones, Elizabeth Ashby",
-      "authors": "Gin Jones, Elizabeth Ashby",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: All Ebook Deals",
-      "description": "When quilt appraiser Keely Fairchild volunteers at a Christmas event hosted by the Danger Cove Quilt Guild and the historical museum, she finds herself in the middle of a murder investigation! Who stabbed an innocent victim in the museum parking lot — and can Keely uncover the truth?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "When quilt appraiser Keely Fairchild volunteers at a Christmas event hosted by the Danger Cove Quilt Guild and the historical museum, she finds herself in the middle of a murder investigation! Who stabbed an innocent victim in the museum parking lot — and can Keely uncover the truth?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "When quilt appraiser Keely Fairchild volunteers at a Christmas event hosted by the Danger Cove Quilt Guild and the historical museum, she finds herself in the middle of a murder investigation! Who stabbed an innocent victim in the museum parking lot — and can Keely uncover the truth?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797357215/pro_pbid_6913953.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797357215/pro_pbid_6913953.jpg",
-      "source_url": "https://www.bookbub.com/books/a-christmas-quilt-to-die-for-by-gin-jones-and-elizabeth-ashby",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-christmas-quilt-to-die-for-by-gin-jones-and-elizabeth-ashby"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 32,
-      "rank_str": "32",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Steeped in Secrets",
-      "author": "Lauren Elliott",
-      "authors": "Lauren Elliott",
-      "publisher": "$0.99 (was $8.54)",
-      "category": "BookBub: All Ebook Deals",
-      "description": "“Appealing characters, surprising twists, a bit of magic… Lovers of paranormal cozies are sure to get on board” ( Publishers Weekly ). After moving back home, gemologist Shay Myers inherits an estate from a woman she hardly knew — and gains a killer’s attention! From a USA Today bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Appealing characters, surprising twists, a bit of magic… Lovers of paranormal cozies are sure to get on board” ( Publishers Weekly ). After moving back home, gemologist Shay Myers inherits an estate from a woman she hardly knew — and gains a killer’s attention! From a USA Today bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Appealing characters, surprising twists, a bit of magic… Lovers of paranormal cozies are sure to get on board” ( Publishers Weekly ). After moving back home, gemologist Shay Myers inherits an estate from a woman she hardly knew — and gains a killer’s attention! From a USA Today bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794252017/pro_pbid_5033958.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794252017/pro_pbid_5033958.jpg",
-      "source_url": "https://www.bookbub.com/books/steeped-in-secrets-by-lauren-elliott",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/steeped-in-secrets-by-lauren-elliott"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 33,
-      "rank_str": "33",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "Not Quite Perfect",
       "author": "Gretchen Galway",
       "authors": "Gretchen Galway",
@@ -995,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1066,9 +1006,9 @@
       "authors": "Ruby Roe",
       "publisher": "$0.99 (was $4.99)",
       "category": "BookBub: All Ebook Deals",
-      "description": "A steamy romantasy series starter with over 3,700 five-star Goodreads ratings: When a disgraced assassin and a poisoner for hire are offered an irresistible deal, they set aside their rivalry and agree to work together in a strictly professional sense — but neither Scarlett nor Quinn has ever been good at following the rules…\n\nAvailable on: Amazon, Apple Books, Kobo",
-      "summary": "A steamy romantasy series starter with over 3,700 five-star Goodreads ratings: When a disgraced assassin and a poisoner for hire are offered an irresistible deal, they set aside their rivalry and agree to work together in a strictly professional sense — but neither Scarlett nor Quinn has ever been good at following the rules…\n\nAvailable on: Amazon, Apple Books, Kobo",
-      "blurb": "A steamy romantasy series starter with over 3,700 five-star Goodreads ratings: When a disgraced assassin and a poisoner for hire are offered an irresistible deal, they set aside their rivalry and agree to work together in a strictly professional sense — but neither Scarlett nor Quinn has ever been good at following the rules…\n\nAvailable on: Amazon, Apple Books, Kobo",
+      "description": "A steamy romantasy series starter with over 3,700 five-star Goodreads ratings: When a disgraced assassin and a poisoner for hire are offered an irresistible deal, they set aside their rivalry and agree to work together in a strictly professional sense — but neither Scarlett nor Quinn has ever been good at following the rules…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "A steamy romantasy series starter with over 3,700 five-star Goodreads ratings: When a disgraced assassin and a poisoner for hire are offered an irresistible deal, they set aside their rivalry and agree to work together in a strictly professional sense — but neither Scarlett nor Quinn has ever been good at following the rules…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "A steamy romantasy series starter with over 3,700 five-star Goodreads ratings: When a disgraced assassin and a poisoner for hire are offered an irresistible deal, they set aside their rivalry and agree to work together in a strictly professional sense — but neither Scarlett nor Quinn has ever been good at following the rules…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -1085,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,38 +1145,38 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Dragon Actually",
-      "author": "G.A. Aiken",
-      "authors": "G.A. Aiken",
-      "publisher": "$0.99 (was $9.99)",
+      "title": "Part-Time Elves",
+      "author": "Maureen Driscoll",
+      "authors": "Maureen Driscoll",
+      "publisher": "Free! (was $0.99)",
       "category": "BookBub: All Ebook Deals",
-      "description": "Surly dragon prince Fearghus just wants to be left alone in his cave — but the arrival of warrior Annwyl will awaken his fiery instincts… The first in a “hot, hot series” ( Library Journal ), this rollicking fantasy romance from a New York Times bestselling author has over 11,700 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Surly dragon prince Fearghus just wants to be left alone in his cave — but the arrival of warrior Annwyl will awaken his fiery instincts… The first in a “hot, hot series” ( Library Journal ), this rollicking fantasy romance from a New York Times bestselling author has over 11,700 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Surly dragon prince Fearghus just wants to be left alone in his cave — but the arrival of warrior Annwyl will awaken his fiery instincts… The first in a “hot, hot series” ( Library Journal ), this rollicking fantasy romance from a New York Times bestselling author has over 11,700 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "For two days each year, Harry and Kelly work as part-time elves in the North Pole before losing their memories. But this year, Harry remembers everything, and he’s vowed to find Kelly — and woo her for real. A delightful romp with heaps of holiday magic!\n\nAvailable on: Amazon",
+      "summary": "For two days each year, Harry and Kelly work as part-time elves in the North Pole before losing their memories. But this year, Harry remembers everything, and he’s vowed to find Kelly — and woo her for real. A delightful romp with heaps of holiday magic!\n\nAvailable on: Amazon",
+      "blurb": "For two days each year, Harry and Kelly work as part-time elves in the North Pole before losing their memories. But this year, Harry remembers everything, and he’s vowed to find Kelly — and woo her for real. A delightful romp with heaps of holiday magic!\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751104867/pro_pbid_820233.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751104867/pro_pbid_820233.jpg",
-      "source_url": "https://www.bookbub.com/books/dragon-actually-by-g-a-aiken",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1774710904/pro_pbid_5035511.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1774710904/pro_pbid_5035511.jpg",
+      "source_url": "https://www.bookbub.com/books/part-time-elves-by-maureen-driscoll",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/dragon-actually-by-g-a-aiken"
+          "url": "https://www.bookbub.com/books/part-time-elves-by-maureen-driscoll"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1200,66 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/miss-fairfax-the-secret-symphony-by-c-n-jarrett"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 41,
+      "rank_str": "41",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Southern Comforts",
+      "author": "Nan Dixon",
+      "authors": "Nan Dixon",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: All Ebook Deals",
+      "description": "Aspiring restauranteur Abby honors her family’s wishes while running their bed-and-breakfast in a genteel old manor in Savannah, Georgia. When sparks fly between her and handsome billionaire Grayson, she knows better than to get involved with a guest — but he might just be worth breaking every rule! A swoon-worthy brand-new release.\n\nAvailable on: Amazon",
+      "summary": "Aspiring restauranteur Abby honors her family’s wishes while running their bed-and-breakfast in a genteel old manor in Savannah, Georgia. When sparks fly between her and handsome billionaire Grayson, she knows better than to get involved with a guest — but he might just be worth breaking every rule! A swoon-worthy brand-new release.\n\nAvailable on: Amazon",
+      "blurb": "Aspiring restauranteur Abby honors her family’s wishes while running their bed-and-breakfast in a genteel old manor in Savannah, Georgia. When sparks fly between her and handsome billionaire Grayson, she knows better than to get involved with a guest — but he might just be worth breaking every rule! A swoon-worthy brand-new release.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597294/pro_pbid_7340721.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597294/pro_pbid_7340721.jpg",
+      "source_url": "https://www.bookbub.com/books/southern-comforts-by-nan-dixon-2026-12-18",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/southern-comforts-by-nan-dixon-2026-12-18"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Fly, Sparrow, Fly",
+      "author": "A. K. Frailey",
+      "authors": "A. K. Frailey",
+      "publisher": "Free! (was $6.00)",
+      "category": "BookBub: All Ebook Deals",
+      "description": "In the wake of a family tragedy, Rhona takes in her grieving niece, Syn, who’s awaiting the results of a DNA test. The support of their small community and a newfound appreciation for nature’s beauty slowly guide them toward comfort and healing in this moving coming-of-age novel.\n\nAvailable on: Amazon",
+      "summary": "In the wake of a family tragedy, Rhona takes in her grieving niece, Syn, who’s awaiting the results of a DNA test. The support of their small community and a newfound appreciation for nature’s beauty slowly guide them toward comfort and healing in this moving coming-of-age novel.\n\nAvailable on: Amazon",
+      "blurb": "In the wake of a family tragedy, Rhona takes in her grieving niece, Syn, who’s awaiting the results of a DNA test. The support of their small community and a newfound appreciation for nature’s beauty slowly guide them toward comfort and healing in this moving coming-of-age novel.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597058/pro_pbid_7021420.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597058/pro_pbid_7021420.jpg",
+      "source_url": "https://www.bookbub.com/books/fly-sparrow-fly-by-a-k-frailey",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/fly-sparrow-fly-by-a-k-frailey"
         }
       ],
       "sales": ""

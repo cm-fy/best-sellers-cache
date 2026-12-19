@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "scifi",
   "category": "BookBub: Science Fiction",
-  "updated_at": "2026-12-18T15:29:50.400118+00:00",
+  "updated_at": "2026-12-19T11:23:56.681271+00:00",
   "books": [
     {
       "rank": 1,
@@ -71,6 +71,36 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "The Atlanteans",
+      "author": "Alex Bos",
+      "authors": "Alex Bos",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "When a cruise goes terribly wrong, Carlo Bianchi awakens in the deep-sea kingdom of Atlantis, having been surgically modified to breathe underwater — the first triumph from a brilliant Atlantean surgeon with a plan to save humanity. Because on the surface, humans are headed for extinction…\n\nAvailable on: Amazon",
+      "summary": "When a cruise goes terribly wrong, Carlo Bianchi awakens in the deep-sea kingdom of Atlantis, having been surgically modified to breathe underwater — the first triumph from a brilliant Atlantean surgeon with a plan to save humanity. Because on the surface, humans are headed for extinction…\n\nAvailable on: Amazon",
+      "blurb": "When a cruise goes terribly wrong, Carlo Bianchi awakens in the deep-sea kingdom of Atlantis, having been surgically modified to breathe underwater — the first triumph from a brilliant Atlantean surgeon with a plan to save humanity. Because on the surface, humans are headed for extinction…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597031/pro_pbid_7372496.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597031/pro_pbid_7372496.jpg",
+      "source_url": "https://www.bookbub.com/books/the-atlanteans-by-alex-bos",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-atlanteans-by-alex-bos"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "The Weapon",
       "author": "Brandon Q. Morris",
       "authors": "Brandon Q. Morris",
@@ -95,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -180,36 +210,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/reckless-faith-by-david-kantrowitz"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Robot Christmas",
-      "author": "Cameron Coral",
-      "authors": "Cameron Coral",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Block the CleanerBot is determined to host the perfect Christmas Eve celebration — but when a mysterious stranger arrives in the midst of a massive snowstorm, he learns that interrupted plans can turn into miracles… A cozy tale of postapocalyptic hope!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Block the CleanerBot is determined to host the perfect Christmas Eve celebration — but when a mysterious stranger arrives in the midst of a massive snowstorm, he learns that interrupted plans can turn into miracles… A cozy tale of postapocalyptic hope!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Block the CleanerBot is determined to host the perfect Christmas Eve celebration — but when a mysterious stranger arrives in the midst of a massive snowstorm, he learns that interrupted plans can turn into miracles… A cozy tale of postapocalyptic hope!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794522360/pro_pbid_6958663.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794522360/pro_pbid_6958663.jpg",
-      "source_url": "https://www.bookbub.com/books/a-robot-christmas-by-cameron-coral",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-robot-christmas-by-cameron-coral"
         }
       ],
       "sales": ""
@@ -461,36 +461,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Cold Between",
-      "author": "Elizabeth Bonesteel",
-      "authors": "Elizabeth Bonesteel",
-      "publisher": "$1.99 (was $5.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "“A welcome addition to the space opera genre” ( Tor.com ): When starship mechanic Elena Shaw sets out to find a killer, she uncovers a secret government plot that could wreak havoc on the galaxy! “Bonesteel’s debut sets the stakes impressively high. A promising start to a new series” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "“A welcome addition to the space opera genre” ( Tor.com ): When starship mechanic Elena Shaw sets out to find a killer, she uncovers a secret government plot that could wreak havoc on the galaxy! “Bonesteel’s debut sets the stakes impressively high. A promising start to a new series” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "“A welcome addition to the space opera genre” ( Tor.com ): When starship mechanic Elena Shaw sets out to find a killer, she uncovers a secret government plot that could wreak havoc on the galaxy! “Bonesteel’s debut sets the stakes impressively high. A promising start to a new series” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795519082/pro_pbid_995480.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795519082/pro_pbid_995480.jpg",
-      "source_url": "https://www.bookbub.com/books/the-cold-between-by-elizabeth-bonesteel",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-cold-between-by-elizabeth-bonesteel"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 17,
-      "rank_str": "17",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "Warhorse",
       "author": "Timothy Zahn",
       "authors": "Timothy Zahn",
@@ -515,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -616,9 +586,9 @@
       "authors": "Robert Silverberg",
       "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: Science Fiction",
-      "description": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -635,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1230,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/tier-1-by-cindy-gunderson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Ghost of Mind: Episode One",
+      "author": "Odette C. Bell",
+      "authors": "Odette C. Bell",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "Alice is the last of her kind. The Union is searching relentlessly for her, but she knows that if they find her, the universe will devolve into war. And Commander John Doe is especially keen to uncover her secrets…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Alice is the last of her kind. The Union is searching relentlessly for her, but she knows that if they find her, the universe will devolve into war. And Commander John Doe is especially keen to uncover her secrets…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Alice is the last of her kind. The Union is searching relentlessly for her, but she knows that if they find her, the universe will devolve into war. And Commander John Doe is especially keen to uncover her secrets…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776881252/pro_pbid_7103521.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776881252/pro_pbid_7103521.jpg",
+      "source_url": "https://www.bookbub.com/books/ghost-of-mind-episode-one-by-odette-c-bell-2026-05-27",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/ghost-of-mind-episode-one-by-odette-c-bell-2026-05-27"
         }
       ],
       "sales": ""
