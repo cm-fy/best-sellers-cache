@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "romance",
   "category": "BookBub: Contemporary Romance",
-  "updated_at": "2026-12-19T11:23:56.681271+00:00",
+  "updated_at": "2026-12-19T14:49:26.946095+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Nightshift Before Christmas",
+      "author": "Amy Andrews",
+      "authors": "Amy Andrews",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "When the younger, gorgeous Dr. Nash joins nurse Maggie’s night shift, the attraction between them grows irresistible… This sexy age-gap romance from a USA Today bestselling author is perfect for the holiday season!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "When the younger, gorgeous Dr. Nash joins nurse Maggie’s night shift, the attraction between them grows irresistible… This sexy age-gap romance from a USA Today bestselling author is perfect for the holiday season!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "When the younger, gorgeous Dr. Nash joins nurse Maggie’s night shift, the attraction between them grows irresistible… This sexy age-gap romance from a USA Today bestselling author is perfect for the holiday season!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793129803/pro_pbid_7324871.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793129803/pro_pbid_7324871.jpg",
+      "source_url": "https://www.bookbub.com/books/the-nightshift-before-christmas-by-amy-andrews",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-nightshift-before-christmas-by-amy-andrews"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Wrecked by You",
+      "author": "Kate Sweden",
+      "authors": "Kate Sweden",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "A fun, sexy rom-com: Rayann Wilder is overseeing the biggest event of her career, and she needs the million-dollar pre-wedding celebration in a Scottish castle to go perfectly. But surely she still has some time to flirt and feud with her company’s security chief, straitlaced former soldier Max Harrington!\n\nAvailable on: Amazon",
+      "summary": "A fun, sexy rom-com: Rayann Wilder is overseeing the biggest event of her career, and she needs the million-dollar pre-wedding celebration in a Scottish castle to go perfectly. But surely she still has some time to flirt and feud with her company’s security chief, straitlaced former soldier Max Harrington!\n\nAvailable on: Amazon",
+      "blurb": "A fun, sexy rom-com: Rayann Wilder is overseeing the biggest event of her career, and she needs the million-dollar pre-wedding celebration in a Scottish castle to go perfectly. But surely she still has some time to flirt and feud with her company’s security chief, straitlaced former soldier Max Harrington!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742995661/pro_pbid_6547120.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742995661/pro_pbid_6547120.jpg",
+      "source_url": "https://www.bookbub.com/books/wrecked-by-you-by-kate-sweden",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/wrecked-by-you-by-kate-sweden"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Winter Wonders",
+      "author": "Leighton Greene",
+      "authors": "Leighton Greene",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "After a chance meeting and a steamy hookup, Cooper manages to persuade Jon to help him by being his fake boyfriend for the holidays. But the more time they spend together, the more certain Cooper becomes that what they have is real…\n\nAvailable on: Amazon",
+      "summary": "After a chance meeting and a steamy hookup, Cooper manages to persuade Jon to help him by being his fake boyfriend for the holidays. But the more time they spend together, the more certain Cooper becomes that what they have is real…\n\nAvailable on: Amazon",
+      "blurb": "After a chance meeting and a steamy hookup, Cooper manages to persuade Jon to help him by being his fake boyfriend for the holidays. But the more time they spend together, the more certain Cooper becomes that what they have is real…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795649736/pro_pbid_4522003.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795649736/pro_pbid_4522003.jpg",
+      "source_url": "https://www.bookbub.com/books/winter-wonders-by-leighton-greene",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/winter-wonders-by-leighton-greene"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1170,96 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/mistletoe-and-holly-by-janet-dailey"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Somebody Like You",
-      "author": "Heatherly Bell",
-      "authors": "Heatherly Bell",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "With her life in pieces, Brooke plans to restore a shutdown vineyard. But when a man from her past buys the land, her scheme takes an unusual turn — because Billy has been pining for her all this time… A romantic story of second chances.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "With her life in pieces, Brooke plans to restore a shutdown vineyard. But when a man from her past buys the land, her scheme takes an unusual turn — because Billy has been pining for her all this time… A romantic story of second chances.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "With her life in pieces, Brooke plans to restore a shutdown vineyard. But when a man from her past buys the land, her scheme takes an unusual turn — because Billy has been pining for her all this time… A romantic story of second chances.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1595435690/pro_pbid_826355.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1595435690/pro_pbid_826355.jpg",
-      "source_url": "https://www.bookbub.com/books/somebody-like-you-by-heatherly-bell",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/somebody-like-you-by-heatherly-bell"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Christmas at the Ritz",
-      "author": "Julie Caplin",
-      "authors": "Julie Caplin",
-      "publisher": "$0.99 (was $2.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "It’s Christmas season in London, and the snowy streets sparkle with fairy lights. In the lobby of a historic hotel, a holiday love story begins when high-strung Belle meets playboy Scotsman Finn… A brand-new romantic comedy that’s “fizzing with festive fun” ( USA Today bestselling author Celia Anderson)!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "It’s Christmas season in London, and the snowy streets sparkle with fairy lights. In the lobby of a historic hotel, a holiday love story begins when high-strung Belle meets playboy Scotsman Finn… A brand-new romantic comedy that’s “fizzing with festive fun” ( USA Today bestselling author Celia Anderson)!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "It’s Christmas season in London, and the snowy streets sparkle with fairy lights. In the lobby of a historic hotel, a holiday love story begins when high-strung Belle meets playboy Scotsman Finn… A brand-new romantic comedy that’s “fizzing with festive fun” ( USA Today bestselling author Celia Anderson)!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793985077/pro_pbid_6956442.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793985077/pro_pbid_6956442.jpg",
-      "source_url": "https://www.bookbub.com/books/christmas-at-the-ritz-by-julie-caplin",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/christmas-at-the-ritz-by-julie-caplin"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Mistletoe Miracles",
-      "author": "Jodi Thomas",
-      "authors": "Jodi Thomas",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "From the series that inspired a hit Netflix show: In Ransom Canyon, love can be found in unexpected places — and this romance proves that love can be found where you least expect it… A festive entry in a New York Times bestselling series that will “warm readers with its huge heart and gentle souls” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the series that inspired a hit Netflix show: In Ransom Canyon, love can be found in unexpected places — and this romance proves that love can be found where you least expect it… A festive entry in a New York Times bestselling series that will “warm readers with its huge heart and gentle souls” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the series that inspired a hit Netflix show: In Ransom Canyon, love can be found in unexpected places — and this romance proves that love can be found where you least expect it… A festive entry in a New York Times bestselling series that will “warm readers with its huge heart and gentle souls” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796308482/pro_pbid_4057076.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796308482/pro_pbid_4057076.jpg",
-      "source_url": "https://www.bookbub.com/books/mistletoe-miracles-by-jodi-thomas",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/mistletoe-miracles-by-jodi-thomas"
         }
       ],
       "sales": ""

@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "fantasy",
   "category": "BookBub: Fantasy",
-  "updated_at": "2026-12-19T11:23:56.681271+00:00",
+  "updated_at": "2026-12-19T14:49:26.946095+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Knight’s Oath",
+      "author": "Juliette Caruso",
+      "authors": "Juliette Caruso",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Fantasy",
+      "description": "Lady Eliana has only eight weeks to find a husband before she’s forced to wed her father’s choice. The knight she desires, Sir Corin, is promised to a foreign princess — but forbidden romance grows as the two work together to protect the land from bandits…\n\nAvailable on: Amazon",
+      "summary": "Lady Eliana has only eight weeks to find a husband before she’s forced to wed her father’s choice. The knight she desires, Sir Corin, is promised to a foreign princess — but forbidden romance grows as the two work together to protect the land from bandits…\n\nAvailable on: Amazon",
+      "blurb": "Lady Eliana has only eight weeks to find a husband before she’s forced to wed her father’s choice. The knight she desires, Sir Corin, is promised to a foreign princess — but forbidden romance grows as the two work together to protect the land from bandits…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1785782355/pro_pbid_5126213.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1785782355/pro_pbid_5126213.jpg",
+      "source_url": "https://www.bookbub.com/books/knight-s-oath-by-juliette-caruso",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/knight-s-oath-by-juliette-caruso"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Orphans of Nilad",
+      "author": "Erich Sanchack, Dani Sanchack",
+      "authors": "Erich Sanchack, Dani Sanchack",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Fantasy",
+      "description": "When four strangers converge on the desperate dregs of what was once a bustling village, they all have the same goal: to regain what they’ve lost. A mysterious letter promises them exactly that, and though it’s probably a trap, that won’t stop them from one last attempt at salvation… An unforgettable epic fantasy!\n\nAvailable on: Amazon",
+      "summary": "When four strangers converge on the desperate dregs of what was once a bustling village, they all have the same goal: to regain what they’ve lost. A mysterious letter promises them exactly that, and though it’s probably a trap, that won’t stop them from one last attempt at salvation… An unforgettable epic fantasy!\n\nAvailable on: Amazon",
+      "blurb": "When four strangers converge on the desperate dregs of what was once a bustling village, they all have the same goal: to regain what they’ve lost. A mysterious letter promises them exactly that, and though it’s probably a trap, that won’t stop them from one last attempt at salvation… An unforgettable epic fantasy!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794312942/pro_pbid_7342272.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794312942/pro_pbid_7342272.jpg",
+      "source_url": "https://www.bookbub.com/books/the-orphans-of-nilad-by-dani-sanchack-and-erich-sanchack",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-orphans-of-nilad-by-dani-sanchack-and-erich-sanchack"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -466,9 +526,9 @@
       "authors": "Collected Authors",
       "publisher": "$1.99 (was $8.99)",
       "category": "BookBub: Fantasy",
-      "description": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -485,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1200,66 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/bloodbound-cycle-one-by-morgan-rice"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Thief in the Castle",
-      "author": "B.B. Morgan",
-      "authors": "B.B. Morgan",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Fantasy",
-      "description": "To save her head, thief Juniper agrees to protect the crown prince in a royal scheme — and hopes to get it over with quickly, before anyone discovers her even bigger secret. But demons, strange disappearances, and a grouchy squire make the mission nearly impossible in this enchanting series starter!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "To save her head, thief Juniper agrees to protect the crown prince in a royal scheme — and hopes to get it over with quickly, before anyone discovers her even bigger secret. But demons, strange disappearances, and a grouchy squire make the mission nearly impossible in this enchanting series starter!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "To save her head, thief Juniper agrees to protect the crown prince in a royal scheme — and hopes to get it over with quickly, before anyone discovers her even bigger secret. But demons, strange disappearances, and a grouchy squire make the mission nearly impossible in this enchanting series starter!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1784910747/pro_pbid_4465567.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1784910747/pro_pbid_4465567.jpg",
-      "source_url": "https://www.bookbub.com/books/thief-in-the-castle-by-b-b-morgan",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/thief-in-the-castle-by-b-b-morgan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Shift",
-      "author": "T.A. Styles",
-      "authors": "T.A. Styles",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Fantasy",
-      "description": "Eric will do anything to protect his three sons — one of whom, Caz, has supernatural powers — from the vengeful shapeshifter hell-bent on destroying them all. As Caz’s powers grow stronger and more unstable, every move Eric makes could mean safety or obliteration…\n\nAvailable on: Amazon",
-      "summary": "Eric will do anything to protect his three sons — one of whom, Caz, has supernatural powers — from the vengeful shapeshifter hell-bent on destroying them all. As Caz’s powers grow stronger and more unstable, every move Eric makes could mean safety or obliteration…\n\nAvailable on: Amazon",
-      "blurb": "Eric will do anything to protect his three sons — one of whom, Caz, has supernatural powers — from the vengeful shapeshifter hell-bent on destroying them all. As Caz’s powers grow stronger and more unstable, every move Eric makes could mean safety or obliteration…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760584120/pro_pbid_6847435.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760584120/pro_pbid_6847435.jpg",
-      "source_url": "https://www.bookbub.com/books/shift-by-t-a-styles",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/shift-by-t-a-styles"
         }
       ],
       "sales": ""

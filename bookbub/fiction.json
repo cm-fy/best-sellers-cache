@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "fiction",
   "category": "BookBub: Literary Fiction",
-  "updated_at": "2026-12-19T11:23:56.681271+00:00",
+  "updated_at": "2026-12-19T14:49:26.946095+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Run for the Hills",
+      "author": "Kevin Wilson",
+      "authors": "Kevin Wilson",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "From the New York Times bestselling author of Nothing to See Here comes a highly anticipated 2025 release and “touching and generous romp” ( The New York Times Book Review ). After a stranger appears on Madeline’s Tennessee farm claiming he’s her half brother, they set off on a life-changing road trip to track down the rest of their family!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the New York Times bestselling author of Nothing to See Here comes a highly anticipated 2025 release and “touching and generous romp” ( The New York Times Book Review ). After a stranger appears on Madeline’s Tennessee farm claiming he’s her half brother, they set off on a life-changing road trip to track down the rest of their family!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the New York Times bestselling author of Nothing to See Here comes a highly anticipated 2025 release and “touching and generous romp” ( The New York Times Book Review ). After a stranger appears on Madeline’s Tennessee farm claiming he’s her half brother, they set off on a life-changing road trip to track down the rest of their family!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604701/pro_pbid_6315246.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604701/pro_pbid_6315246.jpg",
+      "source_url": "https://www.bookbub.com/books/run-for-the-hills-by-kevin-wilson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/run-for-the-hills-by-kevin-wilson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Our Town",
+      "author": "Thornton Wilder",
+      "authors": "Thornton Wilder",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "Follow two residents of a New Hampshire village through the stages of life and death in this Pulitzer Prize winner hailed as “the greatest American play ever written” (Edward Albee). “Exhilarating… Leaves us with a sense of blessing” ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Follow two residents of a New Hampshire village through the stages of life and death in this Pulitzer Prize winner hailed as “the greatest American play ever written” (Edward Albee). “Exhilarating… Leaves us with a sense of blessing” ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Follow two residents of a New Hampshire village through the stages of life and death in this Pulitzer Prize winner hailed as “the greatest American play ever written” (Edward Albee). “Exhilarating… Leaves us with a sense of blessing” ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432898/pro_pbid_540314.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432898/pro_pbid_540314.jpg",
+      "source_url": "https://www.bookbub.com/books/our-town-by-thornton-wilder",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/our-town-by-thornton-wilder"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Not So Quiet…",
+      "author": "Helen Zenna Smith",
+      "authors": "Helen Zenna Smith",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "This “clever” and “brilliantly written” classic ( Library Journal ) follows a group of British women who volunteer as ambulance drivers during the Great War — and abruptly face the grueling conditions of the front lines. “The reader… is immediately gripped” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “clever” and “brilliantly written” classic ( Library Journal ) follows a group of British women who volunteer as ambulance drivers during the Great War — and abruptly face the grueling conditions of the front lines. “The reader… is immediately gripped” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “clever” and “brilliantly written” classic ( Library Journal ) follows a group of British women who volunteer as ambulance drivers during the Great War — and abruptly face the grueling conditions of the front lines. “The reader… is immediately gripped” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797293334/pro_pbid_7018791.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797293334/pro_pbid_7018791.jpg",
+      "source_url": "https://www.bookbub.com/books/not-so-quiet-by-helen-zenna-smith-2026-12-14",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/not-so-quiet-by-helen-zenna-smith-2026-12-14"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -826,9 +916,9 @@
       "authors": "Felix Gilman",
       "publisher": "$1.99 (was $23.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "This original reimagining of the American West from an acclaimed author depicts a world dominated by two evil and warring factions — the Gun and the Line — and an aging general who may be the last remaining hope for society. “Vivid and accurate prose, a gripping, imaginative story, [and] a terrifically inventive setting” (Ursula K. Le Guin).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This original reimagining of the American West from an acclaimed author depicts a world dominated by two evil and warring factions — the Gun and the Line — and an aging general who may be the last remaining hope for society. “Vivid and accurate prose, a gripping, imaginative story, [and] a terrifically inventive setting” (Ursula K. Le Guin).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This original reimagining of the American West from an acclaimed author depicts a world dominated by two evil and warring factions — the Gun and the Line — and an aging general who may be the last remaining hope for society. “Vivid and accurate prose, a gripping, imaginative story, [and] a terrifically inventive setting” (Ursula K. Le Guin).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This original reimagining of the American West from an acclaimed author depicts a world dominated by two evil and warring factions — the Gun and the Line — and an aging general who may be the last remaining hope for society. “Vivid and accurate prose, a gripping, imaginative story, [and] a terrifically inventive setting” (Ursula K. Le Guin).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "This original reimagining of the American West from an acclaimed author depicts a world dominated by two evil and warring factions — the Gun and the Line — and an aging general who may be the last remaining hope for society. “Vivid and accurate prose, a gripping, imaginative story, [and] a terrifically inventive setting” (Ursula K. Le Guin).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "This original reimagining of the American West from an acclaimed author depicts a world dominated by two evil and warring factions — the Gun and the Line — and an aging general who may be the last remaining hope for society. “Vivid and accurate prose, a gripping, imaginative story, [and] a terrifically inventive setting” (Ursula K. Le Guin).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1170,96 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/crazy-blood-by-t-jefferson-parker"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Leave It to Psmith",
-      "author": "P. G. Wodehouse",
-      "authors": "P. G. Wodehouse",
-      "publisher": "$1.99 (was $6.88)",
-      "category": "BookBub: Literary Fiction",
-      "description": "Ronald Psmith is smitten with lovely Eve Halliday — and when his emotions get the better of him, a grand farce ensues! He decides to pose as a poet in this hysterical classic from “the funniest writer ever to have put words on paper” (Hugh Laurie).\n\nAvailable on: Amazon",
-      "summary": "Ronald Psmith is smitten with lovely Eve Halliday — and when his emotions get the better of him, a grand farce ensues! He decides to pose as a poet in this hysterical classic from “the funniest writer ever to have put words on paper” (Hugh Laurie).\n\nAvailable on: Amazon",
-      "blurb": "Ronald Psmith is smitten with lovely Eve Halliday — and when his emotions get the better of him, a grand farce ensues! He decides to pose as a poet in this hysterical classic from “the funniest writer ever to have put words on paper” (Hugh Laurie).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790789441/pro_pbid_27810.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790789441/pro_pbid_27810.jpg",
-      "source_url": "https://www.bookbub.com/books/leave-it-to-psmith-by-p-g-wodehouse",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/leave-it-to-psmith-by-p-g-wodehouse"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Sentence of Marriage",
-      "author": "Shayne Parkinson",
-      "authors": "Shayne Parkinson",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "In late 19th-century New Zealand, Amy’s small world is turned upside down when she meets two strangers. Faced with a terrible choice, she must make a decision that could tear her family apart… A stirring work with over 4,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "In late 19th-century New Zealand, Amy’s small world is turned upside down when she meets two strangers. Faced with a terrible choice, she must make a decision that could tear her family apart… A stirring work with over 4,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "In late 19th-century New Zealand, Amy’s small world is turned upside down when she meets two strangers. Faced with a terrible choice, she must make a decision that could tear her family apart… A stirring work with over 4,000 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793527847/pro_pbid_10270.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793527847/pro_pbid_10270.jpg",
-      "source_url": "https://www.bookbub.com/books/sentence-of-marriage-by-shayne-parkinson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/sentence-of-marriage-by-shayne-parkinson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Story Island",
-      "author": "Juliette Sobanet",
-      "authors": "Juliette Sobanet",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "When author Katerina flees to Hawaii to escape a bad case of writer’s block, a mystical encounter drops her into the world of her own novel. Trapped in the body of her heroine, Kat must uncover the island’s secrets and rewrite her character’s deadly fate in this captivating tale of self-discovery.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "When author Katerina flees to Hawaii to escape a bad case of writer’s block, a mystical encounter drops her into the world of her own novel. Trapped in the body of her heroine, Kat must uncover the island’s secrets and rewrite her character’s deadly fate in this captivating tale of self-discovery.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "When author Katerina flees to Hawaii to escape a bad case of writer’s block, a mystical encounter drops her into the world of her own novel. Trapped in the body of her heroine, Kat must uncover the island’s secrets and rewrite her character’s deadly fate in this captivating tale of self-discovery.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790613577/pro_pbid_6708119.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790613577/pro_pbid_6708119.jpg",
-      "source_url": "https://www.bookbub.com/books/story-island-by-juliette-sobanet",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/story-island-by-juliette-sobanet"
         }
       ],
       "sales": ""

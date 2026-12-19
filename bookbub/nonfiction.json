@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "nonfiction",
   "category": "BookBub: General Nonfiction",
-  "updated_at": "2026-12-19T11:23:56.681271+00:00",
+  "updated_at": "2026-12-19T14:49:26.946095+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Unclaimed",
+      "author": "Stefan Timmermans, Pamela Prickett",
+      "authors": "Stefan Timmermans, Pamela Prickett",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Up to 150,000 Americans each year go unclaimed when they die. But why — and what eventually happens to their remains? This “deeply compelling, utterly original” read ( The Atlantic ) goes inside a Los Angeles morgue to shed light on a little-known social issue.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "Up to 150,000 Americans each year go unclaimed when they die. But why — and what eventually happens to their remains? This “deeply compelling, utterly original” read ( The Atlantic ) goes inside a Los Angeles morgue to shed light on a little-known social issue.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "Up to 150,000 Americans each year go unclaimed when they die. But why — and what eventually happens to their remains? This “deeply compelling, utterly original” read ( The Atlantic ) goes inside a Los Angeles morgue to shed light on a little-known social issue.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612547/pro_pbid_5746135.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612547/pro_pbid_5746135.jpg",
+      "source_url": "https://www.bookbub.com/books/the-unclaimed-by-pamela-prickett-and-stefan-timmermans",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-unclaimed-by-pamela-prickett-and-stefan-timmermans"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Most Dangerous Animal",
+      "author": "David Livingstone Smith",
+      "authors": "David Livingstone Smith",
+      "publisher": "$1.99 (was $19.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Are all people capable of violence? This provocative read surveys millions of years to argue that humans are hardwired by evolution to fight one another. “From its opening sentence, Smith’s book demands the reader’s attention… Crisp and sobering” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Are all people capable of violence? This provocative read surveys millions of years to argue that humans are hardwired by evolution to fight one another. “From its opening sentence, Smith’s book demands the reader’s attention… Crisp and sobering” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Are all people capable of violence? This provocative read surveys millions of years to argue that humans are hardwired by evolution to fight one another. “From its opening sentence, Smith’s book demands the reader’s attention… Crisp and sobering” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796161140/pro_pbid_603584.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796161140/pro_pbid_603584.jpg",
+      "source_url": "https://www.bookbub.com/books/the-most-dangerous-animal-by-david-livingstone-smith",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-most-dangerous-animal-by-david-livingstone-smith"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -466,9 +526,9 @@
       "authors": "John Hatcher",
       "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -485,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

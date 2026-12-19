@@ -2,11 +2,281 @@
   "source": "BookBub Deals",
   "slug": "free",
   "category": "BookBub: Free Ebooks",
-  "updated_at": "2026-12-19T11:23:56.681271+00:00",
+  "updated_at": "2026-12-19T14:49:26.946095+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Sleep Experiment",
+      "author": "Jeremy Bates",
+      "authors": "Jeremy Bates",
+      "publisher": "Free! (was $8.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "A “compelling and provocative” horror story ( Booklist ) inspired by a chilling urban legend: In 1954, four Soviet prisoners are kept awake for 14 days — with gruesome and unthinkable effects. Over 60 years later, a psychology professor decides to recreate the experiment… “Terrifying” ( Entertainment Weekly ).\n\nAvailable on: Amazon",
+      "summary": "A “compelling and provocative” horror story ( Booklist ) inspired by a chilling urban legend: In 1954, four Soviet prisoners are kept awake for 14 days — with gruesome and unthinkable effects. Over 60 years later, a psychology professor decides to recreate the experiment… “Terrifying” ( Entertainment Weekly ).\n\nAvailable on: Amazon",
+      "blurb": "A “compelling and provocative” horror story ( Booklist ) inspired by a chilling urban legend: In 1954, four Soviet prisoners are kept awake for 14 days — with gruesome and unthinkable effects. Over 60 years later, a psychology professor decides to recreate the experiment… “Terrifying” ( Entertainment Weekly ).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1756129684/pro_pbid_4382836.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1756129684/pro_pbid_4382836.jpg",
+      "source_url": "https://www.bookbub.com/books/the-sleep-experiment-by-jeremy-bates",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-sleep-experiment-by-jeremy-bates"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Wrecked by You",
+      "author": "Kate Sweden",
+      "authors": "Kate Sweden",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "A fun, sexy rom-com: Rayann Wilder is overseeing the biggest event of her career, and she needs the million-dollar pre-wedding celebration in a Scottish castle to go perfectly. But surely she still has some time to flirt and feud with her company’s security chief, straitlaced former soldier Max Harrington!\n\nAvailable on: Amazon",
+      "summary": "A fun, sexy rom-com: Rayann Wilder is overseeing the biggest event of her career, and she needs the million-dollar pre-wedding celebration in a Scottish castle to go perfectly. But surely she still has some time to flirt and feud with her company’s security chief, straitlaced former soldier Max Harrington!\n\nAvailable on: Amazon",
+      "blurb": "A fun, sexy rom-com: Rayann Wilder is overseeing the biggest event of her career, and she needs the million-dollar pre-wedding celebration in a Scottish castle to go perfectly. But surely she still has some time to flirt and feud with her company’s security chief, straitlaced former soldier Max Harrington!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742995661/pro_pbid_6547120.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742995661/pro_pbid_6547120.jpg",
+      "source_url": "https://www.bookbub.com/books/wrecked-by-you-by-kate-sweden",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/wrecked-by-you-by-kate-sweden"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Crooked Angel",
+      "author": "Charles Cutter",
+      "authors": "Charles Cutter",
+      "publisher": "Free! (was $9.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Six years after accidentally killing his wife with a rifle, Brian Dunn has built a new life. When new evidence lands him in court, brilliant litigator Burr Lafayette is his only hope of avoiding prison — but Brian is hiding something from him… “A gleefully complex mystery… Superb” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "summary": "Six years after accidentally killing his wife with a rifle, Brian Dunn has built a new life. When new evidence lands him in court, brilliant litigator Burr Lafayette is his only hope of avoiding prison — but Brian is hiding something from him… “A gleefully complex mystery… Superb” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "blurb": "Six years after accidentally killing his wife with a rifle, Brian Dunn has built a new life. When new evidence lands him in court, brilliant litigator Burr Lafayette is his only hope of avoiding prison — but Brian is hiding something from him… “A gleefully complex mystery… Superb” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1782562809/pro_pbid_7179965.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1782562809/pro_pbid_7179965.jpg",
+      "source_url": "https://www.bookbub.com/books/the-crooked-angel-by-charles-cutter",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-crooked-angel-by-charles-cutter"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "My New Neighbor Is a Cowboy Alpha Wolf",
+      "author": "Aurora M.F.K.",
+      "authors": "Aurora M.F.K.",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Jessica leaves the city for life in small-town Maren Creek, Texas, hoping to prove her farm-saving theory. But she didn’t count on her new neighbor being a grumpy wolf shifter who wants her land — and her as a mate!\n\nAvailable on: Amazon",
+      "summary": "Jessica leaves the city for life in small-town Maren Creek, Texas, hoping to prove her farm-saving theory. But she didn’t count on her new neighbor being a grumpy wolf shifter who wants her land — and her as a mate!\n\nAvailable on: Amazon",
+      "blurb": "Jessica leaves the city for life in small-town Maren Creek, Texas, hoping to prove her farm-saving theory. But she didn’t count on her new neighbor being a grumpy wolf shifter who wants her land — and her as a mate!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790223059/pro_pbid_7282707.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790223059/pro_pbid_7282707.jpg",
+      "source_url": "https://www.bookbub.com/books/my-new-neighbor-is-a-cowboy-alpha-wolf-by-aurora-m-f-k",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/my-new-neighbor-is-a-cowboy-alpha-wolf-by-aurora-m-f-k"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Case of the Missing American",
+      "author": "Julie Highmore",
+      "authors": "Julie Highmore",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "After struggling to launch her private detective agency, British grandmother Edie Fox finally lands a lucrative missing person case. But when her investigation into the vanishing of an American photographer takes a deadly turn, Edie must untangle a web of lies before she becomes the killer’s next target… A delightfully twisty series starter!\n\nAvailable on: Amazon",
+      "summary": "After struggling to launch her private detective agency, British grandmother Edie Fox finally lands a lucrative missing person case. But when her investigation into the vanishing of an American photographer takes a deadly turn, Edie must untangle a web of lies before she becomes the killer’s next target… A delightfully twisty series starter!\n\nAvailable on: Amazon",
+      "blurb": "After struggling to launch her private detective agency, British grandmother Edie Fox finally lands a lucrative missing person case. But when her investigation into the vanishing of an American photographer takes a deadly turn, Edie must untangle a web of lies before she becomes the killer’s next target… A delightfully twisty series starter!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845333/pro_pbid_7351440.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845333/pro_pbid_7351440.jpg",
+      "source_url": "https://www.bookbub.com/books/the-case-of-the-missing-american-by-julie-highmore",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-case-of-the-missing-american-by-julie-highmore"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Landlady",
+      "author": "Jane E. James",
+      "authors": "Jane E. James",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Molly is desperate for a fresh start for herself and her five-year-old daughter, Lily. A quiet country cottage seems like the perfect place — and their new landlady seems warm and friendly. But soon, there’s a sense of something sinister… and Molly begins to wonder about the last tenant who disappeared.\n\nAvailable on: Amazon",
+      "summary": "Molly is desperate for a fresh start for herself and her five-year-old daughter, Lily. A quiet country cottage seems like the perfect place — and their new landlady seems warm and friendly. But soon, there’s a sense of something sinister… and Molly begins to wonder about the last tenant who disappeared.\n\nAvailable on: Amazon",
+      "blurb": "Molly is desperate for a fresh start for herself and her five-year-old daughter, Lily. A quiet country cottage seems like the perfect place — and their new landlady seems warm and friendly. But soon, there’s a sense of something sinister… and Molly begins to wonder about the last tenant who disappeared.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796247471/pro_pbid_7374515.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796247471/pro_pbid_7374515.jpg",
+      "source_url": "https://www.bookbub.com/books/the-landlady-by-jane-e-james",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-landlady-by-jane-e-james"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Tattered Loyalties",
+      "author": "Carrie Ann Ryan",
+      "authors": "Carrie Ann Ryan",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Get lost in this pulse-pounding paranormal romance from a USA Today bestselling author! Pack alpha Gideon must take a mate — except the one destined to be his is a woman whom he shouldn’t desire… With over 1,600 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Get lost in this pulse-pounding paranormal romance from a USA Today bestselling author! Pack alpha Gideon must take a mate — except the one destined to be his is a woman whom he shouldn’t desire… With over 1,600 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Get lost in this pulse-pounding paranormal romance from a USA Today bestselling author! Pack alpha Gideon must take a mate — except the one destined to be his is a woman whom he shouldn’t desire… With over 1,600 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795115581/pro_pbid_977993.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795115581/pro_pbid_977993.jpg",
+      "source_url": "https://www.bookbub.com/books/tattered-loyalties-by-carrie-ann-ryan",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/tattered-loyalties-by-carrie-ann-ryan"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Winter Wonders",
+      "author": "Leighton Greene",
+      "authors": "Leighton Greene",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "After a chance meeting and a steamy hookup, Cooper manages to persuade Jon to help him by being his fake boyfriend for the holidays. But the more time they spend together, the more certain Cooper becomes that what they have is real…\n\nAvailable on: Amazon",
+      "summary": "After a chance meeting and a steamy hookup, Cooper manages to persuade Jon to help him by being his fake boyfriend for the holidays. But the more time they spend together, the more certain Cooper becomes that what they have is real…\n\nAvailable on: Amazon",
+      "blurb": "After a chance meeting and a steamy hookup, Cooper manages to persuade Jon to help him by being his fake boyfriend for the holidays. But the more time they spend together, the more certain Cooper becomes that what they have is real…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795649736/pro_pbid_4522003.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795649736/pro_pbid_4522003.jpg",
+      "source_url": "https://www.bookbub.com/books/winter-wonders-by-leighton-greene",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/winter-wonders-by-leighton-greene"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Forgive Me My Sins",
+      "author": "Natasha Knight",
+      "authors": "Natasha Knight",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "From a USA Today bestselling author: As payment for her father’s sins, Madelena is bound to older, dangerous Santos in marriage. He should be her enemy — but in his possession, her desires are awakened…\n\nAvailable on: Amazon",
+      "summary": "From a USA Today bestselling author: As payment for her father’s sins, Madelena is bound to older, dangerous Santos in marriage. He should be her enemy — but in his possession, her desires are awakened…\n\nAvailable on: Amazon",
+      "blurb": "From a USA Today bestselling author: As payment for her father’s sins, Madelena is bound to older, dangerous Santos in marriage. He should be her enemy — but in his possession, her desires are awakened…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796468499/pro_pbid_5887699.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796468499/pro_pbid_5887699.jpg",
+      "source_url": "https://www.bookbub.com/books/forgive-me-my-sins-by-natasha-knight",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/forgive-me-my-sins-by-natasha-knight"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Fly, Sparrow, Fly",
-      "author": "A. K. Frailey",
-      "authors": "A. K. Frailey",
-      "publisher": "Free! (was $6.00)",
-      "category": "BookBub: Free Ebooks",
-      "description": "In the wake of a family tragedy, Rhona takes in her grieving niece, Syn, who’s awaiting the results of a DNA test. The support of their small community and a newfound appreciation for nature’s beauty slowly guide them toward comfort and healing in this moving coming-of-age novel.\n\nAvailable on: Amazon",
-      "summary": "In the wake of a family tragedy, Rhona takes in her grieving niece, Syn, who’s awaiting the results of a DNA test. The support of their small community and a newfound appreciation for nature’s beauty slowly guide them toward comfort and healing in this moving coming-of-age novel.\n\nAvailable on: Amazon",
-      "blurb": "In the wake of a family tragedy, Rhona takes in her grieving niece, Syn, who’s awaiting the results of a DNA test. The support of their small community and a newfound appreciation for nature’s beauty slowly guide them toward comfort and healing in this moving coming-of-age novel.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597058/pro_pbid_7021420.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597058/pro_pbid_7021420.jpg",
-      "source_url": "https://www.bookbub.com/books/fly-sparrow-fly-by-a-k-frailey",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fly-sparrow-fly-by-a-k-frailey"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,38 +395,38 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "No Hope",
-      "author": "Blake Bishop",
-      "authors": "Blake Bishop",
-      "publisher": "Free! (was $5.99)",
+      "title": "Fly, Sparrow, Fly",
+      "author": "A. K. Frailey",
+      "authors": "A. K. Frailey",
+      "publisher": "Free! (was $6.00)",
       "category": "BookBub: Free Ebooks",
-      "description": "To hide from an abusive ex, Savannah rents an apartment from Sheriff Rhett in her small hometown of Stillwater. As feelings grow between them, Rhett vows to protect her — especially when a woman who looks like Savannah is killed… This sweet work of romantic suspense begins a series!\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "To hide from an abusive ex, Savannah rents an apartment from Sheriff Rhett in her small hometown of Stillwater. As feelings grow between them, Rhett vows to protect her — especially when a woman who looks like Savannah is killed… This sweet work of romantic suspense begins a series!\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "To hide from an abusive ex, Savannah rents an apartment from Sheriff Rhett in her small hometown of Stillwater. As feelings grow between them, Rhett vows to protect her — especially when a woman who looks like Savannah is killed… This sweet work of romantic suspense begins a series!\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In the wake of a family tragedy, Rhona takes in her grieving niece, Syn, who’s awaiting the results of a DNA test. The support of their small community and a newfound appreciation for nature’s beauty slowly guide them toward comfort and healing in this moving coming-of-age novel.\n\nAvailable on: Amazon",
+      "summary": "In the wake of a family tragedy, Rhona takes in her grieving niece, Syn, who’s awaiting the results of a DNA test. The support of their small community and a newfound appreciation for nature’s beauty slowly guide them toward comfort and healing in this moving coming-of-age novel.\n\nAvailable on: Amazon",
+      "blurb": "In the wake of a family tragedy, Rhona takes in her grieving niece, Syn, who’s awaiting the results of a DNA test. The support of their small community and a newfound appreciation for nature’s beauty slowly guide them toward comfort and healing in this moving coming-of-age novel.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783115421/pro_pbid_7187871.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783115421/pro_pbid_7187871.jpg",
-      "source_url": "https://www.bookbub.com/books/no-hope-by-blake-bishop",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597058/pro_pbid_7021420.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597058/pro_pbid_7021420.jpg",
+      "source_url": "https://www.bookbub.com/books/fly-sparrow-fly-by-a-k-frailey",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/no-hope-by-blake-bishop"
+          "url": "https://www.bookbub.com/books/fly-sparrow-fly-by-a-k-frailey"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +455,38 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "No Hope",
+      "author": "Blake Bishop",
+      "authors": "Blake Bishop",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "To hide from an abusive ex, Savannah rents an apartment from Sheriff Rhett in her small hometown of Stillwater. As feelings grow between them, Rhett vows to protect her — especially when a woman who looks like Savannah is killed… This sweet work of romantic suspense begins a series!\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "To hide from an abusive ex, Savannah rents an apartment from Sheriff Rhett in her small hometown of Stillwater. As feelings grow between them, Rhett vows to protect her — especially when a woman who looks like Savannah is killed… This sweet work of romantic suspense begins a series!\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "To hide from an abusive ex, Savannah rents an apartment from Sheriff Rhett in her small hometown of Stillwater. As feelings grow between them, Rhett vows to protect her — especially when a woman who looks like Savannah is killed… This sweet work of romantic suspense begins a series!\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783115421/pro_pbid_7187871.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783115421/pro_pbid_7187871.jpg",
+      "source_url": "https://www.bookbub.com/books/no-hope-by-blake-bishop",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/no-hope-by-blake-bishop"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -990,276 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/return-to-santa-by-ivy-sinclair"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 34,
-      "rank_str": "34",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Sing Me Awake",
-      "author": "R.A. Raine",
-      "authors": "R.A. Raine",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "First in a captivating why-choose romantasy series: Soon after temple slave Dove discovers an ancient fae song — the last hope to save her starving people — she falls into the custody of immortal shifter Gideon. Now she must fight for her kingdom, her freedom, and her heart’s desire…\n\nAvailable on: Amazon",
-      "summary": "First in a captivating why-choose romantasy series: Soon after temple slave Dove discovers an ancient fae song — the last hope to save her starving people — she falls into the custody of immortal shifter Gideon. Now she must fight for her kingdom, her freedom, and her heart’s desire…\n\nAvailable on: Amazon",
-      "blurb": "First in a captivating why-choose romantasy series: Soon after temple slave Dove discovers an ancient fae song — the last hope to save her starving people — she falls into the custody of immortal shifter Gideon. Now she must fight for her kingdom, her freedom, and her heart’s desire…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442336/pro_pbid_7360997.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442336/pro_pbid_7360997.jpg",
-      "source_url": "https://www.bookbub.com/books/sing-me-awake-by-r-a-raine",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/sing-me-awake-by-r-a-raine"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 35,
-      "rank_str": "35",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Parisian Bred",
-      "author": "Robert J. Morrow",
-      "authors": "Robert J. Morrow",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A new release! Ex–CIA operative Arthur Hart learns a French entrepreneur is planning an offshore space elevator that’s earning worldwide interest… but nothing is as it seems. Soon enough, Hart finds himself mired in an international conspiracy and battling terrorist threats in this high-octane adventure.\n\nAvailable on: Amazon",
-      "summary": "A new release! Ex–CIA operative Arthur Hart learns a French entrepreneur is planning an offshore space elevator that’s earning worldwide interest… but nothing is as it seems. Soon enough, Hart finds himself mired in an international conspiracy and battling terrorist threats in this high-octane adventure.\n\nAvailable on: Amazon",
-      "blurb": "A new release! Ex–CIA operative Arthur Hart learns a French entrepreneur is planning an offshore space elevator that’s earning worldwide interest… but nothing is as it seems. Soon enough, Hart finds himself mired in an international conspiracy and battling terrorist threats in this high-octane adventure.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442430/pro_pbid_7369186.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442430/pro_pbid_7369186.jpg",
-      "source_url": "https://www.bookbub.com/books/parisian-bred-by-robert-j-morrow",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/parisian-bred-by-robert-j-morrow"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 36,
-      "rank_str": "36",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Apocalypse 1626: Part I",
-      "author": "Harry Han",
-      "authors": "Harry Han",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A sweeping tale based on true events: On the morning of May 30, 1626, a sudden explosion flattens Beijing, killing thousands and sending shockwaves across the empire. As the ruling Ming Dynasty nears collapse, will clues from a dusty diary reveal the cause of the blast?\n\nAvailable on: Amazon",
-      "summary": "A sweeping tale based on true events: On the morning of May 30, 1626, a sudden explosion flattens Beijing, killing thousands and sending shockwaves across the empire. As the ruling Ming Dynasty nears collapse, will clues from a dusty diary reveal the cause of the blast?\n\nAvailable on: Amazon",
-      "blurb": "A sweeping tale based on true events: On the morning of May 30, 1626, a sudden explosion flattens Beijing, killing thousands and sending shockwaves across the empire. As the ruling Ming Dynasty nears collapse, will clues from a dusty diary reveal the cause of the blast?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442287/pro_pbid_6751332.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442287/pro_pbid_6751332.jpg",
-      "source_url": "https://www.bookbub.com/books/apocalypse-1626-part-i-by-harry-han",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/apocalypse-1626-part-i-by-harry-han"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 37,
-      "rank_str": "37",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Game On",
-      "author": "H. L. Burke",
-      "authors": "H. L. Burke",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
-      "summary": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
-      "blurb": "First in a fast-paced series: Fifteen-year-old Ruby Powell is determined to prove herself in the first-ever teen superhero competition. Joined by Oliver Shelby — a supervillain’s son who’s hiding a dangerous secret — can Ruby lead her underdog team to victory?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442257/pro_pbid_6419730.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442257/pro_pbid_6419730.jpg",
-      "source_url": "https://www.bookbub.com/books/game-on-by-h-l-burke",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/game-on-by-h-l-burke"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 38,
-      "rank_str": "38",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Maybe Yes",
-      "author": "Ella Miles",
-      "authors": "Ella Miles",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Kinsley has always done exactly what her billionaire family has demanded, including agreeing to an arranged marriage. But when she meets her intended husband, she learns that Killian happens to be the incendiary hookup she can’t forget… A sizzling erotic romance from a USA Today bestselling author!\n\nAvailable on: Amazon",
-      "summary": "Kinsley has always done exactly what her billionaire family has demanded, including agreeing to an arranged marriage. But when she meets her intended husband, she learns that Killian happens to be the incendiary hookup she can’t forget… A sizzling erotic romance from a USA Today bestselling author!\n\nAvailable on: Amazon",
-      "blurb": "Kinsley has always done exactly what her billionaire family has demanded, including agreeing to an arranged marriage. But when she meets her intended husband, she learns that Killian happens to be the incendiary hookup she can’t forget… A sizzling erotic romance from a USA Today bestselling author!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1769621779/pro_pbid_4271158.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1769621779/pro_pbid_4271158.jpg",
-      "source_url": "https://www.bookbub.com/books/maybe-yes-by-ella-miles-2020-12-21",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/maybe-yes-by-ella-miles-2020-12-21"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 39,
-      "rank_str": "39",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Reap",
-      "author": "Caitlyn Dare",
-      "authors": "Caitlyn Dare",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "River had no plans to fall for a bad boy… let alone three of them! Red Ridge MC members Diesel, Zach, and Jax can be ruthless — but they’ll stop at nothing to protect the woman who has turned their worlds upside down in this steamy why-choose romance.\n\nAvailable on: Amazon",
-      "summary": "River had no plans to fall for a bad boy… let alone three of them! Red Ridge MC members Diesel, Zach, and Jax can be ruthless — but they’ll stop at nothing to protect the woman who has turned their worlds upside down in this steamy why-choose romance.\n\nAvailable on: Amazon",
-      "blurb": "River had no plans to fall for a bad boy… let alone three of them! Red Ridge MC members Diesel, Zach, and Jax can be ruthless — but they’ll stop at nothing to protect the woman who has turned their worlds upside down in this steamy why-choose romance.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763465742/pro_pbid_5039033.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763465742/pro_pbid_5039033.jpg",
-      "source_url": "https://www.bookbub.com/books/reap-by-caitlyn-dare",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/reap-by-caitlyn-dare"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Heart Stopping",
-      "author": "Maggie Alabaster",
-      "authors": "Maggie Alabaster",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "First in a sensual reverse-harem romance series: Harlow wants to protect the innocent — even as vengeance demands she embrace her darkest self. Desire and danger collide when four irresistible men become involved in her crusade, but Harlow doesn’t know whether she’ll save them… or break them.\n\nAvailable on: Amazon",
-      "summary": "First in a sensual reverse-harem romance series: Harlow wants to protect the innocent — even as vengeance demands she embrace her darkest self. Desire and danger collide when four irresistible men become involved in her crusade, but Harlow doesn’t know whether she’ll save them… or break them.\n\nAvailable on: Amazon",
-      "blurb": "First in a sensual reverse-harem romance series: Harlow wants to protect the innocent — even as vengeance demands she embrace her darkest self. Desire and danger collide when four irresistible men become involved in her crusade, but Harlow doesn’t know whether she’ll save them… or break them.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1775234314/pro_pbid_6781322.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1775234314/pro_pbid_6781322.jpg",
-      "source_url": "https://www.bookbub.com/books/heart-stopping-by-maggie-alabaster",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/heart-stopping-by-maggie-alabaster"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Bound by Sorcery",
-      "author": "Antara Mann",
-      "authors": "Antara Mann",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "New York is rife with supernatural activity, but mage Alex stays far away from it all, preferring her quiet bookshop. When the Magic Council summons her to investigate a shocking death, Alex reluctantly returns — only to discover her life is also in danger…\n\nAvailable on: Amazon",
-      "summary": "New York is rife with supernatural activity, but mage Alex stays far away from it all, preferring her quiet bookshop. When the Magic Council summons her to investigate a shocking death, Alex reluctantly returns — only to discover her life is also in danger…\n\nAvailable on: Amazon",
-      "blurb": "New York is rife with supernatural activity, but mage Alex stays far away from it all, preferring her quiet bookshop. When the Magic Council summons her to investigate a shocking death, Alex reluctantly returns — only to discover her life is also in danger…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793047086/pro_pbid_3996147.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793047086/pro_pbid_3996147.jpg",
-      "source_url": "https://www.bookbub.com/books/bound-by-sorcery-by-antara-mann",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/bound-by-sorcery-by-antara-mann"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Sound of a Furious Sky",
-      "author": "H.N. Wake",
-      "authors": "H.N. Wake",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A thrilling series starter! When an heiress disappears, Special Agent Domini Walker is convinced it’s a straightforward case — the young woman vanished for a weekend with her boyfriend. But when one of their corpses turns up, Domini must hunt down the dark secrets of a powerful and unimaginably wealthy family.\n\nAvailable on: Amazon",
-      "summary": "A thrilling series starter! When an heiress disappears, Special Agent Domini Walker is convinced it’s a straightforward case — the young woman vanished for a weekend with her boyfriend. But when one of their corpses turns up, Domini must hunt down the dark secrets of a powerful and unimaginably wealthy family.\n\nAvailable on: Amazon",
-      "blurb": "A thrilling series starter! When an heiress disappears, Special Agent Domini Walker is convinced it’s a straightforward case — the young woman vanished for a weekend with her boyfriend. But when one of their corpses turns up, Domini must hunt down the dark secrets of a powerful and unimaginably wealthy family.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442414/pro_pbid_4278970.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442414/pro_pbid_4278970.jpg",
-      "source_url": "https://www.bookbub.com/books/sound-of-a-furious-sky-by-h-n-wake",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/sound-of-a-furious-sky-by-h-n-wake"
         }
       ],
       "sales": ""
