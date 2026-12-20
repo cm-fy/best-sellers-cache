@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "history",
   "category": "BookBub: History",
-  "updated_at": "2026-12-19T14:49:26.946095+00:00",
+  "updated_at": "2026-12-20T14:57:50.539746+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Mozart’s Starling",
+      "author": "Lyanda Lynn Haupt",
+      "authors": "Lyanda Lynn Haupt",
+      "publisher": "$1.99 (was $9.57)",
+      "category": "BookBub: History",
+      "description": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434584/pro_pbid_3595079.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434584/pro_pbid_3595079.jpg",
+      "source_url": "https://www.bookbub.com/books/mozart-s-starling-by-lyanda-lynn-haupt",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/mozart-s-starling-by-lyanda-lynn-haupt"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Rise and Fall of the British Empire",
+      "author": "Lawrence James",
+      "authors": "Lawrence James",
+      "publisher": "$1.99 (was $14.33)",
+      "category": "BookBub: History",
+      "description": "In this “worthy addition to any history collection” ( Booklist ), an acclaimed scholar surveys the nearly 400-year reign of the British Empire. “A reliable, well-balanced, and well-written account that should enlighten and entertain lay readers” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this “worthy addition to any history collection” ( Booklist ), an acclaimed scholar surveys the nearly 400-year reign of the British Empire. “A reliable, well-balanced, and well-written account that should enlighten and entertain lay readers” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this “worthy addition to any history collection” ( Booklist ), an acclaimed scholar surveys the nearly 400-year reign of the British Empire. “A reliable, well-balanced, and well-written account that should enlighten and entertain lay readers” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796857683/pro_pbid_246711.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796857683/pro_pbid_246711.jpg",
+      "source_url": "https://www.bookbub.com/books/the-rise-and-fall-of-the-british-empire-by-lawrence-james",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-rise-and-fall-of-the-british-empire-by-lawrence-james"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "How Ike Led",
+      "author": "Susan Eisenhower",
+      "authors": "Susan Eisenhower",
+      "publisher": "$1.99 (was $11.44)",
+      "category": "BookBub: History",
+      "description": "“Armchair historians will treasure this book” ( Booklist ). A granddaughter of Dwight D. Eisenhower examines how the 34th US president led the nation through a tumultuous era. “Moving… There could not be a better time to read this book” ( New York Times bestselling author Michael Korda).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Armchair historians will treasure this book” ( Booklist ). A granddaughter of Dwight D. Eisenhower examines how the 34th US president led the nation through a tumultuous era. “Moving… There could not be a better time to read this book” ( New York Times bestselling author Michael Korda).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Armchair historians will treasure this book” ( Booklist ). A granddaughter of Dwight D. Eisenhower examines how the 34th US president led the nation through a tumultuous era. “Moving… There could not be a better time to read this book” ( New York Times bestselling author Michael Korda).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796857725/pro_pbid_4501872.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796857725/pro_pbid_4501872.jpg",
+      "source_url": "https://www.bookbub.com/books/how-ike-led-by-susan-eisenhower",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/how-ike-led-by-susan-eisenhower"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,38 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Wonder Drug",
-      "author": "Jennifer Vanderbes",
-      "authors": "Jennifer Vanderbes",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: History",
-      "description": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "summary": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "blurb": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611336/pro_pbid_5150194.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611336/pro_pbid_5150194.jpg",
-      "source_url": "https://www.bookbub.com/books/wonder-drug-by-jennifer-vanderbes-2023-08-15",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/wonder-drug-by-jennifer-vanderbes-2023-08-15"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -346,9 +406,9 @@
       "authors": "Caroline Fraser",
       "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: History",
-      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
+      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
+      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,38 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "President Garfield: From Radical to Unifier",
-      "author": "C. W. Goodyear",
-      "authors": "C. W. Goodyear",
-      "publisher": "$2.99 (was $16.99)",
-      "category": "BookBub: History",
-      "description": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
-      "source_url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +695,38 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "President Garfield: From Radical to Unifier",
+      "author": "C. W. Goodyear",
+      "authors": "C. W. Goodyear",
+      "publisher": "$2.99 (was $16.99)",
+      "category": "BookBub: History",
+      "description": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
+      "source_url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -676,9 +736,9 @@
       "authors": "Adam Nicolson",
       "publisher": "$1.99 (was $10.43)",
       "category": "BookBub: History",
-      "description": "“An astonishingly rich cultural tour” ( The Times ): This compelling history of the tumultuous era that produced the famous King James Bible “breezily narrates the political and religious struggles of the early 17th century” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "summary": "“An astonishingly rich cultural tour” ( The Times ): This compelling history of the tumultuous era that produced the famous King James Bible “breezily narrates the political and religious struggles of the early 17th century” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "blurb": "“An astonishingly rich cultural tour” ( The Times ): This compelling history of the tumultuous era that produced the famous King James Bible “breezily narrates the political and religious struggles of the early 17th century” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "description": "“An astonishingly rich cultural tour” ( The Times ): This compelling history of the tumultuous era that produced the famous King James Bible “breezily narrates the political and religious struggles of the early 17th century” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "summary": "“An astonishingly rich cultural tour” ( The Times ): This compelling history of the tumultuous era that produced the famous King James Bible “breezily narrates the political and religious struggles of the early 17th century” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "blurb": "“An astonishingly rich cultural tour” ( The Times ): This compelling history of the tumultuous era that produced the famous King James Bible “breezily narrates the political and religious struggles of the early 17th century” ( Publishers Weekly ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -695,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -706,9 +766,9 @@
       "authors": "John Hatcher",
       "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: History",
-      "description": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "description": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "summary": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "blurb": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -725,38 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Invisible",
-      "author": "Stephen L. Carter",
-      "authors": "Stephen L. Carter",
-      "publisher": "$1.99 (was $10.92)",
-      "category": "BookBub: History",
-      "description": "A “hidden gem of African American history” ( Publishers Weekly ): Eunice Carter was one of New York’s first Black prosecutors, credited with playing a critical role in bringing down notorious Charles “Lucky” Luciano. In this riveting read, her grandson — a New York Times bestselling author — shares her incredible story.\n\nAvailable on: Amazon",
-      "summary": "A “hidden gem of African American history” ( Publishers Weekly ): Eunice Carter was one of New York’s first Black prosecutors, credited with playing a critical role in bringing down notorious Charles “Lucky” Luciano. In this riveting read, her grandson — a New York Times bestselling author — shares her incredible story.\n\nAvailable on: Amazon",
-      "blurb": "A “hidden gem of African American history” ( Publishers Weekly ): Eunice Carter was one of New York’s first Black prosecutors, credited with playing a critical role in bringing down notorious Charles “Lucky” Luciano. In this riveting read, her grandson — a New York Times bestselling author — shares her incredible story.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796394361/pro_pbid_4125510.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796394361/pro_pbid_4125510.jpg",
-      "source_url": "https://www.bookbub.com/books/invisible-by-stephen-l-carter",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/invisible-by-stephen-l-carter"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

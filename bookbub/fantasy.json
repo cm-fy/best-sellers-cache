@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "fantasy",
   "category": "BookBub: Fantasy",
-  "updated_at": "2026-12-19T14:49:26.946095+00:00",
+  "updated_at": "2026-12-20T14:57:50.539746+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Firelight",
+      "author": "Kristen Callihan",
+      "authors": "Kristen Callihan",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Fantasy",
+      "description": "“Phenomenal! Sword fights, magic… and a true love that’s hot enough to burn the pages” ( New York Times bestselling author Courtney Milan): After her barely controlled powers decimate her family’s fortune, Miranda is forced to marry a nefarious nobleman who hides his face behind a mask. “Compulsively readable” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Phenomenal! Sword fights, magic… and a true love that’s hot enough to burn the pages” ( New York Times bestselling author Courtney Milan): After her barely controlled powers decimate her family’s fortune, Miranda is forced to marry a nefarious nobleman who hides his face behind a mask. “Compulsively readable” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Phenomenal! Sword fights, magic… and a true love that’s hot enough to burn the pages” ( New York Times bestselling author Courtney Milan): After her barely controlled powers decimate her family’s fortune, Miranda is forced to marry a nefarious nobleman who hides his face behind a mask. “Compulsively readable” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796858193/pro_pbid_1624.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796858193/pro_pbid_1624.jpg",
+      "source_url": "https://www.bookbub.com/books/firelight-by-kristen-callihan",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/firelight-by-kristen-callihan"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Dungeon World",
+      "author": "Jonathan Brooks",
+      "authors": "Jonathan Brooks",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Fantasy",
+      "description": "When Fred’s parents are murdered, he sets out alone to uncover the truth and avenge their deaths. But along the way, he discovers extraordinary powers within himself that could change his destiny — or consume him if he can’t learn to control them. A page-turning fantasy with over 1,400 five-star ratings on Amazon!\n\nAvailable on: Amazon",
+      "summary": "When Fred’s parents are murdered, he sets out alone to uncover the truth and avenge their deaths. But along the way, he discovers extraordinary powers within himself that could change his destiny — or consume him if he can’t learn to control them. A page-turning fantasy with over 1,400 five-star ratings on Amazon!\n\nAvailable on: Amazon",
+      "blurb": "When Fred’s parents are murdered, he sets out alone to uncover the truth and avenge their deaths. But along the way, he discovers extraordinary powers within himself that could change his destiny — or consume him if he can’t learn to control them. A page-turning fantasy with over 1,400 five-star ratings on Amazon!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794922640/pro_pbid_4607642.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794922640/pro_pbid_4607642.jpg",
+      "source_url": "https://www.bookbub.com/books/dungeon-world-by-jonathan-brooks",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/dungeon-world-by-jonathan-brooks"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Dragon of Dire Verses",
+      "author": "Kevin Hess",
+      "authors": "Kevin Hess",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Fantasy",
+      "description": "When Bardly Whitsend accidentally awakens the dragon Poet Laureate Drakkar’s curse, he must join a faerie stand-up comic on a quest to find the legendary Plot Armor — and steal the dragon’s high school poetry book… A sidesplitting fantasy adventure!\n\nAvailable on: Amazon",
+      "summary": "When Bardly Whitsend accidentally awakens the dragon Poet Laureate Drakkar’s curse, he must join a faerie stand-up comic on a quest to find the legendary Plot Armor — and steal the dragon’s high school poetry book… A sidesplitting fantasy adventure!\n\nAvailable on: Amazon",
+      "blurb": "When Bardly Whitsend accidentally awakens the dragon Poet Laureate Drakkar’s curse, he must join a faerie stand-up comic on a quest to find the legendary Plot Armor — and steal the dragon’s high school poetry book… A sidesplitting fantasy adventure!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796161345/pro_pbid_6166497.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796161345/pro_pbid_6166497.jpg",
+      "source_url": "https://www.bookbub.com/books/the-dragon-of-dire-verses-by-kevin-hess",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-dragon-of-dire-verses-by-kevin-hess"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,38 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Rise of the Sea Witch",
-      "author": "Stacey Rourke",
-      "authors": "Stacey Rourke",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Fantasy",
-      "description": "An enthralling fairy tale retelling! When Princess Vanessa claims the throne of Atlantica, her thirst for power puts her on a collision course with her brother, Triton…\n\nAvailable on: Amazon",
-      "summary": "An enthralling fairy tale retelling! When Princess Vanessa claims the throne of Atlantica, her thirst for power puts her on a collision course with her brother, Triton…\n\nAvailable on: Amazon",
-      "blurb": "An enthralling fairy tale retelling! When Princess Vanessa claims the throne of Atlantica, her thirst for power puts her on a collision course with her brother, Triton…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796304578/pro_pbid_3950298.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796304578/pro_pbid_3950298.jpg",
-      "source_url": "https://www.bookbub.com/books/rise-of-the-sea-witch-by-stacey-rourke",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/rise-of-the-sea-witch-by-stacey-rourke"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,38 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Upscaled",
-      "author": "Joseph John Lee",
-      "authors": "Joseph John Lee",
-      "publisher": "$0.99 (was $2.99)",
-      "category": "BookBub: Fantasy",
-      "description": "With dragons largely moved to the far north, most people of the southern lands have never even seen one. But when a dragon egg falls into the hands of teenager Ailís, the hatchling that soon emerges will change everything about her life — whether she likes it or not. A delightful, humorous fantasy adventure!\n\nAvailable on: Amazon",
-      "summary": "With dragons largely moved to the far north, most people of the southern lands have never even seen one. But when a dragon egg falls into the hands of teenager Ailís, the hatchling that soon emerges will change everything about her life — whether she likes it or not. A delightful, humorous fantasy adventure!\n\nAvailable on: Amazon",
-      "blurb": "With dragons largely moved to the far north, most people of the southern lands have never even seen one. But when a dragon egg falls into the hands of teenager Ailís, the hatchling that soon emerges will change everything about her life — whether she likes it or not. A delightful, humorous fantasy adventure!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1720543588/pro_pbid_6128584.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1720543588/pro_pbid_6128584.jpg",
-      "source_url": "https://www.bookbub.com/books/upscaled-by-joseph-john-lee",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/upscaled-by-joseph-john-lee"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -526,9 +556,9 @@
       "authors": "Collected Authors",
       "publisher": "$1.99 (was $8.99)",
       "category": "BookBub: Fantasy",
-      "description": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "summary": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "blurb": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "description": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon",
+      "summary": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon",
+      "blurb": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -545,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1230,36 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/brews-and-clues-by-a-n-payton-2026-05-28"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Bloodbound: Cycle One",
-      "author": "Morgan Rice",
-      "authors": "Morgan Rice",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Fantasy",
-      "description": "In Lumenhearth, blood color defines station in life — and Violet must keep her purple luminescent veins hidden. But when her magic erupts, she’s forced to flee… and forms a reluctant alliance with Ash, a royal blood hunter. A spellbinding 2025 release from a New York Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In Lumenhearth, blood color defines station in life — and Violet must keep her purple luminescent veins hidden. But when her magic erupts, she’s forced to flee… and forms a reluctant alliance with Ash, a royal blood hunter. A spellbinding 2025 release from a New York Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In Lumenhearth, blood color defines station in life — and Violet must keep her purple luminescent veins hidden. But when her magic erupts, she’s forced to flee… and forms a reluctant alliance with Ash, a royal blood hunter. A spellbinding 2025 release from a New York Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1784558847/pro_pbid_6869042.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1784558847/pro_pbid_6869042.jpg",
-      "source_url": "https://www.bookbub.com/books/bloodbound-cycle-one-by-morgan-rice",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/bloodbound-cycle-one-by-morgan-rice"
         }
       ],
       "sales": ""

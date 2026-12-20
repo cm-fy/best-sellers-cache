@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "nonfiction",
   "category": "BookBub: General Nonfiction",
-  "updated_at": "2026-12-19T14:49:26.946095+00:00",
+  "updated_at": "2026-12-20T14:57:50.539746+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Mozart’s Starling",
+      "author": "Lyanda Lynn Haupt",
+      "authors": "Lyanda Lynn Haupt",
+      "publisher": "$1.99 (was $9.57)",
+      "category": "BookBub: General Nonfiction",
+      "description": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434584/pro_pbid_3595079.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434584/pro_pbid_3595079.jpg",
+      "source_url": "https://www.bookbub.com/books/mozart-s-starling-by-lyanda-lynn-haupt",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/mozart-s-starling-by-lyanda-lynn-haupt"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The River at the Center of the World",
+      "author": "Simon Winchester",
+      "authors": "Simon Winchester",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Join a late New York Times bestselling author’s journey along the Yangtze River in an unputdownable travelogue that opens a vivid window onto China’s landscape, history, and people. “Winchester is an exceptionally engaging guide… at home everywhere, ready for anything” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Join a late New York Times bestselling author’s journey along the Yangtze River in an unputdownable travelogue that opens a vivid window onto China’s landscape, history, and people. “Winchester is an exceptionally engaging guide… at home everywhere, ready for anything” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Join a late New York Times bestselling author’s journey along the Yangtze River in an unputdownable travelogue that opens a vivid window onto China’s landscape, history, and people. “Winchester is an exceptionally engaging guide… at home everywhere, ready for anything” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796161486/pro_pbid_767051.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796161486/pro_pbid_767051.jpg",
+      "source_url": "https://www.bookbub.com/books/the-river-at-the-center-of-the-world-by-simon-winchester",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-river-at-the-center-of-the-world-by-simon-winchester"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,38 +305,38 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Wonder Drug",
-      "author": "Jennifer Vanderbes",
-      "authors": "Jennifer Vanderbes",
-      "publisher": "$2.99 (was $14.99)",
+      "title": "Murderland",
+      "author": "Caroline Fraser",
+      "authors": "Caroline Fraser",
+      "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "summary": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "blurb": "“Both a first-rate medical thriller and the searing account of a forgotten American tragedy” (Patrick Radden Keefe), this book exposes the long-buried history of a drug that caused congenital disabilities and even infant mortality — and was prescribed to thousands of Americans despite FDA intervention. A “chilling must-read” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
+      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
+      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611336/pro_pbid_5150194.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795611336/pro_pbid_5150194.jpg",
-      "source_url": "https://www.bookbub.com/books/wonder-drug-by-jennifer-vanderbes-2023-08-15",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
+      "source_url": "https://www.bookbub.com/books/murderland-by-caroline-fraser",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/wonder-drug-by-jennifer-vanderbes-2023-08-15"
+          "url": "https://www.bookbub.com/books/murderland-by-caroline-fraser"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,38 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Murderland",
-      "author": "Caroline Fraser",
-      "authors": "Caroline Fraser",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
-      "source_url": "https://www.bookbub.com/books/murderland-by-caroline-fraser",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/murderland-by-caroline-fraser"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -496,9 +526,9 @@
       "authors": "William D. Rubinstein, Brenda James",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "A respected Shakespeare expert and a historian examine evidence hidden in the Bard’s works — and make a compelling case that Shakespeare of Avon was a mere pawn. With his Oxford education, renowned wit, and extensive travels, they argue, Sir Henry Neville is a far more likely author. “Extraordinary… Backed by a vast amount of startling evidence” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A respected Shakespeare expert and a historian examine evidence hidden in the Bard’s works — and make a compelling case that Shakespeare of Avon was a mere pawn. With his Oxford education, renowned wit, and extensive travels, they argue, Sir Henry Neville is a far more likely author. “Extraordinary… Backed by a vast amount of startling evidence” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A respected Shakespeare expert and a historian examine evidence hidden in the Bard’s works — and make a compelling case that Shakespeare of Avon was a mere pawn. With his Oxford education, renowned wit, and extensive travels, they argue, Sir Henry Neville is a far more likely author. “Extraordinary… Backed by a vast amount of startling evidence” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A respected Shakespeare expert and a historian examine evidence hidden in the Bard’s works — and make a compelling case that Shakespeare of Avon was a mere pawn. With his Oxford education, renowned wit, and extensive travels, they argue, Sir Henry Neville is a far more likely author. “Extraordinary… Backed by a vast amount of startling evidence” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "summary": "A respected Shakespeare expert and a historian examine evidence hidden in the Bard’s works — and make a compelling case that Shakespeare of Avon was a mere pawn. With his Oxford education, renowned wit, and extensive travels, they argue, Sir Henry Neville is a far more likely author. “Extraordinary… Backed by a vast amount of startling evidence” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "blurb": "A respected Shakespeare expert and a historian examine evidence hidden in the Bard’s works — and make a compelling case that Shakespeare of Avon was a mere pawn. With his Oxford education, renowned wit, and extensive travels, they argue, Sir Henry Neville is a far more likely author. “Extraordinary… Backed by a vast amount of startling evidence” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -526,9 +556,9 @@
       "authors": "John Hatcher",
       "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "description": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "summary": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "blurb": "“Totally absorbing” (Simon Winchester): In the 14th century, the Black Death decimated a third of Europe’s population. Exploring what life might have looked like in a rural English village during the pandemic, a renowned medieval scholar “gives an intimate sense of the Black Death’s horrors” ( Publishers Weekly ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -545,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -676,9 +706,9 @@
       "authors": "Ivars Peterson",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "Embark on a dazzling tour through the world of mathematics! A science journalist demystifies complicated concepts and thought-provoking ideas in this accessible, fascinating book. “Anybody can read it with pleasure, and it will fill you with sights and sounds enough to make you want to return again and again” ( New Scientist ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "Embark on a dazzling tour through the world of mathematics! A science journalist demystifies complicated concepts and thought-provoking ideas in this accessible, fascinating book. “Anybody can read it with pleasure, and it will fill you with sights and sounds enough to make you want to return again and again” ( New Scientist ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "Embark on a dazzling tour through the world of mathematics! A science journalist demystifies complicated concepts and thought-provoking ideas in this accessible, fascinating book. “Anybody can read it with pleasure, and it will fill you with sights and sounds enough to make you want to return again and again” ( New Scientist ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "description": "Embark on a dazzling tour through the world of mathematics! A science journalist demystifies complicated concepts and thought-provoking ideas in this accessible, fascinating book. “Anybody can read it with pleasure, and it will fill you with sights and sounds enough to make you want to return again and again” ( New Scientist ).\n\nAvailable on: Amazon",
+      "summary": "Embark on a dazzling tour through the world of mathematics! A science journalist demystifies complicated concepts and thought-provoking ideas in this accessible, fascinating book. “Anybody can read it with pleasure, and it will fill you with sights and sounds enough to make you want to return again and again” ( New Scientist ).\n\nAvailable on: Amazon",
+      "blurb": "Embark on a dazzling tour through the world of mathematics! A science journalist demystifies complicated concepts and thought-provoking ideas in this accessible, fascinating book. “Anybody can read it with pleasure, and it will fill you with sights and sounds enough to make you want to return again and again” ( New Scientist ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -695,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

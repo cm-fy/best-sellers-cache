@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "thrillers",
   "category": "BookBub: Thrillers",
-  "updated_at": "2026-12-19T14:49:26.946095+00:00",
+  "updated_at": "2026-12-20T14:57:50.539746+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Zero Days",
-      "author": "Ruth Ware",
-      "authors": "Ruth Ware",
-      "publisher": "$2.99 (was $13.99)",
+      "title": "Ceremony in Death",
+      "author": "J. D. Robb",
+      "authors": "J. D. Robb",
+      "publisher": "$2.99 (was $8.99)",
       "category": "BookBub: Thrillers",
-      "description": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "description": "From a #1 New York Times bestselling author: When a corpse is placed outside her door, Lieutenant Eve Dallas must catch a ruthless cop killer — before he catches her. “The always superb J. D. Robb delivers electrifying suspense… in another spectacular sizzler” ( RT Book Reviews ).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "From a #1 New York Times bestselling author: When a corpse is placed outside her door, Lieutenant Eve Dallas must catch a ruthless cop killer — before he catches her. “The always superb J. D. Robb delivers electrifying suspense… in another spectacular sizzler” ( RT Book Reviews ).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "From a #1 New York Times bestselling author: When a corpse is placed outside her door, Lieutenant Eve Dallas must catch a ruthless cop killer — before he catches her. “The always superb J. D. Robb delivers electrifying suspense… in another spectacular sizzler” ( RT Book Reviews ).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432665/pro_pbid_5192959.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432665/pro_pbid_5192959.jpg",
-      "source_url": "https://www.bookbub.com/books/zero-days-by-ruth-ware-2022-10-10",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434306/pro_pbid_833478.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434306/pro_pbid_833478.jpg",
+      "source_url": "https://www.bookbub.com/books/ceremony-in-death-by-j-d-robb-2021-04-22",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/zero-days-by-ruth-ware-2022-10-10"
+          "url": "https://www.bookbub.com/books/ceremony-in-death-by-j-d-robb-2021-04-22"
         }
       ],
       "sales": ""
@@ -37,6 +37,156 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Loose Arrows",
+      "author": "Lynn Horton",
+      "authors": "Lynn Horton",
+      "publisher": "$0.99 (was $9.99)",
+      "category": "BookBub: Thrillers",
+      "description": "CIA operative Nina Abrams’s undercover mission in Moscow comes to a sudden end when her four-year-old daughter is kidnapped in a devastating turn of events. Seven years later, Nina’s father makes a shocking deathbed confession that gives her one last hope of finding the truth… A thrilling recent release.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "CIA operative Nina Abrams’s undercover mission in Moscow comes to a sudden end when her four-year-old daughter is kidnapped in a devastating turn of events. Seven years later, Nina’s father makes a shocking deathbed confession that gives her one last hope of finding the truth… A thrilling recent release.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "CIA operative Nina Abrams’s undercover mission in Moscow comes to a sudden end when her four-year-old daughter is kidnapped in a devastating turn of events. Seven years later, Nina’s father makes a shocking deathbed confession that gives her one last hope of finding the truth… A thrilling recent release.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434922/pro_pbid_7244132.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434922/pro_pbid_7244132.jpg",
+      "source_url": "https://www.bookbub.com/books/loose-arrows-by-lynn-horton",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/loose-arrows-by-lynn-horton"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Paladine",
+      "author": "Kenneth Eade",
+      "authors": "Kenneth Eade",
+      "publisher": "$0.99 (was $5.99)",
+      "category": "BookBub: Thrillers",
+      "description": "Robert Garcia tried to leave his old career as a CIA assassin behind — but when a call for help brings him out of the shadows, he becomes every terrorist’s worst nightmare in this “well-written and fast-paced thriller” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "summary": "Robert Garcia tried to leave his old career as a CIA assassin behind — but when a call for help brings him out of the shadows, he becomes every terrorist’s worst nightmare in this “well-written and fast-paced thriller” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "blurb": "Robert Garcia tried to leave his old career as a CIA assassin behind — but when a call for help brings him out of the shadows, he becomes every terrorist’s worst nightmare in this “well-written and fast-paced thriller” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758937633/pro_pbid_3593611.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758937633/pro_pbid_3593611.jpg",
+      "source_url": "https://www.bookbub.com/books/paladine-by-kenneth-eade",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/paladine-by-kenneth-eade"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Red Christmas",
+      "author": "Reginald Hill",
+      "authors": "Reginald Hill",
+      "publisher": "$0.99 (was $17.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794520117/pro_pbid_4344679.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794520117/pro_pbid_4344679.jpg",
+      "source_url": "https://www.bookbub.com/books/red-christmas-by-reginald-hill",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/red-christmas-by-reginald-hill"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Girl Two: Taken",
+      "author": "Molly Black",
+      "authors": "Molly Black",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Thrillers",
+      "description": "After a killer promises the release of 12 kidnapped women if she solves the same number of cold cases, FBI Special Agent Maya Gray rushes to uncover the truth behind the murder of a corrections officer from years prior — because if she doesn’t, she risks losing her sister…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "After a killer promises the release of 12 kidnapped women if she solves the same number of cold cases, FBI Special Agent Maya Gray rushes to uncover the truth behind the murder of a corrections officer from years prior — because if she doesn’t, she risks losing her sister…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "After a killer promises the release of 12 kidnapped women if she solves the same number of cold cases, FBI Special Agent Maya Gray rushes to uncover the truth behind the murder of a corrections officer from years prior — because if she doesn’t, she risks losing her sister…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434737/pro_pbid_4941880.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434737/pro_pbid_4941880.jpg",
+      "source_url": "https://www.bookbub.com/books/girl-two-taken-by-molly-black",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/girl-two-taken-by-molly-black"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Zero Sum Game",
+      "author": "S. L. Huang",
+      "authors": "S. L. Huang",
+      "publisher": "$1.99 (was $15.99)",
+      "category": "BookBub: Thrillers",
+      "description": "Cas Russell’s superhuman mind has made her the world’s deadliest assassin, and she’s not alone in her powers: A vicious telepath is intent on becoming the world’s puppet master. Cas is the only one who can stop him — but has she unknowingly become his first victim?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Cas Russell’s superhuman mind has made her the world’s deadliest assassin, and she’s not alone in her powers: A vicious telepath is intent on becoming the world’s puppet master. Cas is the only one who can stop him — but has she unknowingly become his first victim?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Cas Russell’s superhuman mind has made her the world’s deadliest assassin, and she’s not alone in her powers: A vicious telepath is intent on becoming the world’s puppet master. Cas is the only one who can stop him — but has she unknowingly become his first victim?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434426/pro_pbid_1058560.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434426/pro_pbid_1058560.jpg",
+      "source_url": "https://www.bookbub.com/books/zero-sum-game-by-s-l-huang",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/zero-sum-game-by-s-l-huang"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +215,38 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Zero Days",
+      "author": "Ruth Ware",
+      "authors": "Ruth Ware",
+      "publisher": "$2.99 (was $13.99)",
+      "category": "BookBub: Thrillers",
+      "description": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432665/pro_pbid_5192959.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432665/pro_pbid_5192959.jpg",
+      "source_url": "https://www.bookbub.com/books/zero-days-by-ruth-ware-2022-10-10",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/zero-days-by-ruth-ware-2022-10-10"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,38 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Crooked Angel",
-      "author": "Charles Cutter",
-      "authors": "Charles Cutter",
-      "publisher": "Free! (was $9.99)",
-      "category": "BookBub: Thrillers",
-      "description": "Six years after accidentally killing his wife with a rifle, Brian Dunn has built a new life. When new evidence lands him in court, brilliant litigator Burr Lafayette is his only hope of avoiding prison — but Brian is hiding something from him… “A gleefully complex mystery… Superb” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "summary": "Six years after accidentally killing his wife with a rifle, Brian Dunn has built a new life. When new evidence lands him in court, brilliant litigator Burr Lafayette is his only hope of avoiding prison — but Brian is hiding something from him… “A gleefully complex mystery… Superb” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "blurb": "Six years after accidentally killing his wife with a rifle, Brian Dunn has built a new life. When new evidence lands him in court, brilliant litigator Burr Lafayette is his only hope of avoiding prison — but Brian is hiding something from him… “A gleefully complex mystery… Superb” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1782562809/pro_pbid_7179965.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1782562809/pro_pbid_7179965.jpg",
-      "source_url": "https://www.bookbub.com/books/the-crooked-angel-by-charles-cutter",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-crooked-angel-by-charles-cutter"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,38 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Memories Live Here",
-      "author": "Marc Sheinbaum",
-      "authors": "Marc Sheinbaum",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Thrillers",
-      "description": "In Silicon Valley, Josh Brodsky is on the verge of a world-changing invention: using AI to bring back people from the past. But his work takes a startling personal turn when the discovery of his dead mother’s diaries finally puts within reach the answers to Josh’s questions about his own past…\n\nAvailable on: Amazon",
-      "summary": "In Silicon Valley, Josh Brodsky is on the verge of a world-changing invention: using AI to bring back people from the past. But his work takes a startling personal turn when the discovery of his dead mother’s diaries finally puts within reach the answers to Josh’s questions about his own past…\n\nAvailable on: Amazon",
-      "blurb": "In Silicon Valley, Josh Brodsky is on the verge of a world-changing invention: using AI to bring back people from the past. But his work takes a startling personal turn when the discovery of his dead mother’s diaries finally puts within reach the answers to Josh’s questions about his own past…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355505/pro_pbid_7335179.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355505/pro_pbid_7335179.jpg",
-      "source_url": "https://www.bookbub.com/books/memories-live-here-by-marc-sheinbaum",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/memories-live-here-by-marc-sheinbaum"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,38 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Sound of a Furious Sky",
-      "author": "H.N. Wake",
-      "authors": "H.N. Wake",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Thrillers",
-      "description": "A thrilling series starter! When an heiress disappears, Special Agent Domini Walker is convinced it’s a straightforward case — the young woman vanished for a weekend with her boyfriend. But when one of their corpses turns up, Domini must hunt down the dark secrets of a powerful and unimaginably wealthy family.\n\nAvailable on: Amazon",
-      "summary": "A thrilling series starter! When an heiress disappears, Special Agent Domini Walker is convinced it’s a straightforward case — the young woman vanished for a weekend with her boyfriend. But when one of their corpses turns up, Domini must hunt down the dark secrets of a powerful and unimaginably wealthy family.\n\nAvailable on: Amazon",
-      "blurb": "A thrilling series starter! When an heiress disappears, Special Agent Domini Walker is convinced it’s a straightforward case — the young woman vanished for a weekend with her boyfriend. But when one of their corpses turns up, Domini must hunt down the dark secrets of a powerful and unimaginably wealthy family.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442414/pro_pbid_4278970.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442414/pro_pbid_4278970.jpg",
-      "source_url": "https://www.bookbub.com/books/sound-of-a-furious-sky-by-h-n-wake",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/sound-of-a-furious-sky-by-h-n-wake"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -856,9 +946,9 @@
       "authors": "C. J. Box",
       "publisher": "$1.99 (was $7.99)",
       "category": "BookBub: Thrillers",
-      "description": "A 2025 #1 New York Times bestseller from a “must-read” author (Lee Child): While searching the wild Sierra Madre mountains for a missing man, game warden Joe Pickett crosses paths with an outlaw falconer… “When C. J. Box is at his best, there’s no writer alive today who can top him — and he’s brought his A game” ( The Real Book Spy ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A 2025 #1 New York Times bestseller from a “must-read” author (Lee Child): While searching the wild Sierra Madre mountains for a missing man, game warden Joe Pickett crosses paths with an outlaw falconer… “When C. J. Box is at his best, there’s no writer alive today who can top him — and he’s brought his A game” ( The Real Book Spy ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A 2025 #1 New York Times bestseller from a “must-read” author (Lee Child): While searching the wild Sierra Madre mountains for a missing man, game warden Joe Pickett crosses paths with an outlaw falconer… “When C. J. Box is at his best, there’s no writer alive today who can top him — and he’s brought his A game” ( The Real Book Spy ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A 2025 #1 New York Times bestseller from a “must-read” author (Lee Child): While searching the wild Sierra Madre mountains for a missing man, game warden Joe Pickett crosses paths with an outlaw falconer… “When C. J. Box is at his best, there’s no writer alive today who can top him — and he’s brought his A game” ( The Real Book Spy ).\n\nAvailable on: Amazon",
+      "summary": "A 2025 #1 New York Times bestseller from a “must-read” author (Lee Child): While searching the wild Sierra Madre mountains for a missing man, game warden Joe Pickett crosses paths with an outlaw falconer… “When C. J. Box is at his best, there’s no writer alive today who can top him — and he’s brought his A game” ( The Real Book Spy ).\n\nAvailable on: Amazon",
+      "blurb": "A 2025 #1 New York Times bestseller from a “must-read” author (Lee Child): While searching the wild Sierra Madre mountains for a missing man, game warden Joe Pickett crosses paths with an outlaw falconer… “When C. J. Box is at his best, there’s no writer alive today who can top him — and he’s brought his A game” ( The Real Book Spy ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -875,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,38 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Grid Zero",
-      "author": "Andrew Diamond",
-      "authors": "Andrew Diamond",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Thrillers",
-      "description": "The American East Coast emerges from an extended summertime blackout to learn thousands are dead and an elusive malware is wreaking havoc on nationwide power networks — leaving a federal investigator and a lone hacker to root out the conspiracy before another disaster strikes…\n\nAvailable on: Amazon",
-      "summary": "The American East Coast emerges from an extended summertime blackout to learn thousands are dead and an elusive malware is wreaking havoc on nationwide power networks — leaving a federal investigator and a lone hacker to root out the conspiracy before another disaster strikes…\n\nAvailable on: Amazon",
-      "blurb": "The American East Coast emerges from an extended summertime blackout to learn thousands are dead and an elusive malware is wreaking havoc on nationwide power networks — leaving a federal investigator and a lone hacker to root out the conspiracy before another disaster strikes…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659520/pro_pbid_6594361.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659520/pro_pbid_6594361.jpg",
-      "source_url": "https://www.bookbub.com/books/grid-zero-by-andrew-diamond",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/grid-zero-by-andrew-diamond"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1200,66 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-secret-life-of-ceecee-wilkes-by-diane-chamberlain"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Crocodile Bird",
-      "author": "Ruth Rendell",
-      "authors": "Ruth Rendell",
-      "publisher": "$0.99 (was $8.99)",
-      "category": "BookBub: Thrillers",
-      "description": "A New York Times bestseller from an Edgar Award–winning author: When the police come to question her mother, sheltered Liza runs away from home — and must face the truth of her mother’s murderous past… “Ruth Rendell is the best mystery writer in the English-speaking world” ( Time ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller from an Edgar Award–winning author: When the police come to question her mother, sheltered Liza runs away from home — and must face the truth of her mother’s murderous past… “Ruth Rendell is the best mystery writer in the English-speaking world” ( Time ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller from an Edgar Award–winning author: When the police come to question her mother, sheltered Liza runs away from home — and must face the truth of her mother’s murderous past… “Ruth Rendell is the best mystery writer in the English-speaking world” ( Time ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796140497/pro_pbid_137423.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796140497/pro_pbid_137423.jpg",
-      "source_url": "https://www.bookbub.com/books/the-crocodile-bird-by-ruth-rendell-2023-05-10",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-crocodile-bird-by-ruth-rendell-2023-05-10"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Fade",
-      "author": "Kyle Mills",
-      "authors": "Kyle Mills",
-      "publisher": "$0.99 (was $25.99)",
-      "category": "BookBub: Thrillers",
-      "description": "Recruited by a secret government agency, Navy SEAL veteran Fade will do anything to escape — even if he has to go through his former best friend. A #1 New York Times bestselling author delivers “a first-ballot certainty for the Thriller Hall of Fame” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Recruited by a secret government agency, Navy SEAL veteran Fade will do anything to escape — even if he has to go through his former best friend. A #1 New York Times bestselling author delivers “a first-ballot certainty for the Thriller Hall of Fame” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Recruited by a secret government agency, Navy SEAL veteran Fade will do anything to escape — even if he has to go through his former best friend. A #1 New York Times bestselling author delivers “a first-ballot certainty for the Thriller Hall of Fame” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796140372/pro_pbid_493722.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796140372/pro_pbid_493722.jpg",
-      "source_url": "https://www.bookbub.com/books/fade-by-kyle-mills",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fade-by-kyle-mills"
         }
       ],
       "sales": ""

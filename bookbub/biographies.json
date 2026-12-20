@@ -2,11 +2,41 @@
   "source": "BookBub Deals",
   "slug": "biographies",
   "category": "BookBub: Biographies & Memoirs",
-  "updated_at": "2026-12-19T14:49:26.946095+00:00",
+  "updated_at": "2026-12-20T14:57:50.539746+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Mozart’s Starling",
+      "author": "Lyanda Lynn Haupt",
+      "authors": "Lyanda Lynn Haupt",
+      "publisher": "$1.99 (was $9.57)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434584/pro_pbid_3595079.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434584/pro_pbid_3595079.jpg",
+      "source_url": "https://www.bookbub.com/books/mozart-s-starling-by-lyanda-lynn-haupt",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/mozart-s-starling-by-lyanda-lynn-haupt"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +65,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -346,9 +376,9 @@
       "authors": "Caroline Fraser",
       "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
+      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
+      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -365,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,68 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Invisible",
-      "author": "Stephen L. Carter",
-      "authors": "Stephen L. Carter",
-      "publisher": "$1.99 (was $10.92)",
-      "category": "BookBub: Biographies & Memoirs",
-      "description": "A “hidden gem of African American history” ( Publishers Weekly ): Eunice Carter was one of New York’s first Black prosecutors, credited with playing a critical role in bringing down notorious Charles “Lucky” Luciano. In this riveting read, her grandson — a New York Times bestselling author — shares her incredible story.\n\nAvailable on: Amazon",
-      "summary": "A “hidden gem of African American history” ( Publishers Weekly ): Eunice Carter was one of New York’s first Black prosecutors, credited with playing a critical role in bringing down notorious Charles “Lucky” Luciano. In this riveting read, her grandson — a New York Times bestselling author — shares her incredible story.\n\nAvailable on: Amazon",
-      "blurb": "A “hidden gem of African American history” ( Publishers Weekly ): Eunice Carter was one of New York’s first Black prosecutors, credited with playing a critical role in bringing down notorious Charles “Lucky” Luciano. In this riveting read, her grandson — a New York Times bestselling author — shares her incredible story.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796394361/pro_pbid_4125510.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796394361/pro_pbid_4125510.jpg",
-      "source_url": "https://www.bookbub.com/books/invisible-by-stephen-l-carter",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/invisible-by-stephen-l-carter"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 23,
       "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Let Me Tell You a Story",
-      "author": "Renata Calverley",
-      "authors": "Renata Calverley",
-      "publisher": "$1.99 (was $3.99)",
-      "category": "BookBub: Biographies & Memoirs",
-      "description": "As a young Jewish girl in World War II–era Poland, Renata survived by miracles of chance — from the nurse who risked everything to smuggle her out of the ghetto to the blond hair and blue eyes that allowed her to hide in plain sight. “Harrowing… An important contribution to the literature of the Holocaust” ( Booklist ).\n\nAvailable on: Barnes & Noble, Kobo",
-      "summary": "As a young Jewish girl in World War II–era Poland, Renata survived by miracles of chance — from the nurse who risked everything to smuggle her out of the ghetto to the blond hair and blue eyes that allowed her to hide in plain sight. “Harrowing… An important contribution to the literature of the Holocaust” ( Booklist ).\n\nAvailable on: Barnes & Noble, Kobo",
-      "blurb": "As a young Jewish girl in World War II–era Poland, Renata survived by miracles of chance — from the nurse who risked everything to smuggle her out of the ghetto to the blond hair and blue eyes that allowed her to hide in plain sight. “Harrowing… An important contribution to the literature of the Holocaust” ( Booklist ).\n\nAvailable on: Barnes & Noble, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796394283/pro_pbid_3858326.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796394283/pro_pbid_3858326.jpg",
-      "source_url": "https://www.bookbub.com/books/let-me-tell-you-a-story-by-renata-calverley",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/let-me-tell-you-a-story-by-renata-calverley"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,38 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Through the Darkness",
-      "author": "Charlie Bynar",
-      "authors": "Charlie Bynar",
-      "publisher": "Free! (was $14.99)",
-      "category": "BookBub: Biographies & Memoirs",
-      "description": "After the devastating loss of her teenage son, a grieving mother embarked on a heart-wrenching journey to communicate with her son from the beyond. “The end of this book had me in tears! I felt like I was experiencing it with Charlie; it was gripping” ( New York Times bestselling author Allison DuBois).\n\nAvailable on: Barnes & Noble, Kobo",
-      "summary": "After the devastating loss of her teenage son, a grieving mother embarked on a heart-wrenching journey to communicate with her son from the beyond. “The end of this book had me in tears! I felt like I was experiencing it with Charlie; it was gripping” ( New York Times bestselling author Allison DuBois).\n\nAvailable on: Barnes & Noble, Kobo",
-      "blurb": "After the devastating loss of her teenage son, a grieving mother embarked on a heart-wrenching journey to communicate with her son from the beyond. “The end of this book had me in tears! I felt like I was experiencing it with Charlie; it was gripping” ( New York Times bestselling author Allison DuBois).\n\nAvailable on: Barnes & Noble, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795196179/pro_pbid_7316009.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795196179/pro_pbid_7316009.jpg",
-      "source_url": "https://www.bookbub.com/books/through-the-darkness-by-charlie-bynar-2026-11-20",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/through-the-darkness-by-charlie-bynar-2026-11-20"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

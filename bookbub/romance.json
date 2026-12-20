@@ -2,11 +2,251 @@
   "source": "BookBub Deals",
   "slug": "romance",
   "category": "BookBub: Contemporary Romance",
-  "updated_at": "2026-12-19T14:49:26.946095+00:00",
+  "updated_at": "2026-12-20T14:57:50.539746+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "For Richer for Poorer",
+      "author": "Danielle Steel",
+      "authors": "Danielle Steel",
+      "publisher": "$2.99 (was $11.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "This #1 New York Times bestseller is “the world’s most popular author” ( Booklist ) in top form! As her family gathers on the Hamptons coast for her daughter’s wedding, matriarch and successful self-made designer Eugenia Ward finds her life changed by a chance encounter with businessman Patrick Hughes…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "This #1 New York Times bestseller is “the world’s most popular author” ( Booklist ) in top form! As her family gathers on the Hamptons coast for her daughter’s wedding, matriarch and successful self-made designer Eugenia Ward finds her life changed by a chance encounter with businessman Patrick Hughes…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "This #1 New York Times bestseller is “the world’s most popular author” ( Booklist ) in top form! As her family gathers on the Hamptons coast for her daughter’s wedding, matriarch and successful self-made designer Eugenia Ward finds her life changed by a chance encounter with businessman Patrick Hughes…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434277/pro_pbid_6383647.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434277/pro_pbid_6383647.jpg",
+      "source_url": "https://www.bookbub.com/books/for-richer-for-poorer-by-danielle-steel",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/for-richer-for-poorer-by-danielle-steel"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Christmas Inn",
+      "author": "Pamela Kelley",
+      "authors": "Pamela Kelley",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "While helping at her mother’s inn on Cape Cod during the holidays, Riley reconnects with Aidan, her widowed high school sweetheart — who’s now a gorgeous single dad. “Like a hot cup of cinnamon tea on a cold winter’s day… The perfect heartwarming story for the holiday season” ( New York Times bestselling author Carolyn Brown).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "While helping at her mother’s inn on Cape Cod during the holidays, Riley reconnects with Aidan, her widowed high school sweetheart — who’s now a gorgeous single dad. “Like a hot cup of cinnamon tea on a cold winter’s day… The perfect heartwarming story for the holiday season” ( New York Times bestselling author Carolyn Brown).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "While helping at her mother’s inn on Cape Cod during the holidays, Riley reconnects with Aidan, her widowed high school sweetheart — who’s now a gorgeous single dad. “Like a hot cup of cinnamon tea on a cold winter’s day… The perfect heartwarming story for the holiday season” ( New York Times bestselling author Carolyn Brown).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792431387/pro_pbid_5907693.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792431387/pro_pbid_5907693.jpg",
+      "source_url": "https://www.bookbub.com/books/the-christmas-inn-by-pamela-kelley",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-christmas-inn-by-pamela-kelley"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Firelight",
+      "author": "Kristen Callihan",
+      "authors": "Kristen Callihan",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "“Phenomenal! Sword fights, magic… and a true love that’s hot enough to burn the pages” ( New York Times bestselling author Courtney Milan): After her barely controlled powers decimate her family’s fortune, Miranda is forced to marry a nefarious nobleman who hides his face behind a mask. “Compulsively readable” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Phenomenal! Sword fights, magic… and a true love that’s hot enough to burn the pages” ( New York Times bestselling author Courtney Milan): After her barely controlled powers decimate her family’s fortune, Miranda is forced to marry a nefarious nobleman who hides his face behind a mask. “Compulsively readable” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Phenomenal! Sword fights, magic… and a true love that’s hot enough to burn the pages” ( New York Times bestselling author Courtney Milan): After her barely controlled powers decimate her family’s fortune, Miranda is forced to marry a nefarious nobleman who hides his face behind a mask. “Compulsively readable” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796858193/pro_pbid_1624.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796858193/pro_pbid_1624.jpg",
+      "source_url": "https://www.bookbub.com/books/firelight-by-kristen-callihan",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/firelight-by-kristen-callihan"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Christmas Wishes at the Chocolate Shop",
+      "author": "Jessica Redland",
+      "authors": "Jessica Redland",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "Charlee moves to idyllic Whitsborough Bay to open the chocolate shop of her dreams, racing to have it ready by Christmas. When disaster strikes, plumber Matt swoops in to save the day — and Charlee can’t help but want him to stick around even longer… An uplifting holiday romance with over 4,200 five-star ratings on Amazon.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Charlee moves to idyllic Whitsborough Bay to open the chocolate shop of her dreams, racing to have it ready by Christmas. When disaster strikes, plumber Matt swoops in to save the day — and Charlee can’t help but want him to stick around even longer… An uplifting holiday romance with over 4,200 five-star ratings on Amazon.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Charlee moves to idyllic Whitsborough Bay to open the chocolate shop of her dreams, racing to have it ready by Christmas. When disaster strikes, plumber Matt swoops in to save the day — and Charlee can’t help but want him to stick around even longer… An uplifting holiday romance with over 4,200 five-star ratings on Amazon.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797350640/pro_pbid_4855771.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797350640/pro_pbid_4855771.jpg",
+      "source_url": "https://www.bookbub.com/books/christmas-wishes-at-the-chocolate-shop-by-jessica-redland",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/christmas-wishes-at-the-chocolate-shop-by-jessica-redland"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Ryan’s Place",
+      "author": "Sherryl Woods",
+      "authors": "Sherryl Woods",
+      "publisher": "$0.99 (was $5.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "Long estranged from his family, Ryan spends the holidays running his pub. Feisty Maggie, who storms in on the eve of Thanksgiving, is like a breath of fresh air — one that won’t put up with his sulking. And soon, he starts to wonder if he might finally be ready to open his heart… From a #1 New York Times bestselling author!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "Long estranged from his family, Ryan spends the holidays running his pub. Feisty Maggie, who storms in on the eve of Thanksgiving, is like a breath of fresh air — one that won’t put up with his sulking. And soon, he starts to wonder if he might finally be ready to open his heart… From a #1 New York Times bestselling author!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "Long estranged from his family, Ryan spends the holidays running his pub. Feisty Maggie, who storms in on the eve of Thanksgiving, is like a breath of fresh air — one that won’t put up with his sulking. And soon, he starts to wonder if he might finally be ready to open his heart… From a #1 New York Times bestselling author!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796858092/pro_pbid_4519264.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796858092/pro_pbid_4519264.jpg",
+      "source_url": "https://www.bookbub.com/books/ryan-s-place-by-sherryl-woods",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/ryan-s-place-by-sherryl-woods"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Christmas Cruise",
+      "author": "Barbara Lohr",
+      "authors": "Barbara Lohr",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "Jilted fiancée Hadley escapes her heartbreak by joining her aunt for a Christmas cruise on the Danube River — and Aunt Ethel has matchmaking on her mind! Hadley finds a connection with gorgeous widower Jurgen and his young daughter, but Jurgen has a secret: He’s a crown prince… An enchanting holiday romance.\n\nAvailable on: Amazon",
+      "summary": "Jilted fiancée Hadley escapes her heartbreak by joining her aunt for a Christmas cruise on the Danube River — and Aunt Ethel has matchmaking on her mind! Hadley finds a connection with gorgeous widower Jurgen and his young daughter, but Jurgen has a secret: He’s a crown prince… An enchanting holiday romance.\n\nAvailable on: Amazon",
+      "blurb": "Jilted fiancée Hadley escapes her heartbreak by joining her aunt for a Christmas cruise on the Danube River — and Aunt Ethel has matchmaking on her mind! Hadley finds a connection with gorgeous widower Jurgen and his young daughter, but Jurgen has a secret: He’s a crown prince… An enchanting holiday romance.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796573000/pro_pbid_4967161.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796573000/pro_pbid_4967161.jpg",
+      "source_url": "https://www.bookbub.com/books/the-christmas-cruise-by-barbara-lohr",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-christmas-cruise-by-barbara-lohr"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "A Very Grumpy Lumberjack Christmas",
+      "author": "Gwyn McNamee",
+      "authors": "Gwyn McNamee",
+      "publisher": "$0.99 (was $5.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "Noel is happy to be home in Wisconsin for the holidays — except she can’t seem to avoid her grumpy ex Luke, who hates Christmas and wears a perpetual scowl. But when a blizzard forces them back together, the closeness proves the spark between them is still there! From a USA Today bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Noel is happy to be home in Wisconsin for the holidays — except she can’t seem to avoid her grumpy ex Luke, who hates Christmas and wears a perpetual scowl. But when a blizzard forces them back together, the closeness proves the spark between them is still there! From a USA Today bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Noel is happy to be home in Wisconsin for the holidays — except she can’t seem to avoid her grumpy ex Luke, who hates Christmas and wears a perpetual scowl. But when a blizzard forces them back together, the closeness proves the spark between them is still there! From a USA Today bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1750932168/pro_pbid_6362749.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1750932168/pro_pbid_6362749.jpg",
+      "source_url": "https://www.bookbub.com/books/a-very-grumpy-lumberjack-christmas-by-gwyn-mcnamee",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/a-very-grumpy-lumberjack-christmas-by-gwyn-mcnamee"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Never My Love",
+      "author": "Kathryn Shay",
+      "authors": "Kathryn Shay",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "From a New York Times bestselling author: Ambitious Annalise intends to follow her father into politics… but when she meets hardworking Luke, their initial animosity gives way to unexpected passion. Will falling in love derail her plans?\n\nAvailable on: Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author: Ambitious Annalise intends to follow her father into politics… but when she meets hardworking Luke, their initial animosity gives way to unexpected passion. Will falling in love derail her plans?\n\nAvailable on: Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author: Ambitious Annalise intends to follow her father into politics… but when she meets hardworking Luke, their initial animosity gives way to unexpected passion. Will falling in love derail her plans?\n\nAvailable on: Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1767902114/pro_pbid_4995925.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1767902114/pro_pbid_4995925.jpg",
+      "source_url": "https://www.bookbub.com/books/never-my-love-by-kathryn-shay",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/never-my-love-by-kathryn-shay"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,188 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Shots You Take",
-      "author": "Rachel Reid",
-      "authors": "Rachel Reid",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "An unputdownable romance from the author of Heated Rivalry : Former hockey star Riley is grieving the loss of his dad when Adam — the man who broke his heart 10 years ago — arrives in Avery River, Nova Scotia, with big plans to win him back. Can Riley open his heart to give Adam a second chance?\n\nAvailable on: Amazon",
-      "summary": "An unputdownable romance from the author of Heated Rivalry : Former hockey star Riley is grieving the loss of his dad when Adam — the man who broke his heart 10 years ago — arrives in Avery River, Nova Scotia, with big plans to win him back. Can Riley open his heart to give Adam a second chance?\n\nAvailable on: Amazon",
-      "blurb": "An unputdownable romance from the author of Heated Rivalry : Former hockey star Riley is grieving the loss of his dad when Adam — the man who broke his heart 10 years ago — arrives in Avery River, Nova Scotia, with big plans to win him back. Can Riley open his heart to give Adam a second chance?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612294/pro_pbid_5995375.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612294/pro_pbid_5995375.jpg",
-      "source_url": "https://www.bookbub.com/books/the-shots-you-take-by-rachel-reid",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-shots-you-take-by-rachel-reid"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Christmas Single Bells",
-      "author": "Michelle Dayton",
-      "authors": "Michelle Dayton",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "Determined to save her struggling small town and win her longtime crush’s heart, Jane Zielinski sets out to make her own Christmas-themed reality TV dating series — but when her former best friend arrives with handsome Nate Wright in tow, Single Bells takes an unexpected turn! A hilarious holiday rom-com.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Determined to save her struggling small town and win her longtime crush’s heart, Jane Zielinski sets out to make her own Christmas-themed reality TV dating series — but when her former best friend arrives with handsome Nate Wright in tow, Single Bells takes an unexpected turn! A hilarious holiday rom-com.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Determined to save her struggling small town and win her longtime crush’s heart, Jane Zielinski sets out to make her own Christmas-themed reality TV dating series — but when her former best friend arrives with handsome Nate Wright in tow, Single Bells takes an unexpected turn! A hilarious holiday rom-com.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604821/pro_pbid_5095161.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604821/pro_pbid_5095161.jpg",
-      "source_url": "https://www.bookbub.com/books/christmas-single-bells-by-michelle-dayton",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/christmas-single-bells-by-michelle-dayton"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Not Quite Perfect",
-      "author": "Gretchen Galway",
-      "authors": "Gretchen Galway",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "April’s never in one place for too long, while Zack has kept his nose to the grindstone for years. When the total opposites meet, they both realize they’re ready for something different! “Every time I read a Gretchen Galway romantic comedy I know I’m in for hours of laughs, love, and charm” ( New York Times bestselling author Julia Kent).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "April’s never in one place for too long, while Zack has kept his nose to the grindstone for years. When the total opposites meet, they both realize they’re ready for something different! “Every time I read a Gretchen Galway romantic comedy I know I’m in for hours of laughs, love, and charm” ( New York Times bestselling author Julia Kent).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "April’s never in one place for too long, while Zack has kept his nose to the grindstone for years. When the total opposites meet, they both realize they’re ready for something different! “Every time I read a Gretchen Galway romantic comedy I know I’m in for hours of laughs, love, and charm” ( New York Times bestselling author Julia Kent).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1732579326/pro_pbid_1075959.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1732579326/pro_pbid_1075959.jpg",
-      "source_url": "https://www.bookbub.com/books/not-quite-perfect-by-gretchen-galway",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/not-quite-perfect-by-gretchen-galway"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "My Lucky Night",
-      "author": "Olivia Spring",
-      "authors": "Olivia Spring",
-      "publisher": "$0.99 (was $3.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "A “delightful holiday rom-com” ( New York Times bestselling author Lucy Score): Cassie has never loved Christmas, and this year is no different — especially when her boss demands she shop for him. But things are looking up after a chance meeting with Frenchman Nicolas, who agrees to help her in exchange for something in return…\n\nAvailable on: Amazon",
-      "summary": "A “delightful holiday rom-com” ( New York Times bestselling author Lucy Score): Cassie has never loved Christmas, and this year is no different — especially when her boss demands she shop for him. But things are looking up after a chance meeting with Frenchman Nicolas, who agrees to help her in exchange for something in return…\n\nAvailable on: Amazon",
-      "blurb": "A “delightful holiday rom-com” ( New York Times bestselling author Lucy Score): Cassie has never loved Christmas, and this year is no different — especially when her boss demands she shop for him. But things are looking up after a chance meeting with Frenchman Nicolas, who agrees to help her in exchange for something in return…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794252293/pro_pbid_4953236.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794252293/pro_pbid_4953236.jpg",
-      "source_url": "https://www.bookbub.com/books/my-lucky-night-by-olivia-spring",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/my-lucky-night-by-olivia-spring"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Southern Comforts",
-      "author": "Nan Dixon",
-      "authors": "Nan Dixon",
-      "publisher": "Free! (was $5.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "Aspiring restauranteur Abby honors her family’s wishes while running their bed-and-breakfast in a genteel old manor in Savannah, Georgia. When sparks fly between her and handsome billionaire Grayson, she knows better than to get involved with a guest — but he might just be worth breaking every rule! A swoon-worthy brand-new release.\n\nAvailable on: Amazon",
-      "summary": "Aspiring restauranteur Abby honors her family’s wishes while running their bed-and-breakfast in a genteel old manor in Savannah, Georgia. When sparks fly between her and handsome billionaire Grayson, she knows better than to get involved with a guest — but he might just be worth breaking every rule! A swoon-worthy brand-new release.\n\nAvailable on: Amazon",
-      "blurb": "Aspiring restauranteur Abby honors her family’s wishes while running their bed-and-breakfast in a genteel old manor in Savannah, Georgia. When sparks fly between her and handsome billionaire Grayson, she knows better than to get involved with a guest — but he might just be worth breaking every rule! A swoon-worthy brand-new release.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597294/pro_pbid_7340721.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597294/pro_pbid_7340721.jpg",
-      "source_url": "https://www.bookbub.com/books/southern-comforts-by-nan-dixon-2026-12-18",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/southern-comforts-by-nan-dixon-2026-12-18"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Tanner",
-      "author": "Samantha Skye",
-      "authors": "Samantha Skye",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "After losing her job and fiancé, Victoria finds herself at the run-down farmhouse she’s inherited from an estranged aunt. Fixing it up will be the perfect fresh start — if she can tolerate her grumpy billionaire neighbor… This age-gap romance kick-starts a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "After losing her job and fiancé, Victoria finds herself at the run-down farmhouse she’s inherited from an estranged aunt. Fixing it up will be the perfect fresh start — if she can tolerate her grumpy billionaire neighbor… This age-gap romance kick-starts a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "After losing her job and fiancé, Victoria finds herself at the run-down farmhouse she’s inherited from an estranged aunt. Fixing it up will be the perfect fresh start — if she can tolerate her grumpy billionaire neighbor… This age-gap romance kick-starts a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779365787/pro_pbid_6197130.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779365787/pro_pbid_6197130.jpg",
-      "source_url": "https://www.bookbub.com/books/tanner-by-samantha-skye",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/tanner-by-samantha-skye"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,158 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Not Quite Perfect",
+      "author": "Gretchen Galway",
+      "authors": "Gretchen Galway",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "April’s never in one place for too long, while Zack has kept his nose to the grindstone for years. When the total opposites meet, they both realize they’re ready for something different! “Every time I read a Gretchen Galway romantic comedy I know I’m in for hours of laughs, love, and charm” ( New York Times bestselling author Julia Kent).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "April’s never in one place for too long, while Zack has kept his nose to the grindstone for years. When the total opposites meet, they both realize they’re ready for something different! “Every time I read a Gretchen Galway romantic comedy I know I’m in for hours of laughs, love, and charm” ( New York Times bestselling author Julia Kent).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "April’s never in one place for too long, while Zack has kept his nose to the grindstone for years. When the total opposites meet, they both realize they’re ready for something different! “Every time I read a Gretchen Galway romantic comedy I know I’m in for hours of laughs, love, and charm” ( New York Times bestselling author Julia Kent).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1732579326/pro_pbid_1075959.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1732579326/pro_pbid_1075959.jpg",
+      "source_url": "https://www.bookbub.com/books/not-quite-perfect-by-gretchen-galway",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/not-quite-perfect-by-gretchen-galway"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 14,
+      "rank_str": "14",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Tanner",
+      "author": "Samantha Skye",
+      "authors": "Samantha Skye",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "After losing her job and fiancé, Victoria finds herself at the run-down farmhouse she’s inherited from an estranged aunt. Fixing it up will be the perfect fresh start — if she can tolerate her grumpy billionaire neighbor… This age-gap romance kick-starts a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "After losing her job and fiancé, Victoria finds herself at the run-down farmhouse she’s inherited from an estranged aunt. Fixing it up will be the perfect fresh start — if she can tolerate her grumpy billionaire neighbor… This age-gap romance kick-starts a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "After losing her job and fiancé, Victoria finds herself at the run-down farmhouse she’s inherited from an estranged aunt. Fixing it up will be the perfect fresh start — if she can tolerate her grumpy billionaire neighbor… This age-gap romance kick-starts a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779365787/pro_pbid_6197130.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779365787/pro_pbid_6197130.jpg",
+      "source_url": "https://www.bookbub.com/books/tanner-by-samantha-skye",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/tanner-by-samantha-skye"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 15,
+      "rank_str": "15",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Christmas Single Bells",
+      "author": "Michelle Dayton",
+      "authors": "Michelle Dayton",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "Determined to save her struggling small town and win her longtime crush’s heart, Jane Zielinski sets out to make her own Christmas-themed reality TV dating series — but when her former best friend arrives with handsome Nate Wright in tow, Single Bells takes an unexpected turn! A hilarious holiday rom-com.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Determined to save her struggling small town and win her longtime crush’s heart, Jane Zielinski sets out to make her own Christmas-themed reality TV dating series — but when her former best friend arrives with handsome Nate Wright in tow, Single Bells takes an unexpected turn! A hilarious holiday rom-com.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Determined to save her struggling small town and win her longtime crush’s heart, Jane Zielinski sets out to make her own Christmas-themed reality TV dating series — but when her former best friend arrives with handsome Nate Wright in tow, Single Bells takes an unexpected turn! A hilarious holiday rom-com.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604821/pro_pbid_5095161.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604821/pro_pbid_5095161.jpg",
+      "source_url": "https://www.bookbub.com/books/christmas-single-bells-by-michelle-dayton",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/christmas-single-bells-by-michelle-dayton"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "My Lucky Night",
+      "author": "Olivia Spring",
+      "authors": "Olivia Spring",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "A “delightful holiday rom-com” ( New York Times bestselling author Lucy Score): Cassie has never loved Christmas, and this year is no different — especially when her boss demands she shop for him. But things are looking up after a chance meeting with Frenchman Nicolas, who agrees to help her in exchange for something in return…\n\nAvailable on: Amazon",
+      "summary": "A “delightful holiday rom-com” ( New York Times bestselling author Lucy Score): Cassie has never loved Christmas, and this year is no different — especially when her boss demands she shop for him. But things are looking up after a chance meeting with Frenchman Nicolas, who agrees to help her in exchange for something in return…\n\nAvailable on: Amazon",
+      "blurb": "A “delightful holiday rom-com” ( New York Times bestselling author Lucy Score): Cassie has never loved Christmas, and this year is no different — especially when her boss demands she shop for him. But things are looking up after a chance meeting with Frenchman Nicolas, who agrees to help her in exchange for something in return…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794252293/pro_pbid_4953236.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794252293/pro_pbid_4953236.jpg",
+      "source_url": "https://www.bookbub.com/books/my-lucky-night-by-olivia-spring",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/my-lucky-night-by-olivia-spring"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 17,
+      "rank_str": "17",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Southern Comforts",
+      "author": "Nan Dixon",
+      "authors": "Nan Dixon",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "Aspiring restauranteur Abby honors her family’s wishes while running their bed-and-breakfast in a genteel old manor in Savannah, Georgia. When sparks fly between her and handsome billionaire Grayson, she knows better than to get involved with a guest — but he might just be worth breaking every rule! A swoon-worthy brand-new release.\n\nAvailable on: Amazon",
+      "summary": "Aspiring restauranteur Abby honors her family’s wishes while running their bed-and-breakfast in a genteel old manor in Savannah, Georgia. When sparks fly between her and handsome billionaire Grayson, she knows better than to get involved with a guest — but he might just be worth breaking every rule! A swoon-worthy brand-new release.\n\nAvailable on: Amazon",
+      "blurb": "Aspiring restauranteur Abby honors her family’s wishes while running their bed-and-breakfast in a genteel old manor in Savannah, Georgia. When sparks fly between her and handsome billionaire Grayson, she knows better than to get involved with a guest — but he might just be worth breaking every rule! A swoon-worthy brand-new release.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597294/pro_pbid_7340721.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597294/pro_pbid_7340721.jpg",
+      "source_url": "https://www.bookbub.com/books/southern-comforts-by-nan-dixon-2026-12-18",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/southern-comforts-by-nan-dixon-2026-12-18"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,38 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Vixen and Her Best Friend",
-      "author": "Serenity Woods",
-      "authors": "Serenity Woods",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "A charming holiday romance from a USA Today bestselling author: In this contemporary romance series starter, Mitch Sullivan returns to Evermore Island to sell his family’s bookshop — where he reunites with Vix Winter, the woman he’s secretly loved for six years. Single mom Vix is drawn to Mitch, but can she risk her heart again for a chance at happiness?\n\nAvailable on: Amazon",
-      "summary": "A charming holiday romance from a USA Today bestselling author: In this contemporary romance series starter, Mitch Sullivan returns to Evermore Island to sell his family’s bookshop — where he reunites with Vix Winter, the woman he’s secretly loved for six years. Single mom Vix is drawn to Mitch, but can she risk her heart again for a chance at happiness?\n\nAvailable on: Amazon",
-      "blurb": "A charming holiday romance from a USA Today bestselling author: In this contemporary romance series starter, Mitch Sullivan returns to Evermore Island to sell his family’s bookshop — where he reunites with Vix Winter, the woman he’s secretly loved for six years. Single mom Vix is drawn to Mitch, but can she risk her heart again for a chance at happiness?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791576473/pro_pbid_7303052.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791576473/pro_pbid_7303052.jpg",
-      "source_url": "https://www.bookbub.com/books/vixen-and-her-best-friend-by-serenity-woods",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/vixen-and-her-best-friend-by-serenity-woods"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,38 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Return to Santa",
-      "author": "Ivy Sinclair",
-      "authors": "Ivy Sinclair",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "A sweet and festive brand-new release! Mitch is only in his hometown of Evergreen Hills for the holiday season. But a growing connection with his best friend’s beautiful younger sister, Brooke, might just convince him to stay…\n\nAvailable on: Amazon",
-      "summary": "A sweet and festive brand-new release! Mitch is only in his hometown of Evergreen Hills for the holiday season. But a growing connection with his best friend’s beautiful younger sister, Brooke, might just convince him to stay…\n\nAvailable on: Amazon",
-      "blurb": "A sweet and festive brand-new release! Mitch is only in his hometown of Evergreen Hills for the holiday season. But a growing connection with his best friend’s beautiful younger sister, Brooke, might just convince him to stay…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442396/pro_pbid_7377025.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797442396/pro_pbid_7377025.jpg",
-      "source_url": "https://www.bookbub.com/books/return-to-santa-by-ivy-sinclair",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/return-to-santa-by-ivy-sinclair"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,38 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "On Dancer",
-      "author": "Annabeth Albert",
-      "authors": "Annabeth Albert",
-      "publisher": "$0.99 (was $6.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "When Rudy helps stage his hometown’s production of The Nutcracker , he reconnects with Alexander — the world-famous ballet dancer he’s had a crush on since he was 15. As late-night gaming sessions turn into something unexpected, the two men must decide whether their newfound romance can last beyond the magic of the holiday season.\n\nAvailable on: Amazon",
-      "summary": "When Rudy helps stage his hometown’s production of The Nutcracker , he reconnects with Alexander — the world-famous ballet dancer he’s had a crush on since he was 15. As late-night gaming sessions turn into something unexpected, the two men must decide whether their newfound romance can last beyond the magic of the holiday season.\n\nAvailable on: Amazon",
-      "blurb": "When Rudy helps stage his hometown’s production of The Nutcracker , he reconnects with Alexander — the world-famous ballet dancer he’s had a crush on since he was 15. As late-night gaming sessions turn into something unexpected, the two men must decide whether their newfound romance can last beyond the magic of the holiday season.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793654206/pro_pbid_6708194.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793654206/pro_pbid_6708194.jpg",
-      "source_url": "https://www.bookbub.com/books/on-dancer-by-annabeth-albert",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/on-dancer-by-annabeth-albert"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -826,9 +946,9 @@
       "authors": "Kristina Forest",
       "publisher": "$1.99 (was $10.99)",
       "category": "BookBub: Contemporary Romance",
-      "description": "A 2026 release and USA Today bestseller that’s “warm, romantic, and packed with heart” (Christina Lauren): Noelle is desperate for a summer job to pay for college, and Jeremiah needs to bring a girlfriend home for a weekend with his family. A fake relationship will solve both their problems — but what happens when real feelings get in the way?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A 2026 release and USA Today bestseller that’s “warm, romantic, and packed with heart” (Christina Lauren): Noelle is desperate for a summer job to pay for college, and Jeremiah needs to bring a girlfriend home for a weekend with his family. A fake relationship will solve both their problems — but what happens when real feelings get in the way?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A 2026 release and USA Today bestseller that’s “warm, romantic, and packed with heart” (Christina Lauren): Noelle is desperate for a summer job to pay for college, and Jeremiah needs to bring a girlfriend home for a weekend with his family. A fake relationship will solve both their problems — but what happens when real feelings get in the way?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A 2026 release and USA Today bestseller that’s “warm, romantic, and packed with heart” (Christina Lauren): Noelle is desperate for a summer job to pay for college, and Jeremiah needs to bring a girlfriend home for a weekend with his family. A fake relationship will solve both their problems — but what happens when real feelings get in the way?\n\nAvailable on: Amazon",
+      "summary": "A 2026 release and USA Today bestseller that’s “warm, romantic, and packed with heart” (Christina Lauren): Noelle is desperate for a summer job to pay for college, and Jeremiah needs to bring a girlfriend home for a weekend with his family. A fake relationship will solve both their problems — but what happens when real feelings get in the way?\n\nAvailable on: Amazon",
+      "blurb": "A 2026 release and USA Today bestseller that’s “warm, romantic, and packed with heart” (Christina Lauren): Noelle is desperate for a summer job to pay for college, and Jeremiah needs to bring a girlfriend home for a weekend with his family. A fake relationship will solve both their problems — but what happens when real feelings get in the way?\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -845,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,68 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Chase Me If You Can",
-      "author": "Heather Frances",
-      "authors": "Heather Frances",
-      "publisher": "$1.99 (was $10.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "“The scorching… romance of my dreams” (B.K. Borison): Wedding photographer Sloane Michaels spends six weeks every spring chasing tornadoes as a landscape photographer. This year, a prestigious magazine is running a cover photo contest she’s determined to win — and her stiffest competition is infuriating Wes Talbot…\n\nAvailable on: Amazon",
-      "summary": "“The scorching… romance of my dreams” (B.K. Borison): Wedding photographer Sloane Michaels spends six weeks every spring chasing tornadoes as a landscape photographer. This year, a prestigious magazine is running a cover photo contest she’s determined to win — and her stiffest competition is infuriating Wes Talbot…\n\nAvailable on: Amazon",
-      "blurb": "“The scorching… romance of my dreams” (B.K. Borison): Wedding photographer Sloane Michaels spends six weeks every spring chasing tornadoes as a landscape photographer. This year, a prestigious magazine is running a cover photo contest she’s determined to win — and her stiffest competition is infuriating Wes Talbot…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796419089/pro_pbid_6779602.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796419089/pro_pbid_6779602.jpg",
-      "source_url": "https://www.bookbub.com/books/chase-me-if-you-can-by-heather-frances",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/chase-me-if-you-can-by-heather-frances"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 32,
-      "rank_str": "32",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Open Era",
-      "author": "Edward Schmit",
-      "authors": "Edward Schmit",
-      "publisher": "$2.99 (was $10.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "“This is what sports romance dreams are made of” ( Sunday Times bestselling author B.K. Borison). Professional tennis player Austin falls for Diego, his infuriatingly handsome rival, in this slow-burn sports romance perfect for fans of Heated Rivalry !\n\nAvailable on: Amazon",
-      "summary": "“This is what sports romance dreams are made of” ( Sunday Times bestselling author B.K. Borison). Professional tennis player Austin falls for Diego, his infuriatingly handsome rival, in this slow-burn sports romance perfect for fans of Heated Rivalry !\n\nAvailable on: Amazon",
-      "blurb": "“This is what sports romance dreams are made of” ( Sunday Times bestselling author B.K. Borison). Professional tennis player Austin falls for Diego, his infuriatingly handsome rival, in this slow-burn sports romance perfect for fans of Heated Rivalry !\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795614491/pro_pbid_6755181.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795614491/pro_pbid_6755181.jpg",
-      "source_url": "https://www.bookbub.com/books/the-open-era-by-edward-schmit",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-open-era-by-edward-schmit"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,38 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Maverick’s Holiday Surprise",
-      "author": "Karen Rose Smith",
-      "authors": "Karen Rose Smith",
-      "publisher": "$0.99 (was $8.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "From a USA Today bestselling author: Bella returns to her hometown of Rust Creek to help her brother and manage a day care program — but her life turns upside down when she meets the center’s charming billionaire cowboy owner, Hudson. Can he convince her to open her heart to love this Christmas?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a USA Today bestselling author: Bella returns to her hometown of Rust Creek to help her brother and manage a day care program — but her life turns upside down when she meets the center’s charming billionaire cowboy owner, Hudson. Can he convince her to open her heart to love this Christmas?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a USA Today bestselling author: Bella returns to her hometown of Rust Creek to help her brother and manage a day care program — but her life turns upside down when she meets the center’s charming billionaire cowboy owner, Hudson. Can he convince her to open her heart to love this Christmas?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796312293/pro_pbid_3058810.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796312293/pro_pbid_3058810.jpg",
-      "source_url": "https://www.bookbub.com/books/the-maverick-s-holiday-surprise-by-karen-rose-smith",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-maverick-s-holiday-surprise-by-karen-rose-smith"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1175,38 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 40,
+      "rank_str": "40",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Maverick’s Holiday Surprise",
+      "author": "Karen Rose Smith",
+      "authors": "Karen Rose Smith",
+      "publisher": "$0.99 (was $8.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "From a USA Today bestselling author: Bella returns to her hometown of Rust Creek to help her brother and manage a day care program — but her life turns upside down when she meets the center’s charming billionaire cowboy owner, Hudson. Can he convince her to open her heart to love this Christmas?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a USA Today bestselling author: Bella returns to her hometown of Rust Creek to help her brother and manage a day care program — but her life turns upside down when she meets the center’s charming billionaire cowboy owner, Hudson. Can he convince her to open her heart to love this Christmas?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a USA Today bestselling author: Bella returns to her hometown of Rust Creek to help her brother and manage a day care program — but her life turns upside down when she meets the center’s charming billionaire cowboy owner, Hudson. Can he convince her to open her heart to love this Christmas?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796312293/pro_pbid_3058810.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796312293/pro_pbid_3058810.jpg",
+      "source_url": "https://www.bookbub.com/books/the-maverick-s-holiday-surprise-by-karen-rose-smith",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-maverick-s-holiday-surprise-by-karen-rose-smith"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1200,66 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/passion-on-park-avenue-by-lauren-layne-2019-03-20"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Bramble House Christmas",
-      "author": "C. J. Carmichael",
-      "authors": "C. J. Carmichael",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "Finn Knightly’s late father left a small fortune to nurse Willa Fairchild, and Finn’s determined to find out why. As they spend time together, he begins to realize she’s not a scammer — but she might be a Christmas miracle… From an author whose “dialogue sparkles” ( RT Book Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Finn Knightly’s late father left a small fortune to nurse Willa Fairchild, and Finn’s determined to find out why. As they spend time together, he begins to realize she’s not a scammer — but she might be a Christmas miracle… From an author whose “dialogue sparkles” ( RT Book Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Finn Knightly’s late father left a small fortune to nurse Willa Fairchild, and Finn’s determined to find out why. As they spend time together, he begins to realize she’s not a scammer — but she might be a Christmas miracle… From an author whose “dialogue sparkles” ( RT Book Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1732579335/pro_pbid_3574851.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1732579335/pro_pbid_3574851.jpg",
-      "source_url": "https://www.bookbub.com/books/a-bramble-house-christmas-by-c-j-carmichael",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-bramble-house-christmas-by-c-j-carmichael"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Mistletoe and Holly",
-      "author": "Janet Dailey",
-      "authors": "Janet Dailey",
-      "publisher": "$1.99 (was $6.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "With painful memories of holidays in past years, Leslie is content to spend a quiet Christmas in Vermont — where she meets gorgeous single dad Tagg, her new neighbor… A heartwarming holiday romance from a New York Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "With painful memories of holidays in past years, Leslie is content to spend a quiet Christmas in Vermont — where she meets gorgeous single dad Tagg, her new neighbor… A heartwarming holiday romance from a New York Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "With painful memories of holidays in past years, Leslie is content to spend a quiet Christmas in Vermont — where she meets gorgeous single dad Tagg, her new neighbor… A heartwarming holiday romance from a New York Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086153/pro_pbid_446465.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086153/pro_pbid_446465.jpg",
-      "source_url": "https://www.bookbub.com/books/mistletoe-and-holly-by-janet-dailey",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/mistletoe-and-holly-by-janet-dailey"
         }
       ],
       "sales": ""
