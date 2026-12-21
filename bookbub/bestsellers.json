@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "bestsellers",
   "category": "BookBub: Bestsellers",
-  "updated_at": "2026-12-20T14:57:50.539746+00:00",
+  "updated_at": "2026-12-21T18:22:55.630239+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "For Richer for Poorer",
-      "author": "Danielle Steel",
-      "authors": "Danielle Steel",
-      "publisher": "$2.99 (was $11.99)",
+      "title": "No Better Friend",
+      "author": "Robert Weintraub",
+      "authors": "Robert Weintraub",
+      "publisher": "$1.99 (was $11.93)",
       "category": "BookBub: Bestsellers",
-      "description": "This #1 New York Times bestseller is “the world’s most popular author” ( Booklist ) in top form! As her family gathers on the Hamptons coast for her daughter’s wedding, matriarch and successful self-made designer Eugenia Ward finds her life changed by a chance encounter with businessman Patrick Hughes…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "summary": "This #1 New York Times bestseller is “the world’s most popular author” ( Booklist ) in top form! As her family gathers on the Hamptons coast for her daughter’s wedding, matriarch and successful self-made designer Eugenia Ward finds her life changed by a chance encounter with businessman Patrick Hughes…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "blurb": "This #1 New York Times bestseller is “the world’s most popular author” ( Booklist ) in top form! As her family gathers on the Hamptons coast for her daughter’s wedding, matriarch and successful self-made designer Eugenia Ward finds her life changed by a chance encounter with businessman Patrick Hughes…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "description": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434277/pro_pbid_6383647.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434277/pro_pbid_6383647.jpg",
-      "source_url": "https://www.bookbub.com/books/for-richer-for-poorer-by-danielle-steel",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797437780/pro_pbid_439607.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797437780/pro_pbid_439607.jpg",
+      "source_url": "https://www.bookbub.com/books/no-better-friend-by-robert-weintraub",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/for-richer-for-poorer-by-danielle-steel"
+          "url": "https://www.bookbub.com/books/no-better-friend-by-robert-weintraub"
         }
       ],
       "sales": ""
@@ -37,6 +37,96 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Maya’s Notebook",
+      "author": "Isabel Allende",
+      "authors": "Isabel Allende",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605272/pro_pbid_716207.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605272/pro_pbid_716207.jpg",
+      "source_url": "https://www.bookbub.com/books/maya-s-notebook-by-isabel-allende",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/maya-s-notebook-by-isabel-allende"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Wild Beneath",
+      "author": "Kelly Anderson",
+      "authors": "Kelly Anderson",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "A recent Reese’s Book Club pick that “reminds us sometimes the impossible is possible” (Jodi Picoult): Raised on a sailboat, Annie finds her world ripped apart when a tsunami sweeps her parents away — and thrusts her on a life-changing journey. “Readers won’t so much read this novel as feel it… Absolutely dazzling” (Sarah Penner).\n\nAvailable on: Google, Kobo",
+      "summary": "A recent Reese’s Book Club pick that “reminds us sometimes the impossible is possible” (Jodi Picoult): Raised on a sailboat, Annie finds her world ripped apart when a tsunami sweeps her parents away — and thrusts her on a life-changing journey. “Readers won’t so much read this novel as feel it… Absolutely dazzling” (Sarah Penner).\n\nAvailable on: Google, Kobo",
+      "blurb": "A recent Reese’s Book Club pick that “reminds us sometimes the impossible is possible” (Jodi Picoult): Raised on a sailboat, Annie finds her world ripped apart when a tsunami sweeps her parents away — and thrusts her on a life-changing journey. “Readers won’t so much read this novel as feel it… Absolutely dazzling” (Sarah Penner).\n\nAvailable on: Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797858926/pro_pbid_6749317.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797858926/pro_pbid_6749317.jpg",
+      "source_url": "https://www.bookbub.com/books/the-wild-beneath-by-kelly-anderson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-wild-beneath-by-kelly-anderson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "We Are All Guilty Here",
+      "author": "Karin Slaughter",
+      "authors": "Karin Slaughter",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "This #1 New York Times bestseller that “twists and turns until the end” (NPR) kicks off a series! When two teenage girls disappear from a community event in small-town Georgia, a local officer and a visiting criminal psychologist realize no one really knew them. “[A] winner… Starts big and never lets up” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This #1 New York Times bestseller that “twists and turns until the end” (NPR) kicks off a series! When two teenage girls disappear from a community event in small-town Georgia, a local officer and a visiting criminal psychologist realize no one really knew them. “[A] winner… Starts big and never lets up” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This #1 New York Times bestseller that “twists and turns until the end” (NPR) kicks off a series! When two teenage girls disappear from a community event in small-town Georgia, a local officer and a visiting criminal psychologist realize no one really knew them. “[A] winner… Starts big and never lets up” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797357976/pro_pbid_6385256.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797357976/pro_pbid_6385256.jpg",
+      "source_url": "https://www.bookbub.com/books/we-are-all-guilty-here-by-karin-slaughter",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/we-are-all-guilty-here-by-karin-slaughter"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,38 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "For Richer for Poorer",
+      "author": "Danielle Steel",
+      "authors": "Danielle Steel",
+      "publisher": "$2.99 (was $11.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "This #1 New York Times bestseller is “the world’s most popular author” ( Booklist ) in top form! As her family gathers on the Hamptons coast for her daughter’s wedding, matriarch and successful self-made designer Eugenia Ward finds her life changed by a chance encounter with businessman Patrick Hughes…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "This #1 New York Times bestseller is “the world’s most popular author” ( Booklist ) in top form! As her family gathers on the Hamptons coast for her daughter’s wedding, matriarch and successful self-made designer Eugenia Ward finds her life changed by a chance encounter with businessman Patrick Hughes…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "This #1 New York Times bestseller is “the world’s most popular author” ( Booklist ) in top form! As her family gathers on the Hamptons coast for her daughter’s wedding, matriarch and successful self-made designer Eugenia Ward finds her life changed by a chance encounter with businessman Patrick Hughes…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434277/pro_pbid_6383647.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434277/pro_pbid_6383647.jpg",
+      "source_url": "https://www.bookbub.com/books/for-richer-for-poorer-by-danielle-steel",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/for-richer-for-poorer-by-danielle-steel"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,38 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Fallen for France",
-      "author": "Elizabeth Letts",
-      "authors": "Elizabeth Letts",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "summary": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "blurb": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356425/pro_pbid_6934762.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356425/pro_pbid_6934762.jpg",
-      "source_url": "https://www.bookbub.com/books/fallen-for-france-by-elizabeth-letts",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fallen-for-france-by-elizabeth-letts"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,38 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Fallen for France",
+      "author": "Elizabeth Letts",
+      "authors": "Elizabeth Letts",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "A “masterful and emotionally captivating” novel (Kim Michele Richardson, author of The Book Woman of Troublesome Creek ) from a #1 New York Times bestselling author: One extraordinary horse sets the lives of a Moroccan boy, a young woman in war-torn France, and an English veterinarian on a collision course. “I could not put it down” (Helen Simonson).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356425/pro_pbid_6934762.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356425/pro_pbid_6934762.jpg",
+      "source_url": "https://www.bookbub.com/books/fallen-for-france-by-elizabeth-letts",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/fallen-for-france-by-elizabeth-letts"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -346,9 +466,9 @@
       "authors": "James Patterson",
       "publisher": "$2.99 (was $9.99)",
       "category": "BookBub: Bestsellers",
-      "description": "Detective Alex Cross just wants to celebrate the holidays with his family — but on Christmas Eve, a high-stakes hostage situation will force Cross to risk everything he loves… A high-octane #1 New York Times bestseller from one of the most popular authors in the world. “Patterson is in a class by himself” ( Vanity Fair ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Detective Alex Cross just wants to celebrate the holidays with his family — but on Christmas Eve, a high-stakes hostage situation will force Cross to risk everything he loves… A high-octane #1 New York Times bestseller from one of the most popular authors in the world. “Patterson is in a class by himself” ( Vanity Fair ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Detective Alex Cross just wants to celebrate the holidays with his family — but on Christmas Eve, a high-stakes hostage situation will force Cross to risk everything he loves… A high-octane #1 New York Times bestseller from one of the most popular authors in the world. “Patterson is in a class by himself” ( Vanity Fair ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Detective Alex Cross just wants to celebrate the holidays with his family — but on Christmas Eve, a high-stakes hostage situation will force Cross to risk everything he loves… A high-octane #1 New York Times bestseller from one of the most popular authors in the world. “Patterson is in a class by himself” ( Vanity Fair ).\n\nAvailable on: Amazon",
+      "summary": "Detective Alex Cross just wants to celebrate the holidays with his family — but on Christmas Eve, a high-stakes hostage situation will force Cross to risk everything he loves… A high-octane #1 New York Times bestseller from one of the most popular authors in the world. “Patterson is in a class by himself” ( Vanity Fair ).\n\nAvailable on: Amazon",
+      "blurb": "Detective Alex Cross just wants to celebrate the holidays with his family — but on Christmas Eve, a high-stakes hostage situation will force Cross to risk everything he loves… A high-octane #1 New York Times bestseller from one of the most popular authors in the world. “Patterson is in a class by himself” ( Vanity Fair ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -365,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -526,9 +646,9 @@
       "authors": "Catherine Coulter, J.T. Ellison",
       "publisher": "$1.99 (was $7.99)",
       "category": "BookBub: Bestsellers",
-      "description": "A New York Times bestseller hailed upon publication as “one of the best thrillers of the year” (Associated Press): When a security expert is killed and one of the Crown Jewels whisked away, Scotland Yard inspector Nicholas Drummond joins with FBI agents Lacey Sherlock and Dillon Savich to catch an international killer. “Superb” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller hailed upon publication as “one of the best thrillers of the year” (Associated Press): When a security expert is killed and one of the Crown Jewels whisked away, Scotland Yard inspector Nicholas Drummond joins with FBI agents Lacey Sherlock and Dillon Savich to catch an international killer. “Superb” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller hailed upon publication as “one of the best thrillers of the year” (Associated Press): When a security expert is killed and one of the Crown Jewels whisked away, Scotland Yard inspector Nicholas Drummond joins with FBI agents Lacey Sherlock and Dillon Savich to catch an international killer. “Superb” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A New York Times bestseller hailed upon publication as “one of the best thrillers of the year” (Associated Press): When a security expert is killed and one of the Crown Jewels whisked away, Scotland Yard inspector Nicholas Drummond joins with FBI agents Lacey Sherlock and Dillon Savich to catch an international killer. “Superb” ( Library Journal ).\n\nAvailable on: Amazon",
+      "summary": "A New York Times bestseller hailed upon publication as “one of the best thrillers of the year” (Associated Press): When a security expert is killed and one of the Crown Jewels whisked away, Scotland Yard inspector Nicholas Drummond joins with FBI agents Lacey Sherlock and Dillon Savich to catch an international killer. “Superb” ( Library Journal ).\n\nAvailable on: Amazon",
+      "blurb": "A New York Times bestseller hailed upon publication as “one of the best thrillers of the year” (Associated Press): When a security expert is killed and one of the Crown Jewels whisked away, Scotland Yard inspector Nicholas Drummond joins with FBI agents Lacey Sherlock and Dillon Savich to catch an international killer. “Superb” ( Library Journal ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -545,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,38 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Battle Mountain",
-      "author": "C. J. Box",
-      "authors": "C. J. Box",
-      "publisher": "$1.99 (was $7.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "A 2025 #1 New York Times bestseller from a “must-read” author (Lee Child): While searching the wild Sierra Madre mountains for a missing man, game warden Joe Pickett crosses paths with an outlaw falconer… “When C. J. Box is at his best, there’s no writer alive today who can top him — and he’s brought his A game” ( The Real Book Spy ).\n\nAvailable on: Amazon",
-      "summary": "A 2025 #1 New York Times bestseller from a “must-read” author (Lee Child): While searching the wild Sierra Madre mountains for a missing man, game warden Joe Pickett crosses paths with an outlaw falconer… “When C. J. Box is at his best, there’s no writer alive today who can top him — and he’s brought his A game” ( The Real Book Spy ).\n\nAvailable on: Amazon",
-      "blurb": "A 2025 #1 New York Times bestseller from a “must-read” author (Lee Child): While searching the wild Sierra Madre mountains for a missing man, game warden Joe Pickett crosses paths with an outlaw falconer… “When C. J. Box is at his best, there’s no writer alive today who can top him — and he’s brought his A game” ( The Real Book Spy ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797153938/pro_pbid_6071734.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797153938/pro_pbid_6071734.jpg",
-      "source_url": "https://www.bookbub.com/books/battle-mountain-by-c-j-box",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/battle-mountain-by-c-j-box"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,68 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Patchwork Planet",
-      "author": "Anne Tyler",
-      "authors": "Anne Tyler",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "In this New York Times bestseller hailed as nothing less than “a perfect gem” ( The Seattle Times ), a down-on-his-luck father works to build a new life for himself in his hometown. “Absolutely wonderful… Tyler’s many admirers are sure to number this among her very best work” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "summary": "In this New York Times bestseller hailed as nothing less than “a perfect gem” ( The Seattle Times ), a down-on-his-luck father works to build a new life for himself in his hometown. “Absolutely wonderful… Tyler’s many admirers are sure to number this among her very best work” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "blurb": "In this New York Times bestseller hailed as nothing less than “a perfect gem” ( The Seattle Times ), a down-on-his-luck father works to build a new life for himself in his hometown. “Absolutely wonderful… Tyler’s many admirers are sure to number this among her very best work” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796660154/pro_pbid_286494.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796660154/pro_pbid_286494.jpg",
-      "source_url": "https://www.bookbub.com/books/a-patchwork-planet-by-anne-tyler",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-patchwork-planet-by-anne-tyler"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Murderland",
-      "author": "Caroline Fraser",
-      "authors": "Caroline Fraser",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
-      "source_url": "https://www.bookbub.com/books/murderland-by-caroline-fraser",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/murderland-by-caroline-fraser"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +785,38 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 27,
+      "rank_str": "27",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Murderland",
+      "author": "Caroline Fraser",
+      "authors": "Caroline Fraser",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
+      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
+      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
+      "source_url": "https://www.bookbub.com/books/murderland-by-caroline-fraser",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/murderland-by-caroline-fraser"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -946,9 +1006,9 @@
       "authors": "Mary McGarry Morris",
       "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: Bestsellers",
-      "description": "A #1 New York Times bestseller and Oprah’s Book Club pick hailed as “extraordinary” and “deeply satisfying” ( USA Today ): In small-town Vermont, single mother Marie struggles to raise her three children while navigating a tenuous new relationship. “The flowing sentences and scenes make every page worth reading” ( The Philadelphia Inquirer ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "A #1 New York Times bestseller and Oprah’s Book Club pick hailed as “extraordinary” and “deeply satisfying” ( USA Today ): In small-town Vermont, single mother Marie struggles to raise her three children while navigating a tenuous new relationship. “The flowing sentences and scenes make every page worth reading” ( The Philadelphia Inquirer ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "A #1 New York Times bestseller and Oprah’s Book Club pick hailed as “extraordinary” and “deeply satisfying” ( USA Today ): In small-town Vermont, single mother Marie struggles to raise her three children while navigating a tenuous new relationship. “The flowing sentences and scenes make every page worth reading” ( The Philadelphia Inquirer ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "description": "A #1 New York Times bestseller and Oprah’s Book Club pick hailed as “extraordinary” and “deeply satisfying” ( USA Today ): In small-town Vermont, single mother Marie struggles to raise her three children while navigating a tenuous new relationship. “The flowing sentences and scenes make every page worth reading” ( The Philadelphia Inquirer ).\n\nAvailable on: Amazon",
+      "summary": "A #1 New York Times bestseller and Oprah’s Book Club pick hailed as “extraordinary” and “deeply satisfying” ( USA Today ): In small-town Vermont, single mother Marie struggles to raise her three children while navigating a tenuous new relationship. “The flowing sentences and scenes make every page worth reading” ( The Philadelphia Inquirer ).\n\nAvailable on: Amazon",
+      "blurb": "A #1 New York Times bestseller and Oprah’s Book Club pick hailed as “extraordinary” and “deeply satisfying” ( USA Today ): In small-town Vermont, single mother Marie struggles to raise her three children while navigating a tenuous new relationship. “The flowing sentences and scenes make every page worth reading” ( The Philadelphia Inquirer ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -965,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

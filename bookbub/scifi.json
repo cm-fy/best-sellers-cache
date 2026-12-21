@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "scifi",
   "category": "BookBub: Science Fiction",
-  "updated_at": "2026-12-20T14:57:50.539746+00:00",
+  "updated_at": "2026-12-21T18:22:55.630239+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "David Starr, Space Ranger",
+      "author": "Isaac Asimov",
+      "authors": "Isaac Asimov",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1778170330/pro_pbid_6696545.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1778170330/pro_pbid_6696545.jpg",
+      "source_url": "https://www.bookbub.com/books/david-starr-space-ranger-by-isaac-asimov",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/david-starr-space-ranger-by-isaac-asimov"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "H₂O",
+      "author": "Irving Belateche",
+      "authors": "Irving Belateche",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "A devastating virus has destroyed most of humanity, leaving a dystopian world where knowledge has disappeared and no one asks questions. But lonely Roy — investigating his father’s murder — discovers the shocking truth about the Territory, where generations have lived a lie…\n\nAvailable on: Amazon",
+      "summary": "A devastating virus has destroyed most of humanity, leaving a dystopian world where knowledge has disappeared and no one asks questions. But lonely Roy — investigating his father’s murder — discovers the shocking truth about the Territory, where generations have lived a lie…\n\nAvailable on: Amazon",
+      "blurb": "A devastating virus has destroyed most of humanity, leaving a dystopian world where knowledge has disappeared and no one asks questions. But lonely Roy — investigating his father’s murder — discovers the shocking truth about the Territory, where generations have lived a lie…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793638945/pro_pbid_9456.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793638945/pro_pbid_9456.jpg",
+      "source_url": "https://www.bookbub.com/books/h-o-by-irving-belateche",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/h-o-by-irving-belateche"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,38 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Return to the Galaxy: Books 1–3",
-      "author": "BA  Gillies",
-      "authors": "BA  Gillies",
-      "publisher": "$0.99 (was $2.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "In this spellbinding space opera box set, SAS veteran Ewan Scott is dying — of that he’s certain. But when he wakes in a perfect new body, he learns that humans were never native to Earth… and only he can reunite them with their galactic ancestors in time to escape an unstoppable enemy.\n\nAvailable on: Amazon",
-      "summary": "In this spellbinding space opera box set, SAS veteran Ewan Scott is dying — of that he’s certain. But when he wakes in a perfect new body, he learns that humans were never native to Earth… and only he can reunite them with their galactic ancestors in time to escape an unstoppable enemy.\n\nAvailable on: Amazon",
-      "blurb": "In this spellbinding space opera box set, SAS veteran Ewan Scott is dying — of that he’s certain. But when he wakes in a perfect new body, he learns that humans were never native to Earth… and only he can reunite them with their galactic ancestors in time to escape an unstoppable enemy.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795995551/pro_pbid_7370380.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795995551/pro_pbid_7370380.jpg",
-      "source_url": "https://www.bookbub.com/books/return-to-the-galaxy-books-1-3-by-ba-gillies",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/return-to-the-galaxy-books-1-3-by-ba-gillies"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -270,36 +300,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/house-of-suns-by-alastair-reynolds-2019-11-05"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Toothsucker",
-      "author": "Kaden Love",
-      "authors": "Kaden Love",
-      "publisher": "$0.99 (was $2.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "With a disease ravaging the planet and dissolving the bones of anyone with cybernetic implants, refugee Petya is just desperate enough to volunteer for an experimental cure. But when he winds up with an insatiable appetite for teeth, he’s no longer interested in following the rules… A dark cyberpunk adventure!\n\nAvailable on: Amazon",
-      "summary": "With a disease ravaging the planet and dissolving the bones of anyone with cybernetic implants, refugee Petya is just desperate enough to volunteer for an experimental cure. But when he winds up with an insatiable appetite for teeth, he’s no longer interested in following the rules… A dark cyberpunk adventure!\n\nAvailable on: Amazon",
-      "blurb": "With a disease ravaging the planet and dissolving the bones of anyone with cybernetic implants, refugee Petya is just desperate enough to volunteer for an experimental cure. But when he winds up with an insatiable appetite for teeth, he’s no longer interested in following the rules… A dark cyberpunk adventure!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1748033920/pro_pbid_6605212.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1748033920/pro_pbid_6605212.jpg",
-      "source_url": "https://www.bookbub.com/books/toothsucker-by-kaden-love",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/toothsucker-by-kaden-love"
         }
       ],
       "sales": ""
@@ -526,9 +526,9 @@
       "authors": "Larry Niven",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: Science Fiction",
-      "description": "From a New York Times bestselling author: In this collection of stories packed with “inventiveness” ( Publishers Weekly ), Rick Schumann’s Draco Tavern welcomes visitors from across the galaxy. Schumann’s encounters with diverse alien species lead to profound questions of existence, faith, and intergalactic mystery.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a New York Times bestselling author: In this collection of stories packed with “inventiveness” ( Publishers Weekly ), Rick Schumann’s Draco Tavern welcomes visitors from across the galaxy. Schumann’s encounters with diverse alien species lead to profound questions of existence, faith, and intergalactic mystery.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a New York Times bestselling author: In this collection of stories packed with “inventiveness” ( Publishers Weekly ), Rick Schumann’s Draco Tavern welcomes visitors from across the galaxy. Schumann’s encounters with diverse alien species lead to profound questions of existence, faith, and intergalactic mystery.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From a New York Times bestselling author: In this collection of stories packed with “inventiveness” ( Publishers Weekly ), Rick Schumann’s Draco Tavern welcomes visitors from across the galaxy. Schumann’s encounters with diverse alien species lead to profound questions of existence, faith, and intergalactic mystery.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "From a New York Times bestselling author: In this collection of stories packed with “inventiveness” ( Publishers Weekly ), Rick Schumann’s Draco Tavern welcomes visitors from across the galaxy. Schumann’s encounters with diverse alien species lead to profound questions of existence, faith, and intergalactic mystery.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "From a New York Times bestselling author: In this collection of stories packed with “inventiveness” ( Publishers Weekly ), Rick Schumann’s Draco Tavern welcomes visitors from across the galaxy. Schumann’s encounters with diverse alien species lead to profound questions of existence, faith, and intergalactic mystery.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -616,9 +616,9 @@
       "authors": "Robert Silverberg",
       "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: Science Fiction",
-      "description": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "description": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon",
+      "summary": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon",
+      "blurb": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
