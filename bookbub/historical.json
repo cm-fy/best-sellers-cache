@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "historical",
   "category": "BookBub: Historical Fiction",
-  "updated_at": "2026-12-21T18:22:55.630239+00:00",
+  "updated_at": "2026-12-22T16:19:27.246465+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Known World",
+      "author": "Edward P. Jones",
+      "authors": "Edward P. Jones",
+      "publisher": "$2.99 (was $11.49)",
+      "category": "BookBub: Historical Fiction",
+      "description": "“An incredible saga” ( Essence ) that received a Pulitzer Prize and National Book Critics Circle Award: Following the death of farmer Henry — a formerly enslaved Black man who enslaved people himself — his widow, Caldonia, faces the chaotic aftermath. “One of those rare works of fiction that both wound and heal” ( Oprah Daily ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“An incredible saga” ( Essence ) that received a Pulitzer Prize and National Book Critics Circle Award: Following the death of farmer Henry — a formerly enslaved Black man who enslaved people himself — his widow, Caldonia, faces the chaotic aftermath. “One of those rare works of fiction that both wound and heal” ( Oprah Daily ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“An incredible saga” ( Essence ) that received a Pulitzer Prize and National Book Critics Circle Award: Following the death of farmer Henry — a formerly enslaved Black man who enslaved people himself — his widow, Caldonia, faces the chaotic aftermath. “One of those rare works of fiction that both wound and heal” ( Oprah Daily ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797354265/pro_pbid_222625.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797354265/pro_pbid_222625.jpg",
+      "source_url": "https://www.bookbub.com/books/the-known-world-by-edward-p-jones-2018-07-20",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-known-world-by-edward-p-jones-2018-07-20"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Marie Benedict Box Set",
+      "author": "Marie Benedict",
+      "authors": "Marie Benedict",
+      "publisher": "$3.99 (was $35.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "Uncover the lives of four little-known women who changed the course of history in this box set of captivating novels from a New York Times bestselling author! “Benedict is a true master at weaving the threads of the past into a compelling story for today” ( USA Today bestselling author Susan Meissner).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "summary": "Uncover the lives of four little-known women who changed the course of history in this box set of captivating novels from a New York Times bestselling author! “Benedict is a true master at weaving the threads of the past into a compelling story for today” ( USA Today bestselling author Susan Meissner).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "blurb": "Uncover the lives of four little-known women who changed the course of history in this box set of captivating novels from a New York Times bestselling author! “Benedict is a true master at weaving the threads of the past into a compelling story for today” ( USA Today bestselling author Susan Meissner).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1778766295/pro_pbid_4681899.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1778766295/pro_pbid_4681899.jpg",
+      "source_url": "https://www.bookbub.com/books/marie-benedict-box-set-by-marie-benedict",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/marie-benedict-box-set-by-marie-benedict"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "China Dolls",
+      "author": "Lisa See",
+      "authors": "Lisa See",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "In this “spellbinding” New York Times bestseller ( Oprah Daily ), follow three Chinese American women as they strive to achieve their dreams on the eve of World War II. An “emotional” and “brilliant page-turner” ( The Washington Post ) with over 8,300 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this “spellbinding” New York Times bestseller ( Oprah Daily ), follow three Chinese American women as they strive to achieve their dreams on the eve of World War II. An “emotional” and “brilliant page-turner” ( The Washington Post ) with over 8,300 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this “spellbinding” New York Times bestseller ( Oprah Daily ), follow three Chinese American women as they strive to achieve their dreams on the eve of World War II. An “emotional” and “brilliant page-turner” ( The Washington Post ) with over 8,300 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605236/pro_pbid_798930.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605236/pro_pbid_798930.jpg",
+      "source_url": "https://www.bookbub.com/books/china-dolls-by-lisa-see",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/china-dolls-by-lisa-see"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -586,9 +676,9 @@
       "authors": "Alex George",
       "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -605,38 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Ghosts of Rome",
-      "author": "Joseph O’Connor",
-      "authors": "Joseph O’Connor",
-      "publisher": "$1.99 (was $13.30)",
-      "category": "BookBub: Historical Fiction",
-      "description": "“An outstanding read for fans of World War II fiction and of writers like Anthony Doerr” ( Booklist starred review): Amid the horrors of war, an activist countess and a mysterious parachutist find their lives intertwined — but a Nazi official is watching them… “Moving and immersive” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“An outstanding read for fans of World War II fiction and of writers like Anthony Doerr” ( Booklist starred review): Amid the horrors of war, an activist countess and a mysterious parachutist find their lives intertwined — but a Nazi official is watching them… “Moving and immersive” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“An outstanding read for fans of World War II fiction and of writers like Anthony Doerr” ( Booklist starred review): Amid the horrors of war, an activist countess and a mysterious parachutist find their lives intertwined — but a Nazi official is watching them… “Moving and immersive” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796311988/pro_pbid_6478372.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796311988/pro_pbid_6478372.jpg",
-      "source_url": "https://www.bookbub.com/books/the-ghosts-of-rome-by-joseph-o-connor-2026-12-03",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-ghosts-of-rome-by-joseph-o-connor-2026-12-03"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -676,9 +736,9 @@
       "authors": "Mary-Rose MacColl",
       "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "“Thoroughly absorbing” ( New York Times bestselling author Lucinda Riley): In World War I–era France, nurse Iris establishes a hospital run entirely by women. Decades later, an unexpected invitation leads Iris to finally reveal the truth of her past… “Richly detailed” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "“Thoroughly absorbing” ( New York Times bestselling author Lucinda Riley): In World War I–era France, nurse Iris establishes a hospital run entirely by women. Decades later, an unexpected invitation leads Iris to finally reveal the truth of her past… “Richly detailed” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "“Thoroughly absorbing” ( New York Times bestselling author Lucinda Riley): In World War I–era France, nurse Iris establishes a hospital run entirely by women. Decades later, an unexpected invitation leads Iris to finally reveal the truth of her past… “Richly detailed” ( Library Journal starred review).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "description": "“Thoroughly absorbing” ( New York Times bestselling author Lucinda Riley): In World War I–era France, nurse Iris establishes a hospital run entirely by women. Decades later, an unexpected invitation leads Iris to finally reveal the truth of her past… “Richly detailed” ( Library Journal starred review).\n\nAvailable on: Barnes & Noble, Kobo",
+      "summary": "“Thoroughly absorbing” ( New York Times bestselling author Lucinda Riley): In World War I–era France, nurse Iris establishes a hospital run entirely by women. Decades later, an unexpected invitation leads Iris to finally reveal the truth of her past… “Richly detailed” ( Library Journal starred review).\n\nAvailable on: Barnes & Noble, Kobo",
+      "blurb": "“Thoroughly absorbing” ( New York Times bestselling author Lucinda Riley): In World War I–era France, nurse Iris establishes a hospital run entirely by women. Decades later, an unexpected invitation leads Iris to finally reveal the truth of her past… “Richly detailed” ( Library Journal starred review).\n\nAvailable on: Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -695,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1200,66 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/gift-of-diamonds-by-roberta-seret-2026-01-02"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Doctor’s Wife",
-      "author": "Myra Hargrave McIlvain",
-      "authors": "Myra Hargrave McIlvain",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "Amelia emigrates from Germany to Texas in the 19th century — but her plans are upended after her employer abandons her. She’s surprised when a handsome physician proposes marriage, and the relationship leads her on a path to fulfillment, personal growth, and independence. A moving historical saga!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Amelia emigrates from Germany to Texas in the 19th century — but her plans are upended after her employer abandons her. She’s surprised when a handsome physician proposes marriage, and the relationship leads her on a path to fulfillment, personal growth, and independence. A moving historical saga!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Amelia emigrates from Germany to Texas in the 19th century — but her plans are upended after her employer abandons her. She’s surprised when a handsome physician proposes marriage, and the relationship leads her on a path to fulfillment, personal growth, and independence. A moving historical saga!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1729585213/pro_pbid_6354296.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1729585213/pro_pbid_6354296.jpg",
-      "source_url": "https://www.bookbub.com/books/the-doctor-s-wife-by-myra-hargrave-mcilvain",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-doctor-s-wife-by-myra-hargrave-mcilvain"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "In Arthur’s Nature",
-      "author": "J T Frederick",
-      "authors": "J T Frederick",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "In 1831, philosopher Arthur Schopenhauer becomes intertwined in an obsessive, ill-fated relationship with his neighbor, Caroline — and as he wrestles with his theoretical beliefs and bitter reality, both of their lives are transformed. A thought-provoking story inspired by true events.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In 1831, philosopher Arthur Schopenhauer becomes intertwined in an obsessive, ill-fated relationship with his neighbor, Caroline — and as he wrestles with his theoretical beliefs and bitter reality, both of their lives are transformed. A thought-provoking story inspired by true events.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In 1831, philosopher Arthur Schopenhauer becomes intertwined in an obsessive, ill-fated relationship with his neighbor, Caroline — and as he wrestles with his theoretical beliefs and bitter reality, both of their lives are transformed. A thought-provoking story inspired by true events.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1756618866/pro_pbid_4845902.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1756618866/pro_pbid_4845902.jpg",
-      "source_url": "https://www.bookbub.com/books/in-arthur-s-nature-by-j-t-frederick",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/in-arthur-s-nature-by-j-t-frederick"
         }
       ],
       "sales": ""

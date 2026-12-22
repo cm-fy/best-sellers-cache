@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "history",
   "category": "BookBub: History",
-  "updated_at": "2026-12-21T18:22:55.630239+00:00",
+  "updated_at": "2026-12-22T16:19:27.246465+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Ruthless Tide",
-      "author": "Al Roker",
-      "authors": "Al Roker",
-      "publisher": "$1.99 (was $12.99)",
+      "title": "John & Paul",
+      "author": "Ian Leslie",
+      "authors": "Ian Leslie",
+      "publisher": "$2.99 (was $12.99)",
       "category": "BookBub: History",
-      "description": "From a cohost of NBC’s Today : Pennsylvania’s South Fork Dam was constructed to create a private lake for robber barons like Andrew Carnegie — and in 1889, its catastrophic failure created the deadliest flood in US history. A “page-turner” ( Booklist ) that “reads like a nail-biting thriller” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a cohost of NBC’s Today : Pennsylvania’s South Fork Dam was constructed to create a private lake for robber barons like Andrew Carnegie — and in 1889, its catastrophic failure created the deadliest flood in US history. A “page-turner” ( Booklist ) that “reads like a nail-biting thriller” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a cohost of NBC’s Today : Pennsylvania’s South Fork Dam was constructed to create a private lake for robber barons like Andrew Carnegie — and in 1889, its catastrophic failure created the deadliest flood in US history. A “page-turner” ( Booklist ) that “reads like a nail-biting thriller” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This “stunning” New York Times bestseller and NPR Best Book of 2025 ( The New York Times ) hailed as “a masterpiece” ( Evening Standard ) offers an eye-opening look at the culture-defining relationship between John Lennon and Paul McCartney. “We think we know everything, but [this] proves otherwise… A revelation” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “stunning” New York Times bestseller and NPR Best Book of 2025 ( The New York Times ) hailed as “a masterpiece” ( Evening Standard ) offers an eye-opening look at the culture-defining relationship between John Lennon and Paul McCartney. “We think we know everything, but [this] proves otherwise… A revelation” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “stunning” New York Times bestseller and NPR Best Book of 2025 ( The New York Times ) hailed as “a masterpiece” ( Evening Standard ) offers an eye-opening look at the culture-defining relationship between John Lennon and Paul McCartney. “We think we know everything, but [this] proves otherwise… A revelation” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796912530/pro_pbid_3642615.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796912530/pro_pbid_3642615.jpg",
-      "source_url": "https://www.bookbub.com/books/ruthless-tide-by-al-roker",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438652/pro_pbid_6530204.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438652/pro_pbid_6530204.jpg",
+      "source_url": "https://www.bookbub.com/books/john-paul-by-ian-leslie",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ruthless-tide-by-al-roker"
+          "url": "https://www.bookbub.com/books/john-paul-by-ian-leslie"
         }
       ],
       "sales": ""
@@ -37,6 +37,36 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Finest Hotel in Kabul",
+      "author": "Lyse Doucet",
+      "authors": "Lyse Doucet",
+      "publisher": "$2.99 (was $15.99)",
+      "category": "BookBub: History",
+      "description": "This 2025 New York Times Editors’ Choice chronicles the tumultuous history of modern Afghanistan through the remarkable story of one famed hotel. “Everyone should read this. Astonishingly beautiful, subtle, and simply unforgettable” ( New York Times bestselling author Elif Shafak).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This 2025 New York Times Editors’ Choice chronicles the tumultuous history of modern Afghanistan through the remarkable story of one famed hotel. “Everyone should read this. Astonishingly beautiful, subtle, and simply unforgettable” ( New York Times bestselling author Elif Shafak).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This 2025 New York Times Editors’ Choice chronicles the tumultuous history of modern Afghanistan through the remarkable story of one famed hotel. “Everyone should read this. Astonishingly beautiful, subtle, and simply unforgettable” ( New York Times bestselling author Elif Shafak).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794952577/pro_pbid_6420245.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794952577/pro_pbid_6420245.jpg",
+      "source_url": "https://www.bookbub.com/books/the-finest-hotel-in-kabul-by-lyse-doucet-2026-10-30",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-finest-hotel-in-kabul-by-lyse-doucet-2026-10-30"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +95,38 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Ruthless Tide",
+      "author": "Al Roker",
+      "authors": "Al Roker",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: History",
+      "description": "From a cohost of NBC’s Today : Pennsylvania’s South Fork Dam was constructed to create a private lake for robber barons like Andrew Carnegie — and in 1889, its catastrophic failure created the deadliest flood in US history. A “page-turner” ( Booklist ) that “reads like a nail-biting thriller” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a cohost of NBC’s Today : Pennsylvania’s South Fork Dam was constructed to create a private lake for robber barons like Andrew Carnegie — and in 1889, its catastrophic failure created the deadliest flood in US history. A “page-turner” ( Booklist ) that “reads like a nail-biting thriller” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a cohost of NBC’s Today : Pennsylvania’s South Fork Dam was constructed to create a private lake for robber barons like Andrew Carnegie — and in 1889, its catastrophic failure created the deadliest flood in US history. A “page-turner” ( Booklist ) that “reads like a nail-biting thriller” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796912530/pro_pbid_3642615.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796912530/pro_pbid_3642615.jpg",
+      "source_url": "https://www.bookbub.com/books/ruthless-tide-by-al-roker",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/ruthless-tide-by-al-roker"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,38 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "President Garfield: From Radical to Unifier",
-      "author": "C. W. Goodyear",
-      "authors": "C. W. Goodyear",
-      "publisher": "$2.99 (was $16.99)",
-      "category": "BookBub: History",
-      "description": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
-      "source_url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +845,38 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "President Garfield: From Radical to Unifier",
+      "author": "C. W. Goodyear",
+      "authors": "C. W. Goodyear",
+      "publisher": "$2.99 (was $16.99)",
+      "category": "BookBub: History",
+      "description": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796741866/pro_pbid_5192973.jpg",
+      "source_url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1200,36 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-classical-age-of-islam-by-marshall-g-s-hodgson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Mayflower",
-      "author": "Rebecca Fraser",
-      "authors": "Rebecca Fraser",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: History",
-      "description": "Tracing two generations of the influential Winslow family, this “enthralling” narrative history ( Booklist ) sheds new light on the pivotal Mayflower voyage and the colonization of North America. “Epic in scope and pacing… For readers of David McCullough and Ron Chernow” ( Library Journal ).\n\nAvailable on: Amazon",
-      "summary": "Tracing two generations of the influential Winslow family, this “enthralling” narrative history ( Booklist ) sheds new light on the pivotal Mayflower voyage and the colonization of North America. “Epic in scope and pacing… For readers of David McCullough and Ron Chernow” ( Library Journal ).\n\nAvailable on: Amazon",
-      "blurb": "Tracing two generations of the influential Winslow family, this “enthralling” narrative history ( Booklist ) sheds new light on the pivotal Mayflower voyage and the colonization of North America. “Epic in scope and pacing… For readers of David McCullough and Ron Chernow” ( Library Journal ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795014886/pro_pbid_3168147.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795014886/pro_pbid_3168147.jpg",
-      "source_url": "https://www.bookbub.com/books/the-mayflower-by-rebecca-fraser-2018-04-18",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-mayflower-by-rebecca-fraser-2018-04-18"
         }
       ],
       "sales": ""

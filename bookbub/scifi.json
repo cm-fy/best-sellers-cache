@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "scifi",
   "category": "BookBub: Science Fiction",
-  "updated_at": "2026-12-21T18:22:55.630239+00:00",
+  "updated_at": "2026-12-22T16:19:27.246465+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Wings of Earth",
+      "author": "Eric Michael Craig",
+      "authors": "Eric Michael Craig",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "First in a series: Ship captain Ethan Walker expects a routine delivery to Starlight Colony — only to find an entire settlement mysteriously gone. When his passengers force him to defy orders, Ethan risks his ship and his future to uncover the chilling truth behind the missing people.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "First in a series: Ship captain Ethan Walker expects a routine delivery to Starlight Colony — only to find an entire settlement mysteriously gone. When his passengers force him to defy orders, Ethan risks his ship and his future to uncover the chilling truth behind the missing people.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "First in a series: Ship captain Ethan Walker expects a routine delivery to Starlight Colony — only to find an entire settlement mysteriously gone. When his passengers force him to defy orders, Ethan risks his ship and his future to uncover the chilling truth behind the missing people.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776183505/pro_pbid_4337412.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776183505/pro_pbid_4337412.jpg",
+      "source_url": "https://www.bookbub.com/books/wings-of-earth-by-eric-michael-craig-2026-11-12",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/wings-of-earth-by-eric-michael-craig-2026-11-12"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Hometown Space Pirate",
+      "author": "C.G. Harris",
+      "authors": "C.G. Harris",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "Ben Roberts can hear aliens… and now he’s on the run from a race of AI beings who want to enslave him and use his abilities. Can Ben harness his powers — and the help of a sentient spaceship — to save himself? This entertaining science fiction tale is the first book in a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "Ben Roberts can hear aliens… and now he’s on the run from a race of AI beings who want to enslave him and use his abilities. Can Ben harness his powers — and the help of a sentient spaceship — to save himself? This entertaining science fiction tale is the first book in a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "Ben Roberts can hear aliens… and now he’s on the run from a race of AI beings who want to enslave him and use his abilities. Can Ben harness his powers — and the help of a sentient spaceship — to save himself? This entertaining science fiction tale is the first book in a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795519045/pro_pbid_5139648.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795519045/pro_pbid_5139648.jpg",
+      "source_url": "https://www.bookbub.com/books/hometown-space-pirate-by-c-g-harris",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/hometown-space-pirate-by-c-g-harris"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -180,66 +240,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-children-of-darkness-by-david-litwack"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Atlanteans",
-      "author": "Alex Bos",
-      "authors": "Alex Bos",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "When a cruise goes terribly wrong, Carlo Bianchi awakens in the deep-sea kingdom of Atlantis, having been surgically modified to breathe underwater — the first triumph from a brilliant Atlantean surgeon with a plan to save humanity. Because on the surface, humans are headed for extinction…\n\nAvailable on: Amazon",
-      "summary": "When a cruise goes terribly wrong, Carlo Bianchi awakens in the deep-sea kingdom of Atlantis, having been surgically modified to breathe underwater — the first triumph from a brilliant Atlantean surgeon with a plan to save humanity. Because on the surface, humans are headed for extinction…\n\nAvailable on: Amazon",
-      "blurb": "When a cruise goes terribly wrong, Carlo Bianchi awakens in the deep-sea kingdom of Atlantis, having been surgically modified to breathe underwater — the first triumph from a brilliant Atlantean surgeon with a plan to save humanity. Because on the surface, humans are headed for extinction…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597031/pro_pbid_7372496.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797597031/pro_pbid_7372496.jpg",
-      "source_url": "https://www.bookbub.com/books/the-atlanteans-by-alex-bos",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-atlanteans-by-alex-bos"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Heretic",
-      "author": "David Beers",
-      "authors": "David Beers",
-      "publisher": "$0.99 (was $2.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "In a world policed by the all-seeing Genesis, humans must meet strict specifications to survive. Will Caesar’s forbidden thoughts get him killed — or lead to a revolution? This exciting far-future thriller is not to be missed!\n\nAvailable on: Amazon",
-      "summary": "In a world policed by the all-seeing Genesis, humans must meet strict specifications to survive. Will Caesar’s forbidden thoughts get him killed — or lead to a revolution? This exciting far-future thriller is not to be missed!\n\nAvailable on: Amazon",
-      "blurb": "In a world policed by the all-seeing Genesis, humans must meet strict specifications to survive. Will Caesar’s forbidden thoughts get him killed — or lead to a revolution? This exciting far-future thriller is not to be missed!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796313615/pro_pbid_21377.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796313615/pro_pbid_21377.jpg",
-      "source_url": "https://www.bookbub.com/books/heretic-by-david-beers",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/heretic-by-david-beers"
         }
       ],
       "sales": ""
@@ -496,9 +496,9 @@
       "authors": "Timothy Zahn",
       "publisher": "$1.99 (was $9.99)",
       "category": "BookBub: Science Fiction",
-      "description": "From a #1 New York Times bestselling and Hugo Award–winning author: Only the Tampy aliens can understand and tame the telekinetic space horses. With human poachers desperate to control the majestic creatures, two species find themselves on the brink of war in this riveting sci-fi read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a #1 New York Times bestselling and Hugo Award–winning author: Only the Tampy aliens can understand and tame the telekinetic space horses. With human poachers desperate to control the majestic creatures, two species find themselves on the brink of war in this riveting sci-fi read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a #1 New York Times bestselling and Hugo Award–winning author: Only the Tampy aliens can understand and tame the telekinetic space horses. With human poachers desperate to control the majestic creatures, two species find themselves on the brink of war in this riveting sci-fi read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From a #1 New York Times bestselling and Hugo Award–winning author: Only the Tampy aliens can understand and tame the telekinetic space horses. With human poachers desperate to control the majestic creatures, two species find themselves on the brink of war in this riveting sci-fi read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "From a #1 New York Times bestselling and Hugo Award–winning author: Only the Tampy aliens can understand and tame the telekinetic space horses. With human poachers desperate to control the majestic creatures, two species find themselves on the brink of war in this riveting sci-fi read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "From a #1 New York Times bestselling and Hugo Award–winning author: Only the Tampy aliens can understand and tame the telekinetic space horses. With human poachers desperate to control the majestic creatures, two species find themselves on the brink of war in this riveting sci-fi read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",

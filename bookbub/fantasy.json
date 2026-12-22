@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "fantasy",
   "category": "BookBub: Fantasy",
-  "updated_at": "2026-12-21T18:22:55.630239+00:00",
+  "updated_at": "2026-12-22T16:19:27.246465+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Brigands & Breadknives",
+      "author": "Travis Baldree",
+      "authors": "Travis Baldree",
+      "publisher": "$2.99 (was $11.99)",
+      "category": "BookBub: Fantasy",
+      "description": "An instant 2025 New York Times bestseller and BookTok sensation from the author of Legends & Lattes : Bookseller Fern has just opened up shop next to her friend’s café when she’s unexpectedly whisked off on a once-in-a-lifetime adventure with a ragtag crew! “A truly entertaining romp” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An instant 2025 New York Times bestseller and BookTok sensation from the author of Legends & Lattes : Bookseller Fern has just opened up shop next to her friend’s café when she’s unexpectedly whisked off on a once-in-a-lifetime adventure with a ragtag crew! “A truly entertaining romp” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An instant 2025 New York Times bestseller and BookTok sensation from the author of Legends & Lattes : Bookseller Fern has just opened up shop next to her friend’s café when she’s unexpectedly whisked off on a once-in-a-lifetime adventure with a ragtag crew! “A truly entertaining romp” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438620/pro_pbid_6413346.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438620/pro_pbid_6413346.jpg",
+      "source_url": "https://www.bookbub.com/books/brigands-breadknives-by-travis-baldree-2025-11-10",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/brigands-breadknives-by-travis-baldree-2025-11-10"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Bridge Kingdom",
+      "author": "Danielle L. Jensen",
+      "authors": "Danielle L. Jensen",
+      "publisher": "$2.99 (was $5.99)",
+      "category": "BookBub: Fantasy",
+      "description": "Warrior princess Lara must wed her sworn enemy, King Aren — but it could be the perfect opportunity to destroy him… This scorching romantasy is a TikTok sensation with over 88,000 five-star ratings on Goodreads. “Do not walk to pick up this book. Run” ( New York Times bestselling author Jennifer L. Armentrout).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Warrior princess Lara must wed her sworn enemy, King Aren — but it could be the perfect opportunity to destroy him… This scorching romantasy is a TikTok sensation with over 88,000 five-star ratings on Goodreads. “Do not walk to pick up this book. Run” ( New York Times bestselling author Jennifer L. Armentrout).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Warrior princess Lara must wed her sworn enemy, King Aren — but it could be the perfect opportunity to destroy him… This scorching romantasy is a TikTok sensation with over 88,000 five-star ratings on Goodreads. “Do not walk to pick up this book. Run” ( New York Times bestselling author Jennifer L. Armentrout).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763673683/pro_pbid_4398119.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763673683/pro_pbid_4398119.jpg",
+      "source_url": "https://www.bookbub.com/books/the-bridge-kingdom-by-danielle-l-jensen",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-bridge-kingdom-by-danielle-l-jensen"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Portrait of a Witch Undone",
+      "author": "K.S. Shay",
+      "authors": "K.S. Shay",
+      "publisher": "$1.99 (was $9.41)",
+      "category": "BookBub: Fantasy",
+      "description": "“A captivating, uncanny enchantment of a book, and a pure delight for readers” ( New York Times bestselling author Lana Harper): When the mysterious work of a coven of witches is linked to an infamous art heist that’s gone unsolved for decades, Maeve follows the trail into a deadly fantasy realm…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“A captivating, uncanny enchantment of a book, and a pure delight for readers” ( New York Times bestselling author Lana Harper): When the mysterious work of a coven of witches is linked to an infamous art heist that’s gone unsolved for decades, Maeve follows the trail into a deadly fantasy realm…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“A captivating, uncanny enchantment of a book, and a pure delight for readers” ( New York Times bestselling author Lana Harper): When the mysterious work of a coven of witches is linked to an infamous art heist that’s gone unsolved for decades, Maeve follows the trail into a deadly fantasy realm…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795012869/pro_pbid_7215567.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795012869/pro_pbid_7215567.jpg",
+      "source_url": "https://www.bookbub.com/books/portrait-of-a-witch-undone-by-k-s-shay",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/portrait-of-a-witch-undone-by-k-s-shay"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Modern Magic",
+      "author": "Beth Williams",
+      "authors": "Beth Williams",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Fantasy",
+      "description": "Being a junior mage at the Tower of Jackdaw and Spittlelick is nothing like Ivy imagined it would be — for one thing, there’s a lot more paperwork. But everything changes when a mysterious tree springs up in the middle of the Tower… A rollicking fantasy for fans of Terry Pratchett!\n\nAvailable on: Amazon",
+      "summary": "Being a junior mage at the Tower of Jackdaw and Spittlelick is nothing like Ivy imagined it would be — for one thing, there’s a lot more paperwork. But everything changes when a mysterious tree springs up in the middle of the Tower… A rollicking fantasy for fans of Terry Pratchett!\n\nAvailable on: Amazon",
+      "blurb": "Being a junior mage at the Tower of Jackdaw and Spittlelick is nothing like Ivy imagined it would be — for one thing, there’s a lot more paperwork. But everything changes when a mysterious tree springs up in the middle of the Tower… A rollicking fantasy for fans of Terry Pratchett!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1752870810/pro_pbid_6685400.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1752870810/pro_pbid_6685400.jpg",
+      "source_url": "https://www.bookbub.com/books/modern-magic-by-beth-williams",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/modern-magic-by-beth-williams"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,38 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Wolf and His King",
-      "author": "Finn Longman",
-      "authors": "Finn Longman",
-      "publisher": "$1.99 (was $14.96)",
-      "category": "BookBub: Fantasy",
-      "description": "In medieval Brittany, reclusive nobleman Bisclavret sticks close to his holdings — because he never knows when the wolf-sickness will take his mind. But after he’s forced to travel to swear fealty to the new king, both of their lives will change forever… A “beautifully told” reimagining ( Library Journal ) of a 12th-century tale.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In medieval Brittany, reclusive nobleman Bisclavret sticks close to his holdings — because he never knows when the wolf-sickness will take his mind. But after he’s forced to travel to swear fealty to the new king, both of their lives will change forever… A “beautifully told” reimagining ( Library Journal ) of a 12th-century tale.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In medieval Brittany, reclusive nobleman Bisclavret sticks close to his holdings — because he never knows when the wolf-sickness will take his mind. But after he’s forced to travel to swear fealty to the new king, both of their lives will change forever… A “beautifully told” reimagining ( Library Journal ) of a 12th-century tale.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794520391/pro_pbid_5978762.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794520391/pro_pbid_5978762.jpg",
-      "source_url": "https://www.bookbub.com/books/the-wolf-and-his-king-by-finn-longman",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-wolf-and-his-king-by-finn-longman"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,38 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Reckoning",
-      "author": "Zoe Nauman",
-      "authors": "Zoe Nauman",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Fantasy",
-      "description": "In this breathtaking portal fantasy and recent release, Husam’s identity as the chosen one leads to a life of imprisonment and torture. His only hope for freedom lies with a ragtag group of teens from a place called Earth — and saving his magical realm also means saving the universe…\n\nAvailable on: Amazon",
-      "summary": "In this breathtaking portal fantasy and recent release, Husam’s identity as the chosen one leads to a life of imprisonment and torture. His only hope for freedom lies with a ragtag group of teens from a place called Earth — and saving his magical realm also means saving the universe…\n\nAvailable on: Amazon",
-      "blurb": "In this breathtaking portal fantasy and recent release, Husam’s identity as the chosen one leads to a life of imprisonment and torture. His only hope for freedom lies with a ragtag group of teens from a place called Earth — and saving his magical realm also means saving the universe…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797345365/pro_pbid_7130250.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797345365/pro_pbid_7130250.jpg",
-      "source_url": "https://www.bookbub.com/books/the-reckoning-by-zoe-nauman",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-reckoning-by-zoe-nauman"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +275,38 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Reckoning",
+      "author": "Zoe Nauman",
+      "authors": "Zoe Nauman",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Fantasy",
+      "description": "In this breathtaking portal fantasy and recent release, Husam’s identity as the chosen one leads to a life of imprisonment and torture. His only hope for freedom lies with a ragtag group of teens from a place called Earth — and saving his magical realm also means saving the universe…\n\nAvailable on: Amazon",
+      "summary": "In this breathtaking portal fantasy and recent release, Husam’s identity as the chosen one leads to a life of imprisonment and torture. His only hope for freedom lies with a ragtag group of teens from a place called Earth — and saving his magical realm also means saving the universe…\n\nAvailable on: Amazon",
+      "blurb": "In this breathtaking portal fantasy and recent release, Husam’s identity as the chosen one leads to a life of imprisonment and torture. His only hope for freedom lies with a ragtag group of teens from a place called Earth — and saving his magical realm also means saving the universe…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797345365/pro_pbid_7130250.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797345365/pro_pbid_7130250.jpg",
+      "source_url": "https://www.bookbub.com/books/the-reckoning-by-zoe-nauman",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-reckoning-by-zoe-nauman"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1170,96 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-last-of-the-firedrakes-by-farah-oomerbhoy"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Dead Witch on a Bridge",
-      "author": "Gretchen Galway",
-      "authors": "Gretchen Galway",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Fantasy",
-      "description": "Book one in a series! Witch Alma is trying to forge a quiet life for herself in the woods. But she’s pulled back into the dangerous world of magic and forced to summon her powers once more when a supernatural killer strikes in her small town.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Book one in a series! Witch Alma is trying to forge a quiet life for herself in the woods. But she’s pulled back into the dangerous world of magic and forced to summon her powers once more when a supernatural killer strikes in her small town.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Book one in a series! Witch Alma is trying to forge a quiet life for herself in the woods. But she’s pulled back into the dangerous world of magic and forced to summon her powers once more when a supernatural killer strikes in her small town.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792425428/pro_pbid_4294094.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792425428/pro_pbid_4294094.jpg",
-      "source_url": "https://www.bookbub.com/books/dead-witch-on-a-bridge-by-gretchen-galway",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/dead-witch-on-a-bridge-by-gretchen-galway"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Cobweb Bride",
-      "author": "Vera Nazarian",
-      "authors": "Vera Nazarian",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Fantasy",
-      "description": "An enchanting reimagining of the myth of Persephone and Hades, from a Nebula Award–nominated author: Death has stopped gathering souls from the realm of the living — and until he finds his bride, chaotic immortality will reign. Can a young village girl save the world?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "An enchanting reimagining of the myth of Persephone and Hades, from a Nebula Award–nominated author: Death has stopped gathering souls from the realm of the living — and until he finds his bride, chaotic immortality will reign. Can a young village girl save the world?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "An enchanting reimagining of the myth of Persephone and Hades, from a Nebula Award–nominated author: Death has stopped gathering souls from the realm of the living — and until he finds his bride, chaotic immortality will reign. Can a young village girl save the world?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791038226/pro_pbid_7186.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791038226/pro_pbid_7186.jpg",
-      "source_url": "https://www.bookbub.com/books/cobweb-bride-by-vera-nazarian",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/cobweb-bride-by-vera-nazarian"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Archibald Lox and the Bridge Between Worlds",
-      "author": "Darren Shan",
-      "authors": "Darren Shan",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Fantasy",
-      "description": "First in a series from a New York Times bestselling author! After witnessing a mysterious girl vanish on a bridge, young locksmith Archie follows her — and discovers he has a unique gift for opening magical gateways… “A brisk, entertaining tale that unfolds in a wonderfully bizarre world” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "First in a series from a New York Times bestselling author! After witnessing a mysterious girl vanish on a bridge, young locksmith Archie follows her — and discovers he has a unique gift for opening magical gateways… “A brisk, entertaining tale that unfolds in a wonderfully bizarre world” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "First in a series from a New York Times bestselling author! After witnessing a mysterious girl vanish on a bridge, young locksmith Archie follows her — and discovers he has a unique gift for opening magical gateways… “A brisk, entertaining tale that unfolds in a wonderfully bizarre world” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792168647/pro_pbid_4582127.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792168647/pro_pbid_4582127.jpg",
-      "source_url": "https://www.bookbub.com/books/archibald-lox-and-the-bridge-between-worlds-by-darren-shan-and-darren-shan",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/archibald-lox-and-the-bridge-between-worlds-by-darren-shan-and-darren-shan"
         }
       ],
       "sales": ""

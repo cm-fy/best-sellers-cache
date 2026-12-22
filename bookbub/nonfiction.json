@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "nonfiction",
   "category": "BookBub: General Nonfiction",
-  "updated_at": "2026-12-21T18:22:55.630239+00:00",
+  "updated_at": "2026-12-22T16:19:27.246465+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Quiet Damage",
+      "author": "Jesselyn Cook",
+      "authors": "Jesselyn Cook",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "How do QAnon and other conspiracy theories take hold? This read follows five American families that have been transformed by conspiracy theories, exploring their psychology and how those impacted can cope. “Excellent… This is the intimate side of the cold civil war America has been stuck in for nearly a decade” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "How do QAnon and other conspiracy theories take hold? This read follows five American families that have been transformed by conspiracy theories, exploring their psychology and how those impacted can cope. “Excellent… This is the intimate side of the cold civil war America has been stuck in for nearly a decade” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "How do QAnon and other conspiracy theories take hold? This read follows five American families that have been transformed by conspiracy theories, exploring their psychology and how those impacted can cope. “Excellent… This is the intimate side of the cold civil war America has been stuck in for nearly a decade” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612771/pro_pbid_5779418.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612771/pro_pbid_5779418.jpg",
+      "source_url": "https://www.bookbub.com/books/the-quiet-damage-by-jesselyn-cook",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-quiet-damage-by-jesselyn-cook"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "John & Paul",
+      "author": "Ian Leslie",
+      "authors": "Ian Leslie",
+      "publisher": "$2.99 (was $12.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "This “stunning” New York Times bestseller and NPR Best Book of 2025 ( The New York Times ) hailed as “a masterpiece” ( Evening Standard ) offers an eye-opening look at the culture-defining relationship between John Lennon and Paul McCartney. “We think we know everything, but [this] proves otherwise… A revelation” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “stunning” New York Times bestseller and NPR Best Book of 2025 ( The New York Times ) hailed as “a masterpiece” ( Evening Standard ) offers an eye-opening look at the culture-defining relationship between John Lennon and Paul McCartney. “We think we know everything, but [this] proves otherwise… A revelation” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “stunning” New York Times bestseller and NPR Best Book of 2025 ( The New York Times ) hailed as “a masterpiece” ( Evening Standard ) offers an eye-opening look at the culture-defining relationship between John Lennon and Paul McCartney. “We think we know everything, but [this] proves otherwise… A revelation” ( Los Angeles Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438652/pro_pbid_6530204.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438652/pro_pbid_6530204.jpg",
+      "source_url": "https://www.bookbub.com/books/john-paul-by-ian-leslie",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/john-paul-by-ian-leslie"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Book of Humans",
+      "author": "Adam Rutherford",
+      "authors": "Adam Rutherford",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "In this “engaging” and “accessible” account ( Library Journal ), a science writer provides a comprehensive exploration of the relationship between humans and other animals. “A refreshing and perspective-altering view of the complex history of life on Earth” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this “engaging” and “accessible” account ( Library Journal ), a science writer provides a comprehensive exploration of the relationship between humans and other animals. “A refreshing and perspective-altering view of the complex history of life on Earth” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this “engaging” and “accessible” account ( Library Journal ), a science writer provides a comprehensive exploration of the relationship between humans and other animals. “A refreshing and perspective-altering view of the complex history of life on Earth” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796162145/pro_pbid_4225213.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796162145/pro_pbid_4225213.jpg",
+      "source_url": "https://www.bookbub.com/books/the-book-of-humans-by-adam-rutherford",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-book-of-humans-by-adam-rutherford"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Shock Values",
+      "author": "Carola Binder",
+      "authors": "Carola Binder",
+      "publisher": "$1.99 (was $26.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Named a Best Book of 2024 by The Wall Street Journal : This “illuminating” analysis ( Financial Times ) charts the impact of inflation on US economics and politics throughout the centuries. “Timely… Her brisk narrative, starting in colonial times, carries the reader all the way down to the tumultuous present” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Named a Best Book of 2024 by The Wall Street Journal : This “illuminating” analysis ( Financial Times ) charts the impact of inflation on US economics and politics throughout the centuries. “Timely… Her brisk narrative, starting in colonial times, carries the reader all the way down to the tumultuous present” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Named a Best Book of 2024 by The Wall Street Journal : This “illuminating” analysis ( Financial Times ) charts the impact of inflation on US economics and politics throughout the centuries. “Timely… Her brisk narrative, starting in colonial times, carries the reader all the way down to the tumultuous present” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438832/pro_pbid_7311129.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438832/pro_pbid_7311129.jpg",
+      "source_url": "https://www.bookbub.com/books/shock-values-by-carola-binder",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/shock-values-by-carola-binder"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,38 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Good Ancestor",
-      "author": "Roman Krznaric",
-      "authors": "Roman Krznaric",
-      "publisher": "$1.99 (was $19.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "A philosopher offers six ways long-term thinking can lead to a better future in a culture of shortsightedness. “A fascinating and inspiring exploration of one of the great relationship questions… How can we extend our circle of care to future generations?” ( New York Times bestselling author John Gray).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A philosopher offers six ways long-term thinking can lead to a better future in a culture of shortsightedness. “A fascinating and inspiring exploration of one of the great relationship questions… How can we extend our circle of care to future generations?” ( New York Times bestselling author John Gray).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A philosopher offers six ways long-term thinking can lead to a better future in a culture of shortsightedness. “A fascinating and inspiring exploration of one of the great relationship questions… How can we extend our circle of care to future generations?” ( New York Times bestselling author John Gray).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796149406/pro_pbid_4560227.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796149406/pro_pbid_4560227.jpg",
-      "source_url": "https://www.bookbub.com/books/the-good-ancestor-by-roman-krznaric-2026-02-27",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-good-ancestor-by-roman-krznaric-2026-02-27"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +605,38 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Good Ancestor",
+      "author": "Roman Krznaric",
+      "authors": "Roman Krznaric",
+      "publisher": "$1.99 (was $19.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "A philosopher offers six ways long-term thinking can lead to a better future in a culture of shortsightedness. “A fascinating and inspiring exploration of one of the great relationship questions… How can we extend our circle of care to future generations?” ( New York Times bestselling author John Gray).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A philosopher offers six ways long-term thinking can lead to a better future in a culture of shortsightedness. “A fascinating and inspiring exploration of one of the great relationship questions… How can we extend our circle of care to future generations?” ( New York Times bestselling author John Gray).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A philosopher offers six ways long-term thinking can lead to a better future in a culture of shortsightedness. “A fascinating and inspiring exploration of one of the great relationship questions… How can we extend our circle of care to future generations?” ( New York Times bestselling author John Gray).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796149406/pro_pbid_4560227.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796149406/pro_pbid_4560227.jpg",
+      "source_url": "https://www.bookbub.com/books/the-good-ancestor-by-roman-krznaric-2026-02-27",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-good-ancestor-by-roman-krznaric-2026-02-27"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -556,9 +676,9 @@
       "authors": "Martha Brockenbrough",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "summary": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "blurb": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -575,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
