@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "historical",
   "category": "BookBub: Historical Fiction",
-  "updated_at": "2026-12-22T16:19:27.246465+00:00",
+  "updated_at": "2026-12-23T16:06:43.759199+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "An Infinite Love Story",
+      "author": "Chanel Cleeton",
+      "authors": "Chanel Cleeton",
+      "publisher": "$6.99 (was $12.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "A wildly popular New York Times bestselling author of historical fiction dazzles with this “infinitely pleasurable read” (Natasha Lester) that Kate Quinn calls her “most deeply personal and deeply moving book yet.” Vivian Mitchell watches along with the rest of the nation as her husband launches into space during a 1968 mission to the moon — and loses contact… “Readers won’t want to miss this” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A wildly popular New York Times bestselling author of historical fiction dazzles with this “infinitely pleasurable read” (Natasha Lester) that Kate Quinn calls her “most deeply personal and deeply moving book yet.” Vivian Mitchell watches along with the rest of the nation as her husband launches into space during a 1968 mission to the moon — and loses contact… “Readers won’t want to miss this” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A wildly popular New York Times bestselling author of historical fiction dazzles with this “infinitely pleasurable read” (Natasha Lester) that Kate Quinn calls her “most deeply personal and deeply moving book yet.” Vivian Mitchell watches along with the rest of the nation as her husband launches into space during a 1968 mission to the moon — and loses contact… “Readers won’t want to miss this” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259646/pro_pbid_6827554.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259646/pro_pbid_6827554.jpg",
+      "source_url": "https://www.bookbub.com/books/an-infinite-love-story-by-chanel-cleeton",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/an-infinite-love-story-by-chanel-cleeton"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Crucible",
+      "author": "Arthur Miller",
+      "authors": "Arthur Miller",
+      "publisher": "$1.99 (was $7.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "This haunting classic is a Pulitzer Prize–winning writer’s “masterpiece” ( The Guardian ): When Elizabeth Proctor is accused of being a witch in 17th-century Salem, the New England town descends into a shocking mix of fear and revenge.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This haunting classic is a Pulitzer Prize–winning writer’s “masterpiece” ( The Guardian ): When Elizabeth Proctor is accused of being a witch in 17th-century Salem, the New England town descends into a shocking mix of fear and revenge.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This haunting classic is a Pulitzer Prize–winning writer’s “masterpiece” ( The Guardian ): When Elizabeth Proctor is accused of being a witch in 17th-century Salem, the New England town descends into a shocking mix of fear and revenge.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443566/pro_pbid_4978610.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443566/pro_pbid_4978610.jpg",
+      "source_url": "https://www.bookbub.com/books/the-crucible-by-arthur-miller",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-crucible-by-arthur-miller"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Forgotten Seamstress",
+      "author": "Liz Trenow",
+      "authors": "Liz Trenow",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "“An intriguing patchwork of past and present” ( New York Times bestselling author Daisy Goodwin): Sent to a psychiatric hospital after causing a royal scandal, Maria sews a quilt that tells her story — a secret Caroline will unravel a century later. Their lives weave together in this “heartrending tapestry” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“An intriguing patchwork of past and present” ( New York Times bestselling author Daisy Goodwin): Sent to a psychiatric hospital after causing a royal scandal, Maria sews a quilt that tells her story — a secret Caroline will unravel a century later. Their lives weave together in this “heartrending tapestry” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“An intriguing patchwork of past and present” ( New York Times bestselling author Daisy Goodwin): Sent to a psychiatric hospital after causing a royal scandal, Maria sews a quilt that tells her story — a secret Caroline will unravel a century later. Their lives weave together in this “heartrending tapestry” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1775663007/pro_pbid_16241.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1775663007/pro_pbid_16241.jpg",
+      "source_url": "https://www.bookbub.com/books/the-forgotten-seamstress-by-liz-trenow",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-forgotten-seamstress-by-liz-trenow"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,38 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Marie Benedict Box Set",
-      "author": "Marie Benedict",
-      "authors": "Marie Benedict",
-      "publisher": "$3.99 (was $35.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "Uncover the lives of four little-known women who changed the course of history in this box set of captivating novels from a New York Times bestselling author! “Benedict is a true master at weaving the threads of the past into a compelling story for today” ( USA Today bestselling author Susan Meissner).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "summary": "Uncover the lives of four little-known women who changed the course of history in this box set of captivating novels from a New York Times bestselling author! “Benedict is a true master at weaving the threads of the past into a compelling story for today” ( USA Today bestselling author Susan Meissner).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "blurb": "Uncover the lives of four little-known women who changed the course of history in this box set of captivating novels from a New York Times bestselling author! “Benedict is a true master at weaving the threads of the past into a compelling story for today” ( USA Today bestselling author Susan Meissner).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1778766295/pro_pbid_4681899.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1778766295/pro_pbid_4681899.jpg",
-      "source_url": "https://www.bookbub.com/books/marie-benedict-box-set-by-marie-benedict",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/marie-benedict-box-set-by-marie-benedict"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -120,66 +180,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/glide-path-by-arthur-c-clarke-2019-04-03"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Necessary Sins",
-      "author": "Elizabeth Bell",
-      "authors": "Elizabeth Bell",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "In this heart-wrenching historical novel, 19th-century Catholic priest Joseph has long hidden his African ancestry. But he faces a crossroads when he falls for the Irish wife of an enslaver… “Exquisitely told through characters so human you’d swear they have beating hearts” ( New York Times bestselling author Kathleen Grissom).\n\nAvailable on: Amazon",
-      "summary": "In this heart-wrenching historical novel, 19th-century Catholic priest Joseph has long hidden his African ancestry. But he faces a crossroads when he falls for the Irish wife of an enslaver… “Exquisitely told through characters so human you’d swear they have beating hearts” ( New York Times bestselling author Kathleen Grissom).\n\nAvailable on: Amazon",
-      "blurb": "In this heart-wrenching historical novel, 19th-century Catholic priest Joseph has long hidden his African ancestry. But he faces a crossroads when he falls for the Irish wife of an enslaver… “Exquisitely told through characters so human you’d swear they have beating hearts” ( New York Times bestselling author Kathleen Grissom).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1772779797/pro_pbid_4393023.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1772779797/pro_pbid_4393023.jpg",
-      "source_url": "https://www.bookbub.com/books/necessary-sins-by-elizabeth-bell",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/necessary-sins-by-elizabeth-bell"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Day the World Burned",
-      "author": "Kristina Shuey",
-      "authors": "Kristina Shuey",
-      "publisher": "Free! (was $9.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "When a fire rages through a Minnesota logging town in 1894, Anna Andersson and her close friend, Karl Sundvquist, must fight for survival. And rising from the ashes in the aftermath of the devastating tragedy will take courage and determination… A gripping historical novel inspired by true events.\n\nAvailable on: Barnes & Noble, Google, Kobo",
-      "summary": "When a fire rages through a Minnesota logging town in 1894, Anna Andersson and her close friend, Karl Sundvquist, must fight for survival. And rising from the ashes in the aftermath of the devastating tragedy will take courage and determination… A gripping historical novel inspired by true events.\n\nAvailable on: Barnes & Noble, Google, Kobo",
-      "blurb": "When a fire rages through a Minnesota logging town in 1894, Anna Andersson and her close friend, Karl Sundvquist, must fight for survival. And rising from the ashes in the aftermath of the devastating tragedy will take courage and determination… A gripping historical novel inspired by true events.\n\nAvailable on: Barnes & Noble, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1773713348/pro_pbid_7065207.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1773713348/pro_pbid_7065207.jpg",
-      "source_url": "https://www.bookbub.com/books/the-day-the-world-burned-by-kristina-shuey",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-day-the-world-burned-by-kristina-shuey"
         }
       ],
       "sales": ""
@@ -221,6 +221,66 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "The Day the World Burned",
+      "author": "Kristina Shuey",
+      "authors": "Kristina Shuey",
+      "publisher": "Free! (was $9.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "When a fire rages through a Minnesota logging town in 1894, Anna Andersson and her close friend, Karl Sundvquist, must fight for survival. And rising from the ashes in the aftermath of the devastating tragedy will take courage and determination… A gripping historical novel inspired by true events.\n\nAvailable on: Barnes & Noble, Google, Kobo",
+      "summary": "When a fire rages through a Minnesota logging town in 1894, Anna Andersson and her close friend, Karl Sundvquist, must fight for survival. And rising from the ashes in the aftermath of the devastating tragedy will take courage and determination… A gripping historical novel inspired by true events.\n\nAvailable on: Barnes & Noble, Google, Kobo",
+      "blurb": "When a fire rages through a Minnesota logging town in 1894, Anna Andersson and her close friend, Karl Sundvquist, must fight for survival. And rising from the ashes in the aftermath of the devastating tragedy will take courage and determination… A gripping historical novel inspired by true events.\n\nAvailable on: Barnes & Noble, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1773713348/pro_pbid_7065207.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1773713348/pro_pbid_7065207.jpg",
+      "source_url": "https://www.bookbub.com/books/the-day-the-world-burned-by-kristina-shuey",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-day-the-world-burned-by-kristina-shuey"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Necessary Sins",
+      "author": "Elizabeth Bell",
+      "authors": "Elizabeth Bell",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "In this heart-wrenching historical novel, 19th-century Catholic priest Joseph has long hidden his African ancestry. But he faces a crossroads when he falls for the Irish wife of an enslaver… “Exquisitely told through characters so human you’d swear they have beating hearts” ( New York Times bestselling author Kathleen Grissom).\n\nAvailable on: Amazon",
+      "summary": "In this heart-wrenching historical novel, 19th-century Catholic priest Joseph has long hidden his African ancestry. But he faces a crossroads when he falls for the Irish wife of an enslaver… “Exquisitely told through characters so human you’d swear they have beating hearts” ( New York Times bestselling author Kathleen Grissom).\n\nAvailable on: Amazon",
+      "blurb": "In this heart-wrenching historical novel, 19th-century Catholic priest Joseph has long hidden his African ancestry. But he faces a crossroads when he falls for the Irish wife of an enslaver… “Exquisitely told through characters so human you’d swear they have beating hearts” ( New York Times bestselling author Kathleen Grissom).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1772779797/pro_pbid_4393023.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1772779797/pro_pbid_4393023.jpg",
+      "source_url": "https://www.bookbub.com/books/necessary-sins-by-elizabeth-bell",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/necessary-sins-by-elizabeth-bell"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "Only the Beautiful",
       "author": "Susan Meissner",
       "authors": "Susan Meissner",
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -676,9 +736,9 @@
       "authors": "Alex George",
       "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "description": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon",
+      "summary": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon",
+      "blurb": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -695,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,38 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "In Falling Snow",
-      "author": "Mary-Rose MacColl",
-      "authors": "Mary-Rose MacColl",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "“Thoroughly absorbing” ( New York Times bestselling author Lucinda Riley): In World War I–era France, nurse Iris establishes a hospital run entirely by women. Decades later, an unexpected invitation leads Iris to finally reveal the truth of her past… “Richly detailed” ( Library Journal starred review).\n\nAvailable on: Barnes & Noble, Kobo",
-      "summary": "“Thoroughly absorbing” ( New York Times bestselling author Lucinda Riley): In World War I–era France, nurse Iris establishes a hospital run entirely by women. Decades later, an unexpected invitation leads Iris to finally reveal the truth of her past… “Richly detailed” ( Library Journal starred review).\n\nAvailable on: Barnes & Noble, Kobo",
-      "blurb": "“Thoroughly absorbing” ( New York Times bestselling author Lucinda Riley): In World War I–era France, nurse Iris establishes a hospital run entirely by women. Decades later, an unexpected invitation leads Iris to finally reveal the truth of her past… “Richly detailed” ( Library Journal starred review).\n\nAvailable on: Barnes & Noble, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1784307196/pro_pbid_7026383.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1784307196/pro_pbid_7026383.jpg",
-      "source_url": "https://www.bookbub.com/books/in-falling-snow-by-mary-rose-maccoll-2026-02-09",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/in-falling-snow-by-mary-rose-maccoll-2026-02-09"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1230,36 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/maids-of-misfortune-by-m-louisa-locke"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Gift of Diamonds",
-      "author": "Roberta Seret",
-      "authors": "Roberta Seret",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "As Nicolae Ceausescu comes to power in 1960s Romania, 17-year-old Mica’s parents are arrested by the secret police. Mica manages to escape with her father’s valuable diamonds — but will she be able to free her parents?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "As Nicolae Ceausescu comes to power in 1960s Romania, 17-year-old Mica’s parents are arrested by the secret police. Mica manages to escape with her father’s valuable diamonds — but will she be able to free her parents?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "As Nicolae Ceausescu comes to power in 1960s Romania, 17-year-old Mica’s parents are arrested by the secret police. Mica manages to escape with her father’s valuable diamonds — but will she be able to free her parents?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760857459/pro_pbid_4789817.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760857459/pro_pbid_4789817.jpg",
-      "source_url": "https://www.bookbub.com/books/gift-of-diamonds-by-roberta-seret-2026-01-02",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/gift-of-diamonds-by-roberta-seret-2026-01-02"
         }
       ],
       "sales": ""

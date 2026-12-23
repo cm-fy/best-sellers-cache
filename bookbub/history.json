@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "history",
   "category": "BookBub: History",
-  "updated_at": "2026-12-22T16:19:27.246465+00:00",
+  "updated_at": "2026-12-23T16:06:43.759199+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Ethel Kennedy",
+      "author": "Kerry Kennedy",
+      "authors": "Kerry Kennedy",
+      "publisher": "$6.99 (was $14.99)",
+      "category": "BookBub: History",
+      "description": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
+      "source_url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Alice: Princess Andrew of Greece",
+      "author": "Hugo Vickers",
+      "authors": "Hugo Vickers",
+      "publisher": "$1.99 (was $13.47)",
+      "category": "BookBub: History",
+      "description": "A New York Times bestselling author delivers “the perfect blend of juicy gossip and historical details” ( Publishers Weekly ) in this fascinating portrait of a little-known royal who married a Greek prince, became a nun, and sheltered Jewish refugees from the Nazis. “Compelling” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestselling author delivers “the perfect blend of juicy gossip and historical details” ( Publishers Weekly ) in this fascinating portrait of a little-known royal who married a Greek prince, became a nun, and sheltered Jewish refugees from the Nazis. “Compelling” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestselling author delivers “the perfect blend of juicy gossip and historical details” ( Publishers Weekly ) in this fascinating portrait of a little-known royal who married a Greek prince, became a nun, and sheltered Jewish refugees from the Nazis. “Compelling” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355027/pro_pbid_382231.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355027/pro_pbid_382231.jpg",
+      "source_url": "https://www.bookbub.com/books/alice-princess-andrew-of-greece-by-hugo-vickers",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/alice-princess-andrew-of-greece-by-hugo-vickers"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Sara and Eleanor",
+      "author": "Jan Pottker",
+      "authors": "Jan Pottker",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: History",
+      "description": "This “compelling and engaging” read (Lillian Vernon) illuminates the complex, contentious relationship between First Lady Eleanor Roosevelt and her domineering mother-in-law, Sara Delano Roosevelt. “An important and thoroughly absorbing addition to the Roosevelt canon” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “compelling and engaging” read (Lillian Vernon) illuminates the complex, contentious relationship between First Lady Eleanor Roosevelt and her domineering mother-in-law, Sara Delano Roosevelt. “An important and thoroughly absorbing addition to the Roosevelt canon” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “compelling and engaging” read (Lillian Vernon) illuminates the complex, contentious relationship between First Lady Eleanor Roosevelt and her domineering mother-in-law, Sara Delano Roosevelt. “An important and thoroughly absorbing addition to the Roosevelt canon” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797260159/pro_pbid_579625.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797260159/pro_pbid_579625.jpg",
+      "source_url": "https://www.bookbub.com/books/sara-and-eleanor-by-jan-pottker",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/sara-and-eleanor-by-jan-pottker"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Flying Cloud",
+      "author": "David W. Shaw",
+      "authors": "David W. Shaw",
+      "publisher": "$1.99 (was $6.99)",
+      "category": "BookBub: History",
+      "description": "On its maiden voyage in 1851, the clipper ship Flying Cloud set a speed record that stood for more than 150 years — with a rare woman navigator at the helm. This “splendidly rousing sea story” ( The Boston Globe ) “skillfully knits complex information into page-turning narrative” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "On its maiden voyage in 1851, the clipper ship Flying Cloud set a speed record that stood for more than 150 years — with a rare woman navigator at the helm. This “splendidly rousing sea story” ( The Boston Globe ) “skillfully knits complex information into page-turning narrative” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "On its maiden voyage in 1851, the clipper ship Flying Cloud set a speed record that stood for more than 150 years — with a rare woman navigator at the helm. This “splendidly rousing sea story” ( The Boston Globe ) “skillfully knits complex information into page-turning narrative” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797018683/pro_pbid_266834.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797018683/pro_pbid_266834.jpg",
+      "source_url": "https://www.bookbub.com/books/flying-cloud-by-david-w-shaw",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/flying-cloud-by-david-w-shaw"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,38 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "No Better Friend",
-      "author": "Robert Weintraub",
-      "authors": "Robert Weintraub",
-      "publisher": "$1.99 (was $11.93)",
-      "category": "BookBub: History",
-      "description": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797437780/pro_pbid_439607.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797437780/pro_pbid_439607.jpg",
-      "source_url": "https://www.bookbub.com/books/no-better-friend-by-robert-weintraub",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/no-better-friend-by-robert-weintraub"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,38 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "No Better Friend",
+      "author": "Robert Weintraub",
+      "authors": "Robert Weintraub",
+      "publisher": "$1.99 (was $11.93)",
+      "category": "BookBub: History",
+      "description": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797437780/pro_pbid_439607.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797437780/pro_pbid_439607.jpg",
+      "source_url": "https://www.bookbub.com/books/no-better-friend-by-robert-weintraub",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/no-better-friend-by-robert-weintraub"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,38 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Murderland",
-      "author": "Caroline Fraser",
-      "authors": "Caroline Fraser",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: History",
-      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
-      "source_url": "https://www.bookbub.com/books/murderland-by-caroline-fraser",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/murderland-by-caroline-fraser"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -766,9 +856,9 @@
       "authors": "Nancy Marie Brown",
       "publisher": "$1.99 (was $10.44)",
       "category": "BookBub: History",
-      "description": "According to legend, one Viking explorer set sail from Iceland in the early 11th century — and arrived in the Americas nearly 500 years before Columbus. Discover the little-known story of Gudrid in this “impressively researched account” ( Publishers Weekly ) that “will charm even readers who didn’t know they were interested” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "According to legend, one Viking explorer set sail from Iceland in the early 11th century — and arrived in the Americas nearly 500 years before Columbus. Discover the little-known story of Gudrid in this “impressively researched account” ( Publishers Weekly ) that “will charm even readers who didn’t know they were interested” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "According to legend, one Viking explorer set sail from Iceland in the early 11th century — and arrived in the Americas nearly 500 years before Columbus. Discover the little-known story of Gudrid in this “impressively researched account” ( Publishers Weekly ) that “will charm even readers who didn’t know they were interested” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "description": "According to legend, one Viking explorer set sail from Iceland in the early 11th century — and arrived in the Americas nearly 500 years before Columbus. Discover the little-known story of Gudrid in this “impressively researched account” ( Publishers Weekly ) that “will charm even readers who didn’t know they were interested” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "According to legend, one Viking explorer set sail from Iceland in the early 11th century — and arrived in the Americas nearly 500 years before Columbus. Discover the little-known story of Gudrid in this “impressively researched account” ( Publishers Weekly ) that “will charm even readers who didn’t know they were interested” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "According to legend, one Viking explorer set sail from Iceland in the early 11th century — and arrived in the Americas nearly 500 years before Columbus. Discover the little-known story of Gudrid in this “impressively researched account” ( Publishers Weekly ) that “will charm even readers who didn’t know they were interested” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -796,9 +886,9 @@
       "authors": "Paul Freedman",
       "publisher": "$1.99 (was $27.99)",
       "category": "BookBub: History",
-      "description": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon",
+      "summary": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon",
+      "blurb": "Discover how the medieval spice trade led to dramatic changes throughout the world — including colonial expansion and transformations in culture, religion, science, and more. “A magnificent, very well-written, and often entertaining book that is also a major contribution to European economic and social history” ( American Historical Review ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -815,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -976,9 +1066,9 @@
       "authors": "Olivia Campbell",
       "publisher": "$1.99 (was $12.99)",
       "category": "BookBub: History",
-      "description": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -995,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1170,96 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/1759-by-frank-mclynn"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Das Reich",
-      "author": "Max Hastings",
-      "authors": "Max Hastings",
-      "publisher": "$1.99 (was $19.99)",
-      "category": "BookBub: History",
-      "description": "In June 1944, Germany’s 2nd SS Panzer Division rampaged across France. This “gripping blend of narrative and investigation” ( Evening Standard ) from a New York Times bestselling author offers a grim, compelling account of a World War II atrocity, perpetrated by an elite Nazi armor unit.\n\nAvailable on: Amazon",
-      "summary": "In June 1944, Germany’s 2nd SS Panzer Division rampaged across France. This “gripping blend of narrative and investigation” ( Evening Standard ) from a New York Times bestselling author offers a grim, compelling account of a World War II atrocity, perpetrated by an elite Nazi armor unit.\n\nAvailable on: Amazon",
-      "blurb": "In June 1944, Germany’s 2nd SS Panzer Division rampaged across France. This “gripping blend of narrative and investigation” ( Evening Standard ) from a New York Times bestselling author offers a grim, compelling account of a World War II atrocity, perpetrated by an elite Nazi armor unit.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795185657/pro_pbid_5821401.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795185657/pro_pbid_5821401.jpg",
-      "source_url": "https://www.bookbub.com/books/das-reich-by-max-hastings-2026-11-20",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/das-reich-by-max-hastings-2026-11-20"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "When Hitler Took Cocaine and Lenin Lost His Brain",
-      "author": "Giles Milton",
-      "authors": "Giles Milton",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: History",
-      "description": "A New York Times bestselling author offers an outrageously entertaining compendium of obscure true stories from history, from the unlikely survival method of a Titanic cook to the carrier pigeon who became a wartime hero. “Make[s] for diverting winter reading” ( The Washington Post ).\n\nAvailable on: Amazon",
-      "summary": "A New York Times bestselling author offers an outrageously entertaining compendium of obscure true stories from history, from the unlikely survival method of a Titanic cook to the carrier pigeon who became a wartime hero. “Make[s] for diverting winter reading” ( The Washington Post ).\n\nAvailable on: Amazon",
-      "blurb": "A New York Times bestselling author offers an outrageously entertaining compendium of obscure true stories from history, from the unlikely survival method of a Titanic cook to the carrier pigeon who became a wartime hero. “Make[s] for diverting winter reading” ( The Washington Post ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795096612/pro_pbid_816076.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795096612/pro_pbid_816076.jpg",
-      "source_url": "https://www.bookbub.com/books/when-hitler-took-cocaine-and-lenin-lost-his-brain-by-giles-milton",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/when-hitler-took-cocaine-and-lenin-lost-his-brain-by-giles-milton"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Classical Age of Islam",
-      "author": "Marshall G. S. Hodgson",
-      "authors": "Marshall G. S. Hodgson",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: History",
-      "description": "Witness the dawn of Islamic civilization! With informative maps and charts, this sweeping history illuminates Islam’s origins and early development. “This is a nonpareil work, not only because of its command of its subject but also because it demonstrates how, ideally, history should be written” ( The New Yorker ).\n\nAvailable on: Amazon",
-      "summary": "Witness the dawn of Islamic civilization! With informative maps and charts, this sweeping history illuminates Islam’s origins and early development. “This is a nonpareil work, not only because of its command of its subject but also because it demonstrates how, ideally, history should be written” ( The New Yorker ).\n\nAvailable on: Amazon",
-      "blurb": "Witness the dawn of Islamic civilization! With informative maps and charts, this sweeping history illuminates Islam’s origins and early development. “This is a nonpareil work, not only because of its command of its subject but also because it demonstrates how, ideally, history should be written” ( The New Yorker ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1789388472/pro_pbid_7271237.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1789388472/pro_pbid_7271237.jpg",
-      "source_url": "https://www.bookbub.com/books/the-classical-age-of-islam-by-marshall-g-s-hodgson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-classical-age-of-islam-by-marshall-g-s-hodgson"
         }
       ],
       "sales": ""

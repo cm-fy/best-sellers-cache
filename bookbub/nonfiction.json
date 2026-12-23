@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "nonfiction",
   "category": "BookBub: General Nonfiction",
-  "updated_at": "2026-12-22T16:19:27.246465+00:00",
+  "updated_at": "2026-12-23T16:06:43.759199+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Ethel Kennedy",
+      "author": "Kerry Kennedy",
+      "authors": "Kerry Kennedy",
+      "publisher": "$6.99 (was $14.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
+      "source_url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "This Cursed Beautiful Land",
+      "author": "Evan Gershkovich",
+      "authors": "Evan Gershkovich",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443859/pro_pbid_7048037.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443859/pro_pbid_7048037.jpg",
+      "source_url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "On Cats",
+      "author": "Collected Authors",
+      "authors": "Collected Authors",
+      "publisher": "$0.99 (was $11.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Why do cats capture our hearts and imaginations? Writers and thinkers share their feline enthusiasm — from Edward Gorey’s affection for strays to the cat that inspired Nikola Tesla’s interest in electricity — in this joyful anthology of writings introduced by Margaret Atwood.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Why do cats capture our hearts and imaginations? Writers and thinkers share their feline enthusiasm — from Edward Gorey’s affection for strays to the cat that inspired Nikola Tesla’s interest in electricity — in this joyful anthology of writings introduced by Margaret Atwood.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Why do cats capture our hearts and imaginations? Writers and thinkers share their feline enthusiasm — from Edward Gorey’s affection for strays to the cat that inspired Nikola Tesla’s interest in electricity — in this joyful anthology of writings introduced by Margaret Atwood.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794347286/pro_pbid_4897144.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794347286/pro_pbid_4897144.jpg",
+      "source_url": "https://www.bookbub.com/books/on-cats-by-tove-jansson-and-hilaire-belloc",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/on-cats-by-tove-jansson-and-hilaire-belloc"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,38 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Murderland",
-      "author": "Caroline Fraser",
-      "authors": "Caroline Fraser",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
-      "source_url": "https://www.bookbub.com/books/murderland-by-caroline-fraser",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/murderland-by-caroline-fraser"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -646,9 +706,9 @@
       "authors": "Ian Frazier",
       "publisher": "$1.99 (was $14.39)",
       "category": "BookBub: General Nonfiction",
-      "description": "“Extraordinary” ( The Washington Post ): In this vivid work of nonfiction, a modern explorer takes readers on an eye-opening journey across the Great Plains. “History written with passion and delight… Frazier is a great storyteller” ( Newsweek ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Extraordinary” ( The Washington Post ): In this vivid work of nonfiction, a modern explorer takes readers on an eye-opening journey across the Great Plains. “History written with passion and delight… Frazier is a great storyteller” ( Newsweek ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Extraordinary” ( The Washington Post ): In this vivid work of nonfiction, a modern explorer takes readers on an eye-opening journey across the Great Plains. “History written with passion and delight… Frazier is a great storyteller” ( Newsweek ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“Extraordinary” ( The Washington Post ): In this vivid work of nonfiction, a modern explorer takes readers on an eye-opening journey across the Great Plains. “History written with passion and delight… Frazier is a great storyteller” ( Newsweek ).\n\nAvailable on: Barnes & Noble, Google",
+      "summary": "“Extraordinary” ( The Washington Post ): In this vivid work of nonfiction, a modern explorer takes readers on an eye-opening journey across the Great Plains. “History written with passion and delight… Frazier is a great storyteller” ( Newsweek ).\n\nAvailable on: Barnes & Noble, Google",
+      "blurb": "“Extraordinary” ( The Washington Post ): In this vivid work of nonfiction, a modern explorer takes readers on an eye-opening journey across the Great Plains. “History written with passion and delight… Frazier is a great storyteller” ( Newsweek ).\n\nAvailable on: Barnes & Noble, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -665,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -676,9 +736,9 @@
       "authors": "Martha Brockenbrough",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "summary": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "blurb": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "description": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon",
+      "summary": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon",
+      "blurb": "Learning good grammar doesn’t have to be a drag! Covering clichés, jargon, and more, this comical reference guide to proper English takes a snarky approach to language dos and don’ts, including rants and pop culture references right alongside valuable usage rules and tips.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -695,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -796,9 +856,9 @@
       "authors": "Olivia Campbell",
       "publisher": "$1.99 (was $12.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -815,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -916,9 +976,9 @@
       "authors": "Roopika Risam",
       "publisher": "$2.99 (was $14.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "“An easy must-read” (NPR) recommended by Barack Obama: This thought-provoking recent release offers “a sweeping and convincing argument” ( Library Journal ) about how information is essential to power. “An expansive and sobering history of the interplay of human data, conquest, and control” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“An easy must-read” (NPR) recommended by Barack Obama: This thought-provoking recent release offers “a sweeping and convincing argument” ( Library Journal ) about how information is essential to power. “An expansive and sobering history of the interplay of human data, conquest, and control” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“An easy must-read” (NPR) recommended by Barack Obama: This thought-provoking recent release offers “a sweeping and convincing argument” ( Library Journal ) about how information is essential to power. “An expansive and sobering history of the interplay of human data, conquest, and control” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“An easy must-read” (NPR) recommended by Barack Obama: This thought-provoking recent release offers “a sweeping and convincing argument” ( Library Journal ) about how information is essential to power. “An expansive and sobering history of the interplay of human data, conquest, and control” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
+      "summary": "“An easy must-read” (NPR) recommended by Barack Obama: This thought-provoking recent release offers “a sweeping and convincing argument” ( Library Journal ) about how information is essential to power. “An expansive and sobering history of the interplay of human data, conquest, and control” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
+      "blurb": "“An easy must-read” (NPR) recommended by Barack Obama: This thought-provoking recent release offers “a sweeping and convincing argument” ( Library Journal ) about how information is essential to power. “An expansive and sobering history of the interplay of human data, conquest, and control” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
       "isbn": "",
       "isbn13": "",
       "pages": "",
