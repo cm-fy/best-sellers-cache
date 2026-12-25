@@ -2,11 +2,251 @@
   "source": "BookBub Deals",
   "slug": "biographies",
   "category": "BookBub: Biographies & Memoirs",
-  "updated_at": "2026-12-22T16:19:27.246465+00:00",
+  "updated_at": "2026-12-25T16:05:32.285087+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Make-Believe",
+      "author": "Hannah Murray",
+      "authors": "Hannah Murray",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "In this 2026 international bestseller that’s “genuinely jaw-dropping” ( Vogue ), an acclaimed actor recounts her escape from a cultlike organization that had her questioning her own reality. “Extraordinary… Like nothing I have ever read before. I read it in one day and thought about it for weeks” (Dolly Alderton).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this 2026 international bestseller that’s “genuinely jaw-dropping” ( Vogue ), an acclaimed actor recounts her escape from a cultlike organization that had her questioning her own reality. “Extraordinary… Like nothing I have ever read before. I read it in one day and thought about it for weeks” (Dolly Alderton).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this 2026 international bestseller that’s “genuinely jaw-dropping” ( Vogue ), an acclaimed actor recounts her escape from a cultlike organization that had her questioning her own reality. “Extraordinary… Like nothing I have ever read before. I read it in one day and thought about it for weeks” (Dolly Alderton).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797435445/pro_pbid_6934730.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797435445/pro_pbid_6934730.jpg",
+      "source_url": "https://www.bookbub.com/books/the-make-believe-by-hannah-murray-2026-10-05",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-make-believe-by-hannah-murray-2026-10-05"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Wise Men",
+      "author": "Walter Isaacson, Evan Thomas",
+      "authors": "Walter Isaacson, Evan Thomas",
+      "publisher": "$2.99 (was $12.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "In the tumultuous years following World War II, six close friends would shape US diplomacy for a generation. This “superbly written” account ( Library Journal ) from two New York Times bestselling authors “must be read if we are to understand the postwar world” (Pulitzer Prize–winning author Robert A. Caro).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In the tumultuous years following World War II, six close friends would shape US diplomacy for a generation. This “superbly written” account ( Library Journal ) from two New York Times bestselling authors “must be read if we are to understand the postwar world” (Pulitzer Prize–winning author Robert A. Caro).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In the tumultuous years following World War II, six close friends would shape US diplomacy for a generation. This “superbly written” account ( Library Journal ) from two New York Times bestselling authors “must be read if we are to understand the postwar world” (Pulitzer Prize–winning author Robert A. Caro).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797365836/pro_pbid_377038.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797365836/pro_pbid_377038.jpg",
+      "source_url": "https://www.bookbub.com/books/the-wise-men-by-walter-isaacson-and-evan-thomas",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-wise-men-by-walter-isaacson-and-evan-thomas"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "This Cursed Beautiful Land",
+      "author": "Evan Gershkovich",
+      "authors": "Evan Gershkovich",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443859/pro_pbid_7048037.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443859/pro_pbid_7048037.jpg",
+      "source_url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Ethel Kennedy",
+      "author": "Kerry Kennedy",
+      "authors": "Kerry Kennedy",
+      "publisher": "$6.99 (was $14.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
+      "source_url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "At Least in the City Someone Would Hear Me Scream",
+      "author": "Wade Rouse",
+      "authors": "Wade Rouse",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "“Hilarious” ( Booklist ): Desperate to escape city life, Wade Rouse moved to rural Michigan — but the so-called simple life was nothing like he imagined! “David Sedaris meets Dave Barry… Every page is good for a laugh” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Hilarious” ( Booklist ): Desperate to escape city life, Wade Rouse moved to rural Michigan — but the so-called simple life was nothing like he imagined! “David Sedaris meets Dave Barry… Every page is good for a laugh” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Hilarious” ( Booklist ): Desperate to escape city life, Wade Rouse moved to rural Michigan — but the so-called simple life was nothing like he imagined! “David Sedaris meets Dave Barry… Every page is good for a laugh” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355077/pro_pbid_340622.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355077/pro_pbid_340622.jpg",
+      "source_url": "https://www.bookbub.com/books/at-least-in-the-city-someone-would-hear-me-scream-by-wade-rouse",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/at-least-in-the-city-someone-would-hear-me-scream-by-wade-rouse"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Alice: Princess Andrew of Greece",
+      "author": "Hugo Vickers",
+      "authors": "Hugo Vickers",
+      "publisher": "$1.99 (was $13.47)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "A New York Times bestselling author delivers “the perfect blend of juicy gossip and historical details” ( Publishers Weekly ) in this fascinating portrait of a little-known royal who married a Greek prince, became a nun, and sheltered Jewish refugees from the Nazis. “Compelling” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestselling author delivers “the perfect blend of juicy gossip and historical details” ( Publishers Weekly ) in this fascinating portrait of a little-known royal who married a Greek prince, became a nun, and sheltered Jewish refugees from the Nazis. “Compelling” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestselling author delivers “the perfect blend of juicy gossip and historical details” ( Publishers Weekly ) in this fascinating portrait of a little-known royal who married a Greek prince, became a nun, and sheltered Jewish refugees from the Nazis. “Compelling” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355027/pro_pbid_382231.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797355027/pro_pbid_382231.jpg",
+      "source_url": "https://www.bookbub.com/books/alice-princess-andrew-of-greece-by-hugo-vickers",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/alice-princess-andrew-of-greece-by-hugo-vickers"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Sara and Eleanor",
+      "author": "Jan Pottker",
+      "authors": "Jan Pottker",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "This “compelling and engaging” read (Lillian Vernon) illuminates the complex, contentious relationship between First Lady Eleanor Roosevelt and her domineering mother-in-law, Sara Delano Roosevelt. “An important and thoroughly absorbing addition to the Roosevelt canon” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “compelling and engaging” read (Lillian Vernon) illuminates the complex, contentious relationship between First Lady Eleanor Roosevelt and her domineering mother-in-law, Sara Delano Roosevelt. “An important and thoroughly absorbing addition to the Roosevelt canon” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “compelling and engaging” read (Lillian Vernon) illuminates the complex, contentious relationship between First Lady Eleanor Roosevelt and her domineering mother-in-law, Sara Delano Roosevelt. “An important and thoroughly absorbing addition to the Roosevelt canon” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797260159/pro_pbid_579625.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797260159/pro_pbid_579625.jpg",
+      "source_url": "https://www.bookbub.com/books/sara-and-eleanor-by-jan-pottker",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/sara-and-eleanor-by-jan-pottker"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Miss Perris Valley",
+      "author": "Marlayna Glynn",
+      "authors": "Marlayna Glynn",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "In this heart-wrenching memoir written by her daughter, an 87-year-old looks back on her hardscrabble life — from growing up in a Depression-era mining camp to struggling to raise her children in 1970s Las Vegas to suffering neglect as an elderly woman.\n\nAvailable on: Amazon",
+      "summary": "In this heart-wrenching memoir written by her daughter, an 87-year-old looks back on her hardscrabble life — from growing up in a Depression-era mining camp to struggling to raise her children in 1970s Las Vegas to suffering neglect as an elderly woman.\n\nAvailable on: Amazon",
+      "blurb": "In this heart-wrenching memoir written by her daughter, an 87-year-old looks back on her hardscrabble life — from growing up in a Depression-era mining camp to struggling to raise her children in 1970s Las Vegas to suffering neglect as an elderly woman.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797964013/pro_pbid_4170821.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797964013/pro_pbid_4170821.jpg",
+      "source_url": "https://www.bookbub.com/books/miss-perris-valley-by-marlayna-glynn",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/miss-perris-valley-by-marlayna-glynn"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -166,9 +406,9 @@
       "authors": "Nephi Craig",
       "publisher": "$1.99 (was $13.99)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "Following a run-in with the law, Nephi Craig enrolled in culinary school — and changed his life forever. In this “affecting debut memoir” ( Publishers Weekly ), the White Mountain Apache and Diné chef reflects on his remarkable journey and what it means to be Indigenous in the world of fine dining. “A revelation” ( New York Times bestselling author Daphne Miller).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "summary": "Following a run-in with the law, Nephi Craig enrolled in culinary school — and changed his life forever. In this “affecting debut memoir” ( Publishers Weekly ), the White Mountain Apache and Diné chef reflects on his remarkable journey and what it means to be Indigenous in the world of fine dining. “A revelation” ( New York Times bestselling author Daphne Miller).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "blurb": "Following a run-in with the law, Nephi Craig enrolled in culinary school — and changed his life forever. In this “affecting debut memoir” ( Publishers Weekly ), the White Mountain Apache and Diné chef reflects on his remarkable journey and what it means to be Indigenous in the world of fine dining. “A revelation” ( New York Times bestselling author Daphne Miller).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "description": "Following a run-in with the law, Nephi Craig enrolled in culinary school — and changed his life forever. In this “affecting debut memoir” ( Publishers Weekly ), the White Mountain Apache and Diné chef reflects on his remarkable journey and what it means to be Indigenous in the world of fine dining. “A revelation” ( New York Times bestselling author Daphne Miller).\n\nAvailable on: Amazon",
+      "summary": "Following a run-in with the law, Nephi Craig enrolled in culinary school — and changed his life forever. In this “affecting debut memoir” ( Publishers Weekly ), the White Mountain Apache and Diné chef reflects on his remarkable journey and what it means to be Indigenous in the world of fine dining. “A revelation” ( New York Times bestselling author Daphne Miller).\n\nAvailable on: Amazon",
+      "blurb": "Following a run-in with the law, Nephi Craig enrolled in culinary school — and changed his life forever. In this “affecting debut memoir” ( Publishers Weekly ), the White Mountain Apache and Diné chef reflects on his remarkable journey and what it means to be Indigenous in the world of fine dining. “A revelation” ( New York Times bestselling author Daphne Miller).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -185,38 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Maybe You Should Talk to Someone",
-      "author": "Lori Gottlieb",
-      "authors": "Lori Gottlieb",
-      "publisher": "$1.99 (was $17.49)",
-      "category": "BookBub: Biographies & Memoirs",
-      "description": "This New York Times bestseller with over 228,000 five-star Goodreads ratings is in development for a TV series starring Eva Longoria! A therapist offers a humorous behind-the-scenes look at her work in a memoir hailed as “wise, warm, smart, and funny. You must read this book” (Susan Cain, author of Quiet ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This New York Times bestseller with over 228,000 five-star Goodreads ratings is in development for a TV series starring Eva Longoria! A therapist offers a humorous behind-the-scenes look at her work in a memoir hailed as “wise, warm, smart, and funny. You must read this book” (Susan Cain, author of Quiet ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This New York Times bestseller with over 228,000 five-star Goodreads ratings is in development for a TV series starring Eva Longoria! A therapist offers a humorous behind-the-scenes look at her work in a memoir hailed as “wise, warm, smart, and funny. You must read this book” (Susan Cain, author of Quiet ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797586106/pro_pbid_4127615.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797586106/pro_pbid_4127615.jpg",
-      "source_url": "https://www.bookbub.com/books/maybe-you-should-talk-to-someone-by-lori-gottlieb",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/maybe-you-should-talk-to-someone-by-lori-gottlieb"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +455,38 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Maybe You Should Talk to Someone",
+      "author": "Lori Gottlieb",
+      "authors": "Lori Gottlieb",
+      "publisher": "$1.99 (was $17.49)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "This New York Times bestseller with over 228,000 five-star Goodreads ratings is in development for a TV series starring Eva Longoria! A therapist offers a humorous behind-the-scenes look at her work in a memoir hailed as “wise, warm, smart, and funny. You must read this book” (Susan Cain, author of Quiet ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This New York Times bestseller with over 228,000 five-star Goodreads ratings is in development for a TV series starring Eva Longoria! A therapist offers a humorous behind-the-scenes look at her work in a memoir hailed as “wise, warm, smart, and funny. You must read this book” (Susan Cain, author of Quiet ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This New York Times bestseller with over 228,000 five-star Goodreads ratings is in development for a TV series starring Eva Longoria! A therapist offers a humorous behind-the-scenes look at her work in a memoir hailed as “wise, warm, smart, and funny. You must read this book” (Susan Cain, author of Quiet ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797586106/pro_pbid_4127615.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797586106/pro_pbid_4127615.jpg",
+      "source_url": "https://www.bookbub.com/books/maybe-you-should-talk-to-someone-by-lori-gottlieb",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/maybe-you-should-talk-to-someone-by-lori-gottlieb"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,38 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Murderland",
-      "author": "Caroline Fraser",
-      "authors": "Caroline Fraser",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Biographies & Memoirs",
-      "description": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "summary": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "blurb": "A Best Book of 2025 according to NPR, The New Yorker , and many more, this “superb” read ( Los Angeles Times ) is “about as highbrow as true crime gets” ( Vulture ). Why have there been so many serial killers in the Pacific Northwest? A Pulitzer Prize–winning author proposes a shocking connection in “a masterpiece… The best book I read all year” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796659654/pro_pbid_6278039.jpg",
-      "source_url": "https://www.bookbub.com/books/murderland-by-caroline-fraser",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/murderland-by-caroline-fraser"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -496,9 +706,9 @@
       "authors": "Elizabeth Keckley",
       "publisher": "$1.99 (was $5.99)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "Born into slavery, talented seamstress Elizabeth Keckley bought her own freedom — and went on to find success as a dressmaker and become First Lady Mary Todd Lincoln’s confidant. Keckley tells her story in this memoir hailed as “remarkable” ( Chicago Sun-Times ) and “invaluable” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Born into slavery, talented seamstress Elizabeth Keckley bought her own freedom — and went on to find success as a dressmaker and become First Lady Mary Todd Lincoln’s confidant. Keckley tells her story in this memoir hailed as “remarkable” ( Chicago Sun-Times ) and “invaluable” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Born into slavery, talented seamstress Elizabeth Keckley bought her own freedom — and went on to find success as a dressmaker and become First Lady Mary Todd Lincoln’s confidant. Keckley tells her story in this memoir hailed as “remarkable” ( Chicago Sun-Times ) and “invaluable” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Born into slavery, talented seamstress Elizabeth Keckley bought her own freedom — and went on to find success as a dressmaker and become First Lady Mary Todd Lincoln’s confidant. Keckley tells her story in this memoir hailed as “remarkable” ( Chicago Sun-Times ) and “invaluable” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "summary": "Born into slavery, talented seamstress Elizabeth Keckley bought her own freedom — and went on to find success as a dressmaker and become First Lady Mary Todd Lincoln’s confidant. Keckley tells her story in this memoir hailed as “remarkable” ( Chicago Sun-Times ) and “invaluable” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "blurb": "Born into slavery, talented seamstress Elizabeth Keckley bought her own freedom — and went on to find success as a dressmaker and become First Lady Mary Todd Lincoln’s confidant. Keckley tells her story in this memoir hailed as “remarkable” ( Chicago Sun-Times ) and “invaluable” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -515,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -556,9 +766,9 @@
       "authors": "Jonathan Petropoulos",
       "publisher": "$1.99 (was $39.99)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "During World War II, Nazi art dealer Bruno Lohse supervised the theft of more than 30,000 works from Jewish families — a crime that would echo through the art world for decades to come. “Reads like an Agatha Christie mystery… A compelling and maddening page-turner” (Deborah Lipstadt).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "During World War II, Nazi art dealer Bruno Lohse supervised the theft of more than 30,000 works from Jewish families — a crime that would echo through the art world for decades to come. “Reads like an Agatha Christie mystery… A compelling and maddening page-turner” (Deborah Lipstadt).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "During World War II, Nazi art dealer Bruno Lohse supervised the theft of more than 30,000 works from Jewish families — a crime that would echo through the art world for decades to come. “Reads like an Agatha Christie mystery… A compelling and maddening page-turner” (Deborah Lipstadt).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "During World War II, Nazi art dealer Bruno Lohse supervised the theft of more than 30,000 works from Jewish families — a crime that would echo through the art world for decades to come. “Reads like an Agatha Christie mystery… A compelling and maddening page-turner” (Deborah Lipstadt).\n\nAvailable on: Amazon",
+      "summary": "During World War II, Nazi art dealer Bruno Lohse supervised the theft of more than 30,000 works from Jewish families — a crime that would echo through the art world for decades to come. “Reads like an Agatha Christie mystery… A compelling and maddening page-turner” (Deborah Lipstadt).\n\nAvailable on: Amazon",
+      "blurb": "During World War II, Nazi art dealer Bruno Lohse supervised the theft of more than 30,000 works from Jewish families — a crime that would echo through the art world for decades to come. “Reads like an Agatha Christie mystery… A compelling and maddening page-turner” (Deborah Lipstadt).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -575,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -616,9 +826,9 @@
       "authors": "Maggie Paxson",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "Named a Best Book of the Year by BookPage : When the Nazis occupied France, the rural village of Le Chambon-sur-Lignon became a secret refuge for hundreds of Jewish children. This “beautifully written, often heartrending narrative is as unforgettable as the region and individuals it brings to life” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Named a Best Book of the Year by BookPage : When the Nazis occupied France, the rural village of Le Chambon-sur-Lignon became a secret refuge for hundreds of Jewish children. This “beautifully written, often heartrending narrative is as unforgettable as the region and individuals it brings to life” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Named a Best Book of the Year by BookPage : When the Nazis occupied France, the rural village of Le Chambon-sur-Lignon became a secret refuge for hundreds of Jewish children. This “beautifully written, often heartrending narrative is as unforgettable as the region and individuals it brings to life” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Named a Best Book of the Year by BookPage : When the Nazis occupied France, the rural village of Le Chambon-sur-Lignon became a secret refuge for hundreds of Jewish children. This “beautifully written, often heartrending narrative is as unforgettable as the region and individuals it brings to life” ( Publishers Weekly starred review).\n\nAvailable on: Amazon",
+      "summary": "Named a Best Book of the Year by BookPage : When the Nazis occupied France, the rural village of Le Chambon-sur-Lignon became a secret refuge for hundreds of Jewish children. This “beautifully written, often heartrending narrative is as unforgettable as the region and individuals it brings to life” ( Publishers Weekly starred review).\n\nAvailable on: Amazon",
+      "blurb": "Named a Best Book of the Year by BookPage : When the Nazis occupied France, the rural village of Le Chambon-sur-Lignon became a secret refuge for hundreds of Jewish children. This “beautifully written, often heartrending narrative is as unforgettable as the region and individuals it brings to life” ( Publishers Weekly starred review).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -635,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,38 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Born on the Fourth of July",
-      "author": "Ron Kovic",
-      "authors": "Ron Kovic",
-      "publisher": "$1.99 (was $15.01)",
-      "category": "BookBub: Biographies & Memoirs",
-      "description": "In this “classic and timeless” New York Times bestseller ( The New York Times ) that inspired an Academy Award–winning film, a Marine Corps veteran recalls his harrowing service in Vietnam — and the devastating injury that led him to anti-war activism. “Grips your attention from the very first page to the last” (Howard Zinn).\n\nAvailable on: Amazon",
-      "summary": "In this “classic and timeless” New York Times bestseller ( The New York Times ) that inspired an Academy Award–winning film, a Marine Corps veteran recalls his harrowing service in Vietnam — and the devastating injury that led him to anti-war activism. “Grips your attention from the very first page to the last” (Howard Zinn).\n\nAvailable on: Amazon",
-      "blurb": "In this “classic and timeless” New York Times bestseller ( The New York Times ) that inspired an Academy Award–winning film, a Marine Corps veteran recalls his harrowing service in Vietnam — and the devastating injury that led him to anti-war activism. “Grips your attention from the very first page to the last” (Howard Zinn).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657286/pro_pbid_3517114.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657286/pro_pbid_3517114.jpg",
-      "source_url": "https://www.bookbub.com/books/born-on-the-fourth-of-july-by-ron-kovic-2018-11-16",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/born-on-the-fourth-of-july-by-ron-kovic-2018-11-16"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,38 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Women in White Coats",
-      "author": "Olivia Campbell",
-      "authors": "Olivia Campbell",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: Biographies & Memoirs",
-      "description": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059559/pro_pbid_4594439.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059559/pro_pbid_4594439.jpg",
-      "source_url": "https://www.bookbub.com/books/women-in-white-coats-by-olivia-campbell",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/women-in-white-coats-by-olivia-campbell"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

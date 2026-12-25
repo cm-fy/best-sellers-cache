@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "nonfiction",
   "category": "BookBub: General Nonfiction",
-  "updated_at": "2026-12-23T16:06:43.759199+00:00",
+  "updated_at": "2026-12-25T16:05:32.285087+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Ethel Kennedy",
-      "author": "Kerry Kennedy",
-      "authors": "Kerry Kennedy",
-      "publisher": "$6.99 (was $14.99)",
+      "title": "Earth",
+      "author": "DK",
+      "authors": "DK",
+      "publisher": "$2.99 (was $20.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From Earth’s vast oceans to its scorching inner core, explore the natural wonders of our planet — and understand its past, present, and future. This comprehensive visual guide is filled with illuminating scientific artworks, detailed terrain models and maps, and awe-inspiring landscape photography.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From Earth’s vast oceans to its scorching inner core, explore the natural wonders of our planet — and understand its past, present, and future. This comprehensive visual guide is filled with illuminating scientific artworks, detailed terrain models and maps, and awe-inspiring landscape photography.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From Earth’s vast oceans to its scorching inner core, explore the natural wonders of our planet — and understand its past, present, and future. This comprehensive visual guide is filled with illuminating scientific artworks, detailed terrain models and maps, and awe-inspiring landscape photography.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
-      "source_url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779304206/pro_pbid_6130672.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779304206/pro_pbid_6130672.jpg",
+      "source_url": "https://www.bookbub.com/books/earth-by-dk",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy"
+          "url": "https://www.bookbub.com/books/earth-by-dk"
         }
       ],
       "sales": ""
@@ -37,6 +37,96 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "USA National Parks",
+      "author": "DK",
+      "authors": "DK",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Discover the beauty and grandeur of the United States’ national parks in this captivating visual guide! Includes handy maps, detailed information on their unique features and ecosystems, and tips for making the most of your trip.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Discover the beauty and grandeur of the United States’ national parks in this captivating visual guide! Includes handy maps, detailed information on their unique features and ecosystems, and tips for making the most of your trip.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Discover the beauty and grandeur of the United States’ national parks in this captivating visual guide! Includes handy maps, detailed information on their unique features and ecosystems, and tips for making the most of your trip.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794523013/pro_pbid_5833633.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794523013/pro_pbid_5833633.jpg",
+      "source_url": "https://www.bookbub.com/books/usa-national-parks-by-dk",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/usa-national-parks-by-dk"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Fluent in 3 Months",
+      "author": "Benny Lewis",
+      "authors": "Benny Lewis",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Learn how to master a new language — no matter who, where, or how old you are! This “definitive self-help guide” ( The Guardian ) from a renowned polyglot busts common myths and offers actionable strategies to help you achieve fluency fast. “Language learning has never been easier or more fun” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Learn how to master a new language — no matter who, where, or how old you are! This “definitive self-help guide” ( The Guardian ) from a renowned polyglot busts common myths and offers actionable strategies to help you achieve fluency fast. “Language learning has never been easier or more fun” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Learn how to master a new language — no matter who, where, or how old you are! This “definitive self-help guide” ( The Guardian ) from a renowned polyglot busts common myths and offers actionable strategies to help you achieve fluency fast. “Language learning has never been easier or more fun” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797444830/pro_pbid_507747.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797444830/pro_pbid_507747.jpg",
+      "source_url": "https://www.bookbub.com/books/fluent-in-3-months-by-benny-lewis",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/fluent-in-3-months-by-benny-lewis"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Simply Quantum Physics",
+      "author": "DK",
+      "authors": "DK",
+      "publisher": "$1.99 (was $7.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Want to understand quantum physics with ease? This engaging read pairs informative visuals with straightforward text to help you master 80 core concepts and get to know some of the most influential researchers of the past century.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Want to understand quantum physics with ease? This engaging read pairs informative visuals with straightforward text to help you master 80 core concepts and get to know some of the most influential researchers of the past century.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Want to understand quantum physics with ease? This engaging read pairs informative visuals with straightforward text to help you master 80 core concepts and get to know some of the most influential researchers of the past century.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797444746/pro_pbid_5923157.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797444746/pro_pbid_5923157.jpg",
+      "source_url": "https://www.bookbub.com/books/simply-quantum-physics-by-dk-2026-10-07",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/simply-quantum-physics-by-dk-2026-10-07"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,38 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Ethel Kennedy",
+      "author": "Kerry Kennedy",
+      "authors": "Kerry Kennedy",
+      "publisher": "$6.99 (was $14.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
+      "source_url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -76,9 +196,9 @@
       "authors": "Collected Authors",
       "publisher": "$0.99 (was $11.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "Why do cats capture our hearts and imaginations? Writers and thinkers share their feline enthusiasm — from Edward Gorey’s affection for strays to the cat that inspired Nikola Tesla’s interest in electricity — in this joyful anthology of writings introduced by Margaret Atwood.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Why do cats capture our hearts and imaginations? Writers and thinkers share their feline enthusiasm — from Edward Gorey’s affection for strays to the cat that inspired Nikola Tesla’s interest in electricity — in this joyful anthology of writings introduced by Margaret Atwood.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Why do cats capture our hearts and imaginations? Writers and thinkers share their feline enthusiasm — from Edward Gorey’s affection for strays to the cat that inspired Nikola Tesla’s interest in electricity — in this joyful anthology of writings introduced by Margaret Atwood.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Why do cats capture our hearts and imaginations? Writers and thinkers share their feline enthusiasm — from Edward Gorey’s affection for strays to the cat that inspired Nikola Tesla’s interest in electricity — in this joyful anthology of writings introduced by Margaret Atwood.\n\nAvailable on: Amazon",
+      "summary": "Why do cats capture our hearts and imaginations? Writers and thinkers share their feline enthusiasm — from Edward Gorey’s affection for strays to the cat that inspired Nikola Tesla’s interest in electricity — in this joyful anthology of writings introduced by Margaret Atwood.\n\nAvailable on: Amazon",
+      "blurb": "Why do cats capture our hearts and imaginations? Writers and thinkers share their feline enthusiasm — from Edward Gorey’s affection for strays to the cat that inspired Nikola Tesla’s interest in electricity — in this joyful anthology of writings introduced by Margaret Atwood.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -95,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -346,9 +466,9 @@
       "authors": "Stefan Timmermans, Pamela Prickett",
       "publisher": "$1.99 (was $12.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "Up to 150,000 Americans each year go unclaimed when they die. But why — and what eventually happens to their remains? This “deeply compelling, utterly original” read ( The Atlantic ) goes inside a Los Angeles morgue to shed light on a little-known social issue.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "summary": "Up to 150,000 Americans each year go unclaimed when they die. But why — and what eventually happens to their remains? This “deeply compelling, utterly original” read ( The Atlantic ) goes inside a Los Angeles morgue to shed light on a little-known social issue.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "blurb": "Up to 150,000 Americans each year go unclaimed when they die. But why — and what eventually happens to their remains? This “deeply compelling, utterly original” read ( The Atlantic ) goes inside a Los Angeles morgue to shed light on a little-known social issue.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "description": "Up to 150,000 Americans each year go unclaimed when they die. But why — and what eventually happens to their remains? This “deeply compelling, utterly original” read ( The Atlantic ) goes inside a Los Angeles morgue to shed light on a little-known social issue.\n\nAvailable on: Amazon",
+      "summary": "Up to 150,000 Americans each year go unclaimed when they die. But why — and what eventually happens to their remains? This “deeply compelling, utterly original” read ( The Atlantic ) goes inside a Los Angeles morgue to shed light on a little-known social issue.\n\nAvailable on: Amazon",
+      "blurb": "Up to 150,000 Americans each year go unclaimed when they die. But why — and what eventually happens to their remains? This “deeply compelling, utterly original” read ( The Atlantic ) goes inside a Los Angeles morgue to shed light on a little-known social issue.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -365,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -616,9 +736,9 @@
       "authors": "Dolly Parton, Suzanne Sonnier",
       "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "Celebrate the life and legacy of the late Dolly Parton through her own words! The beloved icon and Country Music Hall of Fame inductee discusses everything from songwriting to her extensive philanthropy in this curated collection of captivating quotes from her speeches, interviews, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Celebrate the life and legacy of the late Dolly Parton through her own words! The beloved icon and Country Music Hall of Fame inductee discusses everything from songwriting to her extensive philanthropy in this curated collection of captivating quotes from her speeches, interviews, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Celebrate the life and legacy of the late Dolly Parton through her own words! The beloved icon and Country Music Hall of Fame inductee discusses everything from songwriting to her extensive philanthropy in this curated collection of captivating quotes from her speeches, interviews, and more.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Celebrate the life and legacy of the late Dolly Parton through her own words! The beloved icon and Country Music Hall of Fame inductee discusses everything from songwriting to her extensive philanthropy in this curated collection of captivating quotes from her speeches, interviews, and more.\n\nAvailable on: Barnes & Noble, Apple Books",
+      "summary": "Celebrate the life and legacy of the late Dolly Parton through her own words! The beloved icon and Country Music Hall of Fame inductee discusses everything from songwriting to her extensive philanthropy in this curated collection of captivating quotes from her speeches, interviews, and more.\n\nAvailable on: Barnes & Noble, Apple Books",
+      "blurb": "Celebrate the life and legacy of the late Dolly Parton through her own words! The beloved icon and Country Music Hall of Fame inductee discusses everything from songwriting to her extensive philanthropy in this curated collection of captivating quotes from her speeches, interviews, and more.\n\nAvailable on: Barnes & Noble, Apple Books",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -635,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -646,9 +766,9 @@
       "authors": "William Safire",
       "publisher": "$1.99 (was $20.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon",
+      "summary": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon",
+      "blurb": "Compiled by a Pulitzer Prize–winning journalist, this sweeping volume collects more than 200 of history’s most famous speeches. “The most valuable kind of book, the kind that benefits mind and heart” ( New York Times bestselling author Peggy Noonan).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -665,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -676,9 +796,9 @@
       "authors": "Roman Krznaric",
       "publisher": "$1.99 (was $19.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "A philosopher offers six ways long-term thinking can lead to a better future in a culture of shortsightedness. “A fascinating and inspiring exploration of one of the great relationship questions… How can we extend our circle of care to future generations?” ( New York Times bestselling author John Gray).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A philosopher offers six ways long-term thinking can lead to a better future in a culture of shortsightedness. “A fascinating and inspiring exploration of one of the great relationship questions… How can we extend our circle of care to future generations?” ( New York Times bestselling author John Gray).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A philosopher offers six ways long-term thinking can lead to a better future in a culture of shortsightedness. “A fascinating and inspiring exploration of one of the great relationship questions… How can we extend our circle of care to future generations?” ( New York Times bestselling author John Gray).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A philosopher offers six ways long-term thinking can lead to a better future in a culture of shortsightedness. “A fascinating and inspiring exploration of one of the great relationship questions… How can we extend our circle of care to future generations?” ( New York Times bestselling author John Gray).\n\nAvailable on: Amazon",
+      "summary": "A philosopher offers six ways long-term thinking can lead to a better future in a culture of shortsightedness. “A fascinating and inspiring exploration of one of the great relationship questions… How can we extend our circle of care to future generations?” ( New York Times bestselling author John Gray).\n\nAvailable on: Amazon",
+      "blurb": "A philosopher offers six ways long-term thinking can lead to a better future in a culture of shortsightedness. “A fascinating and inspiring exploration of one of the great relationship questions… How can we extend our circle of care to future generations?” ( New York Times bestselling author John Gray).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -695,38 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Great Plains",
-      "author": "Ian Frazier",
-      "authors": "Ian Frazier",
-      "publisher": "$1.99 (was $14.39)",
-      "category": "BookBub: General Nonfiction",
-      "description": "“Extraordinary” ( The Washington Post ): In this vivid work of nonfiction, a modern explorer takes readers on an eye-opening journey across the Great Plains. “History written with passion and delight… Frazier is a great storyteller” ( Newsweek ).\n\nAvailable on: Barnes & Noble, Google",
-      "summary": "“Extraordinary” ( The Washington Post ): In this vivid work of nonfiction, a modern explorer takes readers on an eye-opening journey across the Great Plains. “History written with passion and delight… Frazier is a great storyteller” ( Newsweek ).\n\nAvailable on: Barnes & Noble, Google",
-      "blurb": "“Extraordinary” ( The Washington Post ): In this vivid work of nonfiction, a modern explorer takes readers on an eye-opening journey across the Great Plains. “History written with passion and delight… Frazier is a great storyteller” ( Newsweek ).\n\nAvailable on: Barnes & Noble, Google",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796147346/pro_pbid_704412.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796147346/pro_pbid_704412.jpg",
-      "source_url": "https://www.bookbub.com/books/great-plains-by-ian-frazier",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/great-plains-by-ian-frazier"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,38 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Truth Will Out",
-      "author": "William D. Rubinstein, Brenda James",
-      "authors": "William D. Rubinstein, Brenda James",
-      "publisher": "$1.99 (was $17.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "A respected Shakespeare expert and a historian examine evidence hidden in the Bard’s works — and make a compelling case that Shakespeare of Avon was a mere pawn. With his Oxford education, renowned wit, and extensive travels, they argue, Sir Henry Neville is a far more likely author. “Extraordinary… Backed by a vast amount of startling evidence” ( The Independent ).\n\nAvailable on: Amazon",
-      "summary": "A respected Shakespeare expert and a historian examine evidence hidden in the Bard’s works — and make a compelling case that Shakespeare of Avon was a mere pawn. With his Oxford education, renowned wit, and extensive travels, they argue, Sir Henry Neville is a far more likely author. “Extraordinary… Backed by a vast amount of startling evidence” ( The Independent ).\n\nAvailable on: Amazon",
-      "blurb": "A respected Shakespeare expert and a historian examine evidence hidden in the Bard’s works — and make a compelling case that Shakespeare of Avon was a mere pawn. With his Oxford education, renowned wit, and extensive travels, they argue, Sir Henry Neville is a far more likely author. “Extraordinary… Backed by a vast amount of startling evidence” ( The Independent ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796146564/pro_pbid_272859.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796146564/pro_pbid_272859.jpg",
-      "source_url": "https://www.bookbub.com/books/the-truth-will-out-by-william-d-rubinstein-and-brenda-james-2026-12-01",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-truth-will-out-by-william-d-rubinstein-and-brenda-james-2026-12-01"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,38 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Women in White Coats",
-      "author": "Olivia Campbell",
-      "authors": "Olivia Campbell",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "summary": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "blurb": "Fans of Radium Girls and Hidden Figures will adore this essential New York Times bestseller! In the early 1800s, women were dying from treatable diseases at an alarming rate. But three women who would go on to become the first recognized female doctors were determined to revolutionize the field…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059559/pro_pbid_4594439.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796059559/pro_pbid_4594439.jpg",
-      "source_url": "https://www.bookbub.com/books/women-in-white-coats-by-olivia-campbell",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/women-in-white-coats-by-olivia-campbell"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -960,36 +990,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-mathematical-tourist-by-ivars-peterson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 33,
-      "rank_str": "33",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Data Empire",
-      "author": "Roopika Risam",
-      "authors": "Roopika Risam",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "“An easy must-read” (NPR) recommended by Barack Obama: This thought-provoking recent release offers “a sweeping and convincing argument” ( Library Journal ) about how information is essential to power. “An expansive and sobering history of the interplay of human data, conquest, and control” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
-      "summary": "“An easy must-read” (NPR) recommended by Barack Obama: This thought-provoking recent release offers “a sweeping and convincing argument” ( Library Journal ) about how information is essential to power. “An expansive and sobering history of the interplay of human data, conquest, and control” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
-      "blurb": "“An easy must-read” (NPR) recommended by Barack Obama: This thought-provoking recent release offers “a sweeping and convincing argument” ( Library Journal ) about how information is essential to power. “An expansive and sobering history of the interplay of human data, conquest, and control” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792177512/pro_pbid_6845131.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792177512/pro_pbid_6845131.jpg",
-      "source_url": "https://www.bookbub.com/books/data-empire-by-roopika-risam-2026-07-23",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/data-empire-by-roopika-risam-2026-07-23"
         }
       ],
       "sales": ""
