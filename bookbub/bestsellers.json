@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "bestsellers",
   "category": "BookBub: Bestsellers",
-  "updated_at": "2026-12-26T12:18:34.813458+00:00",
+  "updated_at": "2026-12-26T15:24:55.710278+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Rabbit Hutch",
+      "author": "Tess Gunty",
+      "authors": "Tess Gunty",
+      "publisher": "$1.99 (was $10.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "In this New York Times bestseller and National Book Award winner hailed as “startlingly beautiful” and “transcendent” ( The Boston Globe ), a single week brings life-changing consequences for the disparate residents of one apartment complex in Indiana. “Readers will be breathless” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this New York Times bestseller and National Book Award winner hailed as “startlingly beautiful” and “transcendent” ( The Boston Globe ), a single week brings life-changing consequences for the disparate residents of one apartment complex in Indiana. “Readers will be breathless” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this New York Times bestseller and National Book Award winner hailed as “startlingly beautiful” and “transcendent” ( The Boston Globe ), a single week brings life-changing consequences for the disparate residents of one apartment complex in Indiana. “Readers will be breathless” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797435082/pro_pbid_4959133.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797435082/pro_pbid_4959133.jpg",
+      "source_url": "https://www.bookbub.com/books/the-rabbit-hutch-by-tess-gunty",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-rabbit-hutch-by-tess-gunty"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Big Little Truths",
+      "author": "Liane Moriarty",
+      "authors": "Liane Moriarty",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "From the author of Big Little Lies comes an instant #1 New York Times bestseller and Reese’s Book Club pick soon to be a new season of the hit HBO show! When the principal of their children’s school receives a disturbing package in the mail, the lives of five mothers are turned upside down. “Warm, funny, shocking” (Chris Whitaker, author of All the Colors of the Dark ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the author of Big Little Lies comes an instant #1 New York Times bestseller and Reese’s Book Club pick soon to be a new season of the hit HBO show! When the principal of their children’s school receives a disturbing package in the mail, the lives of five mothers are turned upside down. “Warm, funny, shocking” (Chris Whitaker, author of All the Colors of the Dark ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the author of Big Little Lies comes an instant #1 New York Times bestseller and Reese’s Book Club pick soon to be a new season of the hit HBO show! When the principal of their children’s school receives a disturbing package in the mail, the lives of five mothers are turned upside down. “Warm, funny, shocking” (Chris Whitaker, author of All the Colors of the Dark ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797456775/pro_pbid_7048035.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797456775/pro_pbid_7048035.jpg",
+      "source_url": "https://www.bookbub.com/books/big-little-truths-by-liane-moriarty",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/big-little-truths-by-liane-moriarty"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Night of Miracles",
+      "author": "Elizabeth Berg",
+      "authors": "Elizabeth Berg",
+      "publisher": "$2.99 (was $6.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "From a New York Times bestselling author: Over the years, Lucille has dazzled the residents of Mason, Missouri, with her baking. When tragedy strikes, Lucille begins to look after her neighbors’ son Lincoln — and confront her own past. An uplifting read “full of charming, entertaining characters that tug at the heart” (Debbie Macomber).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author: Over the years, Lucille has dazzled the residents of Mason, Missouri, with her baking. When tragedy strikes, Lucille begins to look after her neighbors’ son Lincoln — and confront her own past. An uplifting read “full of charming, entertaining characters that tug at the heart” (Debbie Macomber).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author: Over the years, Lucille has dazzled the residents of Mason, Missouri, with her baking. When tragedy strikes, Lucille begins to look after her neighbors’ son Lincoln — and confront her own past. An uplifting read “full of charming, entertaining characters that tug at the heart” (Debbie Macomber).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797268106/pro_pbid_4108222.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797268106/pro_pbid_4108222.jpg",
+      "source_url": "https://www.bookbub.com/books/night-of-miracles-by-elizabeth-berg",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/night-of-miracles-by-elizabeth-berg"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Courting Trouble",
+      "author": "Lisa Scottoline",
+      "authors": "Lisa Scottoline",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "A New York Times bestseller: Rookie lawyer Anne Murphy’s death is front-page news — but she’s still alive, and she’ll need to think fast if she wants to keep it that way… “A gripping page-turner with an ending that will leave you breathless” (Harlan Coben).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller: Rookie lawyer Anne Murphy’s death is front-page news — but she’s still alive, and she’ll need to think fast if she wants to keep it that way… “A gripping page-turner with an ending that will leave you breathless” (Harlan Coben).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller: Rookie lawyer Anne Murphy’s death is front-page news — but she’s still alive, and she’ll need to think fast if she wants to keep it that way… “A gripping page-turner with an ending that will leave you breathless” (Harlan Coben).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797457373/pro_pbid_722109.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797457373/pro_pbid_722109.jpg",
+      "source_url": "https://www.bookbub.com/books/courting-trouble-by-lisa-scottoline-2019-03-29",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/courting-trouble-by-lisa-scottoline-2019-03-29"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,38 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "This Cursed Beautiful Land",
-      "author": "Evan Gershkovich",
-      "authors": "Evan Gershkovich",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443859/pro_pbid_7048037.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443859/pro_pbid_7048037.jpg",
-      "source_url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,38 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "This Cursed Beautiful Land",
+      "author": "Evan Gershkovich",
+      "authors": "Evan Gershkovich",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443859/pro_pbid_7048037.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443859/pro_pbid_7048037.jpg",
+      "source_url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,68 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "No Better Friend",
-      "author": "Robert Weintraub",
-      "authors": "Robert Weintraub",
-      "publisher": "$1.99 (was $11.93)",
-      "category": "BookBub: Bestsellers",
-      "description": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797437780/pro_pbid_439607.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797437780/pro_pbid_439607.jpg",
-      "source_url": "https://www.bookbub.com/books/no-better-friend-by-robert-weintraub",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/no-better-friend-by-robert-weintraub"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 21,
-      "rank_str": "21",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Maya’s Notebook",
-      "author": "Isabel Allende",
-      "authors": "Isabel Allende",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605272/pro_pbid_716207.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605272/pro_pbid_716207.jpg",
-      "source_url": "https://www.bookbub.com/books/maya-s-notebook-by-isabel-allende",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/maya-s-notebook-by-isabel-allende"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +725,68 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 25,
+      "rank_str": "25",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Maya’s Notebook",
+      "author": "Isabel Allende",
+      "authors": "Isabel Allende",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605272/pro_pbid_716207.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605272/pro_pbid_716207.jpg",
+      "source_url": "https://www.bookbub.com/books/maya-s-notebook-by-isabel-allende",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/maya-s-notebook-by-isabel-allende"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 26,
+      "rank_str": "26",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "No Better Friend",
+      "author": "Robert Weintraub",
+      "authors": "Robert Weintraub",
+      "publisher": "$1.99 (was $11.93)",
+      "category": "BookBub: Bestsellers",
+      "description": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797437780/pro_pbid_439607.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797437780/pro_pbid_439607.jpg",
+      "source_url": "https://www.bookbub.com/books/no-better-friend-by-robert-weintraub",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/no-better-friend-by-robert-weintraub"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,38 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Mozart’s Starling",
-      "author": "Lyanda Lynn Haupt",
-      "authors": "Lyanda Lynn Haupt",
-      "publisher": "$1.99 (was $9.57)",
-      "category": "BookBub: Bestsellers",
-      "description": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434584/pro_pbid_3595079.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434584/pro_pbid_3595079.jpg",
-      "source_url": "https://www.bookbub.com/books/mozart-s-starling-by-lyanda-lynn-haupt",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/mozart-s-starling-by-lyanda-lynn-haupt"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,38 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Mozart’s Starling",
+      "author": "Lyanda Lynn Haupt",
+      "authors": "Lyanda Lynn Haupt",
+      "publisher": "$1.99 (was $9.57)",
+      "category": "BookBub: Bestsellers",
+      "description": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An NPR Best Book of 2014: When Mozart met a captive starling who sang his own concerto back to him, the bird became the legendary composer’s companion and muse. This “hard-to-put-down” read ( Booklist ) “sparkles with imagination, emotion, and insight” (Sy Montgomery, author of The Soul of an Octopus ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434584/pro_pbid_3595079.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434584/pro_pbid_3595079.jpg",
+      "source_url": "https://www.bookbub.com/books/mozart-s-starling-by-lyanda-lynn-haupt",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/mozart-s-starling-by-lyanda-lynn-haupt"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1140,126 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/adam-eve-by-jeffrey-archer"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 39,
-      "rank_str": "39",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Heartbreaking Work of Staggering Genius",
-      "author": "Dave Eggers",
-      "authors": "Dave Eggers",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this “laugh-out-loud funny and utterly unforgettable” Pulitzer Prize finalist and New York Times bestseller ( San Francisco Chronicle ), a celebrated author recounts losing both his parents within weeks of each other at age 21 — and suddenly becoming responsible for his eight-year-old brother. “Profoundly moving” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086514/pro_pbid_32781.jpg",
-      "source_url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-heartbreaking-work-of-staggering-genius-by-dave-eggers"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Yiddish Policemen’s Union",
-      "author": "Michael Chabon",
-      "authors": "Michael Chabon",
-      "publisher": "$1.99 (was $15.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "In this #1 New York Times bestseller and “novel of towering achievement” ( The New York Times ) from a Pulitzer Prize–winning author, a murder investigation turns a vibrant Yiddish community in the Alaskan panhandle upside down. “Extraordinary… Deeply entertaining… Breathtaking” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this #1 New York Times bestseller and “novel of towering achievement” ( The New York Times ) from a Pulitzer Prize–winning author, a murder investigation turns a vibrant Yiddish community in the Alaskan panhandle upside down. “Extraordinary… Deeply entertaining… Breathtaking” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this #1 New York Times bestseller and “novel of towering achievement” ( The New York Times ) from a Pulitzer Prize–winning author, a murder investigation turns a vibrant Yiddish community in the Alaskan panhandle upside down. “Extraordinary… Deeply entertaining… Breathtaking” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743760898/pro_pbid_5220.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743760898/pro_pbid_5220.jpg",
-      "source_url": "https://www.bookbub.com/books/the-yiddish-policemen-s-union-by-michael-chabon",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-yiddish-policemen-s-union-by-michael-chabon"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Just Between Us",
-      "author": "Rebecca Drake",
-      "authors": "Rebecca Drake",
-      "publisher": "$1.99 (was $20.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "“Compulsively readable” ( O, The Oprah Magazine ): Suburban mothers Alison, Julie, Sarah, and Heather share almost everything with each other — and when one of them commits murder, the rest will have to decide how far they’ll go to help. “Twisty… Bombshell-laden and action-packed” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "summary": "“Compulsively readable” ( O, The Oprah Magazine ): Suburban mothers Alison, Julie, Sarah, and Heather share almost everything with each other — and when one of them commits murder, the rest will have to decide how far they’ll go to help. “Twisty… Bombshell-laden and action-packed” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "blurb": "“Compulsively readable” ( O, The Oprah Magazine ): Suburban mothers Alison, Julie, Sarah, and Heather share almost everything with each other — and when one of them commits murder, the rest will have to decide how far they’ll go to help. “Twisty… Bombshell-laden and action-packed” ( Publishers Weekly ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658347/pro_pbid_3660285.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796658347/pro_pbid_3660285.jpg",
-      "source_url": "https://www.bookbub.com/books/just-between-us-by-rebecca-drake",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/just-between-us-by-rebecca-drake"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Homecoming",
-      "author": "Kate Morton",
-      "authors": "Kate Morton",
-      "publisher": "$1.99 (was $9.49)",
-      "category": "BookBub: Bestsellers",
-      "description": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller hailed as “Morton’s best yet” ( Publishers Weekly ): On a scorching day in a small Australian town, a shocking discovery is made at a grand country estate. Decades later, journalist Jess uncovers a notorious murder investigation connected to her own family. “Powerful… Storytelling at its finest” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134897/pro_pbid_5113594.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134897/pro_pbid_5113594.jpg",
-      "source_url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/homecoming-by-kate-morton-2022-07-20"
         }
       ],
       "sales": ""

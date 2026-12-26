@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "fiction",
   "category": "BookBub: Literary Fiction",
-  "updated_at": "2026-12-26T12:18:34.813458+00:00",
+  "updated_at": "2026-12-26T15:24:55.710278+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Vladimir",
+      "author": "Julia May Jonas",
+      "authors": "Julia May Jonas",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "A “terrifically entertaining” novel ( The New York Times ) that inspired a Netflix series! When her husband, a fellow academic, is accused of inappropriate behavior, a fiftysomething English professor finds her world spiraling out of control. “I devoured it with fascination and awe” (Lily King, author of Heart the Lover ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “terrifically entertaining” novel ( The New York Times ) that inspired a Netflix series! When her husband, a fellow academic, is accused of inappropriate behavior, a fiftysomething English professor finds her world spiraling out of control. “I devoured it with fascination and awe” (Lily King, author of Heart the Lover ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “terrifically entertaining” novel ( The New York Times ) that inspired a Netflix series! When her husband, a fellow academic, is accused of inappropriate behavior, a fiftysomething English professor finds her world spiraling out of control. “I devoured it with fascination and awe” (Lily King, author of Heart the Lover ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797446324/pro_pbid_4872668.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797446324/pro_pbid_4872668.jpg",
+      "source_url": "https://www.bookbub.com/books/vladimir-by-julia-may-jonas",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/vladimir-by-julia-may-jonas"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Big Little Truths",
+      "author": "Liane Moriarty",
+      "authors": "Liane Moriarty",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "From the author of Big Little Lies comes an instant #1 New York Times bestseller and Reese’s Book Club pick soon to be a new season of the hit HBO show! When the principal of their children’s school receives a disturbing package in the mail, the lives of five mothers are turned upside down. “Warm, funny, shocking” (Chris Whitaker, author of All the Colors of the Dark ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the author of Big Little Lies comes an instant #1 New York Times bestseller and Reese’s Book Club pick soon to be a new season of the hit HBO show! When the principal of their children’s school receives a disturbing package in the mail, the lives of five mothers are turned upside down. “Warm, funny, shocking” (Chris Whitaker, author of All the Colors of the Dark ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the author of Big Little Lies comes an instant #1 New York Times bestseller and Reese’s Book Club pick soon to be a new season of the hit HBO show! When the principal of their children’s school receives a disturbing package in the mail, the lives of five mothers are turned upside down. “Warm, funny, shocking” (Chris Whitaker, author of All the Colors of the Dark ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797456775/pro_pbid_7048035.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797456775/pro_pbid_7048035.jpg",
+      "source_url": "https://www.bookbub.com/books/big-little-truths-by-liane-moriarty",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/big-little-truths-by-liane-moriarty"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Rabbit Hutch",
+      "author": "Tess Gunty",
+      "authors": "Tess Gunty",
+      "publisher": "$1.99 (was $10.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "In this New York Times bestseller and National Book Award winner hailed as “startlingly beautiful” and “transcendent” ( The Boston Globe ), a single week brings life-changing consequences for the disparate residents of one apartment complex in Indiana. “Readers will be breathless” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this New York Times bestseller and National Book Award winner hailed as “startlingly beautiful” and “transcendent” ( The Boston Globe ), a single week brings life-changing consequences for the disparate residents of one apartment complex in Indiana. “Readers will be breathless” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this New York Times bestseller and National Book Award winner hailed as “startlingly beautiful” and “transcendent” ( The Boston Globe ), a single week brings life-changing consequences for the disparate residents of one apartment complex in Indiana. “Readers will be breathless” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797435082/pro_pbid_4959133.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797435082/pro_pbid_4959133.jpg",
+      "source_url": "https://www.bookbub.com/books/the-rabbit-hutch-by-tess-gunty",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-rabbit-hutch-by-tess-gunty"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,38 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Left and the Lucky",
-      "author": "Willy Vlautin",
-      "authors": "Willy Vlautin",
-      "publisher": "$5.99 (was $17.49)",
-      "category": "BookBub: Literary Fiction",
-      "description": "Don’t miss this 2026 release from the favorite author of your favorite author — whether it’s Harlan Coben, Ann Patchett, or Joe Hill, who raves, “He’s essential, and every book he writes proves it all over again.” When a lonely painter extends kindness to the eight-year-old boy living next door, he’s drawn into the child’s troubled world… “I read [this] story in one big gulp” (Annie Hartnett, author of The Road to Tender Hearts ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Don’t miss this 2026 release from the favorite author of your favorite author — whether it’s Harlan Coben, Ann Patchett, or Joe Hill, who raves, “He’s essential, and every book he writes proves it all over again.” When a lonely painter extends kindness to the eight-year-old boy living next door, he’s drawn into the child’s troubled world… “I read [this] story in one big gulp” (Annie Hartnett, author of The Road to Tender Hearts ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Don’t miss this 2026 release from the favorite author of your favorite author — whether it’s Harlan Coben, Ann Patchett, or Joe Hill, who raves, “He’s essential, and every book he writes proves it all over again.” When a lonely painter extends kindness to the eight-year-old boy living next door, he’s drawn into the child’s troubled world… “I read [this] story in one big gulp” (Annie Hartnett, author of The Road to Tender Hearts ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259931/pro_pbid_6682009.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259931/pro_pbid_6682009.jpg",
-      "source_url": "https://www.bookbub.com/books/the-left-and-the-lucky-by-willy-vlautin",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-left-and-the-lucky-by-willy-vlautin"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,38 +335,38 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Souvenir Museum",
-      "author": "Elizabeth McCracken",
-      "authors": "Elizabeth McCracken",
-      "publisher": "$1.99 (was $10.55)",
+      "title": "The Left and the Lucky",
+      "author": "Willy Vlautin",
+      "authors": "Willy Vlautin",
+      "publisher": "$5.99 (was $17.49)",
       "category": "BookBub: Literary Fiction",
-      "description": "This “fantastic” National Book Award finalist (NPR) presents a “magnificent array” of short stories ( Oprah Daily ) — set everywhere from a Texas water park to a Scottish island — that capture the inexplicable power of family bonds. “An astonishingly powerful collection worth multiple readings” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This “fantastic” National Book Award finalist (NPR) presents a “magnificent array” of short stories ( Oprah Daily ) — set everywhere from a Texas water park to a Scottish island — that capture the inexplicable power of family bonds. “An astonishingly powerful collection worth multiple readings” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This “fantastic” National Book Award finalist (NPR) presents a “magnificent array” of short stories ( Oprah Daily ) — set everywhere from a Texas water park to a Scottish island — that capture the inexplicable power of family bonds. “An astonishingly powerful collection worth multiple readings” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Don’t miss this 2026 release from the favorite author of your favorite author — whether it’s Harlan Coben, Ann Patchett, or Joe Hill, who raves, “He’s essential, and every book he writes proves it all over again.” When a lonely painter extends kindness to the eight-year-old boy living next door, he’s drawn into the child’s troubled world… “I read [this] story in one big gulp” (Annie Hartnett, author of The Road to Tender Hearts ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Don’t miss this 2026 release from the favorite author of your favorite author — whether it’s Harlan Coben, Ann Patchett, or Joe Hill, who raves, “He’s essential, and every book he writes proves it all over again.” When a lonely painter extends kindness to the eight-year-old boy living next door, he’s drawn into the child’s troubled world… “I read [this] story in one big gulp” (Annie Hartnett, author of The Road to Tender Hearts ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Don’t miss this 2026 release from the favorite author of your favorite author — whether it’s Harlan Coben, Ann Patchett, or Joe Hill, who raves, “He’s essential, and every book he writes proves it all over again.” When a lonely painter extends kindness to the eight-year-old boy living next door, he’s drawn into the child’s troubled world… “I read [this] story in one big gulp” (Annie Hartnett, author of The Road to Tender Hearts ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797353844/pro_pbid_4651678.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797353844/pro_pbid_4651678.jpg",
-      "source_url": "https://www.bookbub.com/books/the-souvenir-museum-by-elizabeth-mccracken",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259931/pro_pbid_6682009.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259931/pro_pbid_6682009.jpg",
+      "source_url": "https://www.bookbub.com/books/the-left-and-the-lucky-by-willy-vlautin",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-souvenir-museum-by-elizabeth-mccracken"
+          "url": "https://www.bookbub.com/books/the-left-and-the-lucky-by-willy-vlautin"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,38 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Souvenir Museum",
+      "author": "Elizabeth McCracken",
+      "authors": "Elizabeth McCracken",
+      "publisher": "$1.99 (was $10.55)",
+      "category": "BookBub: Literary Fiction",
+      "description": "This “fantastic” National Book Award finalist (NPR) presents a “magnificent array” of short stories ( Oprah Daily ) — set everywhere from a Texas water park to a Scottish island — that capture the inexplicable power of family bonds. “An astonishingly powerful collection worth multiple readings” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “fantastic” National Book Award finalist (NPR) presents a “magnificent array” of short stories ( Oprah Daily ) — set everywhere from a Texas water park to a Scottish island — that capture the inexplicable power of family bonds. “An astonishingly powerful collection worth multiple readings” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “fantastic” National Book Award finalist (NPR) presents a “magnificent array” of short stories ( Oprah Daily ) — set everywhere from a Texas water park to a Scottish island — that capture the inexplicable power of family bonds. “An astonishingly powerful collection worth multiple readings” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797353844/pro_pbid_4651678.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797353844/pro_pbid_4651678.jpg",
+      "source_url": "https://www.bookbub.com/books/the-souvenir-museum-by-elizabeth-mccracken",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-souvenir-museum-by-elizabeth-mccracken"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1170,96 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/songs-in-ordinary-time-by-mary-mcgarry-morris-2018-12-14"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Collected Novels of Charles Wright",
-      "author": "Charles Wright",
-      "authors": "Charles Wright",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "These gripping collected novels from a “terrific writer” (James Baldwin) follow Charles, a Black intellectual from the South, as he tries to make it in New York City. “Reading Wright is a steep, stinging pleasure” ( The New York Times ).\n\nAvailable on: Amazon",
-      "summary": "These gripping collected novels from a “terrific writer” (James Baldwin) follow Charles, a Black intellectual from the South, as he tries to make it in New York City. “Reading Wright is a steep, stinging pleasure” ( The New York Times ).\n\nAvailable on: Amazon",
-      "blurb": "These gripping collected novels from a “terrific writer” (James Baldwin) follow Charles, a Black intellectual from the South, as he tries to make it in New York City. “Reading Wright is a steep, stinging pleasure” ( The New York Times ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657375/pro_pbid_4337793.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796657375/pro_pbid_4337793.jpg",
-      "source_url": "https://www.bookbub.com/books/the-collected-novels-of-charles-wright-by-charles-wright",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-collected-novels-of-charles-wright-by-charles-wright"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Half-Made World",
-      "author": "Felix Gilman",
-      "authors": "Felix Gilman",
-      "publisher": "$1.99 (was $23.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "This original reimagining of the American West from an acclaimed author depicts a world dominated by two evil and warring factions — the Gun and the Line — and an aging general who may be the last remaining hope for society. “Vivid and accurate prose, a gripping, imaginative story, [and] a terrifically inventive setting” (Ursula K. Le Guin).\n\nAvailable on: Amazon",
-      "summary": "This original reimagining of the American West from an acclaimed author depicts a world dominated by two evil and warring factions — the Gun and the Line — and an aging general who may be the last remaining hope for society. “Vivid and accurate prose, a gripping, imaginative story, [and] a terrifically inventive setting” (Ursula K. Le Guin).\n\nAvailable on: Amazon",
-      "blurb": "This original reimagining of the American West from an acclaimed author depicts a world dominated by two evil and warring factions — the Gun and the Line — and an aging general who may be the last remaining hope for society. “Vivid and accurate prose, a gripping, imaginative story, [and] a terrifically inventive setting” (Ursula K. Le Guin).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796145889/pro_pbid_4941.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796145889/pro_pbid_4941.jpg",
-      "source_url": "https://www.bookbub.com/books/the-half-made-world-by-felix-gilman",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-half-made-world-by-felix-gilman"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Floatplane Notebooks",
-      "author": "Clyde Edgerton",
-      "authors": "Clyde Edgerton",
-      "publisher": "$1.99 (was $17.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "From a New York Times bestselling author: For years, Albert Copeland has been documenting his children’s lives in his floatplane notebooks. Over a century of his North Carolina family’s story unfolds in this “warmly humorous, gossipy, and rich” novel “with the soul of a family reunion” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
-      "summary": "From a New York Times bestselling author: For years, Albert Copeland has been documenting his children’s lives in his floatplane notebooks. Over a century of his North Carolina family’s story unfolds in this “warmly humorous, gossipy, and rich” novel “with the soul of a family reunion” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
-      "blurb": "From a New York Times bestselling author: For years, Albert Copeland has been documenting his children’s lives in his floatplane notebooks. Over a century of his North Carolina family’s story unfolds in this “warmly humorous, gossipy, and rich” novel “with the soul of a family reunion” ( The New York Times Book Review ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796395110/pro_pbid_265161.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796395110/pro_pbid_265161.jpg",
-      "source_url": "https://www.bookbub.com/books/the-floatplane-notebooks-by-clyde-edgerton",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-floatplane-notebooks-by-clyde-edgerton"
         }
       ],
       "sales": ""
