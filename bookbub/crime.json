@@ -2,11 +2,281 @@
   "source": "BookBub Deals",
   "slug": "crime",
   "category": "BookBub: Crime Fiction",
-  "updated_at": "2026-12-23T16:06:43.759199+00:00",
+  "updated_at": "2026-12-26T12:18:34.813458+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Whole Truth",
+      "author": "David Baldacci",
+      "authors": "David Baldacci",
+      "publisher": "$1.99 (was $10.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "A #1 New York Times bestseller that “packs a genuine punch” ( Booklist ): When a powerful defense contractor hatches a dangerous plan with worldwide implications, a covert intelligence agent and a down-on-her-luck journalist race to uncover the truth… “When Baldacci is on fire, nobody can touch him” ( Booklist starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A #1 New York Times bestseller that “packs a genuine punch” ( Booklist ): When a powerful defense contractor hatches a dangerous plan with worldwide implications, a covert intelligence agent and a down-on-her-luck journalist race to uncover the truth… “When Baldacci is on fire, nobody can touch him” ( Booklist starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A #1 New York Times bestseller that “packs a genuine punch” ( Booklist ): When a powerful defense contractor hatches a dangerous plan with worldwide implications, a covert intelligence agent and a down-on-her-luck journalist race to uncover the truth… “When Baldacci is on fire, nobody can touch him” ( Booklist starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797454354/pro_pbid_347292.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797454354/pro_pbid_347292.jpg",
+      "source_url": "https://www.bookbub.com/books/the-whole-truth-by-david-baldacci-2019-02-08",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-whole-truth-by-david-baldacci-2019-02-08"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Kate Huntington Mysteries Collection I: Books 1–3",
+      "author": "Kassandra Lamb",
+      "authors": "Kassandra Lamb",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "In this collection, psychotherapist Kate Huntington’s knack for assisting others repeatedly lands her in the middle of murder investigations. As she looks into suspicious deaths, buried secrets, and risky personal entanglements, Kate discovers that being helpful can put her — and the people she loves — in danger…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this collection, psychotherapist Kate Huntington’s knack for assisting others repeatedly lands her in the middle of murder investigations. As she looks into suspicious deaths, buried secrets, and risky personal entanglements, Kate discovers that being helpful can put her — and the people she loves — in danger…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this collection, psychotherapist Kate Huntington’s knack for assisting others repeatedly lands her in the middle of murder investigations. As she looks into suspicious deaths, buried secrets, and risky personal entanglements, Kate discovers that being helpful can put her — and the people she loves — in danger…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791986899/pro_pbid_5017551.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791986899/pro_pbid_5017551.jpg",
+      "source_url": "https://www.bookbub.com/books/the-kate-huntington-mysteries-collection-i-books-1-3-by-kassandra-lamb",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-kate-huntington-mysteries-collection-i-books-1-3-by-kassandra-lamb"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Cold Light",
+      "author": "John Harvey",
+      "authors": "John Harvey",
+      "publisher": "$0.99 (was $14.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "Detective Charlie Resnick investigates the kidnapping of a public housing worker during Christmastime in this crime novel from “one of the finest police procedural series around” ( Publishers Weekly ). “ Cold Light is just about flawless” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Detective Charlie Resnick investigates the kidnapping of a public housing worker during Christmastime in this crime novel from “one of the finest police procedural series around” ( Publishers Weekly ). “ Cold Light is just about flawless” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Detective Charlie Resnick investigates the kidnapping of a public housing worker during Christmastime in this crime novel from “one of the finest police procedural series around” ( Publishers Weekly ). “ Cold Light is just about flawless” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794522899/pro_pbid_827323.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794522899/pro_pbid_827323.jpg",
+      "source_url": "https://www.bookbub.com/books/cold-light-by-john-harvey-2019-02-12",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/cold-light-by-john-harvey-2019-02-12"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Burning Clear",
+      "author": "Tom Zimmerman",
+      "authors": "Tom Zimmerman",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "A riveting crime novel inspired by true events: In 1960s Chicago, cash-strapped teenager Tom Murray finds fast money working for the mob. But when he discovers what his new job really entails, he’ll have to survive a deadly turf war without landing his loved ones in the crossfire.\n\nAvailable on: Amazon",
+      "summary": "A riveting crime novel inspired by true events: In 1960s Chicago, cash-strapped teenager Tom Murray finds fast money working for the mob. But when he discovers what his new job really entails, he’ll have to survive a deadly turf war without landing his loved ones in the crossfire.\n\nAvailable on: Amazon",
+      "blurb": "A riveting crime novel inspired by true events: In 1960s Chicago, cash-strapped teenager Tom Murray finds fast money working for the mob. But when he discovers what his new job really entails, he’ll have to survive a deadly turf war without landing his loved ones in the crossfire.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796313847/pro_pbid_7333133.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796313847/pro_pbid_7333133.jpg",
+      "source_url": "https://www.bookbub.com/books/burning-clear-by-tom-zimmerman",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/burning-clear-by-tom-zimmerman"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Palm Beach Nasty",
+      "author": "Tom Turner",
+      "authors": "Tom Turner",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "Tired of the spotlight, police officer Charlie moves from the big city to Palm Beach. But when a man is found dead in a strange crime scene, his peaceful new job gets a lot more complicated… An “entertaining” series starter ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "summary": "Tired of the spotlight, police officer Charlie moves from the big city to Palm Beach. But when a man is found dead in a strange crime scene, his peaceful new job gets a lot more complicated… An “entertaining” series starter ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "blurb": "Tired of the spotlight, police officer Charlie moves from the big city to Palm Beach. But when a man is found dead in a strange crime scene, his peaceful new job gets a lot more complicated… An “entertaining” series starter ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796215305/pro_pbid_3645582.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796215305/pro_pbid_3645582.jpg",
+      "source_url": "https://www.bookbub.com/books/palm-beach-nasty-by-tom-turner",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/palm-beach-nasty-by-tom-turner"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Strip Jack",
+      "author": "Ian Rankin",
+      "authors": "Ian Rankin",
+      "publisher": "$0.99 (was $23.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "From a series described as “a national treasure” ( The Guardian ): When a young woman disappears near Edinburgh, Detective John Rebus must solve a disturbing case involving a wooden doll, an online role-playing game, and deadly secrets. “Ian Rankin is a genius” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a series described as “a national treasure” ( The Guardian ): When a young woman disappears near Edinburgh, Detective John Rebus must solve a disturbing case involving a wooden doll, an online role-playing game, and deadly secrets. “Ian Rankin is a genius” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a series described as “a national treasure” ( The Guardian ): When a young woman disappears near Edinburgh, Detective John Rebus must solve a disturbing case involving a wooden doll, an online role-playing game, and deadly secrets. “Ian Rankin is a genius” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794522740/pro_pbid_396217.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794522740/pro_pbid_396217.jpg",
+      "source_url": "https://www.bookbub.com/books/strip-jack-by-ian-rankin",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/strip-jack-by-ian-rankin"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Bones",
+      "author": "Jonathan Kellerman",
+      "authors": "Jonathan Kellerman",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "An “intriguing” New York Times bestseller that “[delivers] the goods” ( Booklist ): When an anonymous phone call leads to the discovery of skeletal remains in a protected wetland, psychologist Alex Delaware and LAPD detective Milo Sturgis race to unmask a prolific killer — but the perpetrator’s pattern may be changing…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An “intriguing” New York Times bestseller that “[delivers] the goods” ( Booklist ): When an anonymous phone call leads to the discovery of skeletal remains in a protected wetland, psychologist Alex Delaware and LAPD detective Milo Sturgis race to unmask a prolific killer — but the perpetrator’s pattern may be changing…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An “intriguing” New York Times bestseller that “[delivers] the goods” ( Booklist ): When an anonymous phone call leads to the discovery of skeletal remains in a protected wetland, psychologist Alex Delaware and LAPD detective Milo Sturgis race to unmask a prolific killer — but the perpetrator’s pattern may be changing…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1749952788/pro_pbid_1052032.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1749952788/pro_pbid_1052032.jpg",
+      "source_url": "https://www.bookbub.com/books/bones-by-jonathan-kellerman-2019-03-05",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/bones-by-jonathan-kellerman-2019-03-05"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Fallen into the Pit",
+      "author": "Ellis Peters",
+      "authors": "Ellis Peters",
+      "publisher": "$0.99 (was $11.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "“Hypnotically good” ( The Boston Globe ): In 1952, police sergeant George Felse faces an unexpected quandary when an infamous Nazi turns up dead in Felse’s small English village. A classic mystery from “a cult figure of crime fiction” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Hypnotically good” ( The Boston Globe ): In 1952, police sergeant George Felse faces an unexpected quandary when an infamous Nazi turns up dead in Felse’s small English village. A classic mystery from “a cult figure of crime fiction” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Hypnotically good” ( The Boston Globe ): In 1952, police sergeant George Felse faces an unexpected quandary when an infamous Nazi turns up dead in Felse’s small English village. A classic mystery from “a cult figure of crime fiction” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794522677/pro_pbid_1236012.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794522677/pro_pbid_1236012.jpg",
+      "source_url": "https://www.bookbub.com/books/fallen-into-the-pit-by-ellis-peters-2018-12-02",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/fallen-into-the-pit-by-ellis-peters-2018-12-02"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "December’s Secrets",
+      "author": "A. E. Howe",
+      "authors": "A. E. Howe",
+      "publisher": "$0.99 (was $5.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "Larry Macklin might have a second chance with Cara — but things quickly become complicated when her father falls under suspicion for a series of murders. Can he face difficult odds to prove the man’s innocence?\n\nAvailable on: Amazon",
+      "summary": "Larry Macklin might have a second chance with Cara — but things quickly become complicated when her father falls under suspicion for a series of murders. Can he face difficult odds to prove the man’s innocence?\n\nAvailable on: Amazon",
+      "blurb": "Larry Macklin might have a second chance with Cara — but things quickly become complicated when her father falls under suspicion for a series of murders. Can he face difficult odds to prove the man’s innocence?\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794871034/pro_pbid_3462367.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794871034/pro_pbid_3462367.jpg",
+      "source_url": "https://www.bookbub.com/books/december-s-secrets-by-a-e-howe",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/december-s-secrets-by-a-e-howe"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,38 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "All In",
-      "author": "David Baldacci",
-      "authors": "David Baldacci",
-      "publisher": "$7.99 (was $15.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "“One of the best authors alive” (Lisa Scottoline) delivers a “hotly anticipated” November release and New York Times bestseller that “gives the readers what they expect: thrills, chills, and suspense” ( Booklist ). After a journalist is nearly assassinated — and the intelligence analyst she was meeting with vanishes — Army Ranger turned federal agent Travis Devine must untangle a web of murder and secrets with global consequences…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“One of the best authors alive” (Lisa Scottoline) delivers a “hotly anticipated” November release and New York Times bestseller that “gives the readers what they expect: thrills, chills, and suspense” ( Booklist ). After a journalist is nearly assassinated — and the intelligence analyst she was meeting with vanishes — Army Ranger turned federal agent Travis Devine must untangle a web of murder and secrets with global consequences…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“One of the best authors alive” (Lisa Scottoline) delivers a “hotly anticipated” November release and New York Times bestseller that “gives the readers what they expect: thrills, chills, and suspense” ( Booklist ). After a journalist is nearly assassinated — and the intelligence analyst she was meeting with vanishes — Army Ranger turned federal agent Travis Devine must untangle a web of murder and secrets with global consequences…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779202561/pro_pbid_7054845.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779202561/pro_pbid_7054845.jpg",
-      "source_url": "https://www.bookbub.com/books/all-in-by-david-baldacci",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/all-in-by-david-baldacci"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,98 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Last to Die",
-      "author": "Tess Gerritsen",
-      "authors": "Tess Gerritsen",
-      "publisher": "$2.99 (was $5.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "A New York Times bestseller! While investigating suspicious happenings at a remote boarding school, detective Jane Rizzoli and medical examiner Maura Isles find a connection to a terrifying killer… “It’s scary just how good Tess Gerritsen is” (Harlan Coben).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller! While investigating suspicious happenings at a remote boarding school, detective Jane Rizzoli and medical examiner Maura Isles find a connection to a terrifying killer… “It’s scary just how good Tess Gerritsen is” (Harlan Coben).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller! While investigating suspicious happenings at a remote boarding school, detective Jane Rizzoli and medical examiner Maura Isles find a connection to a terrifying killer… “It’s scary just how good Tess Gerritsen is” (Harlan Coben).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443663/pro_pbid_226546.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443663/pro_pbid_226546.jpg",
-      "source_url": "https://www.bookbub.com/books/last-to-die-by-tess-gerritsen",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/last-to-die-by-tess-gerritsen"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Shilling for Candles",
-      "author": "Josephine Tey",
-      "authors": "Josephine Tey",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "In this classic detective novel, Inspector Alan Grant looks into the death of an actress on the English coast. Is he dealing with a case of suicide — or the work of a diabolical killer? With over 2.700 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this classic detective novel, Inspector Alan Grant looks into the death of an actress on the English coast. Is he dealing with a case of suicide — or the work of a diabolical killer? With over 2.700 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this classic detective novel, Inspector Alan Grant looks into the death of an actress on the English coast. Is he dealing with a case of suicide — or the work of a diabolical killer? With over 2.700 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797354779/pro_pbid_83659.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797354779/pro_pbid_83659.jpg",
-      "source_url": "https://www.bookbub.com/books/a-shilling-for-candles-by-josephine-tey",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-shilling-for-candles-by-josephine-tey"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Winter’s Mourn",
-      "author": "Mary Stone",
-      "authors": "Mary Stone",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "In this gripping series starter, rookie FBI agent Winter Black returns to her Virginia hometown, where the discovery of a secret burial ground puts her on the trail of the serial killer who murdered her parents and abducted her brother… With over 23,000 five-star Amazon ratings!\n\nAvailable on: Amazon",
-      "summary": "In this gripping series starter, rookie FBI agent Winter Black returns to her Virginia hometown, where the discovery of a secret burial ground puts her on the trail of the serial killer who murdered her parents and abducted her brother… With over 23,000 five-star Amazon ratings!\n\nAvailable on: Amazon",
-      "blurb": "In this gripping series starter, rookie FBI agent Winter Black returns to her Virginia hometown, where the discovery of a secret burial ground puts her on the trail of the serial killer who murdered her parents and abducted her brother… With over 23,000 five-star Amazon ratings!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795629619/pro_pbid_4356278.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795629619/pro_pbid_4356278.jpg",
-      "source_url": "https://www.bookbub.com/books/winter-s-mourn-by-mary-stone",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/winter-s-mourn-by-mary-stone"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +425,98 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 15,
+      "rank_str": "15",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Last to Die",
+      "author": "Tess Gerritsen",
+      "authors": "Tess Gerritsen",
+      "publisher": "$2.99 (was $5.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "A New York Times bestseller! While investigating suspicious happenings at a remote boarding school, detective Jane Rizzoli and medical examiner Maura Isles find a connection to a terrifying killer… “It’s scary just how good Tess Gerritsen is” (Harlan Coben).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller! While investigating suspicious happenings at a remote boarding school, detective Jane Rizzoli and medical examiner Maura Isles find a connection to a terrifying killer… “It’s scary just how good Tess Gerritsen is” (Harlan Coben).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller! While investigating suspicious happenings at a remote boarding school, detective Jane Rizzoli and medical examiner Maura Isles find a connection to a terrifying killer… “It’s scary just how good Tess Gerritsen is” (Harlan Coben).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443663/pro_pbid_226546.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443663/pro_pbid_226546.jpg",
+      "source_url": "https://www.bookbub.com/books/last-to-die-by-tess-gerritsen",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/last-to-die-by-tess-gerritsen"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "A Shilling for Candles",
+      "author": "Josephine Tey",
+      "authors": "Josephine Tey",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "In this classic detective novel, Inspector Alan Grant looks into the death of an actress on the English coast. Is he dealing with a case of suicide — or the work of a diabolical killer? With over 2.700 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this classic detective novel, Inspector Alan Grant looks into the death of an actress on the English coast. Is he dealing with a case of suicide — or the work of a diabolical killer? With over 2.700 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this classic detective novel, Inspector Alan Grant looks into the death of an actress on the English coast. Is he dealing with a case of suicide — or the work of a diabolical killer? With over 2.700 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797354779/pro_pbid_83659.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797354779/pro_pbid_83659.jpg",
+      "source_url": "https://www.bookbub.com/books/a-shilling-for-candles-by-josephine-tey",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/a-shilling-for-candles-by-josephine-tey"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 17,
+      "rank_str": "17",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Winter’s Mourn",
+      "author": "Mary Stone",
+      "authors": "Mary Stone",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "In this gripping series starter, rookie FBI agent Winter Black returns to her Virginia hometown, where the discovery of a secret burial ground puts her on the trail of the serial killer who murdered her parents and abducted her brother… With over 23,000 five-star Amazon ratings!\n\nAvailable on: Amazon",
+      "summary": "In this gripping series starter, rookie FBI agent Winter Black returns to her Virginia hometown, where the discovery of a secret burial ground puts her on the trail of the serial killer who murdered her parents and abducted her brother… With over 23,000 five-star Amazon ratings!\n\nAvailable on: Amazon",
+      "blurb": "In this gripping series starter, rookie FBI agent Winter Black returns to her Virginia hometown, where the discovery of a secret burial ground puts her on the trail of the serial killer who murdered her parents and abducted her brother… With over 23,000 five-star Amazon ratings!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795629619/pro_pbid_4356278.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795629619/pro_pbid_4356278.jpg",
+      "source_url": "https://www.bookbub.com/books/winter-s-mourn-by-mary-stone",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/winter-s-mourn-by-mary-stone"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,68 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "No Trail Back",
-      "author": "Mara Perry",
-      "authors": "Mara Perry",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "In Copper Falls, Montana, search and rescue leader Riley Marsh and her faithful Labrador, Huck, discover a retired surveyor frozen to death in the mountains. Unconvinced by the coroner’s ruling of hypothermia, Riley begins looking for answers — and uncovers secrets dangerously close to home… A gripping recent release!\n\nAvailable on: Amazon",
-      "summary": "In Copper Falls, Montana, search and rescue leader Riley Marsh and her faithful Labrador, Huck, discover a retired surveyor frozen to death in the mountains. Unconvinced by the coroner’s ruling of hypothermia, Riley begins looking for answers — and uncovers secrets dangerously close to home… A gripping recent release!\n\nAvailable on: Amazon",
-      "blurb": "In Copper Falls, Montana, search and rescue leader Riley Marsh and her faithful Labrador, Huck, discover a retired surveyor frozen to death in the mountains. Unconvinced by the coroner’s ruling of hypothermia, Riley begins looking for answers — and uncovers secrets dangerously close to home… A gripping recent release!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796162024/pro_pbid_7266916.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796162024/pro_pbid_7266916.jpg",
-      "source_url": "https://www.bookbub.com/books/no-trail-back-by-mara-perry",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/no-trail-back-by-mara-perry"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 14,
-      "rank_str": "14",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "We Are All Guilty Here",
-      "author": "Karin Slaughter",
-      "authors": "Karin Slaughter",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "This #1 New York Times bestseller that “twists and turns until the end” (NPR) kicks off a series! When two teenage girls disappear from a community event in small-town Georgia, a local officer and a visiting criminal psychologist realize no one really knew them. “[A] winner… Starts big and never lets up” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This #1 New York Times bestseller that “twists and turns until the end” (NPR) kicks off a series! When two teenage girls disappear from a community event in small-town Georgia, a local officer and a visiting criminal psychologist realize no one really knew them. “[A] winner… Starts big and never lets up” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This #1 New York Times bestseller that “twists and turns until the end” (NPR) kicks off a series! When two teenage girls disappear from a community event in small-town Georgia, a local officer and a visiting criminal psychologist realize no one really knew them. “[A] winner… Starts big and never lets up” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797357976/pro_pbid_6385256.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797357976/pro_pbid_6385256.jpg",
-      "source_url": "https://www.bookbub.com/books/we-are-all-guilty-here-by-karin-slaughter",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/we-are-all-guilty-here-by-karin-slaughter"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +635,38 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 22,
+      "rank_str": "22",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "We Are All Guilty Here",
+      "author": "Karin Slaughter",
+      "authors": "Karin Slaughter",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "This #1 New York Times bestseller that “twists and turns until the end” (NPR) kicks off a series! When two teenage girls disappear from a community event in small-town Georgia, a local officer and a visiting criminal psychologist realize no one really knew them. “[A] winner… Starts big and never lets up” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This #1 New York Times bestseller that “twists and turns until the end” (NPR) kicks off a series! When two teenage girls disappear from a community event in small-town Georgia, a local officer and a visiting criminal psychologist realize no one really knew them. “[A] winner… Starts big and never lets up” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This #1 New York Times bestseller that “twists and turns until the end” (NPR) kicks off a series! When two teenage girls disappear from a community event in small-town Georgia, a local officer and a visiting criminal psychologist realize no one really knew them. “[A] winner… Starts big and never lets up” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797357976/pro_pbid_6385256.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797357976/pro_pbid_6385256.jpg",
+      "source_url": "https://www.bookbub.com/books/we-are-all-guilty-here-by-karin-slaughter",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/we-are-all-guilty-here-by-karin-slaughter"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -496,9 +706,9 @@
       "authors": "J. D. Robb",
       "publisher": "$2.99 (was $8.99)",
       "category": "BookBub: Crime Fiction",
-      "description": "From a #1 New York Times bestselling author: When a corpse is placed outside her door, Lieutenant Eve Dallas must catch a ruthless cop killer — before he catches her. “The always superb J. D. Robb delivers electrifying suspense… in another spectacular sizzler” ( RT Book Reviews ).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "summary": "From a #1 New York Times bestselling author: When a corpse is placed outside her door, Lieutenant Eve Dallas must catch a ruthless cop killer — before he catches her. “The always superb J. D. Robb delivers electrifying suspense… in another spectacular sizzler” ( RT Book Reviews ).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "blurb": "From a #1 New York Times bestselling author: When a corpse is placed outside her door, Lieutenant Eve Dallas must catch a ruthless cop killer — before he catches her. “The always superb J. D. Robb delivers electrifying suspense… in another spectacular sizzler” ( RT Book Reviews ).\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "description": "From a #1 New York Times bestselling author: When a corpse is placed outside her door, Lieutenant Eve Dallas must catch a ruthless cop killer — before he catches her. “The always superb J. D. Robb delivers electrifying suspense… in another spectacular sizzler” ( RT Book Reviews ).\n\nAvailable on: Amazon",
+      "summary": "From a #1 New York Times bestselling author: When a corpse is placed outside her door, Lieutenant Eve Dallas must catch a ruthless cop killer — before he catches her. “The always superb J. D. Robb delivers electrifying suspense… in another spectacular sizzler” ( RT Book Reviews ).\n\nAvailable on: Amazon",
+      "blurb": "From a #1 New York Times bestselling author: When a corpse is placed outside her door, Lieutenant Eve Dallas must catch a ruthless cop killer — before he catches her. “The always superb J. D. Robb delivers electrifying suspense… in another spectacular sizzler” ( RT Book Reviews ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -515,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,38 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Nameless Ones",
-      "author": "John Connolly",
-      "authors": "John Connolly",
-      "publisher": "$2.99 (was $9.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "From a New York Times bestselling author and “one of the best thriller writers we have” (Harlan Coben): When four bodies are discovered in an Amsterdam canal house, the assassin known only as Louis arrives to take vengeance on behalf of his friends and confidantes. “A haunting nail-biter” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a New York Times bestselling author and “one of the best thriller writers we have” (Harlan Coben): When four bodies are discovered in an Amsterdam canal house, the assassin known only as Louis arrives to take vengeance on behalf of his friends and confidantes. “A haunting nail-biter” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a New York Times bestselling author and “one of the best thriller writers we have” (Harlan Coben): When four bodies are discovered in an Amsterdam canal house, the assassin known only as Louis arrives to take vengeance on behalf of his friends and confidantes. “A haunting nail-biter” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432728/pro_pbid_4778452.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432728/pro_pbid_4778452.jpg",
-      "source_url": "https://www.bookbub.com/books/the-nameless-ones-by-john-connolly-2021-02-01",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-nameless-ones-by-john-connolly-2021-02-01"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,38 +845,38 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Unnatural Exposure",
-      "author": "Patricia Cornwell",
-      "authors": "Patricia Cornwell",
+      "title": "The Nameless Ones",
+      "author": "John Connolly",
+      "authors": "John Connolly",
       "publisher": "$2.99 (was $9.99)",
       "category": "BookBub: Crime Fiction",
-      "description": "A New York Times bestseller: Medical examiner Kay Scarpetta travels to Ireland to investigate a series of murders — and when she returns, a shockingly similar killing pulls her into a high-stakes case. “Fascinating… Cornwell delivers the goods” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller: Medical examiner Kay Scarpetta travels to Ireland to investigate a series of murders — and when she returns, a shockingly similar killing pulls her into a high-stakes case. “Fascinating… Cornwell delivers the goods” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller: Medical examiner Kay Scarpetta travels to Ireland to investigate a series of murders — and when she returns, a shockingly similar killing pulls her into a high-stakes case. “Fascinating… Cornwell delivers the goods” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From a New York Times bestselling author and “one of the best thriller writers we have” (Harlan Coben): When four bodies are discovered in an Amsterdam canal house, the assassin known only as Louis arrives to take vengeance on behalf of his friends and confidantes. “A haunting nail-biter” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author and “one of the best thriller writers we have” (Harlan Coben): When four bodies are discovered in an Amsterdam canal house, the assassin known only as Louis arrives to take vengeance on behalf of his friends and confidantes. “A haunting nail-biter” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author and “one of the best thriller writers we have” (Harlan Coben): When four bodies are discovered in an Amsterdam canal house, the assassin known only as Louis arrives to take vengeance on behalf of his friends and confidantes. “A haunting nail-biter” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432611/pro_pbid_69348.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432611/pro_pbid_69348.jpg",
-      "source_url": "https://www.bookbub.com/books/unnatural-exposure-by-patricia-cornwell",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432728/pro_pbid_4778452.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432728/pro_pbid_4778452.jpg",
+      "source_url": "https://www.bookbub.com/books/the-nameless-ones-by-john-connolly-2021-02-01",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/unnatural-exposure-by-patricia-cornwell"
+          "url": "https://www.bookbub.com/books/the-nameless-ones-by-john-connolly-2021-02-01"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,38 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Those Empty Eyes",
-      "author": "Charlie Donlea",
-      "authors": "Charlie Donlea",
-      "publisher": "$1.99 (was $16.11)",
-      "category": "BookBub: Crime Fiction",
-      "description": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon",
-      "summary": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon",
-      "blurb": "Ten years after surviving a family massacre that is still unsolved, Alex works as a legal investigator. When she’s assigned a case involving a missing woman, Alex discovers a shocking connection to the cold case that destroyed her life… “Draws readers in from the first heart-stopping pages and doesn’t let go until the end” (Mary Kubica).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356990/pro_pbid_5110435.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797356990/pro_pbid_5110435.jpg",
-      "source_url": "https://www.bookbub.com/books/those-empty-eyes-by-charlie-donlea",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/those-empty-eyes-by-charlie-donlea"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1110,156 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/a-grave-denied-by-dana-stabenow"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 38,
-      "rank_str": "38",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Ohio",
-      "author": "Stephen Markley",
-      "authors": "Stephen Markley",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "In this “extraordinary” novel ( The New York Times Book Review ) that “pulls the reader in and never lets go” (NPR), four very different former classmates return to their hometown on the same night — where their stories collide in a shocking act… “A book that has stayed with me ever since I put it down” (Seth Meyers).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this “extraordinary” novel ( The New York Times Book Review ) that “pulls the reader in and never lets go” (NPR), four very different former classmates return to their hometown on the same night — where their stories collide in a shocking act… “A book that has stayed with me ever since I put it down” (Seth Meyers).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this “extraordinary” novel ( The New York Times Book Review ) that “pulls the reader in and never lets go” (NPR), four very different former classmates return to their hometown on the same night — where their stories collide in a shocking act… “A book that has stayed with me ever since I put it down” (Seth Meyers).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086241/pro_pbid_4064304.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086241/pro_pbid_4064304.jpg",
-      "source_url": "https://www.bookbub.com/books/ohio-by-stephen-markley",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ohio-by-stephen-markley"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 39,
-      "rank_str": "39",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Girl, Alone",
-      "author": "Blake Pierce",
-      "authors": "Blake Pierce",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "After intense study, FBI agent Ella Dark gets to join the Behavioral Crimes Unit. But when she’s faced with a real-life hunt for a killer, she must trust her instincts, not just her knowledge, to solve the case before it claims her career — and another life…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "After intense study, FBI agent Ella Dark gets to join the Behavioral Crimes Unit. But when she’s faced with a real-life hunt for a killer, she must trust her instincts, not just her knowledge, to solve the case before it claims her career — and another life…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "After intense study, FBI agent Ella Dark gets to join the Behavioral Crimes Unit. But when she’s faced with a real-life hunt for a killer, she must trust her instincts, not just her knowledge, to solve the case before it claims her career — and another life…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796661065/pro_pbid_4745161.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796661065/pro_pbid_4745161.jpg",
-      "source_url": "https://www.bookbub.com/books/girl-alone-by-blake-pierce",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/girl-alone-by-blake-pierce"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Black Tower",
-      "author": "P.D. James",
-      "authors": "P.D. James",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "“A masterpiece” ( The Sunday Times ) from “a champion of the detective mystery” ( The New York Times ): A call from the elderly chaplain of a coastal nursing home brings Adam Dalgliesh to a small English town — only to learn that Father Baddeley has mysteriously died…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“A masterpiece” ( The Sunday Times ) from “a champion of the detective mystery” ( The New York Times ): A call from the elderly chaplain of a coastal nursing home brings Adam Dalgliesh to a small English town — only to learn that Father Baddeley has mysteriously died…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“A masterpiece” ( The Sunday Times ) from “a champion of the detective mystery” ( The New York Times ): A call from the elderly chaplain of a coastal nursing home brings Adam Dalgliesh to a small English town — only to learn that Father Baddeley has mysteriously died…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086511/pro_pbid_430578.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086511/pro_pbid_430578.jpg",
-      "source_url": "https://www.bookbub.com/books/the-black-tower-by-p-d-james-87d71130-f83d-4097-bed7-13ba8699889c",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-black-tower-by-p-d-james-87d71130-f83d-4097-bed7-13ba8699889c"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Kinds of Love, Kinds of Death",
-      "author": "Donald E. Westlake",
-      "authors": "Donald E. Westlake",
-      "publisher": "$0.99 (was $9.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "“A book by this guy is a cause for happiness” (Stephen King). The line between right and wrong blurs when New York crime boss Ernie Rembeck hires disgraced ex-cop Mitchell Tobin to find his mistress’s killer. An “absorbing detective story” ( Publishers Weekly ) and the first book in a series.\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "summary": "“A book by this guy is a cause for happiness” (Stephen King). The line between right and wrong blurs when New York crime boss Ernie Rembeck hires disgraced ex-cop Mitchell Tobin to find his mistress’s killer. An “absorbing detective story” ( Publishers Weekly ) and the first book in a series.\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "blurb": "“A book by this guy is a cause for happiness” (Stephen King). The line between right and wrong blurs when New York crime boss Ernie Rembeck hires disgraced ex-cop Mitchell Tobin to find his mistress’s killer. An “absorbing detective story” ( Publishers Weekly ) and the first book in a series.\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794514730/pro_pbid_828638.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794514730/pro_pbid_828638.jpg",
-      "source_url": "https://www.bookbub.com/books/kinds-of-love-kinds-of-death-by-donald-e-westlake-2023-05-26",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/kinds-of-love-kinds-of-death-by-donald-e-westlake-2023-05-26"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Mortal Fall",
-      "author": "Christine Carbo",
-      "authors": "Christine Carbo",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "When a respected biologist falls to his death from the treacherously beautiful cliffs of Glacier National Park, park police officer Monty Harris has a feeling it’s no accident… especially after a second body is found. “Compulsively readable” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "When a respected biologist falls to his death from the treacherously beautiful cliffs of Glacier National Park, park police officer Monty Harris has a feeling it’s no accident… especially after a second body is found. “Compulsively readable” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "When a respected biologist falls to his death from the treacherously beautiful cliffs of Glacier National Park, park police officer Monty Harris has a feeling it’s no accident… especially after a second body is found. “Compulsively readable” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795114317/pro_pbid_1023445.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795114317/pro_pbid_1023445.jpg",
-      "source_url": "https://www.bookbub.com/books/mortal-fall-by-christine-carbo",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/mortal-fall-by-christine-carbo"
         }
       ],
       "sales": ""

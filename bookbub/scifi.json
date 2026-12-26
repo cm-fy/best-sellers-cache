@@ -2,11 +2,161 @@
   "source": "BookBub Deals",
   "slug": "scifi",
   "category": "BookBub: Science Fiction",
-  "updated_at": "2026-12-23T16:06:43.759199+00:00",
+  "updated_at": "2026-12-26T12:18:34.813458+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Inside the Dream Prison",
+      "author": "Joe Canzano",
+      "authors": "Joe Canzano",
+      "publisher": "$0.99 (was $2.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "After being convicted of murder, revolutionary Markla is given a frightening sentence: 1,000 realistic nightmares, artificially manufactured in the Dream Prison. Her friend Rune is determined to help her escape, but that means going against everyone from mysterious subversives to the keepers of society…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "After being convicted of murder, revolutionary Markla is given a frightening sentence: 1,000 realistic nightmares, artificially manufactured in the Dream Prison. Her friend Rune is determined to help her escape, but that means going against everyone from mysterious subversives to the keepers of society…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "After being convicted of murder, revolutionary Markla is given a frightening sentence: 1,000 realistic nightmares, artificially manufactured in the Dream Prison. Her friend Rune is determined to help her escape, but that means going against everyone from mysterious subversives to the keepers of society…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1745575249/pro_pbid_5615195.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1745575249/pro_pbid_5615195.jpg",
+      "source_url": "https://www.bookbub.com/books/inside-the-dream-prison-by-joe-canzano",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/inside-the-dream-prison-by-joe-canzano"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Fermi’s Requiem",
+      "author": "Joel Sassone",
+      "authors": "Joel Sassone",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "Thirty years in the future, as Earth rapidly deteriorates, a Miami astrophysicist discovers the existence of life around other stars… But is it a threat? And will humanity survive to find out? Follow a cast of ordinary and extraordinary people as they come face-to-face with the extraterrestrial in this page-turning sci-fi novel.\n\nAvailable on: Amazon",
+      "summary": "Thirty years in the future, as Earth rapidly deteriorates, a Miami astrophysicist discovers the existence of life around other stars… But is it a threat? And will humanity survive to find out? Follow a cast of ordinary and extraordinary people as they come face-to-face with the extraterrestrial in this page-turning sci-fi novel.\n\nAvailable on: Amazon",
+      "blurb": "Thirty years in the future, as Earth rapidly deteriorates, a Miami astrophysicist discovers the existence of life around other stars… But is it a threat? And will humanity survive to find out? Follow a cast of ordinary and extraordinary people as they come face-to-face with the extraterrestrial in this page-turning sci-fi novel.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795462977/pro_pbid_7323587.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795462977/pro_pbid_7323587.jpg",
+      "source_url": "https://www.bookbub.com/books/fermi-s-requiem-by-joel-sassone",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/fermi-s-requiem-by-joel-sassone"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Below",
+      "author": "Scott T. Miller",
+      "authors": "Scott T. Miller",
+      "publisher": "$0.99 (was $9.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "In this “compelling” dystopian tale ( Kirkus Reviews ), investigator Kilo and his illegal digital companion, EO, uncover a conspiracy in the only habitable place left — towering cities built atop the Hawaiian Islands. Forced to descend into the depths of the Below, can Kilo protect his secret and prevent civilization’s collapse?\n\nAvailable on: Amazon, Apple Books",
+      "summary": "In this “compelling” dystopian tale ( Kirkus Reviews ), investigator Kilo and his illegal digital companion, EO, uncover a conspiracy in the only habitable place left — towering cities built atop the Hawaiian Islands. Forced to descend into the depths of the Below, can Kilo protect his secret and prevent civilization’s collapse?\n\nAvailable on: Amazon, Apple Books",
+      "blurb": "In this “compelling” dystopian tale ( Kirkus Reviews ), investigator Kilo and his illegal digital companion, EO, uncover a conspiracy in the only habitable place left — towering cities built atop the Hawaiian Islands. Forced to descend into the depths of the Below, can Kilo protect his secret and prevent civilization’s collapse?\n\nAvailable on: Amazon, Apple Books",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796681425/pro_pbid_7015583.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796681425/pro_pbid_7015583.jpg",
+      "source_url": "https://www.bookbub.com/books/the-below-by-scott-t-miller",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-below-by-scott-t-miller"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Heaven’s Reach",
+      "author": "David Brin",
+      "authors": "David Brin",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "From a New York Times bestselling author writing “at the top of his form” ( Booklist ): An ancient enemy has discovered the Jijoans — and now their planet is under siege. Their only hope is the Earthship Streaker … With over 2,300 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author writing “at the top of his form” ( Booklist ): An ancient enemy has discovered the Jijoans — and now their planet is under siege. Their only hope is the Earthship Streaker … With over 2,300 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author writing “at the top of his form” ( Booklist ): An ancient enemy has discovered the Jijoans — and now their planet is under siege. Their only hope is the Earthship Streaker … With over 2,300 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796162490/pro_pbid_4821820.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796162490/pro_pbid_4821820.jpg",
+      "source_url": "https://www.bookbub.com/books/heaven-s-reach-by-david-brin-2026-12-24",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/heaven-s-reach-by-david-brin-2026-12-24"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Robot Detective",
+      "author": "Shawn Goodman",
+      "authors": "Shawn Goodman",
+      "publisher": "$0.99 (was $2.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "Tensions between humans and synthetics are coming to a boiling point — but robot detective Nick Schneider refuses to hide who he is. With his synthetic skin cast aside, Schneider must unravel a deadly web of corruption as he serves a city that hates him… An engrossing work of hard-boiled sci-fi noir.\n\nAvailable on: Amazon",
+      "summary": "Tensions between humans and synthetics are coming to a boiling point — but robot detective Nick Schneider refuses to hide who he is. With his synthetic skin cast aside, Schneider must unravel a deadly web of corruption as he serves a city that hates him… An engrossing work of hard-boiled sci-fi noir.\n\nAvailable on: Amazon",
+      "blurb": "Tensions between humans and synthetics are coming to a boiling point — but robot detective Nick Schneider refuses to hide who he is. With his synthetic skin cast aside, Schneider must unravel a deadly web of corruption as he serves a city that hates him… An engrossing work of hard-boiled sci-fi noir.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779116435/pro_pbid_6335531.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779116435/pro_pbid_6335531.jpg",
+      "source_url": "https://www.bookbub.com/books/robot-detective-by-shawn-goodman",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/robot-detective-by-shawn-goodman"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,68 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Wherever it Leads",
-      "author": "C.M. Swinney",
-      "authors": "C.M. Swinney",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "A page-turning first-contact story: While exploring the woods around his small New England town, a 12-year-old pastor’s son enters a massive, seemingly possible object. And 25 years later, a respected cosmologist receives a mysterious academic paper that challenges everything she knows about the universe…\n\nAvailable on: Amazon",
-      "summary": "A page-turning first-contact story: While exploring the woods around his small New England town, a 12-year-old pastor’s son enters a massive, seemingly possible object. And 25 years later, a respected cosmologist receives a mysterious academic paper that challenges everything she knows about the universe…\n\nAvailable on: Amazon",
-      "blurb": "A page-turning first-contact story: While exploring the woods around his small New England town, a 12-year-old pastor’s son enters a massive, seemingly possible object. And 25 years later, a respected cosmologist receives a mysterious academic paper that challenges everything she knows about the universe…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797963979/pro_pbid_7221452.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797963979/pro_pbid_7221452.jpg",
-      "source_url": "https://www.bookbub.com/books/wherever-it-leads-by-c-m-swinney",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/wherever-it-leads-by-c-m-swinney"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Wings of Earth",
-      "author": "Eric Michael Craig",
-      "authors": "Eric Michael Craig",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "First in a series: Ship captain Ethan Walker expects a routine delivery to Starlight Colony — only to find an entire settlement mysteriously gone. When his passengers force him to defy orders, Ethan risks his ship and his future to uncover the chilling truth behind the missing people.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "First in a series: Ship captain Ethan Walker expects a routine delivery to Starlight Colony — only to find an entire settlement mysteriously gone. When his passengers force him to defy orders, Ethan risks his ship and his future to uncover the chilling truth behind the missing people.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "First in a series: Ship captain Ethan Walker expects a routine delivery to Starlight Colony — only to find an entire settlement mysteriously gone. When his passengers force him to defy orders, Ethan risks his ship and his future to uncover the chilling truth behind the missing people.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776183505/pro_pbid_4337412.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776183505/pro_pbid_4337412.jpg",
-      "source_url": "https://www.bookbub.com/books/wings-of-earth-by-eric-michael-craig-2026-11-12",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/wings-of-earth-by-eric-michael-craig-2026-11-12"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,38 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "H₂O",
-      "author": "Irving Belateche",
-      "authors": "Irving Belateche",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "A devastating virus has destroyed most of humanity, leaving a dystopian world where knowledge has disappeared and no one asks questions. But lonely Roy — investigating his father’s murder — discovers the shocking truth about the Territory, where generations have lived a lie…\n\nAvailable on: Amazon",
-      "summary": "A devastating virus has destroyed most of humanity, leaving a dystopian world where knowledge has disappeared and no one asks questions. But lonely Roy — investigating his father’s murder — discovers the shocking truth about the Territory, where generations have lived a lie…\n\nAvailable on: Amazon",
-      "blurb": "A devastating virus has destroyed most of humanity, leaving a dystopian world where knowledge has disappeared and no one asks questions. But lonely Roy — investigating his father’s murder — discovers the shocking truth about the Territory, where generations have lived a lie…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793638945/pro_pbid_9456.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793638945/pro_pbid_9456.jpg",
-      "source_url": "https://www.bookbub.com/books/h-o-by-irving-belateche",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/h-o-by-irving-belateche"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -406,9 +466,9 @@
       "authors": "Karen Osborne",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: Science Fiction",
-      "description": "Terminally ill and indentured to a ruthless corporation, salvage pilot Ash Jackson will do whatever it takes to reclaim her future… but everything changes when she finds a genocidal alien weapon on a decaying starship. “Osborne’s world-building shines” ( Publishers Weekly ) in this exciting sci-fi novel.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Terminally ill and indentured to a ruthless corporation, salvage pilot Ash Jackson will do whatever it takes to reclaim her future… but everything changes when she finds a genocidal alien weapon on a decaying starship. “Osborne’s world-building shines” ( Publishers Weekly ) in this exciting sci-fi novel.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Terminally ill and indentured to a ruthless corporation, salvage pilot Ash Jackson will do whatever it takes to reclaim her future… but everything changes when she finds a genocidal alien weapon on a decaying starship. “Osborne’s world-building shines” ( Publishers Weekly ) in this exciting sci-fi novel.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Terminally ill and indentured to a ruthless corporation, salvage pilot Ash Jackson will do whatever it takes to reclaim her future… but everything changes when she finds a genocidal alien weapon on a decaying starship. “Osborne’s world-building shines” ( Publishers Weekly ) in this exciting sci-fi novel.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "Terminally ill and indentured to a ruthless corporation, salvage pilot Ash Jackson will do whatever it takes to reclaim her future… but everything changes when she finds a genocidal alien weapon on a decaying starship. “Osborne’s world-building shines” ( Publishers Weekly ) in this exciting sci-fi novel.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "Terminally ill and indentured to a ruthless corporation, salvage pilot Ash Jackson will do whatever it takes to reclaim her future… but everything changes when she finds a genocidal alien weapon on a decaying starship. “Osborne’s world-building shines” ( Publishers Weekly ) in this exciting sci-fi novel.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -466,9 +526,9 @@
       "authors": "Catherynne M. Valente",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: Science Fiction",
-      "description": "A Hugo and Locus Award finalist from a New York Times bestselling author! Optimistic outcast Tetley navigates life from a floating mass of trash on a flooded Earth. “This story is about as close to perfect as it gets” (Seanan McGuire).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A Hugo and Locus Award finalist from a New York Times bestselling author! Optimistic outcast Tetley navigates life from a floating mass of trash on a flooded Earth. “This story is about as close to perfect as it gets” (Seanan McGuire).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A Hugo and Locus Award finalist from a New York Times bestselling author! Optimistic outcast Tetley navigates life from a floating mass of trash on a flooded Earth. “This story is about as close to perfect as it gets” (Seanan McGuire).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A Hugo and Locus Award finalist from a New York Times bestselling author! Optimistic outcast Tetley navigates life from a floating mass of trash on a flooded Earth. “This story is about as close to perfect as it gets” (Seanan McGuire).\n\nAvailable on: Amazon",
+      "summary": "A Hugo and Locus Award finalist from a New York Times bestselling author! Optimistic outcast Tetley navigates life from a floating mass of trash on a flooded Earth. “This story is about as close to perfect as it gets” (Seanan McGuire).\n\nAvailable on: Amazon",
+      "blurb": "A Hugo and Locus Award finalist from a New York Times bestselling author! Optimistic outcast Tetley navigates life from a floating mass of trash on a flooded Earth. “This story is about as close to perfect as it gets” (Seanan McGuire).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -485,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1200,66 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/legacy-of-pandora-by-eric-michael-craig"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Ouroboros",
-      "author": "Odette C. Bell",
-      "authors": "Odette C. Bell",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "After luckless cadet Nida Harper gets knocked out during a field mission, she begins to receive strange visions. Alongside top recruit Carson Blake, she’ll embark on an adventure through time and space in this sci-fi epic that kicks off a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "After luckless cadet Nida Harper gets knocked out during a field mission, she begins to receive strange visions. Alongside top recruit Carson Blake, she’ll embark on an adventure through time and space in this sci-fi epic that kicks off a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "After luckless cadet Nida Harper gets knocked out during a field mission, she begins to receive strange visions. Alongside top recruit Carson Blake, she’ll embark on an adventure through time and space in this sci-fi epic that kicks off a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783420146/pro_pbid_4792923.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783420146/pro_pbid_4792923.jpg",
-      "source_url": "https://www.bookbub.com/books/ouroboros-by-odette-c-bell",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ouroboros-by-odette-c-bell"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Dinosaur Lake",
-      "author": "Kathryn Meyer Griffith",
-      "authors": "Kathryn Meyer Griffith",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "From a USA Today bestselling author: In the subterranean caves beneath Crater Lake, a prehistoric predator is lurking — and locals are disappearing… A park ranger, his wife, and a young paleontologist band together to defeat a monster in this harrowing sci-fi read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a USA Today bestselling author: In the subterranean caves beneath Crater Lake, a prehistoric predator is lurking — and locals are disappearing… A park ranger, his wife, and a young paleontologist band together to defeat a monster in this harrowing sci-fi read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a USA Today bestselling author: In the subterranean caves beneath Crater Lake, a prehistoric predator is lurking — and locals are disappearing… A park ranger, his wife, and a young paleontologist band together to defeat a monster in this harrowing sci-fi read.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783355619/pro_pbid_3505998.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783355619/pro_pbid_3505998.jpg",
-      "source_url": "https://www.bookbub.com/books/dinosaur-lake-by-kathryn-meyer-griffith",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/dinosaur-lake-by-kathryn-meyer-griffith"
         }
       ],
       "sales": ""
