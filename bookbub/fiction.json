@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "fiction",
   "category": "BookBub: Literary Fiction",
-  "updated_at": "2026-12-26T15:24:55.710278+00:00",
+  "updated_at": "2026-12-27T15:47:27.758208+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Vladimir",
-      "author": "Julia May Jonas",
-      "authors": "Julia May Jonas",
+      "title": "Switzy",
+      "author": "Emma Cline",
+      "authors": "Emma Cline",
       "publisher": "$1.99 (was $13.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "A “terrifically entertaining” novel ( The New York Times ) that inspired a Netflix series! When her husband, a fellow academic, is accused of inappropriate behavior, a fiftysomething English professor finds her world spiraling out of control. “I devoured it with fascination and awe” (Lily King, author of Heart the Lover ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A “terrifically entertaining” novel ( The New York Times ) that inspired a Netflix series! When her husband, a fellow academic, is accused of inappropriate behavior, a fiftysomething English professor finds her world spiraling out of control. “I devoured it with fascination and awe” (Lily King, author of Heart the Lover ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A “terrifically entertaining” novel ( The New York Times ) that inspired a Netflix series! When her husband, a fellow academic, is accused of inappropriate behavior, a fiftysomething English professor finds her world spiraling out of control. “I devoured it with fascination and awe” (Lily King, author of Heart the Lover ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797446324/pro_pbid_4872668.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797446324/pro_pbid_4872668.jpg",
-      "source_url": "https://www.bookbub.com/books/vladimir-by-julia-may-jonas",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797456777/pro_pbid_6957629.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797456777/pro_pbid_6957629.jpg",
+      "source_url": "https://www.bookbub.com/books/switzy-by-emma-cline",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/vladimir-by-julia-may-jonas"
+          "url": "https://www.bookbub.com/books/switzy-by-emma-cline"
         }
       ],
       "sales": ""
@@ -37,6 +37,126 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Untamed Coast",
+      "author": "Kevin C. Morris",
+      "authors": "Kevin C. Morris",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605541/pro_pbid_6941900.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605541/pro_pbid_6941900.jpg",
+      "source_url": "https://www.bookbub.com/books/untamed-coast-by-kevin-c-morris",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/untamed-coast-by-kevin-c-morris"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Summer Island",
+      "author": "Kristin Hannah",
+      "authors": "Kristin Hannah",
+      "publisher": "$2.99 (was $9.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519081/pro_pbid_216481.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519081/pro_pbid_216481.jpg",
+      "source_url": "https://www.bookbub.com/books/summer-island-by-kristin-hannah",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/summer-island-by-kristin-hannah"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Poland",
+      "author": "James A. Michener",
+      "authors": "James A. Michener",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1754992895/pro_pbid_58288.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1754992895/pro_pbid_58288.jpg",
+      "source_url": "https://www.bookbub.com/books/poland-by-james-a-michener",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/poland-by-james-a-michener"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Wonder Boy of Whistle Stop",
+      "author": "Fannie Flagg",
+      "authors": "Fannie Flagg",
+      "publisher": "$2.99 (was $10.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1753783568/pro_pbid_4552100.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1753783568/pro_pbid_4552100.jpg",
+      "source_url": "https://www.bookbub.com/books/the-wonder-boy-of-whistle-stop-by-fannie-flagg",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-wonder-boy-of-whistle-stop-by-fannie-flagg"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,38 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Vladimir",
+      "author": "Julia May Jonas",
+      "authors": "Julia May Jonas",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "A “terrifically entertaining” novel ( The New York Times ) that inspired a Netflix series! When her husband, a fellow academic, is accused of inappropriate behavior, a fiftysomething English professor finds her world spiraling out of control. “I devoured it with fascination and awe” (Lily King, author of Heart the Lover ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “terrifically entertaining” novel ( The New York Times ) that inspired a Netflix series! When her husband, a fellow academic, is accused of inappropriate behavior, a fiftysomething English professor finds her world spiraling out of control. “I devoured it with fascination and awe” (Lily King, author of Heart the Lover ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “terrifically entertaining” novel ( The New York Times ) that inspired a Netflix series! When her husband, a fellow academic, is accused of inappropriate behavior, a fiftysomething English professor finds her world spiraling out of control. “I devoured it with fascination and awe” (Lily King, author of Heart the Lover ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797446324/pro_pbid_4872668.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797446324/pro_pbid_4872668.jpg",
+      "source_url": "https://www.bookbub.com/books/vladimir-by-julia-may-jonas",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/vladimir-by-julia-may-jonas"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,68 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Tartufo",
-      "author": "Kira Jane Buxton",
-      "authors": "Kira Jane Buxton",
-      "publisher": "$2.99 (was $11.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "“Forage through the pile of new books this winter, and you aren’t likely to dig up a more charming novel than Tartufo ” ( The Washington Post ). A sleepy Italian village is turned upside down when a local unearths a gigantic truffle! “I savored every page” (Shelby Van Pelt, author of Remarkably Bright Creatures ).\n\nAvailable on: Amazon",
-      "summary": "“Forage through the pile of new books this winter, and you aren’t likely to dig up a more charming novel than Tartufo ” ( The Washington Post ). A sleepy Italian village is turned upside down when a local unearths a gigantic truffle! “I savored every page” (Shelby Van Pelt, author of Remarkably Bright Creatures ).\n\nAvailable on: Amazon",
-      "blurb": "“Forage through the pile of new books this winter, and you aren’t likely to dig up a more charming novel than Tartufo ” ( The Washington Post ). A sleepy Italian village is turned upside down when a local unearths a gigantic truffle! “I savored every page” (Shelby Van Pelt, author of Remarkably Bright Creatures ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605602/pro_pbid_6246597.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605602/pro_pbid_6246597.jpg",
-      "source_url": "https://www.bookbub.com/books/tartufo-by-kira-jane-buxton",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/tartufo-by-kira-jane-buxton"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Before the Coffee Gets Cold: A Toshikazu Kawaguchi Book Set",
-      "author": "Toshikazu Kawaguchi",
-      "authors": "Toshikazu Kawaguchi",
-      "publisher": "$2.99 (was $29.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "In a whimsical café on a backstreet in Tokyo, a cup of coffee offers patrons a chance to travel back in time — as long as they return before it cools… This box set collects the first three installments in an internationally bestselling series that’s sold over 10 million books!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In a whimsical café on a backstreet in Tokyo, a cup of coffee offers patrons a chance to travel back in time — as long as they return before it cools… This box set collects the first three installments in an internationally bestselling series that’s sold over 10 million books!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In a whimsical café on a backstreet in Tokyo, a cup of coffee offers patrons a chance to travel back in time — as long as they return before it cools… This box set collects the first three installments in an internationally bestselling series that’s sold over 10 million books!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1744711337/pro_pbid_5712126.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1744711337/pro_pbid_5712126.jpg",
-      "source_url": "https://www.bookbub.com/books/before-the-coffee-gets-cold-a-toshikazu-kawaguchi-book-set-by-toshikazu-kawaguchi",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/before-the-coffee-gets-cold-a-toshikazu-kawaguchi-book-set-by-toshikazu-kawaguchi"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,38 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Before the Coffee Gets Cold: A Toshikazu Kawaguchi Book Set",
+      "author": "Toshikazu Kawaguchi",
+      "authors": "Toshikazu Kawaguchi",
+      "publisher": "$2.99 (was $29.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "In a whimsical café on a backstreet in Tokyo, a cup of coffee offers patrons a chance to travel back in time — as long as they return before it cools… This box set collects the first three installments in an internationally bestselling series that’s sold over 10 million books!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In a whimsical café on a backstreet in Tokyo, a cup of coffee offers patrons a chance to travel back in time — as long as they return before it cools… This box set collects the first three installments in an internationally bestselling series that’s sold over 10 million books!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In a whimsical café on a backstreet in Tokyo, a cup of coffee offers patrons a chance to travel back in time — as long as they return before it cools… This box set collects the first three installments in an internationally bestselling series that’s sold over 10 million books!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1744711337/pro_pbid_5712126.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1744711337/pro_pbid_5712126.jpg",
+      "source_url": "https://www.bookbub.com/books/before-the-coffee-gets-cold-a-toshikazu-kawaguchi-book-set-by-toshikazu-kawaguchi",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/before-the-coffee-gets-cold-a-toshikazu-kawaguchi-book-set-by-toshikazu-kawaguchi"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,38 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Left and the Lucky",
-      "author": "Willy Vlautin",
-      "authors": "Willy Vlautin",
-      "publisher": "$5.99 (was $17.49)",
-      "category": "BookBub: Literary Fiction",
-      "description": "Don’t miss this 2026 release from the favorite author of your favorite author — whether it’s Harlan Coben, Ann Patchett, or Joe Hill, who raves, “He’s essential, and every book he writes proves it all over again.” When a lonely painter extends kindness to the eight-year-old boy living next door, he’s drawn into the child’s troubled world… “I read [this] story in one big gulp” (Annie Hartnett, author of The Road to Tender Hearts ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Don’t miss this 2026 release from the favorite author of your favorite author — whether it’s Harlan Coben, Ann Patchett, or Joe Hill, who raves, “He’s essential, and every book he writes proves it all over again.” When a lonely painter extends kindness to the eight-year-old boy living next door, he’s drawn into the child’s troubled world… “I read [this] story in one big gulp” (Annie Hartnett, author of The Road to Tender Hearts ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Don’t miss this 2026 release from the favorite author of your favorite author — whether it’s Harlan Coben, Ann Patchett, or Joe Hill, who raves, “He’s essential, and every book he writes proves it all over again.” When a lonely painter extends kindness to the eight-year-old boy living next door, he’s drawn into the child’s troubled world… “I read [this] story in one big gulp” (Annie Hartnett, author of The Road to Tender Hearts ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259931/pro_pbid_6682009.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259931/pro_pbid_6682009.jpg",
-      "source_url": "https://www.bookbub.com/books/the-left-and-the-lucky-by-willy-vlautin",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-left-and-the-lucky-by-willy-vlautin"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,38 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Wild Beneath",
-      "author": "Kelly Anderson",
-      "authors": "Kelly Anderson",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "A recent Reese’s Book Club pick that “reminds us sometimes the impossible is possible” (Jodi Picoult): Raised on a sailboat, Annie finds her world ripped apart when a tsunami sweeps her parents away — and thrusts her on a life-changing journey. “Readers won’t so much read this novel as feel it… Absolutely dazzling” (Sarah Penner).\n\nAvailable on: Google, Kobo",
-      "summary": "A recent Reese’s Book Club pick that “reminds us sometimes the impossible is possible” (Jodi Picoult): Raised on a sailboat, Annie finds her world ripped apart when a tsunami sweeps her parents away — and thrusts her on a life-changing journey. “Readers won’t so much read this novel as feel it… Absolutely dazzling” (Sarah Penner).\n\nAvailable on: Google, Kobo",
-      "blurb": "A recent Reese’s Book Club pick that “reminds us sometimes the impossible is possible” (Jodi Picoult): Raised on a sailboat, Annie finds her world ripped apart when a tsunami sweeps her parents away — and thrusts her on a life-changing journey. “Readers won’t so much read this novel as feel it… Absolutely dazzling” (Sarah Penner).\n\nAvailable on: Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797858926/pro_pbid_6749317.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797858926/pro_pbid_6749317.jpg",
-      "source_url": "https://www.bookbub.com/books/the-wild-beneath-by-kelly-anderson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-wild-beneath-by-kelly-anderson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +575,38 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Wild Beneath",
+      "author": "Kelly Anderson",
+      "authors": "Kelly Anderson",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "A recent Reese’s Book Club pick that “reminds us sometimes the impossible is possible” (Jodi Picoult): Raised on a sailboat, Annie finds her world ripped apart when a tsunami sweeps her parents away — and thrusts her on a life-changing journey. “Readers won’t so much read this novel as feel it… Absolutely dazzling” (Sarah Penner).\n\nAvailable on: Google, Kobo",
+      "summary": "A recent Reese’s Book Club pick that “reminds us sometimes the impossible is possible” (Jodi Picoult): Raised on a sailboat, Annie finds her world ripped apart when a tsunami sweeps her parents away — and thrusts her on a life-changing journey. “Readers won’t so much read this novel as feel it… Absolutely dazzling” (Sarah Penner).\n\nAvailable on: Google, Kobo",
+      "blurb": "A recent Reese’s Book Club pick that “reminds us sometimes the impossible is possible” (Jodi Picoult): Raised on a sailboat, Annie finds her world ripped apart when a tsunami sweeps her parents away — and thrusts her on a life-changing journey. “Readers won’t so much read this novel as feel it… Absolutely dazzling” (Sarah Penner).\n\nAvailable on: Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797858926/pro_pbid_6749317.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797858926/pro_pbid_6749317.jpg",
+      "source_url": "https://www.bookbub.com/books/the-wild-beneath-by-kelly-anderson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-wild-beneath-by-kelly-anderson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1170,96 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/my-brother-s-keeper-by-reshonda-tate-billingsley"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Paris Hours",
-      "author": "Alex George",
-      "authors": "Alex George",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon",
-      "summary": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon",
-      "blurb": "“Stunning” ( Booklist ): During one fateful day in 1927 Paris, four disparate lives are set on a collision course. “Like All the Light We Cannot See , The Paris Hours explores the brutality of war and its lingering effects with cinematic intensity. The ending will leave you breathless” (Christina Baker Kline).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796756982/pro_pbid_4445816.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796756982/pro_pbid_4445816.jpg",
-      "source_url": "https://www.bookbub.com/books/the-paris-hours-by-alex-george",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-paris-hours-by-alex-george"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Penguin Book of Christmas Stories",
-      "author": "Jessica Harrison",
-      "authors": "Jessica Harrison",
-      "publisher": "$0.99 (was $12.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "This “greatest hits compilation” ( Daily Mail ) of holiday stories spanning genres and continents is a must-have for the festive season! Featuring work from literary greats including Fyodor Dostoyevsky, Shirley Jackson, Ray Bradbury, and Truman Capote.\n\nAvailable on: Amazon, Apple Books",
-      "summary": "This “greatest hits compilation” ( Daily Mail ) of holiday stories spanning genres and continents is a must-have for the festive season! Featuring work from literary greats including Fyodor Dostoyevsky, Shirley Jackson, Ray Bradbury, and Truman Capote.\n\nAvailable on: Amazon, Apple Books",
-      "blurb": "This “greatest hits compilation” ( Daily Mail ) of holiday stories spanning genres and continents is a must-have for the festive season! Featuring work from literary greats including Fyodor Dostoyevsky, Shirley Jackson, Ray Bradbury, and Truman Capote.\n\nAvailable on: Amazon, Apple Books",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134467/pro_pbid_4375164.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796134467/pro_pbid_4375164.jpg",
-      "source_url": "https://www.bookbub.com/books/the-penguin-book-of-christmas-stories-by-jessica-harrison",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-penguin-book-of-christmas-stories-by-jessica-harrison"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Songs in Ordinary Time",
-      "author": "Mary McGarry Morris",
-      "authors": "Mary McGarry Morris",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "A #1 New York Times bestseller and Oprah’s Book Club pick hailed as “extraordinary” and “deeply satisfying” ( USA Today ): In small-town Vermont, single mother Marie struggles to raise her three children while navigating a tenuous new relationship. “The flowing sentences and scenes make every page worth reading” ( The Philadelphia Inquirer ).\n\nAvailable on: Amazon",
-      "summary": "A #1 New York Times bestseller and Oprah’s Book Club pick hailed as “extraordinary” and “deeply satisfying” ( USA Today ): In small-town Vermont, single mother Marie struggles to raise her three children while navigating a tenuous new relationship. “The flowing sentences and scenes make every page worth reading” ( The Philadelphia Inquirer ).\n\nAvailable on: Amazon",
-      "blurb": "A #1 New York Times bestseller and Oprah’s Book Club pick hailed as “extraordinary” and “deeply satisfying” ( USA Today ): In small-town Vermont, single mother Marie struggles to raise her three children while navigating a tenuous new relationship. “The flowing sentences and scenes make every page worth reading” ( The Philadelphia Inquirer ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796209333/pro_pbid_4027613.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796209333/pro_pbid_4027613.jpg",
-      "source_url": "https://www.bookbub.com/books/songs-in-ordinary-time-by-mary-mcgarry-morris-2018-12-14",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/songs-in-ordinary-time-by-mary-mcgarry-morris-2018-12-14"
         }
       ],
       "sales": ""

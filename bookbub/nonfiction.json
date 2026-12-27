@@ -2,11 +2,41 @@
   "source": "BookBub Deals",
   "slug": "nonfiction",
   "category": "BookBub: General Nonfiction",
-  "updated_at": "2026-12-26T15:24:55.710278+00:00",
+  "updated_at": "2026-12-27T15:47:27.758208+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "How to Say Babylon",
+      "author": "Safiya Sinclair",
+      "authors": "Safiya Sinclair",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "A National Book Critics Circle Award winner named a Best Book of 2023 by NPR, Time , and many more: Forbidden from wearing pants, having friends, or developing opinions of her own, Safiya Sinclair was ruled by her domineering father’s rigid religious views — but she was determined to escape. “Impossible to put down” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A National Book Critics Circle Award winner named a Best Book of 2023 by NPR, Time , and many more: Forbidden from wearing pants, having friends, or developing opinions of her own, Safiya Sinclair was ruled by her domineering father’s rigid religious views — but she was determined to escape. “Impossible to put down” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A National Book Critics Circle Award winner named a Best Book of 2023 by NPR, Time , and many more: Forbidden from wearing pants, having friends, or developing opinions of her own, Safiya Sinclair was ruled by her domineering father’s rigid religious views — but she was determined to escape. “Impossible to put down” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797457046/pro_pbid_5192935.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797457046/pro_pbid_5192935.jpg",
+      "source_url": "https://www.bookbub.com/books/how-to-say-babylon-by-safiya-sinclair",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/how-to-say-babylon-by-safiya-sinclair"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,15 +65,15 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
       "title": "The Embodied Mind",
-      "author": "Evan Thompson, Eleanor Rosch, Francisco J. Varela",
-      "authors": "Evan Thompson, Eleanor Rosch, Francisco J. Varela",
+      "author": "Eleanor Rosch, Evan Thompson, Francisco J. Varela",
+      "authors": "Eleanor Rosch, Evan Thompson, Francisco J. Varela",
       "publisher": "$1.99 (was $23.99)",
       "category": "BookBub: General Nonfiction",
       "description": "Delve into the concept of embodied cognition, which builds a bridge between science and Buddhism, in this fascinating classic book for those interested in human psychology, consciousness, and experience.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
@@ -60,36 +90,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-embodied-mind-by-francisco-j-varela-and-evan-thompson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 3,
-      "rank_str": "3",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Earth",
-      "author": "DK",
-      "authors": "DK",
-      "publisher": "$2.99 (was $20.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "From Earth’s vast oceans to its scorching inner core, explore the natural wonders of our planet — and understand its past, present, and future. This comprehensive visual guide is filled with illuminating scientific artworks, detailed terrain models and maps, and awe-inspiring landscape photography.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From Earth’s vast oceans to its scorching inner core, explore the natural wonders of our planet — and understand its past, present, and future. This comprehensive visual guide is filled with illuminating scientific artworks, detailed terrain models and maps, and awe-inspiring landscape photography.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From Earth’s vast oceans to its scorching inner core, explore the natural wonders of our planet — and understand its past, present, and future. This comprehensive visual guide is filled with illuminating scientific artworks, detailed terrain models and maps, and awe-inspiring landscape photography.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779304206/pro_pbid_6130672.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779304206/pro_pbid_6130672.jpg",
-      "source_url": "https://www.bookbub.com/books/earth-by-dk",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/earth-by-dk"
         }
       ],
       "sales": ""
@@ -131,6 +131,36 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "Earth",
+      "author": "DK",
+      "authors": "DK",
+      "publisher": "$2.99 (was $20.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "From Earth’s vast oceans to its scorching inner core, explore the natural wonders of our planet — and understand its past, present, and future. This comprehensive visual guide is filled with illuminating scientific artworks, detailed terrain models and maps, and awe-inspiring landscape photography.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From Earth’s vast oceans to its scorching inner core, explore the natural wonders of our planet — and understand its past, present, and future. This comprehensive visual guide is filled with illuminating scientific artworks, detailed terrain models and maps, and awe-inspiring landscape photography.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From Earth’s vast oceans to its scorching inner core, explore the natural wonders of our planet — and understand its past, present, and future. This comprehensive visual guide is filled with illuminating scientific artworks, detailed terrain models and maps, and awe-inspiring landscape photography.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779304206/pro_pbid_6130672.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779304206/pro_pbid_6130672.jpg",
+      "source_url": "https://www.bookbub.com/books/earth-by-dk",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/earth-by-dk"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "Fluent in 3 Months",
       "author": "Benny Lewis",
       "authors": "Benny Lewis",
@@ -155,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -210,36 +240,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Ethel Kennedy",
-      "author": "Kerry Kennedy",
-      "authors": "Kerry Kennedy",
-      "publisher": "$6.99 (was $14.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
-      "source_url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy"
         }
       ],
       "sales": ""
@@ -646,9 +646,9 @@
       "authors": "Henry Schlesinger",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "Discover the strange story behind the battery — and how it advanced science and technology, leading to the telephone, the lightbulb, nanotechnology, and more — in this fascinating cultural history.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Discover the strange story behind the battery — and how it advanced science and technology, leading to the telephone, the lightbulb, nanotechnology, and more — in this fascinating cultural history.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Discover the strange story behind the battery — and how it advanced science and technology, leading to the telephone, the lightbulb, nanotechnology, and more — in this fascinating cultural history.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Discover the strange story behind the battery — and how it advanced science and technology, leading to the telephone, the lightbulb, nanotechnology, and more — in this fascinating cultural history.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "Discover the strange story behind the battery — and how it advanced science and technology, leading to the telephone, the lightbulb, nanotechnology, and more — in this fascinating cultural history.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "Discover the strange story behind the battery — and how it advanced science and technology, leading to the telephone, the lightbulb, nanotechnology, and more — in this fascinating cultural history.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",

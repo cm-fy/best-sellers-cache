@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "history",
   "category": "BookBub: History",
-  "updated_at": "2026-12-26T15:24:55.710278+00:00",
+  "updated_at": "2026-12-27T15:47:27.758208+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Rising Sun",
-      "author": "John Toland",
-      "authors": "John Toland",
-      "publisher": "$2.99 (was $14.99)",
+      "title": "1873",
+      "author": "Liaquat Ahamed",
+      "authors": "Liaquat Ahamed",
+      "publisher": "$2.99 (was $16.99)",
       "category": "BookBub: History",
-      "description": "Winner of the Pulitzer Prize: This “unbelievably rich” account ( Newsweek ) examines how Japan’s empire-building project culminated in disastrous conflict. “Quite possibly the most readable, yet informative account of the Pacific War” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Winner of the Pulitzer Prize: This “unbelievably rich” account ( Newsweek ) examines how Japan’s empire-building project culminated in disastrous conflict. “Quite possibly the most readable, yet informative account of the Pacific War” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Winner of the Pulitzer Prize: This “unbelievably rich” account ( Newsweek ) examines how Japan’s empire-building project culminated in disastrous conflict. “Quite possibly the most readable, yet informative account of the Pacific War” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From a Pulitzer Prize–winning author, this “fantastically readable” 2026 release (Rana Foroohar) chronicles the first global financial disaster: the Vienna stock market crash of 1873. “With its cast of colorful villains, this saga contains a wealth of sobering insights that ought to sound a warning in our own hyperspeculative era” (Ron Chernow).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a Pulitzer Prize–winning author, this “fantastically readable” 2026 release (Rana Foroohar) chronicles the first global financial disaster: the Vienna stock market crash of 1873. “With its cast of colorful villains, this saga contains a wealth of sobering insights that ought to sound a warning in our own hyperspeculative era” (Ron Chernow).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a Pulitzer Prize–winning author, this “fantastically readable” 2026 release (Rana Foroohar) chronicles the first global financial disaster: the Vienna stock market crash of 1873. “With its cast of colorful villains, this saga contains a wealth of sobering insights that ought to sound a warning in our own hyperspeculative era” (Ron Chernow).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739617509/pro_pbid_1056872.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739617509/pro_pbid_1056872.jpg",
-      "source_url": "https://www.bookbub.com/books/the-rising-sun-by-john-toland",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270851/pro_pbid_6755169.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270851/pro_pbid_6755169.jpg",
+      "source_url": "https://www.bookbub.com/books/1873-by-liaquat-ahamed",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-rising-sun-by-john-toland"
+          "url": "https://www.bookbub.com/books/1873-by-liaquat-ahamed"
         }
       ],
       "sales": ""
@@ -37,6 +37,36 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Destiny of the Republic",
+      "author": "Candice Millard",
+      "authors": "Candice Millard",
+      "publisher": "$1.99 (was $10.99)",
+      "category": "BookBub: History",
+      "description": "With over 44,600 five-star Goodreads ratings, this “brilliant and riveting” New York Times bestseller (David Grann) examines the aftermath of the attempted assassination of President James A. Garfield. “A fresh narrative that plumbs some of the most dramatic days in US presidential history” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "With over 44,600 five-star Goodreads ratings, this “brilliant and riveting” New York Times bestseller (David Grann) examines the aftermath of the attempted assassination of President James A. Garfield. “A fresh narrative that plumbs some of the most dramatic days in US presidential history” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "With over 44,600 five-star Goodreads ratings, this “brilliant and riveting” New York Times bestseller (David Grann) examines the aftermath of the attempted assassination of President James A. Garfield. “A fresh narrative that plumbs some of the most dramatic days in US presidential history” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270644/pro_pbid_957323.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270644/pro_pbid_957323.jpg",
+      "source_url": "https://www.bookbub.com/books/destiny-of-the-republic-by-candice-millard",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/destiny-of-the-republic-by-candice-millard"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +95,38 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Rising Sun",
+      "author": "John Toland",
+      "authors": "John Toland",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: History",
+      "description": "Winner of the Pulitzer Prize: This “unbelievably rich” account ( Newsweek ) examines how Japan’s empire-building project culminated in disastrous conflict. “Quite possibly the most readable, yet informative account of the Pacific War” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Winner of the Pulitzer Prize: This “unbelievably rich” account ( Newsweek ) examines how Japan’s empire-building project culminated in disastrous conflict. “Quite possibly the most readable, yet informative account of the Pacific War” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Winner of the Pulitzer Prize: This “unbelievably rich” account ( Newsweek ) examines how Japan’s empire-building project culminated in disastrous conflict. “Quite possibly the most readable, yet informative account of the Pacific War” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739617509/pro_pbid_1056872.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1739617509/pro_pbid_1056872.jpg",
+      "source_url": "https://www.bookbub.com/books/the-rising-sun-by-john-toland",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-rising-sun-by-john-toland"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,38 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Ethel Kennedy",
-      "author": "Kerry Kennedy",
-      "authors": "Kerry Kennedy",
-      "publisher": "$6.99 (was $14.99)",
-      "category": "BookBub: History",
-      "description": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
-      "source_url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -766,9 +796,9 @@
       "authors": "Jan Lucassen",
       "publisher": "$1.99 (was $14.08)",
       "category": "BookBub: History",
-      "description": "Named a Best Book of 2021 by The Economist , this magisterial volume sheds new light on humanity’s history by examining more than 700,000 years of work around the globe. “Absolutely fascinating… The breadth of scholarship is breathtaking” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
-      "summary": "Named a Best Book of 2021 by The Economist , this magisterial volume sheds new light on humanity’s history by examining more than 700,000 years of work around the globe. “Absolutely fascinating… The breadth of scholarship is breathtaking” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
-      "blurb": "Named a Best Book of 2021 by The Economist , this magisterial volume sheds new light on humanity’s history by examining more than 700,000 years of work around the globe. “Absolutely fascinating… The breadth of scholarship is breathtaking” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
+      "description": "Named a Best Book of 2021 by The Economist , this magisterial volume sheds new light on humanity’s history by examining more than 700,000 years of work around the globe. “Absolutely fascinating… The breadth of scholarship is breathtaking” ( The Guardian ).\n\nAvailable on: Amazon",
+      "summary": "Named a Best Book of 2021 by The Economist , this magisterial volume sheds new light on humanity’s history by examining more than 700,000 years of work around the globe. “Absolutely fascinating… The breadth of scholarship is breathtaking” ( The Guardian ).\n\nAvailable on: Amazon",
+      "blurb": "Named a Best Book of 2021 by The Economist , this magisterial volume sheds new light on humanity’s history by examining more than 700,000 years of work around the globe. “Absolutely fascinating… The breadth of scholarship is breathtaking” ( The Guardian ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -780,36 +810,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-story-of-work-by-jan-lucassen"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 27,
-      "rank_str": "27",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Too Big for a Single Mind",
-      "author": "Tobias Hürter",
-      "authors": "Tobias Hürter",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: History",
-      "description": "During the first half of the 20th century, physicists redefined our understanding of the universe — and ushered in the atomic era. Witness the dawn of quantum mechanics in this “awe-inspiring book about an awe-inspiring golden age of scientific enlightenment” ( New York Times bestselling author Jim Al-Khalili).\n\nAvailable on: Barnes & Noble, Apple Books",
-      "summary": "During the first half of the 20th century, physicists redefined our understanding of the universe — and ushered in the atomic era. Witness the dawn of quantum mechanics in this “awe-inspiring book about an awe-inspiring golden age of scientific enlightenment” ( New York Times bestselling author Jim Al-Khalili).\n\nAvailable on: Barnes & Noble, Apple Books",
-      "blurb": "During the first half of the 20th century, physicists redefined our understanding of the universe — and ushered in the atomic era. Witness the dawn of quantum mechanics in this “awe-inspiring book about an awe-inspiring golden age of scientific enlightenment” ( New York Times bestselling author Jim Al-Khalili).\n\nAvailable on: Barnes & Noble, Apple Books",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796653806/pro_pbid_5029760.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796653806/pro_pbid_5029760.jpg",
-      "source_url": "https://www.bookbub.com/books/too-big-for-a-single-mind-by-tobias-hurter",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/too-big-for-a-single-mind-by-tobias-hurter"
         }
       ],
       "sales": ""
@@ -1031,36 +1031,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Fire in the Lake",
-      "author": "Frances FitzGerald",
-      "authors": "Frances FitzGerald",
-      "publisher": "$1.99 (was $11.49)",
-      "category": "BookBub: History",
-      "description": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon",
-      "summary": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon",
-      "blurb": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
-      "source_url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 36,
-      "rank_str": "36",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "President Garfield: From Radical to Unifier",
       "author": "C. W. Goodyear",
       "authors": "C. W. Goodyear",
@@ -1080,6 +1050,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/president-garfield-from-radical-to-unifier-by-c-w-goodyear"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 36,
+      "rank_str": "36",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Fire in the Lake",
+      "author": "Frances FitzGerald",
+      "authors": "Frances FitzGerald",
+      "publisher": "$1.99 (was $11.49)",
+      "category": "BookBub: History",
+      "description": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon",
+      "summary": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon",
+      "blurb": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
+      "source_url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald"
         }
       ],
       "sales": ""

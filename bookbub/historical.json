@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "historical",
   "category": "BookBub: Historical Fiction",
-  "updated_at": "2026-12-26T12:18:34.813458+00:00",
+  "updated_at": "2026-12-27T15:47:27.758208+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Gods Will Sing Our Song",
+      "author": "Autumn Krause",
+      "authors": "Autumn Krause",
+      "publisher": "$2.99 (was $10.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270585/pro_pbid_7006317.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270585/pro_pbid_7006317.jpg",
+      "source_url": "https://www.bookbub.com/books/the-gods-will-sing-our-song-by-autumn-krause",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-gods-will-sing-our-song-by-autumn-krause"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Poland",
+      "author": "James A. Michener",
+      "authors": "James A. Michener",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1754992895/pro_pbid_58288.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1754992895/pro_pbid_58288.jpg",
+      "source_url": "https://www.bookbub.com/books/poland-by-james-a-michener",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/poland-by-james-a-michener"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Vanishing Woman",
+      "author": "Doug Peterson",
+      "authors": "Doug Peterson",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "A riveting historical tale based on a true story! Heading north to escape slavery, Ellen, a biracial woman, poses as a white man while her husband, William, pretends to be enslaved by her. But the couple’s daring journey to freedom eventually draws attention all the way from the White House…\n\nAvailable on: Amazon",
+      "summary": "A riveting historical tale based on a true story! Heading north to escape slavery, Ellen, a biracial woman, poses as a white man while her husband, William, pretends to be enslaved by her. But the couple’s daring journey to freedom eventually draws attention all the way from the White House…\n\nAvailable on: Amazon",
+      "blurb": "A riveting historical tale based on a true story! Heading north to escape slavery, Ellen, a biracial woman, poses as a white man while her husband, William, pretends to be enslaved by her. But the couple’s daring journey to freedom eventually draws attention all the way from the White House…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1737284417/pro_pbid_4668728.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1737284417/pro_pbid_4668728.jpg",
+      "source_url": "https://www.bookbub.com/books/the-vanishing-woman-by-doug-peterson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-vanishing-woman-by-doug-peterson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Liberty Street",
+      "author": "Heather Marshall",
+      "authors": "Heather Marshall",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "A “timely and explosive” recent release that “will linger long in the memory” (Kate Quinn): After receiving a shocking letter, journalist Emily goes undercover in a prison to investigate. Three decades later, Rachel searches for the identity of remains found in a small-town cemetery… Inspired by true events!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “timely and explosive” recent release that “will linger long in the memory” (Kate Quinn): After receiving a shocking letter, journalist Emily goes undercover in a prison to investigate. Three decades later, Rachel searches for the identity of remains found in a small-town cemetery… Inspired by true events!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “timely and explosive” recent release that “will linger long in the memory” (Kate Quinn): After receiving a shocking letter, journalist Emily goes undercover in a prison to investigate. Three decades later, Rachel searches for the identity of remains found in a small-town cemetery… Inspired by true events!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781808995/pro_pbid_6606552.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781808995/pro_pbid_6606552.jpg",
+      "source_url": "https://www.bookbub.com/books/liberty-street-by-heather-marshall",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/liberty-street-by-heather-marshall"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Christmas Child",
-      "author": "Carol Rivers",
-      "authors": "Carol Rivers",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "The day Ettie was born, her mother died — but not before bringing her to the Sisters of Clemency. Thirteen years later, orphaned Ettie loses her sanctuary and must navigate the gritty streets alone. A spellbinding Victorian saga from a Sunday Times bestselling author.\n\nAvailable on: Amazon",
-      "summary": "The day Ettie was born, her mother died — but not before bringing her to the Sisters of Clemency. Thirteen years later, orphaned Ettie loses her sanctuary and must navigate the gritty streets alone. A spellbinding Victorian saga from a Sunday Times bestselling author.\n\nAvailable on: Amazon",
-      "blurb": "The day Ettie was born, her mother died — but not before bringing her to the Sisters of Clemency. Thirteen years later, orphaned Ettie loses her sanctuary and must navigate the gritty streets alone. A spellbinding Victorian saga from a Sunday Times bestselling author.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791922329/pro_pbid_5647838.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791922329/pro_pbid_5647838.jpg",
-      "source_url": "https://www.bookbub.com/books/christmas-child-by-carol-rivers",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/christmas-child-by-carol-rivers"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1170,96 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-murder-at-sissingham-hall-by-clara-benson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Maids of Misfortune",
-      "author": "M. Louisa Locke",
-      "authors": "M. Louisa Locke",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "From a USA Today bestselling author: Travel back to 19th-century San Francisco, where young widow and clairvoyant Annie and quarrelsome lawyer Nate investigate a man’s suspicious death. A delightful first-in-a-series mystery with over 2,900 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a USA Today bestselling author: Travel back to 19th-century San Francisco, where young widow and clairvoyant Annie and quarrelsome lawyer Nate investigate a man’s suspicious death. A delightful first-in-a-series mystery with over 2,900 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a USA Today bestselling author: Travel back to 19th-century San Francisco, where young widow and clairvoyant Annie and quarrelsome lawyer Nate investigate a man’s suspicious death. A delightful first-in-a-series mystery with over 2,900 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1777720114/pro_pbid_7684.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1777720114/pro_pbid_7684.jpg",
-      "source_url": "https://www.bookbub.com/books/maids-of-misfortune-by-m-louisa-locke",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/maids-of-misfortune-by-m-louisa-locke"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Gift of Diamonds",
-      "author": "Roberta Seret",
-      "authors": "Roberta Seret",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "As Nicolae Ceausescu comes to power in 1960s Romania, 17-year-old Mica’s parents are arrested by the secret police. Mica manages to escape with her father’s valuable diamonds — but will she be able to free her parents?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "As Nicolae Ceausescu comes to power in 1960s Romania, 17-year-old Mica’s parents are arrested by the secret police. Mica manages to escape with her father’s valuable diamonds — but will she be able to free her parents?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "As Nicolae Ceausescu comes to power in 1960s Romania, 17-year-old Mica’s parents are arrested by the secret police. Mica manages to escape with her father’s valuable diamonds — but will she be able to free her parents?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760857459/pro_pbid_4789817.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760857459/pro_pbid_4789817.jpg",
-      "source_url": "https://www.bookbub.com/books/gift-of-diamonds-by-roberta-seret-2026-01-02",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/gift-of-diamonds-by-roberta-seret-2026-01-02"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Doctor’s Wife",
-      "author": "Myra Hargrave McIlvain",
-      "authors": "Myra Hargrave McIlvain",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "Amelia emigrates from Germany to Texas in the 19th century — but her plans are upended after her employer abandons her. She’s surprised when a handsome physician proposes marriage, and the relationship leads her on a path to fulfillment, personal growth, and independence. A moving historical saga!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Amelia emigrates from Germany to Texas in the 19th century — but her plans are upended after her employer abandons her. She’s surprised when a handsome physician proposes marriage, and the relationship leads her on a path to fulfillment, personal growth, and independence. A moving historical saga!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Amelia emigrates from Germany to Texas in the 19th century — but her plans are upended after her employer abandons her. She’s surprised when a handsome physician proposes marriage, and the relationship leads her on a path to fulfillment, personal growth, and independence. A moving historical saga!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1729585213/pro_pbid_6354296.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1729585213/pro_pbid_6354296.jpg",
-      "source_url": "https://www.bookbub.com/books/the-doctor-s-wife-by-myra-hargrave-mcilvain",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-doctor-s-wife-by-myra-hargrave-mcilvain"
         }
       ],
       "sales": ""

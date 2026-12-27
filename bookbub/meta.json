@@ -1,6 +1,6 @@
 {
   "source": "BookBub Deals",
-  "updated_at": "2026-12-26T15:25:08.210494+00:00",
+  "updated_at": "2026-12-27T15:47:39.114359+00:00",
   "categories": {
     "all": 42,
     "free": 42,
@@ -11,7 +11,7 @@
     "scifi": 42,
     "fantasy": 42,
     "romance": 42,
-    "historical": 0,
+    "historical": 42,
     "biographies": 35,
     "history": 42,
     "nonfiction": 32,

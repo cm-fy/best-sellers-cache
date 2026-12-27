@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "fantasy",
   "category": "BookBub: Fantasy",
-  "updated_at": "2026-12-26T15:24:55.710278+00:00",
+  "updated_at": "2026-12-27T15:47:27.758208+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Gods Will Sing Our Song",
+      "author": "Autumn Krause",
+      "authors": "Autumn Krause",
+      "publisher": "$2.99 (was $10.99)",
+      "category": "BookBub: Fantasy",
+      "description": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270585/pro_pbid_7006317.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270585/pro_pbid_7006317.jpg",
+      "source_url": "https://www.bookbub.com/books/the-gods-will-sing-our-song-by-autumn-krause",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-gods-will-sing-our-song-by-autumn-krause"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Exiled",
+      "author": "D.J.J. Watson",
+      "authors": "D.J.J. Watson",
+      "publisher": "Free! (was $6.99)",
+      "category": "BookBub: Fantasy",
+      "description": "After betrayal shatters his future, Darius becomes an outlaw — and now a dangerous job could reap enough gold for him to truly escape. But when a seer’s vision of the heist forecasts the end of the world, will he forgo his fresh start to save everyone from destruction?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "After betrayal shatters his future, Darius becomes an outlaw — and now a dangerous job could reap enough gold for him to truly escape. But when a seer’s vision of the heist forecasts the end of the world, will he forgo his fresh start to save everyone from destruction?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "After betrayal shatters his future, Darius becomes an outlaw — and now a dangerous job could reap enough gold for him to truly escape. But when a seer’s vision of the heist forecasts the end of the world, will he forgo his fresh start to save everyone from destruction?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796056099/pro_pbid_5769324.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796056099/pro_pbid_5769324.jpg",
+      "source_url": "https://www.bookbub.com/books/exiled-by-d-j-j-watson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/exiled-by-d-j-j-watson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Whispers of Wrath",
+      "author": "Sever Bronny",
+      "authors": "Sever Bronny",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Fantasy",
+      "description": "Warlocks Augum, Leera, and Bridget can transform into dragons — a power that protects their kingdom. When strange, magic‑nullifying forces emerge, the trio sets out to uncover the threat… and soon they discover a rising evil that could devour their realm. The first book in an epic fantasy series!\n\nAvailable on: Amazon",
+      "summary": "Warlocks Augum, Leera, and Bridget can transform into dragons — a power that protects their kingdom. When strange, magic‑nullifying forces emerge, the trio sets out to uncover the threat… and soon they discover a rising evil that could devour their realm. The first book in an epic fantasy series!\n\nAvailable on: Amazon",
+      "blurb": "Warlocks Augum, Leera, and Bridget can transform into dragons — a power that protects their kingdom. When strange, magic‑nullifying forces emerge, the trio sets out to uncover the threat… and soon they discover a rising evil that could devour their realm. The first book in an epic fantasy series!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1731956323/pro_pbid_6387901.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1731956323/pro_pbid_6387901.jpg",
+      "source_url": "https://www.bookbub.com/books/whispers-of-wrath-by-sever-bronny",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/whispers-of-wrath-by-sever-bronny"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,68 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Library of Amorlin",
-      "author": "Kalyn Josephson",
-      "authors": "Kalyn Josephson",
-      "publisher": "$1.99 (was $14.96)",
-      "category": "BookBub: Fantasy",
-      "description": "This “stunning” bookish fantasy from a New York Times bestselling author is “absolutely fantastic” (Sarah Beth Durst). Tasked with infiltrating an enchanted library, Kasira faces strange beasts, powerful tomes, and the prickly head librarian. “Pure magic… Heart-pounding adventure [and] clever twists” (Adrienne Young).\n\nAvailable on: Amazon",
-      "summary": "This “stunning” bookish fantasy from a New York Times bestselling author is “absolutely fantastic” (Sarah Beth Durst). Tasked with infiltrating an enchanted library, Kasira faces strange beasts, powerful tomes, and the prickly head librarian. “Pure magic… Heart-pounding adventure [and] clever twists” (Adrienne Young).\n\nAvailable on: Amazon",
-      "blurb": "This “stunning” bookish fantasy from a New York Times bestselling author is “absolutely fantastic” (Sarah Beth Durst). Tasked with infiltrating an enchanted library, Kasira faces strange beasts, powerful tomes, and the prickly head librarian. “Pure magic… Heart-pounding adventure [and] clever twists” (Adrienne Young).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1778583672/pro_pbid_6997167.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1778583672/pro_pbid_6997167.jpg",
-      "source_url": "https://www.bookbub.com/books/the-library-of-amorlin-by-kalyn-josephson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-library-of-amorlin-by-kalyn-josephson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "In Search of Spell Caster: Part 1",
-      "author": "S.R. Marks",
-      "authors": "S.R. Marks",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Fantasy",
-      "description": "Sabine’s job protecting humanity from paranormal threats is about to end. But before she and her best friend can figure out what to do with the rest of their lives, a supernatural war breaks out in New Orleans! This fast-paced, witty urban fantasy is perfect for fans of Buffy the Vampire Slayer .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Sabine’s job protecting humanity from paranormal threats is about to end. But before she and her best friend can figure out what to do with the rest of their lives, a supernatural war breaks out in New Orleans! This fast-paced, witty urban fantasy is perfect for fans of Buffy the Vampire Slayer .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Sabine’s job protecting humanity from paranormal threats is about to end. But before she and her best friend can figure out what to do with the rest of their lives, a supernatural war breaks out in New Orleans! This fast-paced, witty urban fantasy is perfect for fans of Buffy the Vampire Slayer .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798201187/pro_pbid_6908126.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798201187/pro_pbid_6908126.jpg",
-      "source_url": "https://www.bookbub.com/books/in-search-of-spell-caster-part-1-by-s-r-marks",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/in-search-of-spell-caster-part-1-by-s-r-marks"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +245,38 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "In Search of Spell Caster: Part 1",
+      "author": "S.R. Marks",
+      "authors": "S.R. Marks",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Fantasy",
+      "description": "Sabine’s job protecting humanity from paranormal threats is about to end. But before she and her best friend can figure out what to do with the rest of their lives, a supernatural war breaks out in New Orleans! This fast-paced, witty urban fantasy is perfect for fans of Buffy the Vampire Slayer .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Sabine’s job protecting humanity from paranormal threats is about to end. But before she and her best friend can figure out what to do with the rest of their lives, a supernatural war breaks out in New Orleans! This fast-paced, witty urban fantasy is perfect for fans of Buffy the Vampire Slayer .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Sabine’s job protecting humanity from paranormal threats is about to end. But before she and her best friend can figure out what to do with the rest of their lives, a supernatural war breaks out in New Orleans! This fast-paced, witty urban fantasy is perfect for fans of Buffy the Vampire Slayer .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798201187/pro_pbid_6908126.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798201187/pro_pbid_6908126.jpg",
+      "source_url": "https://www.bookbub.com/books/in-search-of-spell-caster-part-1-by-s-r-marks",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/in-search-of-spell-caster-part-1-by-s-r-marks"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,38 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Bridge Kingdom",
-      "author": "Danielle L. Jensen",
-      "authors": "Danielle L. Jensen",
-      "publisher": "$2.99 (was $5.99)",
-      "category": "BookBub: Fantasy",
-      "description": "Warrior princess Lara must wed her sworn enemy, King Aren — but it could be the perfect opportunity to destroy him… This scorching romantasy is a TikTok sensation with over 88,000 five-star ratings on Goodreads. “Do not walk to pick up this book. Run” ( New York Times bestselling author Jennifer L. Armentrout).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Warrior princess Lara must wed her sworn enemy, King Aren — but it could be the perfect opportunity to destroy him… This scorching romantasy is a TikTok sensation with over 88,000 five-star ratings on Goodreads. “Do not walk to pick up this book. Run” ( New York Times bestselling author Jennifer L. Armentrout).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Warrior princess Lara must wed her sworn enemy, King Aren — but it could be the perfect opportunity to destroy him… This scorching romantasy is a TikTok sensation with over 88,000 five-star ratings on Goodreads. “Do not walk to pick up this book. Run” ( New York Times bestselling author Jennifer L. Armentrout).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763673683/pro_pbid_4398119.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763673683/pro_pbid_4398119.jpg",
-      "source_url": "https://www.bookbub.com/books/the-bridge-kingdom-by-danielle-l-jensen",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-bridge-kingdom-by-danielle-l-jensen"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +545,38 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Bridge Kingdom",
+      "author": "Danielle L. Jensen",
+      "authors": "Danielle L. Jensen",
+      "publisher": "$2.99 (was $5.99)",
+      "category": "BookBub: Fantasy",
+      "description": "Warrior princess Lara must wed her sworn enemy, King Aren — but it could be the perfect opportunity to destroy him… This scorching romantasy is a TikTok sensation with over 88,000 five-star ratings on Goodreads. “Do not walk to pick up this book. Run” ( New York Times bestselling author Jennifer L. Armentrout).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Warrior princess Lara must wed her sworn enemy, King Aren — but it could be the perfect opportunity to destroy him… This scorching romantasy is a TikTok sensation with over 88,000 five-star ratings on Goodreads. “Do not walk to pick up this book. Run” ( New York Times bestselling author Jennifer L. Armentrout).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Warrior princess Lara must wed her sworn enemy, King Aren — but it could be the perfect opportunity to destroy him… This scorching romantasy is a TikTok sensation with over 88,000 five-star ratings on Goodreads. “Do not walk to pick up this book. Run” ( New York Times bestselling author Jennifer L. Armentrout).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763673683/pro_pbid_4398119.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763673683/pro_pbid_4398119.jpg",
+      "source_url": "https://www.bookbub.com/books/the-bridge-kingdom-by-danielle-l-jensen",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-bridge-kingdom-by-danielle-l-jensen"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,38 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Wolf at the Door",
-      "author": "Collected Authors",
-      "authors": "Collected Authors",
-      "publisher": "$1.99 (was $8.99)",
-      "category": "BookBub: Fantasy",
-      "description": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon",
-      "summary": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon",
-      "blurb": "In this collection, beloved authors such as Jane Yolen, Garth Nix, and Gregory Maguire reinvent classic fairy tales! The seven dwarves embark on a quest after the events of Snow White , a misfit teenager learns a lesson in an Ugly Duckling retelling, and more.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796146137/pro_pbid_7268020.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796146137/pro_pbid_7268020.jpg",
-      "source_url": "https://www.bookbub.com/books/a-wolf-at-the-door-by-ellen-datlow-and-terri-windling-2026-12-04",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-wolf-at-the-door-by-ellen-datlow-and-terri-windling-2026-12-04"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1230,36 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-book-of-red-by-jaden-stewart"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Runesworn: Stone One",
-      "author": "Taylor Night",
-      "authors": "Taylor Night",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Fantasy",
-      "description": "First in an enthralling fantasy series: When street thief Lyra Ashborne breaks into a legendary library to save her dying guardian, she awakens an ancient dragon — and a forbidden power within herself. Hunted across war-torn realms, Lyra must master magic that could save her world… or shatter a kingdom built on lies.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "First in an enthralling fantasy series: When street thief Lyra Ashborne breaks into a legendary library to save her dying guardian, she awakens an ancient dragon — and a forbidden power within herself. Hunted across war-torn realms, Lyra must master magic that could save her world… or shatter a kingdom built on lies.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "First in an enthralling fantasy series: When street thief Lyra Ashborne breaks into a legendary library to save her dying guardian, she awakens an ancient dragon — and a forbidden power within herself. Hunted across war-torn realms, Lyra must master magic that could save her world… or shatter a kingdom built on lies.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794851471/pro_pbid_6966211.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794851471/pro_pbid_6966211.jpg",
-      "source_url": "https://www.bookbub.com/books/runesworn-stone-one-by-taylor-night",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/runesworn-stone-one-by-taylor-night"
         }
       ],
       "sales": ""

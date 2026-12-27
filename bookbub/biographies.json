@@ -2,11 +2,41 @@
   "source": "BookBub Deals",
   "slug": "biographies",
   "category": "BookBub: Biographies & Memoirs",
-  "updated_at": "2026-12-26T15:24:55.710278+00:00",
+  "updated_at": "2026-12-27T15:47:27.758208+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "How to Say Babylon",
+      "author": "Safiya Sinclair",
+      "authors": "Safiya Sinclair",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "A National Book Critics Circle Award winner named a Best Book of 2023 by NPR, Time , and many more: Forbidden from wearing pants, having friends, or developing opinions of her own, Safiya Sinclair was ruled by her domineering father’s rigid religious views — but she was determined to escape. “Impossible to put down” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A National Book Critics Circle Award winner named a Best Book of 2023 by NPR, Time , and many more: Forbidden from wearing pants, having friends, or developing opinions of her own, Safiya Sinclair was ruled by her domineering father’s rigid religious views — but she was determined to escape. “Impossible to put down” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A National Book Critics Circle Award winner named a Best Book of 2023 by NPR, Time , and many more: Forbidden from wearing pants, having friends, or developing opinions of her own, Safiya Sinclair was ruled by her domineering father’s rigid religious views — but she was determined to escape. “Impossible to put down” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797457046/pro_pbid_5192935.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797457046/pro_pbid_5192935.jpg",
+      "source_url": "https://www.bookbub.com/books/how-to-say-babylon-by-safiya-sinclair",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/how-to-say-babylon-by-safiya-sinclair"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +65,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -120,36 +150,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Ethel Kennedy",
-      "author": "Kerry Kennedy",
-      "authors": "Kerry Kennedy",
-      "publisher": "$6.99 (was $14.99)",
-      "category": "BookBub: Biographies & Memoirs",
-      "description": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This New York Times bestselling biography has won over everyone from Jon Meacham to Anderson Cooper, who gushes, “Kerry Kennedy has written a beautiful and moving account of her remarkable mother. What an incredible life.” When Ethel Kennedy’s husband, Robert F. Kennedy, was assassinated while she was pregnant with their 11th child, “the anchoring matriarch of a history-making family” (Henry Louis Gates Jr.) rose above her grief to transform their legacy.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797259674/pro_pbid_6994723.jpg",
-      "source_url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ethel-kennedy-by-kerry-kennedy"
         }
       ],
       "sales": ""
@@ -376,9 +376,9 @@
       "authors": "Jim Gaffigan",
       "publisher": "$2.99 (was $14.99)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "In this #1 New York Times bestseller, comedian Jim Gaffigan shares his off-the-wall parenting experiences as a father of five. A “laugh-out-loud” memoir ( Publishers Weekly ) with over 21,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this #1 New York Times bestseller, comedian Jim Gaffigan shares his off-the-wall parenting experiences as a father of five. A “laugh-out-loud” memoir ( Publishers Weekly ) with over 21,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this #1 New York Times bestseller, comedian Jim Gaffigan shares his off-the-wall parenting experiences as a father of five. A “laugh-out-loud” memoir ( Publishers Weekly ) with over 21,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In this #1 New York Times bestseller, comedian Jim Gaffigan shares his off-the-wall parenting experiences as a father of five. A “laugh-out-loud” memoir ( Publishers Weekly ) with over 21,000 five-star Goodreads ratings!\n\nAvailable on: Amazon",
+      "summary": "In this #1 New York Times bestseller, comedian Jim Gaffigan shares his off-the-wall parenting experiences as a father of five. A “laugh-out-loud” memoir ( Publishers Weekly ) with over 21,000 five-star Goodreads ratings!\n\nAvailable on: Amazon",
+      "blurb": "In this #1 New York Times bestseller, comedian Jim Gaffigan shares his off-the-wall parenting experiences as a father of five. A “laugh-out-loud” memoir ( Publishers Weekly ) with over 21,000 five-star Goodreads ratings!\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -616,9 +616,9 @@
       "authors": "Aidan MacCarthy",
       "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "See World War II through the eyes of Aidan MacCarthy — an RAF doctor who survived Dunkirk, became a prisoner of war in Japan, and witnessed the atomic bombing of Nagasaki. This “engrossing” memoir ( The Irish Times ) is “marked by the author’s ability to keep cool under adversity and by his admirable sense of humor and irony” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "See World War II through the eyes of Aidan MacCarthy — an RAF doctor who survived Dunkirk, became a prisoner of war in Japan, and witnessed the atomic bombing of Nagasaki. This “engrossing” memoir ( The Irish Times ) is “marked by the author’s ability to keep cool under adversity and by his admirable sense of humor and irony” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "See World War II through the eyes of Aidan MacCarthy — an RAF doctor who survived Dunkirk, became a prisoner of war in Japan, and witnessed the atomic bombing of Nagasaki. This “engrossing” memoir ( The Irish Times ) is “marked by the author’s ability to keep cool under adversity and by his admirable sense of humor and irony” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "See World War II through the eyes of Aidan MacCarthy — an RAF doctor who survived Dunkirk, became a prisoner of war in Japan, and witnessed the atomic bombing of Nagasaki. This “engrossing” memoir ( The Irish Times ) is “marked by the author’s ability to keep cool under adversity and by his admirable sense of humor and irony” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "summary": "See World War II through the eyes of Aidan MacCarthy — an RAF doctor who survived Dunkirk, became a prisoner of war in Japan, and witnessed the atomic bombing of Nagasaki. This “engrossing” memoir ( The Irish Times ) is “marked by the author’s ability to keep cool under adversity and by his admirable sense of humor and irony” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "blurb": "See World War II through the eyes of Aidan MacCarthy — an RAF doctor who survived Dunkirk, became a prisoner of war in Japan, and witnessed the atomic bombing of Nagasaki. This “engrossing” memoir ( The Irish Times ) is “marked by the author’s ability to keep cool under adversity and by his admirable sense of humor and irony” ( Publishers Weekly ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -646,9 +646,9 @@
       "authors": "Charles W. Sasser, Norma Cobb",
       "publisher": "$1.99 (was $8.19)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "In 1973, Norma Cobb became the final woman to claim land under the Homestead Act — when the only remaining plots available lay just south of the Arctic Circle. She recounts a hardscrabble Alaskan life spent facing frigid weather, grizzly bears, and more in this “appealing and enjoyably quick read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
-      "summary": "In 1973, Norma Cobb became the final woman to claim land under the Homestead Act — when the only remaining plots available lay just south of the Arctic Circle. She recounts a hardscrabble Alaskan life spent facing frigid weather, grizzly bears, and more in this “appealing and enjoyably quick read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
-      "blurb": "In 1973, Norma Cobb became the final woman to claim land under the Homestead Act — when the only remaining plots available lay just south of the Arctic Circle. She recounts a hardscrabble Alaskan life spent facing frigid weather, grizzly bears, and more in this “appealing and enjoyably quick read” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
+      "description": "In 1973, Norma Cobb became the final woman to claim land under the Homestead Act — when the only remaining plots available lay just south of the Arctic Circle. She recounts a hardscrabble Alaskan life spent facing frigid weather, grizzly bears, and more in this “appealing and enjoyably quick read” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "summary": "In 1973, Norma Cobb became the final woman to claim land under the Homestead Act — when the only remaining plots available lay just south of the Arctic Circle. She recounts a hardscrabble Alaskan life spent facing frigid weather, grizzly bears, and more in this “appealing and enjoyably quick read” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "blurb": "In 1973, Norma Cobb became the final woman to claim land under the Homestead Act — when the only remaining plots available lay just south of the Arctic Circle. She recounts a hardscrabble Alaskan life spent facing frigid weather, grizzly bears, and more in this “appealing and enjoyably quick read” ( Publishers Weekly ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",

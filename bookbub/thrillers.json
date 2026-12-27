@@ -2,11 +2,191 @@
   "source": "BookBub Deals",
   "slug": "thrillers",
   "category": "BookBub: Thrillers",
-  "updated_at": "2026-12-26T15:24:55.710278+00:00",
+  "updated_at": "2026-12-27T15:47:27.758208+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Everything She Feared",
+      "author": "Rick Mofina",
+      "authors": "Rick Mofina",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Thrillers",
+      "description": "“A creepy, heart-pounding page-turner” (Heather Gudenkauf, author of The Overnight Guest ): Sara is horrified when the teenager babysitting her nine-year-old daughter plummets to her death from the edge of a cliff. A small part of her knows it may not have been an accident… Did little Katie have something to do with it?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“A creepy, heart-pounding page-turner” (Heather Gudenkauf, author of The Overnight Guest ): Sara is horrified when the teenager babysitting her nine-year-old daughter plummets to her death from the edge of a cliff. A small part of her knows it may not have been an accident… Did little Katie have something to do with it?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“A creepy, heart-pounding page-turner” (Heather Gudenkauf, author of The Overnight Guest ): Sara is horrified when the teenager babysitting her nine-year-old daughter plummets to her death from the edge of a cliff. A small part of her knows it may not have been an accident… Did little Katie have something to do with it?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519440/pro_pbid_5077131.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519440/pro_pbid_5077131.jpg",
+      "source_url": "https://www.bookbub.com/books/everything-she-feared-by-rick-mofina",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/everything-she-feared-by-rick-mofina"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Year of the Locust",
+      "author": "Terry Hayes",
+      "authors": "Terry Hayes",
+      "publisher": "$2.99 (was $16.99)",
+      "category": "BookBub: Thrillers",
+      "description": "An “absolutely brilliant, tension-filled tour de force” (Brad Thor): Meet Kane Walker, a seasoned spy whose high-stakes missions send him to the most dangerous corners of the world… “Set your expectations high and then prepare to have them blown away!” (Jack Carr).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An “absolutely brilliant, tension-filled tour de force” (Brad Thor): Meet Kane Walker, a seasoned spy whose high-stakes missions send him to the most dangerous corners of the world… “Set your expectations high and then prepare to have them blown away!” (Jack Carr).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An “absolutely brilliant, tension-filled tour de force” (Brad Thor): Meet Kane Walker, a seasoned spy whose high-stakes missions send him to the most dangerous corners of the world… “Set your expectations high and then prepare to have them blown away!” (Jack Carr).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519308/pro_pbid_611345.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519308/pro_pbid_611345.jpg",
+      "source_url": "https://www.bookbub.com/books/the-year-of-the-locust-by-terry-hayes",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-year-of-the-locust-by-terry-hayes"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Maid’s Secret",
+      "author": "Nita Prose",
+      "authors": "Nita Prose",
+      "publisher": "$2.99 (was $12.99)",
+      "category": "BookBub: Thrillers",
+      "description": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795613419/pro_pbid_6135146.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795613419/pro_pbid_6135146.jpg",
+      "source_url": "https://www.bookbub.com/books/the-maid-s-secret-by-nita-prose",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-maid-s-secret-by-nita-prose"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "X",
+      "author": "Sue Grafton",
+      "authors": "Sue Grafton",
+      "publisher": "$2.99 (was $7.99)",
+      "category": "BookBub: Thrillers",
+      "description": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604866/pro_pbid_976847.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604866/pro_pbid_976847.jpg",
+      "source_url": "https://www.bookbub.com/books/x-by-sue-grafton-2019-04-02",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/x-by-sue-grafton-2019-04-02"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Favorite Sister",
+      "author": "Jessica Knoll",
+      "authors": "Jessica Knoll",
+      "publisher": "$2.99 (was $13.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From the New York Times bestselling author of Helpless : Five women agree to participate in a series featuring their lives in New York City — but when the show ends in murder, all sorts of secrets are exposed…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the New York Times bestselling author of Helpless : Five women agree to participate in a series featuring their lives in New York City — but when the show ends in murder, all sorts of secrets are exposed…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the New York Times bestselling author of Helpless : Five women agree to participate in a series featuring their lives in New York City — but when the show ends in murder, all sorts of secrets are exposed…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797458331/pro_pbid_4064432.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797458331/pro_pbid_4064432.jpg",
+      "source_url": "https://www.bookbub.com/books/the-favorite-sister-by-jessica-knoll",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-favorite-sister-by-jessica-knoll"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Win",
+      "author": "Harlan Coben",
+      "authors": "Harlan Coben",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Thrillers",
+      "description": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758513841/pro_pbid_4629992.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758513841/pro_pbid_4629992.jpg",
+      "source_url": "https://www.bookbub.com/books/win-by-harlan-coben-2020-06-17",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/win-by-harlan-coben-2020-06-17"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,38 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Law of the Sea",
-      "author": "Dave Gerard",
-      "authors": "Dave Gerard",
-      "publisher": "$0.99 (was $6.99)",
-      "category": "BookBub: Thrillers",
-      "description": "An action-packed legal thriller: After the death of Ashley Marcum’s brother, she and Houston lawyer Jack Carver unravel a dangerous case involving an oil company, an infamous shipwreck, and deadly secrets…\n\nAvailable on: Amazon",
-      "summary": "An action-packed legal thriller: After the death of Ashley Marcum’s brother, she and Houston lawyer Jack Carver unravel a dangerous case involving an oil company, an infamous shipwreck, and deadly secrets…\n\nAvailable on: Amazon",
-      "blurb": "An action-packed legal thriller: After the death of Ashley Marcum’s brother, she and Houston lawyer Jack Carver unravel a dangerous case involving an oil company, an infamous shipwreck, and deadly secrets…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797454982/pro_pbid_4920466.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797454982/pro_pbid_4920466.jpg",
-      "source_url": "https://www.bookbub.com/books/the-law-of-the-sea-by-dave-gerard-2026-12-16",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-law-of-the-sea-by-dave-gerard-2026-12-16"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +485,38 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 17,
+      "rank_str": "17",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Law of the Sea",
+      "author": "Dave Gerard",
+      "authors": "Dave Gerard",
+      "publisher": "$0.99 (was $6.99)",
+      "category": "BookBub: Thrillers",
+      "description": "An action-packed legal thriller: After the death of Ashley Marcum’s brother, she and Houston lawyer Jack Carver unravel a dangerous case involving an oil company, an infamous shipwreck, and deadly secrets…\n\nAvailable on: Amazon",
+      "summary": "An action-packed legal thriller: After the death of Ashley Marcum’s brother, she and Houston lawyer Jack Carver unravel a dangerous case involving an oil company, an infamous shipwreck, and deadly secrets…\n\nAvailable on: Amazon",
+      "blurb": "An action-packed legal thriller: After the death of Ashley Marcum’s brother, she and Houston lawyer Jack Carver unravel a dangerous case involving an oil company, an infamous shipwreck, and deadly secrets…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797454982/pro_pbid_4920466.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797454982/pro_pbid_4920466.jpg",
+      "source_url": "https://www.bookbub.com/books/the-law-of-the-sea-by-dave-gerard-2026-12-16",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-law-of-the-sea-by-dave-gerard-2026-12-16"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,38 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Cain File",
-      "author": "Max Tomlinson",
-      "authors": "Max Tomlinson",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Thrillers",
-      "description": "The first book in a series: When a corruption sting in Ecuador goes disastrously wrong, forensic accounting agent Maggie de la Cruz finds herself caught between corrupt officials, ecoterrorists, and shadowy government agendas. Sent back to rescue a kidnapped oil minister, Maggie will find that nothing is as it seems.\n\nAvailable on: Amazon",
-      "summary": "The first book in a series: When a corruption sting in Ecuador goes disastrously wrong, forensic accounting agent Maggie de la Cruz finds herself caught between corrupt officials, ecoterrorists, and shadowy government agendas. Sent back to rescue a kidnapped oil minister, Maggie will find that nothing is as it seems.\n\nAvailable on: Amazon",
-      "blurb": "The first book in a series: When a corruption sting in Ecuador goes disastrously wrong, forensic accounting agent Maggie de la Cruz finds herself caught between corrupt officials, ecoterrorists, and shadowy government agendas. Sent back to rescue a kidnapped oil minister, Maggie will find that nothing is as it seems.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797446326/pro_pbid_4564406.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797446326/pro_pbid_4564406.jpg",
-      "source_url": "https://www.bookbub.com/books/the-cain-file-by-max-tomlinson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-cain-file-by-max-tomlinson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,38 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Wisdom Corner",
-      "author": "David Heska Wanbli Weiden",
-      "authors": "David Heska Wanbli Weiden",
-      "publisher": "$5.99 (was $14.99)",
-      "category": "BookBub: Thrillers",
-      "description": "If you haven’t discovered this “important,” award-winning crime series, this “standout” entry ( Los Angeles Times ) hailed as “a tour de force” (S. A. Cosby) is the perfect place to start. Retiree Virgil Wounded Horse must return to the violent past he was eager to escape after a prominent figure on his reservation is murdered. “Brilliant” (William Kent Krueger).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "If you haven’t discovered this “important,” award-winning crime series, this “standout” entry ( Los Angeles Times ) hailed as “a tour de force” (S. A. Cosby) is the perfect place to start. Retiree Virgil Wounded Horse must return to the violent past he was eager to escape after a prominent figure on his reservation is murdered. “Brilliant” (William Kent Krueger).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "If you haven’t discovered this “important,” award-winning crime series, this “standout” entry ( Los Angeles Times ) hailed as “a tour de force” (S. A. Cosby) is the perfect place to start. Retiree Virgil Wounded Horse must return to the violent past he was eager to escape after a prominent figure on his reservation is murdered. “Brilliant” (William Kent Krueger).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792460897/pro_pbid_6823596.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792460897/pro_pbid_6823596.jpg",
-      "source_url": "https://www.bookbub.com/books/wisdom-corner-by-david-heska-wanbli-weiden-2025-10-07",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/wisdom-corner-by-david-heska-wanbli-weiden-2025-10-07"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,38 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "1979",
-      "author": "Val McDermid",
-      "authors": "Val McDermid",
-      "publisher": "$0.99 (was $25.99)",
-      "category": "BookBub: Thrillers",
-      "description": "“There are few other crime writers in the same league as Val McDermid” ( The Washington Post ). Eager to make a name for herself as a serious reporter, Scottish journalist Allie teams up with her colleague Danny to investigate shocking criminal acts. But her first case arrives all too soon when Danny is found murdered…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“There are few other crime writers in the same league as Val McDermid” ( The Washington Post ). Eager to make a name for herself as a serious reporter, Scottish journalist Allie teams up with her colleague Danny to investigate shocking criminal acts. But her first case arrives all too soon when Danny is found murdered…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“There are few other crime writers in the same league as Val McDermid” ( The Washington Post ). Eager to make a name for herself as a serious reporter, Scottish journalist Allie teams up with her colleague Danny to investigate shocking criminal acts. But her first case arrives all too soon when Danny is found murdered…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794522062/pro_pbid_4826229.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794522062/pro_pbid_4826229.jpg",
-      "source_url": "https://www.bookbub.com/books/1979-by-val-mcdermid-2021-04-22",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/1979-by-val-mcdermid-2021-04-22"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +935,38 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "1979",
+      "author": "Val McDermid",
+      "authors": "Val McDermid",
+      "publisher": "$0.99 (was $25.99)",
+      "category": "BookBub: Thrillers",
+      "description": "“There are few other crime writers in the same league as Val McDermid” ( The Washington Post ). Eager to make a name for herself as a serious reporter, Scottish journalist Allie teams up with her colleague Danny to investigate shocking criminal acts. But her first case arrives all too soon when Danny is found murdered…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“There are few other crime writers in the same league as Val McDermid” ( The Washington Post ). Eager to make a name for herself as a serious reporter, Scottish journalist Allie teams up with her colleague Danny to investigate shocking criminal acts. But her first case arrives all too soon when Danny is found murdered…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“There are few other crime writers in the same league as Val McDermid” ( The Washington Post ). Eager to make a name for herself as a serious reporter, Scottish journalist Allie teams up with her colleague Danny to investigate shocking criminal acts. But her first case arrives all too soon when Danny is found murdered…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794522062/pro_pbid_4826229.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794522062/pro_pbid_4826229.jpg",
+      "source_url": "https://www.bookbub.com/books/1979-by-val-mcdermid-2021-04-22",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/1979-by-val-mcdermid-2021-04-22"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,38 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Ceremony in Death",
-      "author": "J. D. Robb",
-      "authors": "J. D. Robb",
-      "publisher": "$2.99 (was $8.99)",
-      "category": "BookBub: Thrillers",
-      "description": "From a #1 New York Times bestselling author: When a corpse is placed outside her door, Lieutenant Eve Dallas must catch a ruthless cop killer — before he catches her. “The always superb J. D. Robb delivers electrifying suspense… in another spectacular sizzler” ( RT Book Reviews ).\n\nAvailable on: Amazon",
-      "summary": "From a #1 New York Times bestselling author: When a corpse is placed outside her door, Lieutenant Eve Dallas must catch a ruthless cop killer — before he catches her. “The always superb J. D. Robb delivers electrifying suspense… in another spectacular sizzler” ( RT Book Reviews ).\n\nAvailable on: Amazon",
-      "blurb": "From a #1 New York Times bestselling author: When a corpse is placed outside her door, Lieutenant Eve Dallas must catch a ruthless cop killer — before he catches her. “The always superb J. D. Robb delivers electrifying suspense… in another spectacular sizzler” ( RT Book Reviews ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434306/pro_pbid_833478.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434306/pro_pbid_833478.jpg",
-      "source_url": "https://www.bookbub.com/books/ceremony-in-death-by-j-d-robb-2021-04-22",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ceremony-in-death-by-j-d-robb-2021-04-22"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,38 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Zero Days",
-      "author": "Ruth Ware",
-      "authors": "Ruth Ware",
-      "publisher": "$2.99 (was $13.99)",
-      "category": "BookBub: Thrillers",
-      "description": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432665/pro_pbid_5192959.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432665/pro_pbid_5192959.jpg",
-      "source_url": "https://www.bookbub.com/books/zero-days-by-ruth-ware-2022-10-10",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/zero-days-by-ruth-ware-2022-10-10"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1200,66 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-nameless-ones-by-john-connolly-2021-02-01"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Die a Stranger",
-      "author": "Steve Hamilton",
-      "authors": "Steve Hamilton",
-      "publisher": "$0.99 (was $23.99)",
-      "category": "BookBub: Thrillers",
-      "description": "A “masterful” New York Times bestseller ( Publishers Weekly starred review) from “a proven master of suspense” (Lee Child): When a plane containing five dead bodies is found on a deserted airstrip in Michigan’s icy Upper Peninsula, retired Detroit cop Alex McKnight investigates…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A “masterful” New York Times bestseller ( Publishers Weekly starred review) from “a proven master of suspense” (Lee Child): When a plane containing five dead bodies is found on a deserted airstrip in Michigan’s icy Upper Peninsula, retired Detroit cop Alex McKnight investigates…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A “masterful” New York Times bestseller ( Publishers Weekly starred review) from “a proven master of suspense” (Lee Child): When a plane containing five dead bodies is found on a deserted airstrip in Michigan’s icy Upper Peninsula, retired Detroit cop Alex McKnight investigates…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794519915/pro_pbid_316365.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794519915/pro_pbid_316365.jpg",
-      "source_url": "https://www.bookbub.com/books/die-a-stranger-by-steve-hamilton",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/die-a-stranger-by-steve-hamilton"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Dark Ugly Places",
-      "author": "Ashley Mansour",
-      "authors": "Ashley Mansour",
-      "publisher": "$0.99 (was $2.99)",
-      "category": "BookBub: Thrillers",
-      "description": "“A suspenseful and relentless tale” ( Kirkus Reviews ): When a hit-and-run collision upends Nicola Holiday’s life — leaving her husband dead and her teenage daughter forever changed — a darkness awakens within her. Its name is Martha — and its only goal is vengeance…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "summary": "“A suspenseful and relentless tale” ( Kirkus Reviews ): When a hit-and-run collision upends Nicola Holiday’s life — leaving her husband dead and her teenage daughter forever changed — a darkness awakens within her. Its name is Martha — and its only goal is vengeance…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "blurb": "“A suspenseful and relentless tale” ( Kirkus Reviews ): When a hit-and-run collision upends Nicola Holiday’s life — leaving her husband dead and her teenage daughter forever changed — a darkness awakens within her. Its name is Martha — and its only goal is vengeance…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432925/pro_pbid_7197166.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432925/pro_pbid_7197166.jpg",
-      "source_url": "https://www.bookbub.com/books/dark-ugly-places-by-ashley-mansour",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/dark-ugly-places-by-ashley-mansour"
         }
       ],
       "sales": ""

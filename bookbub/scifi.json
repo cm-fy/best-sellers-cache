@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "scifi",
   "category": "BookBub: Science Fiction",
-  "updated_at": "2026-12-26T15:24:55.710278+00:00",
+  "updated_at": "2026-12-27T15:47:27.758208+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Stars, Like Dust",
+      "author": "Isaac Asimov",
+      "authors": "Isaac Asimov",
+      "publisher": "$2.99 (was $12.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "This classic series starter presents the electrifying story of an Earth student who rebels against a tyrannical interstellar empire! “Clear writing and excellent suspense… A welcome addition to the science fiction lists” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This classic series starter presents the electrifying story of an Earth student who rebels against a tyrannical interstellar empire! “Clear writing and excellent suspense… A welcome addition to the science fiction lists” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This classic series starter presents the electrifying story of an Earth student who rebels against a tyrannical interstellar empire! “Clear writing and excellent suspense… A welcome addition to the science fiction lists” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1753783674/pro_pbid_4677448.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1753783674/pro_pbid_4677448.jpg",
+      "source_url": "https://www.bookbub.com/books/the-stars-like-dust-by-isaac-asimov-2020-08-23",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-stars-like-dust-by-isaac-asimov-2020-08-23"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Ender’s Tribe",
+      "author": "Orson Scott Card",
+      "authors": "Orson Scott Card",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "This riveting collection from the Hugo Award–winning author of Ender’s Game gathers eight short stories that span the entire Ender Universe, bookending the novels that have captivated generations. An unforgettable compilation from “one of the genre’s most convincing storytellers” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This riveting collection from the Hugo Award–winning author of Ender’s Game gathers eight short stories that span the entire Ender Universe, bookending the novels that have captivated generations. An unforgettable compilation from “one of the genre’s most convincing storytellers” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This riveting collection from the Hugo Award–winning author of Ender’s Game gathers eight short stories that span the entire Ender Universe, bookending the novels that have captivated generations. An unforgettable compilation from “one of the genre’s most convincing storytellers” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796327009/pro_pbid_7048806.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796327009/pro_pbid_7048806.jpg",
+      "source_url": "https://www.bookbub.com/books/ender-s-tribe-by-orson-scott-card",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/ender-s-tribe-by-orson-scott-card"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Fermi’s Requiem",
-      "author": "Joel Sassone",
-      "authors": "Joel Sassone",
-      "publisher": "Free! (was $5.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Thirty years in the future, as Earth rapidly deteriorates, a Miami astrophysicist discovers the existence of life around other stars… But is it a threat? And will humanity survive to find out? Follow a cast of ordinary and extraordinary people as they come face-to-face with the extraterrestrial in this page-turning sci-fi novel.\n\nAvailable on: Amazon",
-      "summary": "Thirty years in the future, as Earth rapidly deteriorates, a Miami astrophysicist discovers the existence of life around other stars… But is it a threat? And will humanity survive to find out? Follow a cast of ordinary and extraordinary people as they come face-to-face with the extraterrestrial in this page-turning sci-fi novel.\n\nAvailable on: Amazon",
-      "blurb": "Thirty years in the future, as Earth rapidly deteriorates, a Miami astrophysicist discovers the existence of life around other stars… But is it a threat? And will humanity survive to find out? Follow a cast of ordinary and extraordinary people as they come face-to-face with the extraterrestrial in this page-turning sci-fi novel.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795462977/pro_pbid_7323587.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795462977/pro_pbid_7323587.jpg",
-      "source_url": "https://www.bookbub.com/books/fermi-s-requiem-by-joel-sassone",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fermi-s-requiem-by-joel-sassone"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +185,38 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Fermi’s Requiem",
+      "author": "Joel Sassone",
+      "authors": "Joel Sassone",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "Thirty years in the future, as Earth rapidly deteriorates, a Miami astrophysicist discovers the existence of life around other stars… But is it a threat? And will humanity survive to find out? Follow a cast of ordinary and extraordinary people as they come face-to-face with the extraterrestrial in this page-turning sci-fi novel.\n\nAvailable on: Amazon",
+      "summary": "Thirty years in the future, as Earth rapidly deteriorates, a Miami astrophysicist discovers the existence of life around other stars… But is it a threat? And will humanity survive to find out? Follow a cast of ordinary and extraordinary people as they come face-to-face with the extraterrestrial in this page-turning sci-fi novel.\n\nAvailable on: Amazon",
+      "blurb": "Thirty years in the future, as Earth rapidly deteriorates, a Miami astrophysicist discovers the existence of life around other stars… But is it a threat? And will humanity survive to find out? Follow a cast of ordinary and extraordinary people as they come face-to-face with the extraterrestrial in this page-turning sci-fi novel.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795462977/pro_pbid_7323587.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795462977/pro_pbid_7323587.jpg",
+      "source_url": "https://www.bookbub.com/books/fermi-s-requiem-by-joel-sassone",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/fermi-s-requiem-by-joel-sassone"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,38 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Hometown Space Pirate",
-      "author": "C.G. Harris",
-      "authors": "C.G. Harris",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Ben Roberts can hear aliens… and now he’s on the run from a race of AI beings who want to enslave him and use his abilities. Can Ben harness his powers — and the help of a sentient spaceship — to save himself? This entertaining science fiction tale is the first book in a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "Ben Roberts can hear aliens… and now he’s on the run from a race of AI beings who want to enslave him and use his abilities. Can Ben harness his powers — and the help of a sentient spaceship — to save himself? This entertaining science fiction tale is the first book in a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "Ben Roberts can hear aliens… and now he’s on the run from a race of AI beings who want to enslave him and use his abilities. Can Ben harness his powers — and the help of a sentient spaceship — to save himself? This entertaining science fiction tale is the first book in a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795519045/pro_pbid_5139648.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795519045/pro_pbid_5139648.jpg",
-      "source_url": "https://www.bookbub.com/books/hometown-space-pirate-by-c-g-harris",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/hometown-space-pirate-by-c-g-harris"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -360,36 +390,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/burning-paradise-by-robert-charles-wilson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Pioneers of the Pathway",
-      "author": "Stuart Jaffe",
-      "authors": "Stuart Jaffe",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "This unique sci-fi read recounts the history of humankind — from the days when humans inhabited only two planets to their discovery of other intelligent life in the universe and their brave ventures into the unknown — all through the eyes of the Monclova family. Learn how humanity came to travel the stars via the Pathway Ring!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "This unique sci-fi read recounts the history of humankind — from the days when humans inhabited only two planets to their discovery of other intelligent life in the universe and their brave ventures into the unknown — all through the eyes of the Monclova family. Learn how humanity came to travel the stars via the Pathway Ring!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "This unique sci-fi read recounts the history of humankind — from the days when humans inhabited only two planets to their discovery of other intelligent life in the universe and their brave ventures into the unknown — all through the eyes of the Monclova family. Learn how humanity came to travel the stars via the Pathway Ring!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1730636082/pro_pbid_6370757.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1730636082/pro_pbid_6370757.jpg",
-      "source_url": "https://www.bookbub.com/books/pioneers-of-the-pathway-by-stuart-jaffe",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/pioneers-of-the-pathway-by-stuart-jaffe"
         }
       ],
       "sales": ""
@@ -431,36 +431,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Children of Darkness",
-      "author": "David Litwack",
-      "authors": "David Litwack",
-      "publisher": "$0.99 (was $5.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "In a dystopian future, the Temple of Light has kept the peace for centuries since the scourge of technology nearly destroyed the planet. But when Nathaniel challenges the Temple’s teachings, he’s plunged into a world of secrets, danger, and conspiracy. A gripping sci-fi read!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "In a dystopian future, the Temple of Light has kept the peace for centuries since the scourge of technology nearly destroyed the planet. But when Nathaniel challenges the Temple’s teachings, he’s plunged into a world of secrets, danger, and conspiracy. A gripping sci-fi read!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "In a dystopian future, the Temple of Light has kept the peace for centuries since the scourge of technology nearly destroyed the planet. But when Nathaniel challenges the Temple’s teachings, he’s plunged into a world of secrets, danger, and conspiracy. A gripping sci-fi read!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796124532/pro_pbid_1207587.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796124532/pro_pbid_1207587.jpg",
-      "source_url": "https://www.bookbub.com/books/the-children-of-darkness-by-david-litwack",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-children-of-darkness-by-david-litwack"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 16,
-      "rank_str": "16",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "Contact",
       "author": "Carl Sagan",
       "authors": "Carl Sagan",
@@ -485,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,38 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Draco Tavern",
-      "author": "Larry Niven",
-      "authors": "Larry Niven",
-      "publisher": "$1.99 (was $17.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "From a New York Times bestselling author: In this collection of stories packed with “inventiveness” ( Publishers Weekly ), Rick Schumann’s Draco Tavern welcomes visitors from across the galaxy. Schumann’s encounters with diverse alien species lead to profound questions of existence, faith, and intergalactic mystery.\n\nAvailable on: Amazon",
-      "summary": "From a New York Times bestselling author: In this collection of stories packed with “inventiveness” ( Publishers Weekly ), Rick Schumann’s Draco Tavern welcomes visitors from across the galaxy. Schumann’s encounters with diverse alien species lead to profound questions of existence, faith, and intergalactic mystery.\n\nAvailable on: Amazon",
-      "blurb": "From a New York Times bestselling author: In this collection of stories packed with “inventiveness” ( Publishers Weekly ), Rick Schumann’s Draco Tavern welcomes visitors from across the galaxy. Schumann’s encounters with diverse alien species lead to profound questions of existence, faith, and intergalactic mystery.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796147023/pro_pbid_521928.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796147023/pro_pbid_521928.jpg",
-      "source_url": "https://www.bookbub.com/books/the-draco-tavern-by-larry-niven",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-draco-tavern-by-larry-niven"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1200,66 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/shadetree-witness-by-eric-michael-craig"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 41,
+      "rank_str": "41",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Al Clark",
+      "author": "Jonathan G. Meyer",
+      "authors": "Jonathan G. Meyer",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "Al Clark awakens alone on a space vessel, with no memory of who he is or of his decades-long journey to planet Avalon. He and his shipmates are supposed to settle there, but when they finally arrive, Al will face all the challenges of colonizing a new planet — including hungry dinosaurs…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Al Clark awakens alone on a space vessel, with no memory of who he is or of his decades-long journey to planet Avalon. He and his shipmates are supposed to settle there, but when they finally arrive, Al will face all the challenges of colonizing a new planet — including hungry dinosaurs…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Al Clark awakens alone on a space vessel, with no memory of who he is or of his decades-long journey to planet Avalon. He and his shipmates are supposed to settle there, but when they finally arrive, Al will face all the challenges of colonizing a new planet — including hungry dinosaurs…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1787754910/pro_pbid_3639170.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1787754910/pro_pbid_3639170.jpg",
+      "source_url": "https://www.bookbub.com/books/al-clark-by-jonathan-g-meyer",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/al-clark-by-jonathan-g-meyer"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Legacy of Pandora",
+      "author": "Eric Michael Craig",
+      "authors": "Eric Michael Craig",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "While traversing the deepest reaches of space, Commander Cochrane and his crew encounter an artifact that threatens to upset the trajectory of history. But can he stay one step ahead when subterfuge is everywhere? First in a series for fans of The Expanse !\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "While traversing the deepest reaches of space, Commander Cochrane and his crew encounter an artifact that threatens to upset the trajectory of history. But can he stay one step ahead when subterfuge is everywhere? First in a series for fans of The Expanse !\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "While traversing the deepest reaches of space, Commander Cochrane and his crew encounter an artifact that threatens to upset the trajectory of history. But can he stay one step ahead when subterfuge is everywhere? First in a series for fans of The Expanse !\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783420152/pro_pbid_4286856.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783420152/pro_pbid_4286856.jpg",
+      "source_url": "https://www.bookbub.com/books/legacy-of-pandora-by-eric-michael-craig",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/legacy-of-pandora-by-eric-michael-craig"
         }
       ],
       "sales": ""

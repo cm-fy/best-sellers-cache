@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "ya",
   "category": "BookBub: Teen & Young Adult",
-  "updated_at": "2026-12-26T15:24:55.710278+00:00",
+  "updated_at": "2026-12-27T15:47:27.758208+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Bone Witch Trilogy",
-      "author": "Rin Chupeco",
-      "authors": "Rin Chupeco",
-      "publisher": "$3.99 (was $14.39)",
+      "title": "The Gods Will Sing Our Song",
+      "author": "Autumn Krause",
+      "authors": "Autumn Krause",
+      "publisher": "$2.99 (was $10.99)",
       "category": "BookBub: Teen & Young Adult",
-      "description": "A “mesmerizing” complete box set ( Publishers Weekly starred review): Tea is a bone witch, but she doesn’t know it — until she accidentally brings her brother back to life. “Captivating… Immerses readers in a vibrant and believable world” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A “mesmerizing” complete box set ( Publishers Weekly starred review): Tea is a bone witch, but she doesn’t know it — until she accidentally brings her brother back to life. “Captivating… Immerses readers in a vibrant and believable world” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A “mesmerizing” complete box set ( Publishers Weekly starred review): Tea is a bone witch, but she doesn’t know it — until she accidentally brings her brother back to life. “Captivating… Immerses readers in a vibrant and believable world” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1747735249/pro_pbid_4772759.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1747735249/pro_pbid_4772759.jpg",
-      "source_url": "https://www.bookbub.com/books/the-bone-witch-trilogy-by-rin-chupeco",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270585/pro_pbid_7006317.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797270585/pro_pbid_7006317.jpg",
+      "source_url": "https://www.bookbub.com/books/the-gods-will-sing-our-song-by-autumn-krause",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-bone-witch-trilogy-by-rin-chupeco"
+          "url": "https://www.bookbub.com/books/the-gods-will-sing-our-song-by-autumn-krause"
         }
       ],
       "sales": ""
@@ -37,6 +37,36 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Raven’s Crux",
+      "author": "Julie Boglisch",
+      "authors": "Julie Boglisch",
+      "publisher": "$0.99 (was $6.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "Since their mother’s disappearance, twins Aiden and Noah have been moving from one place to another with their detective father. When they arrive in the unsettling town of Herisdell, they become embroiled in a mystery surrounding vanishing residents…\n\nAvailable on: Amazon",
+      "summary": "Since their mother’s disappearance, twins Aiden and Noah have been moving from one place to another with their detective father. When they arrive in the unsettling town of Herisdell, they become embroiled in a mystery surrounding vanishing residents…\n\nAvailable on: Amazon",
+      "blurb": "Since their mother’s disappearance, twins Aiden and Noah have been moving from one place to another with their detective father. When they arrive in the unsettling town of Herisdell, they become embroiled in a mystery surrounding vanishing residents…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796928027/pro_pbid_5863784.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796928027/pro_pbid_5863784.jpg",
+      "source_url": "https://www.bookbub.com/books/the-raven-s-crux-by-julie-boglisch",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-raven-s-crux-by-julie-boglisch"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -60,36 +90,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/beneath-the-prairie-stars-by-carla-beene"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 3,
-      "rank_str": "3",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Witch Born",
-      "author": "LJ Swallow",
-      "authors": "LJ Swallow",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "After accidentally raising the dead, witch Eloise is sent to Ravenhold — a reform academy on a remote Scottish island — where she becomes drawn to three powerful supernaturals fighting for control… A page-turning series starter filled with magic, romance, and adventure!\n\nAvailable on: Amazon",
-      "summary": "After accidentally raising the dead, witch Eloise is sent to Ravenhold — a reform academy on a remote Scottish island — where she becomes drawn to three powerful supernaturals fighting for control… A page-turning series starter filled with magic, romance, and adventure!\n\nAvailable on: Amazon",
-      "blurb": "After accidentally raising the dead, witch Eloise is sent to Ravenhold — a reform academy on a remote Scottish island — where she becomes drawn to three powerful supernaturals fighting for control… A page-turning series starter filled with magic, romance, and adventure!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797131584/pro_pbid_4517937.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797131584/pro_pbid_4517937.jpg",
-      "source_url": "https://www.bookbub.com/books/witch-born-by-lj-swallow",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/witch-born-by-lj-swallow"
         }
       ],
       "sales": ""
@@ -131,6 +131,36 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "Witch Born",
+      "author": "LJ Swallow",
+      "authors": "LJ Swallow",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "After accidentally raising the dead, witch Eloise is sent to Ravenhold — a reform academy on a remote Scottish island — where she becomes drawn to three powerful supernaturals fighting for control… A page-turning series starter filled with magic, romance, and adventure!\n\nAvailable on: Amazon",
+      "summary": "After accidentally raising the dead, witch Eloise is sent to Ravenhold — a reform academy on a remote Scottish island — where she becomes drawn to three powerful supernaturals fighting for control… A page-turning series starter filled with magic, romance, and adventure!\n\nAvailable on: Amazon",
+      "blurb": "After accidentally raising the dead, witch Eloise is sent to Ravenhold — a reform academy on a remote Scottish island — where she becomes drawn to three powerful supernaturals fighting for control… A page-turning series starter filled with magic, romance, and adventure!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797131584/pro_pbid_4517937.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797131584/pro_pbid_4517937.jpg",
+      "source_url": "https://www.bookbub.com/books/witch-born-by-lj-swallow",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/witch-born-by-lj-swallow"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "Early to Death, Early to Rise",
       "author": "Kim Harrison",
       "authors": "Kim Harrison",
@@ -155,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -210,36 +240,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/empire-of-shadow-by-robert-watts"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Girl Who Ignored Ghosts",
-      "author": "K.C. Tansley",
-      "authors": "K.C. Tansley",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "“Intriguing” ( Publishers Weekly ): While working on a school project, Kat and Evan are sucked into a portal and sent back in time 129 years — to the night a pair of newlyweds were murdered. Can they solve the case and return to the present before their souls slip away forever?\n\nAvailable on: Amazon",
-      "summary": "“Intriguing” ( Publishers Weekly ): While working on a school project, Kat and Evan are sucked into a portal and sent back in time 129 years — to the night a pair of newlyweds were murdered. Can they solve the case and return to the present before their souls slip away forever?\n\nAvailable on: Amazon",
-      "blurb": "“Intriguing” ( Publishers Weekly ): While working on a school project, Kat and Evan are sucked into a portal and sent back in time 129 years — to the night a pair of newlyweds were murdered. Can they solve the case and return to the present before their souls slip away forever?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1769904417/pro_pbid_1242769.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1769904417/pro_pbid_1242769.jpg",
-      "source_url": "https://www.bookbub.com/books/the-girl-who-ignored-ghosts-by-k-c-tansley",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-girl-who-ignored-ghosts-by-k-c-tansley"
         }
       ],
       "sales": ""
@@ -526,9 +526,9 @@
       "authors": "Danielle Paige",
       "publisher": "$1.99 (was $12.39)",
       "category": "BookBub: Teen & Young Adult",
-      "description": "“A magical, exciting adventure full of secrets, thieves, and witches, with a unique, fresh twist on an old legend” (Jennifer L. Armentrout): After years in a psychiatric hospital, Snow breaks free — and must decide who she can trust… “Hauntingly beautiful and dangerously seductive” (Kass Morgan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "“A magical, exciting adventure full of secrets, thieves, and witches, with a unique, fresh twist on an old legend” (Jennifer L. Armentrout): After years in a psychiatric hospital, Snow breaks free — and must decide who she can trust… “Hauntingly beautiful and dangerously seductive” (Kass Morgan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "“A magical, exciting adventure full of secrets, thieves, and witches, with a unique, fresh twist on an old legend” (Jennifer L. Armentrout): After years in a psychiatric hospital, Snow breaks free — and must decide who she can trust… “Hauntingly beautiful and dangerously seductive” (Kass Morgan).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "description": "“A magical, exciting adventure full of secrets, thieves, and witches, with a unique, fresh twist on an old legend” (Jennifer L. Armentrout): After years in a psychiatric hospital, Snow breaks free — and must decide who she can trust… “Hauntingly beautiful and dangerously seductive” (Kass Morgan).\n\nAvailable on: Amazon",
+      "summary": "“A magical, exciting adventure full of secrets, thieves, and witches, with a unique, fresh twist on an old legend” (Jennifer L. Armentrout): After years in a psychiatric hospital, Snow breaks free — and must decide who she can trust… “Hauntingly beautiful and dangerously seductive” (Kass Morgan).\n\nAvailable on: Amazon",
+      "blurb": "“A magical, exciting adventure full of secrets, thieves, and witches, with a unique, fresh twist on an old legend” (Jennifer L. Armentrout): After years in a psychiatric hospital, Snow breaks free — and must decide who she can trust… “Hauntingly beautiful and dangerously seductive” (Kass Morgan).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
