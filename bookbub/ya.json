@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "ya",
   "category": "BookBub: Teen & Young Adult",
-  "updated_at": "2026-12-27T15:47:27.758208+00:00",
+  "updated_at": "2026-12-28T19:35:49.764031+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Our Strange Duet",
+      "author": "Erin A. Craig",
+      "authors": "Erin A. Craig",
+      "publisher": "$2.99 (was $12.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "In this recently released #1 New York Times bestseller, opera singer Christine is torn between a childhood friend and an intriguing masked stranger… A “captivating riff on a beloved classic” ( Kirkus Reviews ) perfect “for fans of gothic fantasy, romantic retellings, and The Phantom of the Opera ” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this recently released #1 New York Times bestseller, opera singer Christine is torn between a childhood friend and an intriguing masked stranger… A “captivating riff on a beloved classic” ( Kirkus Reviews ) perfect “for fans of gothic fantasy, romantic retellings, and The Phantom of the Opera ” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this recently released #1 New York Times bestseller, opera singer Christine is torn between a childhood friend and an intriguing masked stranger… A “captivating riff on a beloved classic” ( Kirkus Reviews ) perfect “for fans of gothic fantasy, romantic retellings, and The Phantom of the Opera ” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797281831/pro_pbid_6989152.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797281831/pro_pbid_6989152.jpg",
+      "source_url": "https://www.bookbub.com/books/our-strange-duet-by-erin-a-craig",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/our-strange-duet-by-erin-a-craig"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Golden Compass",
+      "author": "Philip Pullman",
+      "authors": "Philip Pullman",
+      "publisher": "$2.99 (was $6.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "A dazzling #1 New York Times bestseller that inspired an HBO original series: Lyra risks everything on a daring quest to the North — a land of clever witches, intelligent polar bears, and unimaginable danger. “Marvelous… Elegant and challenging” ( The New Yorker ), with over 685,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A dazzling #1 New York Times bestseller that inspired an HBO original series: Lyra risks everything on a daring quest to the North — a land of clever witches, intelligent polar bears, and unimaginable danger. “Marvelous… Elegant and challenging” ( The New Yorker ), with over 685,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A dazzling #1 New York Times bestseller that inspired an HBO original series: Lyra risks everything on a daring quest to the North — a land of clever witches, intelligent polar bears, and unimaginable danger. “Marvelous… Elegant and challenging” ( The New Yorker ), with over 685,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1746871412/pro_pbid_318032.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1746871412/pro_pbid_318032.jpg",
+      "source_url": "https://www.bookbub.com/books/the-golden-compass-by-philip-pullman",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-golden-compass-by-philip-pullman"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Amped",
+      "author": "Kevin Hardman",
+      "authors": "Kevin Hardman",
+      "publisher": "$0.99 (was $6.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "Electra has had special powers since she was a baby — but as a foundling raised by a superhero team, her past is a mystery. As Electra sets out to uncover her origins, she must confront dangerous enemies who want to use her as a tool for world domination…\n\nAvailable on: Amazon",
+      "summary": "Electra has had special powers since she was a baby — but as a foundling raised by a superhero team, her past is a mystery. As Electra sets out to uncover her origins, she must confront dangerous enemies who want to use her as a tool for world domination…\n\nAvailable on: Amazon",
+      "blurb": "Electra has had special powers since she was a baby — but as a foundling raised by a superhero team, her past is a mystery. As Electra sets out to uncover her origins, she must confront dangerous enemies who want to use her as a tool for world domination…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751386743/pro_pbid_3597234.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751386743/pro_pbid_3597234.jpg",
+      "source_url": "https://www.bookbub.com/books/amped-by-kevin-hardman",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/amped-by-kevin-hardman"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Revered and the Pariah",
+      "author": "J.E. Reed",
+      "authors": "J.E. Reed",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "After surviving a brutal war, Arianna hesitantly steps into her rule as The Divine. Now bonded to Rion, the pair arrives in the royal city of Ruadhán — but as she navigates palace intrigue, a tragic mistake leads to a devastating exile… An engrossing dark fantasy!\n\nAvailable on: Amazon",
+      "summary": "After surviving a brutal war, Arianna hesitantly steps into her rule as The Divine. Now bonded to Rion, the pair arrives in the royal city of Ruadhán — but as she navigates palace intrigue, a tragic mistake leads to a devastating exile… An engrossing dark fantasy!\n\nAvailable on: Amazon",
+      "blurb": "After surviving a brutal war, Arianna hesitantly steps into her rule as The Divine. Now bonded to Rion, the pair arrives in the royal city of Ruadhán — but as she navigates palace intrigue, a tragic mistake leads to a devastating exile… An engrossing dark fantasy!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760119625/pro_pbid_5927376.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1760119625/pro_pbid_5927376.jpg",
+      "source_url": "https://www.bookbub.com/books/the-revered-and-the-pariah-by-j-e-reed",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-revered-and-the-pariah-by-j-e-reed"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,38 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Witch Born",
-      "author": "LJ Swallow",
-      "authors": "LJ Swallow",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "After accidentally raising the dead, witch Eloise is sent to Ravenhold — a reform academy on a remote Scottish island — where she becomes drawn to three powerful supernaturals fighting for control… A page-turning series starter filled with magic, romance, and adventure!\n\nAvailable on: Amazon",
-      "summary": "After accidentally raising the dead, witch Eloise is sent to Ravenhold — a reform academy on a remote Scottish island — where she becomes drawn to three powerful supernaturals fighting for control… A page-turning series starter filled with magic, romance, and adventure!\n\nAvailable on: Amazon",
-      "blurb": "After accidentally raising the dead, witch Eloise is sent to Ravenhold — a reform academy on a remote Scottish island — where she becomes drawn to three powerful supernaturals fighting for control… A page-turning series starter filled with magic, romance, and adventure!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797131584/pro_pbid_4517937.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797131584/pro_pbid_4517937.jpg",
-      "source_url": "https://www.bookbub.com/books/witch-born-by-lj-swallow",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/witch-born-by-lj-swallow"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,68 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Bain Rock",
-      "author": "J. Cabral-Jackson",
-      "authors": "J. Cabral-Jackson",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "Emma comes from a long line of witches — but magic is forbidden on the island she calls home. When a suspicious fire hints at Emma’s budding powers, she goes on the run — and sparks an unlikely connection with Nor, the daughter of a Dissenter… A spellbinding, romantic 2025 release!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Emma comes from a long line of witches — but magic is forbidden on the island she calls home. When a suspicious fire hints at Emma’s budding powers, she goes on the run — and sparks an unlikely connection with Nor, the daughter of a Dissenter… A spellbinding, romantic 2025 release!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Emma comes from a long line of witches — but magic is forbidden on the island she calls home. When a suspicious fire hints at Emma’s budding powers, she goes on the run — and sparks an unlikely connection with Nor, the daughter of a Dissenter… A spellbinding, romantic 2025 release!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797345311/pro_pbid_6845397.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797345311/pro_pbid_6845397.jpg",
-      "source_url": "https://www.bookbub.com/books/bain-rock-by-j-cabral-jackson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/bain-rock-by-j-cabral-jackson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Empire of Shadow",
-      "author": "Robert Watts",
-      "authors": "Robert Watts",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "On the continent of Arturra, Shayne is thrust into a deadly tournament, reluctant heiress Alanna may have to marry her sworn enemy, and tyrant’s son Troy struggles to escape his family’s cruel legacy. As their fates intertwine, not all of them will survive… An absorbing dark fantasy that kicks off a series!\n\nAvailable on: Amazon",
-      "summary": "On the continent of Arturra, Shayne is thrust into a deadly tournament, reluctant heiress Alanna may have to marry her sworn enemy, and tyrant’s son Troy struggles to escape his family’s cruel legacy. As their fates intertwine, not all of them will survive… An absorbing dark fantasy that kicks off a series!\n\nAvailable on: Amazon",
-      "blurb": "On the continent of Arturra, Shayne is thrust into a deadly tournament, reluctant heiress Alanna may have to marry her sworn enemy, and tyrant’s son Troy struggles to escape his family’s cruel legacy. As their fates intertwine, not all of them will survive… An absorbing dark fantasy that kicks off a series!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1748650420/pro_pbid_6611286.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1748650420/pro_pbid_6611286.jpg",
-      "source_url": "https://www.bookbub.com/books/empire-of-shadow-by-robert-watts",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/empire-of-shadow-by-robert-watts"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1230,36 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-confectioner-s-guild-by-claire-luana"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Mage’s Apprentice",
-      "author": "Sean Fletcher",
-      "authors": "Sean Fletcher",
-      "publisher": "Free! (was Free!)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "Book one in an action-packed fantasy series! As a human in the supernatural world of New York City, Aspen’s life is dangerous already. But then she becomes the apprentice to a powerful mage, enters a deadly magical competition — and faces off against an ancient evil…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Book one in an action-packed fantasy series! As a human in the supernatural world of New York City, Aspen’s life is dangerous already. But then she becomes the apprentice to a powerful mage, enters a deadly magical competition — and faces off against an ancient evil…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Book one in an action-packed fantasy series! As a human in the supernatural world of New York City, Aspen’s life is dangerous already. But then she becomes the apprentice to a powerful mage, enters a deadly magical competition — and faces off against an ancient evil…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743698351/pro_pbid_4310761.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743698351/pro_pbid_4310761.jpg",
-      "source_url": "https://www.bookbub.com/books/mage-s-apprentice-by-sean-fletcher",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/mage-s-apprentice-by-sean-fletcher"
         }
       ],
       "sales": ""

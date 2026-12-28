@@ -2,11 +2,161 @@
   "source": "BookBub Deals",
   "slug": "historical",
   "category": "BookBub: Historical Fiction",
-  "updated_at": "2026-12-27T15:47:27.758208+00:00",
+  "updated_at": "2026-12-28T19:35:49.764031+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Our Strange Duet",
+      "author": "Erin A. Craig",
+      "authors": "Erin A. Craig",
+      "publisher": "$2.99 (was $12.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "In this recently released #1 New York Times bestseller, opera singer Christine is torn between a childhood friend and an intriguing masked stranger… A “captivating riff on a beloved classic” ( Kirkus Reviews ) perfect “for fans of gothic fantasy, romantic retellings, and The Phantom of the Opera ” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this recently released #1 New York Times bestseller, opera singer Christine is torn between a childhood friend and an intriguing masked stranger… A “captivating riff on a beloved classic” ( Kirkus Reviews ) perfect “for fans of gothic fantasy, romantic retellings, and The Phantom of the Opera ” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this recently released #1 New York Times bestseller, opera singer Christine is torn between a childhood friend and an intriguing masked stranger… A “captivating riff on a beloved classic” ( Kirkus Reviews ) perfect “for fans of gothic fantasy, romantic retellings, and The Phantom of the Opera ” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797281831/pro_pbid_6989152.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797281831/pro_pbid_6989152.jpg",
+      "source_url": "https://www.bookbub.com/books/our-strange-duet-by-erin-a-craig",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/our-strange-duet-by-erin-a-craig"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "American Hagwon",
+      "author": "Min Jin Lee",
+      "authors": "Min Jin Lee",
+      "publisher": "$4.99 (was $15.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "Chosen as a Best Book of 2026 by Barack Obama, The New York Times , NPR, and over a dozen others, this recently released instant New York Times bestseller from the author of Pachinko follows a Korean family as they start anew in California. “I didn’t think Pachinko could be topped. Then I read American Hagwon ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Chosen as a Best Book of 2026 by Barack Obama, The New York Times , NPR, and over a dozen others, this recently released instant New York Times bestseller from the author of Pachinko follows a Korean family as they start anew in California. “I didn’t think Pachinko could be topped. Then I read American Hagwon ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Chosen as a Best Book of 2026 by Barack Obama, The New York Times , NPR, and over a dozen others, this recently released instant New York Times bestseller from the author of Pachinko follows a Korean family as they start anew in California. “I didn’t think Pachinko could be topped. Then I read American Hagwon ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797522105/pro_pbid_6980462.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797522105/pro_pbid_6980462.jpg",
+      "source_url": "https://www.bookbub.com/books/american-hagwon-by-min-jin-lee",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/american-hagwon-by-min-jin-lee"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Light to the Hills",
+      "author": "Bonnie Blaylock",
+      "authors": "Bonnie Blaylock",
+      "publisher": "$2.49 (was $4.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "With over 9,900 five-star ratings on Amazon: In 1930s Kentucky, young widowed mother and traveling librarian Amanda develops a transformative connection with one family in a struggling Appalachian community. Fans of Kim Michele Richardson are sure to love this “moving tale… filled with rich period details” ( Booklist ).\n\nAvailable on: Amazon",
+      "summary": "With over 9,900 five-star ratings on Amazon: In 1930s Kentucky, young widowed mother and traveling librarian Amanda develops a transformative connection with one family in a struggling Appalachian community. Fans of Kim Michele Richardson are sure to love this “moving tale… filled with rich period details” ( Booklist ).\n\nAvailable on: Amazon",
+      "blurb": "With over 9,900 five-star ratings on Amazon: In 1930s Kentucky, young widowed mother and traveling librarian Amanda develops a transformative connection with one family in a struggling Appalachian community. Fans of Kim Michele Richardson are sure to love this “moving tale… filled with rich period details” ( Booklist ).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796848692/pro_pbid_5036072.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796848692/pro_pbid_5036072.jpg",
+      "source_url": "https://www.bookbub.com/books/light-to-the-hills-by-bonnie-blaylock",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/light-to-the-hills-by-bonnie-blaylock"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Kennedy Debutante",
+      "author": "Kerri Maher",
+      "authors": "Kerri Maher",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "Based on a true story: Despite her parents’ disapproval, Kathleen “Kick” Kennedy falls for Billy Hartington, the future Duke of Devonshire. And when World War II begins, Kick must choose between family and love… A “well-paced and engaging novel” that will “appeal to fans of TV’s Downton Abbey ” ( USA Today ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Based on a true story: Despite her parents’ disapproval, Kathleen “Kick” Kennedy falls for Billy Hartington, the future Duke of Devonshire. And when World War II begins, Kick must choose between family and love… A “well-paced and engaging novel” that will “appeal to fans of TV’s Downton Abbey ” ( USA Today ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Based on a true story: Despite her parents’ disapproval, Kathleen “Kick” Kennedy falls for Billy Hartington, the future Duke of Devonshire. And when World War II begins, Kick must choose between family and love… A “well-paced and engaging novel” that will “appeal to fans of TV’s Downton Abbey ” ( USA Today ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605641/pro_pbid_4070234.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605641/pro_pbid_4070234.jpg",
+      "source_url": "https://www.bookbub.com/books/the-kennedy-debutante-by-kerri-maher",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-kennedy-debutante-by-kerri-maher"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "All the Forgivenesses",
+      "author": "Elizabeth Hardinger",
+      "authors": "Elizabeth Hardinger",
+      "publisher": "$0.99 (was $8.81)",
+      "category": "BookBub: Historical Fiction",
+      "description": "Perfect for fans of Demon Copperhead : In 1900s Appalachia, teenage Bertie must learn to care for her young siblings after a devastating tragedy shatters her family. Can she reckon with her painful past to find a more hopeful future? “Will stay with readers long after they’ve finished” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Perfect for fans of Demon Copperhead : In 1900s Appalachia, teenage Bertie must learn to care for her young siblings after a devastating tragedy shatters her family. Can she reckon with her painful past to find a more hopeful future? “Will stay with readers long after they’ve finished” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Perfect for fans of Demon Copperhead : In 1900s Appalachia, teenage Bertie must learn to care for her young siblings after a devastating tragedy shatters her family. Can she reckon with her painful past to find a more hopeful future? “Will stay with readers long after they’ve finished” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1740222085/pro_pbid_4277740.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1740222085/pro_pbid_4277740.jpg",
+      "source_url": "https://www.bookbub.com/books/all-the-forgivenesses-by-elizabeth-hardinger",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/all-the-forgivenesses-by-elizabeth-hardinger"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,38 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Lost Girls of Paris",
-      "author": "Pam Jenoff",
-      "authors": "Pam Jenoff",
-      "publisher": "$2.99 (was $13.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "A New York Times bestseller with over 31,400 five-star Goodreads ratings! In 1946 New York, a young woman finds an abandoned suitcase — and uncovers a mystery surrounding a ring of female spies during World War II. “Fraught with danger, filled with mystery, and meticulously researched” (Lisa Wingate).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller with over 31,400 five-star Goodreads ratings! In 1946 New York, a young woman finds an abandoned suitcase — and uncovers a mystery surrounding a ring of female spies during World War II. “Fraught with danger, filled with mystery, and meticulously researched” (Lisa Wingate).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller with over 31,400 five-star Goodreads ratings! In 1946 New York, a young woman finds an abandoned suitcase — and uncovers a mystery surrounding a ring of female spies during World War II. “Fraught with danger, filled with mystery, and meticulously researched” (Lisa Wingate).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797265941/pro_pbid_4123386.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797265941/pro_pbid_4123386.jpg",
-      "source_url": "https://www.bookbub.com/books/the-lost-girls-of-paris-by-pam-jenoff",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-lost-girls-of-paris-by-pam-jenoff"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -286,9 +406,9 @@
       "authors": "Lisa See",
       "publisher": "$1.99 (was $9.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "In this “spellbinding” New York Times bestseller ( Oprah Daily ), follow three Chinese American women as they strive to achieve their dreams on the eve of World War II. An “emotional” and “brilliant page-turner” ( The Washington Post ) with over 8,300 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this “spellbinding” New York Times bestseller ( Oprah Daily ), follow three Chinese American women as they strive to achieve their dreams on the eve of World War II. An “emotional” and “brilliant page-turner” ( The Washington Post ) with over 8,300 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this “spellbinding” New York Times bestseller ( Oprah Daily ), follow three Chinese American women as they strive to achieve their dreams on the eve of World War II. An “emotional” and “brilliant page-turner” ( The Washington Post ) with over 8,300 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In this “spellbinding” New York Times bestseller ( Oprah Daily ), follow three Chinese American women as they strive to achieve their dreams on the eve of World War II. An “emotional” and “brilliant page-turner” ( The Washington Post ) with over 8,300 five-star Goodreads ratings.\n\nAvailable on: Amazon",
+      "summary": "In this “spellbinding” New York Times bestseller ( Oprah Daily ), follow three Chinese American women as they strive to achieve their dreams on the eve of World War II. An “emotional” and “brilliant page-turner” ( The Washington Post ) with over 8,300 five-star Goodreads ratings.\n\nAvailable on: Amazon",
+      "blurb": "In this “spellbinding” New York Times bestseller ( Oprah Daily ), follow three Chinese American women as they strive to achieve their dreams on the eve of World War II. An “emotional” and “brilliant page-turner” ( The Washington Post ) with over 8,300 five-star Goodreads ratings.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -305,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,38 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Three Musketeers",
-      "author": "Alexandre Dumas",
-      "authors": "Alexandre Dumas",
-      "publisher": "$1.99 (was $6.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "A “wonderful” classic (Umberto Eco) from the author of The Count of Monte Cristo : Follow the adventures of four friends — D’Artagnan and the three Musketeers, Athos, Porthos, and Aramis — as they defend the queen amidst political turmoil in 17th-century France. “Engrossing and often hilarious” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A “wonderful” classic (Umberto Eco) from the author of The Count of Monte Cristo : Follow the adventures of four friends — D’Artagnan and the three Musketeers, Athos, Porthos, and Aramis — as they defend the queen amidst political turmoil in 17th-century France. “Engrossing and often hilarious” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A “wonderful” classic (Umberto Eco) from the author of The Count of Monte Cristo : Follow the adventures of four friends — D’Artagnan and the three Musketeers, Athos, Porthos, and Aramis — as they defend the queen amidst political turmoil in 17th-century France. “Engrossing and often hilarious” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797272334/pro_pbid_1871954.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797272334/pro_pbid_1871954.jpg",
-      "source_url": "https://www.bookbub.com/books/the-three-musketeers-by-alexandre-dumas-25a1f004-a80b-4c33-8798-42a0d6a84bf3",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-three-musketeers-by-alexandre-dumas-25a1f004-a80b-4c33-8798-42a0d6a84bf3"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1170,96 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/crouchback-by-sarah-woodbury"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Lady Helena Investigates",
-      "author": "Jane Steen",
-      "authors": "Jane Steen",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "In 19th-century England, Lady Helena Whitcombe begins investigating her husband’s death after his corpse is found floating in a river — and she unearths long-buried family secrets… A riveting, atmospheric mystery that’s first in a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In 19th-century England, Lady Helena Whitcombe begins investigating her husband’s death after his corpse is found floating in a river — and she unearths long-buried family secrets… A riveting, atmospheric mystery that’s first in a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In 19th-century England, Lady Helena Whitcombe begins investigating her husband’s death after his corpse is found floating in a river — and she unearths long-buried family secrets… A riveting, atmospheric mystery that’s first in a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1761064988/pro_pbid_4097723.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1761064988/pro_pbid_4097723.jpg",
-      "source_url": "https://www.bookbub.com/books/lady-helena-investigates-by-jane-steen",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/lady-helena-investigates-by-jane-steen"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Good Knight",
-      "author": "Sarah Woodbury",
-      "authors": "Sarah Woodbury",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "After a king is murdered en route to his own wedding, Gwen, the court bard’s daughter, joins forces with Sir Gareth to uncover a conspiracy with shattering consequences… An epic tale of mystery and romance with over 3,800 five-star Amazon ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "After a king is murdered en route to his own wedding, Gwen, the court bard’s daughter, joins forces with Sir Gareth to uncover a conspiracy with shattering consequences… An epic tale of mystery and romance with over 3,800 five-star Amazon ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "After a king is murdered en route to his own wedding, Gwen, the court bard’s daughter, joins forces with Sir Gareth to uncover a conspiracy with shattering consequences… An epic tale of mystery and romance with over 3,800 five-star Amazon ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1782922071/pro_pbid_7628.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1782922071/pro_pbid_7628.jpg",
-      "source_url": "https://www.bookbub.com/books/the-good-knight-by-sarah-woodbury",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-good-knight-by-sarah-woodbury"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Murder at Sissingham Hall",
-      "author": "Clara Benson",
-      "authors": "Clara Benson",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "“Absolutely delightful” (Gillian Flynn): Charles Knox is invited to stay at the English country home of beautiful Rosamund — but he’s shocked when her husband is murdered in the middle of the night! All the guests are suspects, and only Angela Marchmont can uncover the truth… From a USA Today bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Absolutely delightful” (Gillian Flynn): Charles Knox is invited to stay at the English country home of beautiful Rosamund — but he’s shocked when her husband is murdered in the middle of the night! All the guests are suspects, and only Angela Marchmont can uncover the truth… From a USA Today bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Absolutely delightful” (Gillian Flynn): Charles Knox is invited to stay at the English country home of beautiful Rosamund — but he’s shocked when her husband is murdered in the middle of the night! All the guests are suspects, and only Angela Marchmont can uncover the truth… From a USA Today bestselling author.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779462066/pro_pbid_10806.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779462066/pro_pbid_10806.jpg",
-      "source_url": "https://www.bookbub.com/books/the-murder-at-sissingham-hall-by-clara-benson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-murder-at-sissingham-hall-by-clara-benson"
         }
       ],
       "sales": ""

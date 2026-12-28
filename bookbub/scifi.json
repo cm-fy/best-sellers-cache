@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "scifi",
   "category": "BookBub: Science Fiction",
-  "updated_at": "2026-12-27T15:47:27.758208+00:00",
+  "updated_at": "2026-12-28T19:35:49.764031+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Kaiju Preservation Society",
+      "author": "John Scalzi",
+      "authors": "John Scalzi",
+      "publisher": "$2.99 (was $12.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792588714/pro_pbid_4824257.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792588714/pro_pbid_4824257.jpg",
+      "source_url": "https://www.bookbub.com/books/the-kaiju-preservation-society-by-john-scalzi",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-kaiju-preservation-society-by-john-scalzi"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Hum",
+      "author": "Helen Phillips",
+      "authors": "Helen Phillips",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "A gripping dystopian read from “one of our most gifted and interesting writers” (Emily St. John Mandel): In a climate-ravaged near future, struggling mother May seeks respite in the city’s idyllic Botanical Garden — but there’s no escaping a sinister threat… “Readers won’t be able to look away” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A gripping dystopian read from “one of our most gifted and interesting writers” (Emily St. John Mandel): In a climate-ravaged near future, struggling mother May seeks respite in the city’s idyllic Botanical Garden — but there’s no escaping a sinister threat… “Readers won’t be able to look away” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A gripping dystopian read from “one of our most gifted and interesting writers” (Emily St. John Mandel): In a climate-ravaged near future, struggling mother May seeks respite in the city’s idyllic Botanical Garden — but there’s no escaping a sinister threat… “Readers won’t be able to look away” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795116316/pro_pbid_5789962.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795116316/pro_pbid_5789962.jpg",
+      "source_url": "https://www.bookbub.com/books/hum-by-helen-phillips",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/hum-by-helen-phillips"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Planet Urth",
+      "author": "Jennifer Martucci, Christopher Martucci",
+      "authors": "Jennifer Martucci, Christopher Martucci",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "Avery and her little sister June fear they are the only humans left in a world dominated by dangerous mutants. But the sisters soon discover they’re not alone — and now, Avery has even more lives to protect. A dystopian thrill-ride with over 3,100 five-star ratings on Amazon.\n\nAvailable on: Amazon",
+      "summary": "Avery and her little sister June fear they are the only humans left in a world dominated by dangerous mutants. But the sisters soon discover they’re not alone — and now, Avery has even more lives to protect. A dystopian thrill-ride with over 3,100 five-star ratings on Amazon.\n\nAvailable on: Amazon",
+      "blurb": "Avery and her little sister June fear they are the only humans left in a world dominated by dangerous mutants. But the sisters soon discover they’re not alone — and now, Avery has even more lives to protect. A dystopian thrill-ride with over 3,100 five-star ratings on Amazon.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797439805/pro_pbid_9971.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797439805/pro_pbid_9971.jpg",
+      "source_url": "https://www.bookbub.com/books/planet-urth-by-jennifer-martucci-and-christopher-martucci",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/planet-urth-by-jennifer-martucci-and-christopher-martucci"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Earth: Last Sanctuary",
+      "author": "Christian Kallias",
+      "authors": "Christian Kallias",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "Perfect for fans of Star Wars : After Lieutenant Chase Athanatos narrowly escapes the wrath of the Obsidian Empire, he hides out on Earth — a planet doomed to go extinct unless Chase discovers the ancient power coursing through his veins…\n\nAvailable on: Amazon",
+      "summary": "Perfect for fans of Star Wars : After Lieutenant Chase Athanatos narrowly escapes the wrath of the Obsidian Empire, he hides out on Earth — a planet doomed to go extinct unless Chase discovers the ancient power coursing through his veins…\n\nAvailable on: Amazon",
+      "blurb": "Perfect for fans of Star Wars : After Lieutenant Chase Athanatos narrowly escapes the wrath of the Obsidian Empire, he hides out on Earth — a planet doomed to go extinct unless Chase discovers the ancient power coursing through his veins…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1550864507/pro_pbid_1206133.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1550864507/pro_pbid_1206133.jpg",
+      "source_url": "https://www.bookbub.com/books/earth-last-sanctuary-by-christian-kallias",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/earth-last-sanctuary-by-christian-kallias"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,38 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Paul of Dune",
-      "author": "Kevin J. Anderson, Brian Herbert",
-      "authors": "Kevin J. Anderson, Brian Herbert",
-      "publisher": "$2.99 (was $9.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "As his warriors set off across the empire to fulfill a prophecy, Paul Atreides transforms from savior to tyrant amid betrayal and doubt. Set immediately after the events of Dune , this novel drawing on Frank Herbert’s author notes is “must reading for established fans” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "As his warriors set off across the empire to fulfill a prophecy, Paul Atreides transforms from savior to tyrant amid betrayal and doubt. Set immediately after the events of Dune , this novel drawing on Frank Herbert’s author notes is “must reading for established fans” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "As his warriors set off across the empire to fulfill a prophecy, Paul Atreides transforms from savior to tyrant amid betrayal and doubt. Set immediately after the events of Dune , this novel drawing on Frank Herbert’s author notes is “must reading for established fans” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792588344/pro_pbid_569818.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792588344/pro_pbid_569818.jpg",
-      "source_url": "https://www.bookbub.com/books/paul-of-dune-by-brian-herbert-and-kevin-j-anderson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/paul-of-dune-by-brian-herbert-and-kevin-j-anderson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,38 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Zeroes",
-      "author": "Chuck Wendig",
-      "authors": "Chuck Wendig",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "From a New York Times bestselling author comes a novel perfect for fans of Michael Crichton and Neal Stephenson! When five rebellious hackers are forced to work for the government, they stumble across a dangerous NSA program that threatens the entire world. “Smart, timely, electrifying” (NPR).\n\nAvailable on: Amazon",
-      "summary": "From a New York Times bestselling author comes a novel perfect for fans of Michael Crichton and Neal Stephenson! When five rebellious hackers are forced to work for the government, they stumble across a dangerous NSA program that threatens the entire world. “Smart, timely, electrifying” (NPR).\n\nAvailable on: Amazon",
-      "blurb": "From a New York Times bestselling author comes a novel perfect for fans of Michael Crichton and Neal Stephenson! When five rebellious hackers are forced to work for the government, they stumble across a dangerous NSA program that threatens the entire world. “Smart, timely, electrifying” (NPR).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792175707/pro_pbid_647318.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792175707/pro_pbid_647318.jpg",
-      "source_url": "https://www.bookbub.com/books/zeroes-by-chuck-wendig",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/zeroes-by-chuck-wendig"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1200,66 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/shadetree-witness-by-eric-michael-craig"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Al Clark",
-      "author": "Jonathan G. Meyer",
-      "authors": "Jonathan G. Meyer",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Al Clark awakens alone on a space vessel, with no memory of who he is or of his decades-long journey to planet Avalon. He and his shipmates are supposed to settle there, but when they finally arrive, Al will face all the challenges of colonizing a new planet — including hungry dinosaurs…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Al Clark awakens alone on a space vessel, with no memory of who he is or of his decades-long journey to planet Avalon. He and his shipmates are supposed to settle there, but when they finally arrive, Al will face all the challenges of colonizing a new planet — including hungry dinosaurs…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Al Clark awakens alone on a space vessel, with no memory of who he is or of his decades-long journey to planet Avalon. He and his shipmates are supposed to settle there, but when they finally arrive, Al will face all the challenges of colonizing a new planet — including hungry dinosaurs…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1787754910/pro_pbid_3639170.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1787754910/pro_pbid_3639170.jpg",
-      "source_url": "https://www.bookbub.com/books/al-clark-by-jonathan-g-meyer",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/al-clark-by-jonathan-g-meyer"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Legacy of Pandora",
-      "author": "Eric Michael Craig",
-      "authors": "Eric Michael Craig",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "While traversing the deepest reaches of space, Commander Cochrane and his crew encounter an artifact that threatens to upset the trajectory of history. But can he stay one step ahead when subterfuge is everywhere? First in a series for fans of The Expanse !\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "While traversing the deepest reaches of space, Commander Cochrane and his crew encounter an artifact that threatens to upset the trajectory of history. But can he stay one step ahead when subterfuge is everywhere? First in a series for fans of The Expanse !\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "While traversing the deepest reaches of space, Commander Cochrane and his crew encounter an artifact that threatens to upset the trajectory of history. But can he stay one step ahead when subterfuge is everywhere? First in a series for fans of The Expanse !\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783420152/pro_pbid_4286856.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783420152/pro_pbid_4286856.jpg",
-      "source_url": "https://www.bookbub.com/books/legacy-of-pandora-by-eric-michael-craig",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/legacy-of-pandora-by-eric-michael-craig"
         }
       ],
       "sales": ""
