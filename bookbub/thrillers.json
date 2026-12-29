@@ -2,11 +2,221 @@
   "source": "BookBub Deals",
   "slug": "thrillers",
   "category": "BookBub: Thrillers",
-  "updated_at": "2026-12-28T19:35:49.764031+00:00",
+  "updated_at": "2026-12-29T16:53:14.304519+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "An Insignificant Case",
+      "author": "Phillip Margolin",
+      "authors": "Phillip Margolin",
+      "publisher": "$2.99 (was $9.99)",
+      "category": "BookBub: Thrillers",
+      "description": "“Suspenseful” ( Booklist ): Small-time lawyer Charlie Webb faces the most dangerous case of his career when he agrees to defend Guido Sabatini — who has stolen a flash drive full of incriminating information… This New York Times bestselling author delivers “an inventive legal thriller” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Suspenseful” ( Booklist ): Small-time lawyer Charlie Webb faces the most dangerous case of his career when he agrees to defend Guido Sabatini — who has stolen a flash drive full of incriminating information… This New York Times bestselling author delivers “an inventive legal thriller” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Suspenseful” ( Booklist ): Small-time lawyer Charlie Webb faces the most dangerous case of his career when he agrees to defend Guido Sabatini — who has stolen a flash drive full of incriminating information… This New York Times bestselling author delivers “an inventive legal thriller” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797525407/pro_pbid_5907878.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797525407/pro_pbid_5907878.jpg",
+      "source_url": "https://www.bookbub.com/books/an-insignificant-case-by-phillip-margolin",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/an-insignificant-case-by-phillip-margolin"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Remain",
+      "author": "Nicholas Sparks, M. Night Shyamalan",
+      "authors": "Nicholas Sparks, M. Night Shyamalan",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From a powerhouse duo comes a #1 New York Times bestseller soon to be a film starring Jake Gyllenhaal! While staying at a historic Cape Cod bed-and-breakfast, grieving architect Tate crosses paths with a mysterious woman who upends his quiet life… “Brilliant” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a powerhouse duo comes a #1 New York Times bestseller soon to be a film starring Jake Gyllenhaal! While staying at a historic Cape Cod bed-and-breakfast, grieving architect Tate crosses paths with a mysterious woman who upends his quiet life… “Brilliant” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a powerhouse duo comes a #1 New York Times bestseller soon to be a film starring Jake Gyllenhaal! While staying at a historic Cape Cod bed-and-breakfast, grieving architect Tate crosses paths with a mysterious woman who upends his quiet life… “Brilliant” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797525537/pro_pbid_6522037.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797525537/pro_pbid_6522037.jpg",
+      "source_url": "https://www.bookbub.com/books/remain-by-nicholas-sparks-and-m-night-shyamalan",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/remain-by-nicholas-sparks-and-m-night-shyamalan"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Paradox",
+      "author": "Catherine Coulter",
+      "authors": "Catherine Coulter",
+      "publisher": "$2.99 (was $13.99)",
+      "category": "BookBub: Thrillers",
+      "description": "A New York Times bestseller! Husband-and-wife FBI team Savich and Sherlock track an escaped killer bent on revenge in this “pulse-pounding” page-turner ( Publishers Weekly ) with over 4,800 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller! Husband-and-wife FBI team Savich and Sherlock track an escaped killer bent on revenge in this “pulse-pounding” page-turner ( Publishers Weekly ) with over 4,800 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller! Husband-and-wife FBI team Savich and Sherlock track an escaped killer bent on revenge in this “pulse-pounding” page-turner ( Publishers Weekly ) with over 4,800 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797525585/pro_pbid_4064578.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797525585/pro_pbid_4064578.jpg",
+      "source_url": "https://www.bookbub.com/books/paradox-by-catherine-coulter",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/paradox-by-catherine-coulter"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "A Dead Draw",
+      "author": "Robert Dugoni",
+      "authors": "Robert Dugoni",
+      "publisher": "$2.99 (was $5.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From a New York Times bestselling author: When a dangerous killer tied to her sister’s murder walks free, Detective Tracy Crosswhite retreats to her hometown. But when her family is threatened, Tracy must confront her past — and use every skill to stop him. “Propulsive” ( Publishers Weekly ), with over 9,700 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
+      "summary": "From a New York Times bestselling author: When a dangerous killer tied to her sister’s murder walks free, Detective Tracy Crosswhite retreats to her hometown. But when her family is threatened, Tracy must confront her past — and use every skill to stop him. “Propulsive” ( Publishers Weekly ), with over 9,700 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
+      "blurb": "From a New York Times bestselling author: When a dangerous killer tied to her sister’s murder walks free, Detective Tracy Crosswhite retreats to her hometown. But when her family is threatened, Tracy must confront her past — and use every skill to stop him. “Propulsive” ( Publishers Weekly ), with over 9,700 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796124246/pro_pbid_6426868.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796124246/pro_pbid_6426868.jpg",
+      "source_url": "https://www.bookbub.com/books/a-dead-draw-by-robert-dugoni",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/a-dead-draw-by-robert-dugoni"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Couple in the Photograph",
+      "author": "Valerie Keogh",
+      "authors": "Valerie Keogh",
+      "publisher": "$0.99 (was $8.99)",
+      "category": "BookBub: Thrillers",
+      "description": "Keri and Nathan’s children plan an innocent gift in recognition of their anniversary: The siblings post a photo from their parents’ honeymoon around the city. But Keri is worried that the wrong person will see it… and the secret she’s been keeping may soon come to light.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Keri and Nathan’s children plan an innocent gift in recognition of their anniversary: The siblings post a photo from their parents’ honeymoon around the city. But Keri is worried that the wrong person will see it… and the secret she’s been keeping may soon come to light.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Keri and Nathan’s children plan an innocent gift in recognition of their anniversary: The siblings post a photo from their parents’ honeymoon around the city. But Keri is worried that the wrong person will see it… and the secret she’s been keeping may soon come to light.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797616503/pro_pbid_4927996.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797616503/pro_pbid_4927996.jpg",
+      "source_url": "https://www.bookbub.com/books/the-couple-in-the-photograph-by-valerie-keogh",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-couple-in-the-photograph-by-valerie-keogh"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "In His Blood",
+      "author": "Kate Bold",
+      "authors": "Kate Bold",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Thrillers",
+      "description": "When FBI Special Agent Eve Hope is assigned to a case that mirrors the crimes of her serial killer father, she has no choice but to confront her own traumatic memories — but can she endure her painful past and prevent a murderer from taking more lives?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "When FBI Special Agent Eve Hope is assigned to a case that mirrors the crimes of her serial killer father, she has no choice but to confront her own traumatic memories — but can she endure her painful past and prevent a murderer from taking more lives?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "When FBI Special Agent Eve Hope is assigned to a case that mirrors the crimes of her serial killer father, she has no choice but to confront her own traumatic memories — but can she endure her painful past and prevent a murderer from taking more lives?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796404865/pro_pbid_5666925.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796404865/pro_pbid_5666925.jpg",
+      "source_url": "https://www.bookbub.com/books/in-his-blood-by-kate-bold",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/in-his-blood-by-kate-bold"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "His Other Side",
+      "author": "Rylie Dark",
+      "authors": "Rylie Dark",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Thrillers",
+      "description": "Someone is killing high-profile politicians. Now, it’s up to FBI agent Jessie Reach and her team to find the ruthless murderer before more bodies pile up… Who will win in this treacherous game of cat and mouse?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Someone is killing high-profile politicians. Now, it’s up to FBI agent Jessie Reach and her team to find the ruthless murderer before more bodies pile up… Who will win in this treacherous game of cat and mouse?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Someone is killing high-profile politicians. Now, it’s up to FBI agent Jessie Reach and her team to find the ruthless murderer before more bodies pile up… Who will win in this treacherous game of cat and mouse?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763395600/pro_pbid_5875975.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763395600/pro_pbid_5875975.jpg",
+      "source_url": "https://www.bookbub.com/books/his-other-side-by-rylie-dark",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/his-other-side-by-rylie-dark"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,38 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Cold Blooded",
-      "author": "Lisa Jackson",
-      "authors": "Lisa Jackson",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Thrillers",
-      "description": "In this chilling New York Times bestseller, a woman’s brutalized body is found in a run-down New Orleans apartment. The killer made sure to leave no witnesses, but he doesn’t know about Olivia Bechet — a woman with an unusual gift. And when he strikes again, Olivia is thrust into a dangerous investigation…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this chilling New York Times bestseller, a woman’s brutalized body is found in a run-down New Orleans apartment. The killer made sure to leave no witnesses, but he doesn’t know about Olivia Bechet — a woman with an unusual gift. And when he strikes again, Olivia is thrust into a dangerous investigation…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this chilling New York Times bestseller, a woman’s brutalized body is found in a run-down New Orleans apartment. The killer made sure to leave no witnesses, but he doesn’t know about Olivia Bechet — a woman with an unusual gift. And when he strikes again, Olivia is thrust into a dangerous investigation…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797521578/pro_pbid_146655.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797521578/pro_pbid_146655.jpg",
-      "source_url": "https://www.bookbub.com/books/cold-blooded-by-lisa-jackson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/cold-blooded-by-lisa-jackson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,68 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Maid’s Secret",
-      "author": "Nita Prose",
-      "authors": "Nita Prose",
-      "publisher": "$2.99 (was $12.99)",
-      "category": "BookBub: Thrillers",
-      "description": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795613419/pro_pbid_6135146.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795613419/pro_pbid_6135146.jpg",
-      "source_url": "https://www.bookbub.com/books/the-maid-s-secret-by-nita-prose",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-maid-s-secret-by-nita-prose"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Everything She Feared",
-      "author": "Rick Mofina",
-      "authors": "Rick Mofina",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Thrillers",
-      "description": "“A creepy, heart-pounding page-turner” (Heather Gudenkauf, author of The Overnight Guest ): Sara is horrified when the teenager babysitting her nine-year-old daughter plummets to her death from the edge of a cliff. A small part of her knows it may not have been an accident… Did little Katie have something to do with it?\n\nAvailable on: Amazon",
-      "summary": "“A creepy, heart-pounding page-turner” (Heather Gudenkauf, author of The Overnight Guest ): Sara is horrified when the teenager babysitting her nine-year-old daughter plummets to her death from the edge of a cliff. A small part of her knows it may not have been an accident… Did little Katie have something to do with it?\n\nAvailable on: Amazon",
-      "blurb": "“A creepy, heart-pounding page-turner” (Heather Gudenkauf, author of The Overnight Guest ): Sara is horrified when the teenager babysitting her nine-year-old daughter plummets to her death from the edge of a cliff. A small part of her knows it may not have been an accident… Did little Katie have something to do with it?\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519440/pro_pbid_5077131.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519440/pro_pbid_5077131.jpg",
-      "source_url": "https://www.bookbub.com/books/everything-she-feared-by-rick-mofina",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/everything-she-feared-by-rick-mofina"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,68 +365,68 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "X",
-      "author": "Sue Grafton",
-      "authors": "Sue Grafton",
-      "publisher": "$2.99 (was $7.99)",
+      "title": "The Maid’s Secret",
+      "author": "Nita Prose",
+      "authors": "Nita Prose",
+      "publisher": "$2.99 (was $12.99)",
       "category": "BookBub: Thrillers",
-      "description": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604866/pro_pbid_976847.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604866/pro_pbid_976847.jpg",
-      "source_url": "https://www.bookbub.com/books/x-by-sue-grafton-2019-04-02",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795613419/pro_pbid_6135146.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795613419/pro_pbid_6135146.jpg",
+      "source_url": "https://www.bookbub.com/books/the-maid-s-secret-by-nita-prose",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/x-by-sue-grafton-2019-04-02"
+          "url": "https://www.bookbub.com/books/the-maid-s-secret-by-nita-prose"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Favorite Sister",
-      "author": "Jessica Knoll",
-      "authors": "Jessica Knoll",
-      "publisher": "$2.99 (was $13.99)",
+      "title": "Everything She Feared",
+      "author": "Rick Mofina",
+      "authors": "Rick Mofina",
+      "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: Thrillers",
-      "description": "From the New York Times bestselling author of Helpless : Five women agree to participate in a series featuring their lives in New York City — but when the show ends in murder, all sorts of secrets are exposed…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the New York Times bestselling author of Helpless : Five women agree to participate in a series featuring their lives in New York City — but when the show ends in murder, all sorts of secrets are exposed…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the New York Times bestselling author of Helpless : Five women agree to participate in a series featuring their lives in New York City — but when the show ends in murder, all sorts of secrets are exposed…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“A creepy, heart-pounding page-turner” (Heather Gudenkauf, author of The Overnight Guest ): Sara is horrified when the teenager babysitting her nine-year-old daughter plummets to her death from the edge of a cliff. A small part of her knows it may not have been an accident… Did little Katie have something to do with it?\n\nAvailable on: Amazon",
+      "summary": "“A creepy, heart-pounding page-turner” (Heather Gudenkauf, author of The Overnight Guest ): Sara is horrified when the teenager babysitting her nine-year-old daughter plummets to her death from the edge of a cliff. A small part of her knows it may not have been an accident… Did little Katie have something to do with it?\n\nAvailable on: Amazon",
+      "blurb": "“A creepy, heart-pounding page-turner” (Heather Gudenkauf, author of The Overnight Guest ): Sara is horrified when the teenager babysitting her nine-year-old daughter plummets to her death from the edge of a cliff. A small part of her knows it may not have been an accident… Did little Katie have something to do with it?\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797458331/pro_pbid_4064432.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797458331/pro_pbid_4064432.jpg",
-      "source_url": "https://www.bookbub.com/books/the-favorite-sister-by-jessica-knoll",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519440/pro_pbid_5077131.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519440/pro_pbid_5077131.jpg",
+      "source_url": "https://www.bookbub.com/books/everything-she-feared-by-rick-mofina",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-favorite-sister-by-jessica-knoll"
+          "url": "https://www.bookbub.com/books/everything-she-feared-by-rick-mofina"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,68 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "X",
+      "author": "Sue Grafton",
+      "authors": "Sue Grafton",
+      "publisher": "$2.99 (was $7.99)",
+      "category": "BookBub: Thrillers",
+      "description": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604866/pro_pbid_976847.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795604866/pro_pbid_976847.jpg",
+      "source_url": "https://www.bookbub.com/books/x-by-sue-grafton-2019-04-02",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/x-by-sue-grafton-2019-04-02"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 17,
+      "rank_str": "17",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Favorite Sister",
+      "author": "Jessica Knoll",
+      "authors": "Jessica Knoll",
+      "publisher": "$2.99 (was $13.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From the New York Times bestselling author of Helpless : Five women agree to participate in a series featuring their lives in New York City — but when the show ends in murder, all sorts of secrets are exposed…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the New York Times bestselling author of Helpless : Five women agree to participate in a series featuring their lives in New York City — but when the show ends in murder, all sorts of secrets are exposed…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the New York Times bestselling author of Helpless : Five women agree to participate in a series featuring their lives in New York City — but when the show ends in murder, all sorts of secrets are exposed…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797458331/pro_pbid_4064432.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797458331/pro_pbid_4064432.jpg",
+      "source_url": "https://www.bookbub.com/books/the-favorite-sister-by-jessica-knoll",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-favorite-sister-by-jessica-knoll"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -826,9 +1006,9 @@
       "authors": "John Sandford",
       "publisher": "$1.99 (was $9.99)",
       "category": "BookBub: Thrillers",
-      "description": "A #1 New York Times bestseller and “believable, timely, edge-of-one’s-seat thriller” ( Library Journal ): When an infectious disease expert with a grudge against humanity vanishes, Lucas and Letty Davenport must race against time to stop a devastating biological weapon from being unleashed.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A #1 New York Times bestseller and “believable, timely, edge-of-one’s-seat thriller” ( Library Journal ): When an infectious disease expert with a grudge against humanity vanishes, Lucas and Letty Davenport must race against time to stop a devastating biological weapon from being unleashed.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A #1 New York Times bestseller and “believable, timely, edge-of-one’s-seat thriller” ( Library Journal ): When an infectious disease expert with a grudge against humanity vanishes, Lucas and Letty Davenport must race against time to stop a devastating biological weapon from being unleashed.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A #1 New York Times bestseller and “believable, timely, edge-of-one’s-seat thriller” ( Library Journal ): When an infectious disease expert with a grudge against humanity vanishes, Lucas and Letty Davenport must race against time to stop a devastating biological weapon from being unleashed.\n\nAvailable on: Amazon",
+      "summary": "A #1 New York Times bestseller and “believable, timely, edge-of-one’s-seat thriller” ( Library Journal ): When an infectious disease expert with a grudge against humanity vanishes, Lucas and Letty Davenport must race against time to stop a devastating biological weapon from being unleashed.\n\nAvailable on: Amazon",
+      "blurb": "A #1 New York Times bestseller and “believable, timely, edge-of-one’s-seat thriller” ( Library Journal ): When an infectious disease expert with a grudge against humanity vanishes, Lucas and Letty Davenport must race against time to stop a devastating biological weapon from being unleashed.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -845,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -856,9 +1036,9 @@
       "authors": "Tess Gerritsen",
       "publisher": "$2.99 (was $5.99)",
       "category": "BookBub: Thrillers",
-      "description": "A New York Times bestseller! While investigating suspicious happenings at a remote boarding school, detective Jane Rizzoli and medical examiner Maura Isles find a connection to a terrifying killer… “It’s scary just how good Tess Gerritsen is” (Harlan Coben).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller! While investigating suspicious happenings at a remote boarding school, detective Jane Rizzoli and medical examiner Maura Isles find a connection to a terrifying killer… “It’s scary just how good Tess Gerritsen is” (Harlan Coben).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller! While investigating suspicious happenings at a remote boarding school, detective Jane Rizzoli and medical examiner Maura Isles find a connection to a terrifying killer… “It’s scary just how good Tess Gerritsen is” (Harlan Coben).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A New York Times bestseller! While investigating suspicious happenings at a remote boarding school, detective Jane Rizzoli and medical examiner Maura Isles find a connection to a terrifying killer… “It’s scary just how good Tess Gerritsen is” (Harlan Coben).\n\nAvailable on: Amazon",
+      "summary": "A New York Times bestseller! While investigating suspicious happenings at a remote boarding school, detective Jane Rizzoli and medical examiner Maura Isles find a connection to a terrifying killer… “It’s scary just how good Tess Gerritsen is” (Harlan Coben).\n\nAvailable on: Amazon",
+      "blurb": "A New York Times bestseller! While investigating suspicious happenings at a remote boarding school, detective Jane Rizzoli and medical examiner Maura Isles find a connection to a terrifying killer… “It’s scary just how good Tess Gerritsen is” (Harlan Coben).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -875,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,38 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Hard Line",
-      "author": "Mark Greaney",
-      "authors": "Mark Greaney",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: Thrillers",
-      "description": "A 2026 release in a New York Times bestselling series! Around the world, US counterintelligence members are being taken out one by one. Can Court Gentry stop the killings as he and his loved ones find themselves in the crosshairs of a legendary killer’s mission? “Nobody crafts a blockbuster thriller like Mark Greaney” (Brad Thor).\n\nAvailable on: Amazon",
-      "summary": "A 2026 release in a New York Times bestselling series! Around the world, US counterintelligence members are being taken out one by one. Can Court Gentry stop the killings as he and his loved ones find themselves in the crosshairs of a legendary killer’s mission? “Nobody crafts a blockbuster thriller like Mark Greaney” (Brad Thor).\n\nAvailable on: Amazon",
-      "blurb": "A 2026 release in a New York Times bestselling series! Around the world, US counterintelligence members are being taken out one by one. Can Court Gentry stop the killings as he and his loved ones find themselves in the crosshairs of a legendary killer’s mission? “Nobody crafts a blockbuster thriller like Mark Greaney” (Brad Thor).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438750/pro_pbid_6606567.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438750/pro_pbid_6606567.jpg",
-      "source_url": "https://www.bookbub.com/books/the-hard-line-by-mark-greaney",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-hard-line-by-mark-greaney"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,38 +1145,38 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Silent Corner",
-      "author": "Dean Koontz",
-      "authors": "Dean Koontz",
-      "publisher": "$2.99 (was $5.99)",
+      "title": "The Hard Line",
+      "author": "Mark Greaney",
+      "authors": "Mark Greaney",
+      "publisher": "$2.99 (was $14.99)",
       "category": "BookBub: Thrillers",
-      "description": "A New York Times bestseller: After her husband’s suicide, Jane Hawk discovers his death belongs to a pattern — seemingly content, successful people taking their own lives — and sets out to uncover why. “Readers will clamor for more tales involving Hawk and her quest for justice. Koontz rocks it again” ( The Washington Post ).\n\nAvailable on: Amazon",
-      "summary": "A New York Times bestseller: After her husband’s suicide, Jane Hawk discovers his death belongs to a pattern — seemingly content, successful people taking their own lives — and sets out to uncover why. “Readers will clamor for more tales involving Hawk and her quest for justice. Koontz rocks it again” ( The Washington Post ).\n\nAvailable on: Amazon",
-      "blurb": "A New York Times bestseller: After her husband’s suicide, Jane Hawk discovers his death belongs to a pattern — seemingly content, successful people taking their own lives — and sets out to uncover why. “Readers will clamor for more tales involving Hawk and her quest for justice. Koontz rocks it again” ( The Washington Post ).\n\nAvailable on: Amazon",
+      "description": "A 2026 release in a New York Times bestselling series! Around the world, US counterintelligence members are being taken out one by one. Can Court Gentry stop the killings as he and his loved ones find themselves in the crosshairs of a legendary killer’s mission? “Nobody crafts a blockbuster thriller like Mark Greaney” (Brad Thor).\n\nAvailable on: Amazon",
+      "summary": "A 2026 release in a New York Times bestselling series! Around the world, US counterintelligence members are being taken out one by one. Can Court Gentry stop the killings as he and his loved ones find themselves in the crosshairs of a legendary killer’s mission? “Nobody crafts a blockbuster thriller like Mark Greaney” (Brad Thor).\n\nAvailable on: Amazon",
+      "blurb": "A 2026 release in a New York Times bestselling series! Around the world, US counterintelligence members are being taken out one by one. Can Court Gentry stop the killings as he and his loved ones find themselves in the crosshairs of a legendary killer’s mission? “Nobody crafts a blockbuster thriller like Mark Greaney” (Brad Thor).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438701/pro_pbid_3603087.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438701/pro_pbid_3603087.jpg",
-      "source_url": "https://www.bookbub.com/books/the-silent-corner-by-dean-koontz",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438750/pro_pbid_6606567.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438750/pro_pbid_6606567.jpg",
+      "source_url": "https://www.bookbub.com/books/the-hard-line-by-mark-greaney",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-silent-corner-by-dean-koontz"
+          "url": "https://www.bookbub.com/books/the-hard-line-by-mark-greaney"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1110,156 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-town-by-chuck-hogan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 38,
-      "rank_str": "38",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "We Are All Guilty Here",
-      "author": "Karin Slaughter",
-      "authors": "Karin Slaughter",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: Thrillers",
-      "description": "This #1 New York Times bestseller that “twists and turns until the end” (NPR) kicks off a series! When two teenage girls disappear from a community event in small-town Georgia, a local officer and a visiting criminal psychologist realize no one really knew them. “[A] winner… Starts big and never lets up” ( Library Journal ).\n\nAvailable on: Amazon",
-      "summary": "This #1 New York Times bestseller that “twists and turns until the end” (NPR) kicks off a series! When two teenage girls disappear from a community event in small-town Georgia, a local officer and a visiting criminal psychologist realize no one really knew them. “[A] winner… Starts big and never lets up” ( Library Journal ).\n\nAvailable on: Amazon",
-      "blurb": "This #1 New York Times bestseller that “twists and turns until the end” (NPR) kicks off a series! When two teenage girls disappear from a community event in small-town Georgia, a local officer and a visiting criminal psychologist realize no one really knew them. “[A] winner… Starts big and never lets up” ( Library Journal ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797357976/pro_pbid_6385256.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797357976/pro_pbid_6385256.jpg",
-      "source_url": "https://www.bookbub.com/books/we-are-all-guilty-here-by-karin-slaughter",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/we-are-all-guilty-here-by-karin-slaughter"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 39,
-      "rank_str": "39",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Big Empty",
-      "author": "Robert Crais",
-      "authors": "Robert Crais",
-      "publisher": "$2.99 (was $12.99)",
-      "category": "BookBub: Thrillers",
-      "description": "When a young girl’s father vanishes, authorities dismiss it as abandonment despite the daughter’s protests. Ten years later, detectives Elvis Cole and Joe Pike realize the truth isn’t so simple… “If there’s a better dynamic duo than Elvis Cole and Joe Pike in all of crime fiction, I’m not aware of it” (David Baldacci).\n\nAvailable on: Amazon",
-      "summary": "When a young girl’s father vanishes, authorities dismiss it as abandonment despite the daughter’s protests. Ten years later, detectives Elvis Cole and Joe Pike realize the truth isn’t so simple… “If there’s a better dynamic duo than Elvis Cole and Joe Pike in all of crime fiction, I’m not aware of it” (David Baldacci).\n\nAvailable on: Amazon",
-      "blurb": "When a young girl’s father vanishes, authorities dismiss it as abandonment despite the daughter’s protests. Ten years later, detectives Elvis Cole and Joe Pike realize the truth isn’t so simple… “If there’s a better dynamic duo than Elvis Cole and Joe Pike in all of crime fiction, I’m not aware of it” (David Baldacci).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605203/pro_pbid_5871705.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605203/pro_pbid_5871705.jpg",
-      "source_url": "https://www.bookbub.com/books/the-big-empty-by-robert-crais",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-big-empty-by-robert-crais"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Little Sushi Chef",
-      "author": "Ty Hutchinson",
-      "authors": "Ty Hutchinson",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Thrillers",
-      "description": "Becoming an apprentice at Kyoto’s most prestigious sushi restaurant is a dream come true for Akiko Ono. But secrets, isolation, and a string of increasingly dangerous accidents turn her six-week training into a shocking fight for survival.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Becoming an apprentice at Kyoto’s most prestigious sushi restaurant is a dream come true for Akiko Ono. But secrets, isolation, and a string of increasingly dangerous accidents turn her six-week training into a shocking fight for survival.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Becoming an apprentice at Kyoto’s most prestigious sushi restaurant is a dream come true for Akiko Ono. But secrets, isolation, and a string of increasingly dangerous accidents turn her six-week training into a shocking fight for survival.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438281/pro_pbid_6477620.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797438281/pro_pbid_6477620.jpg",
-      "source_url": "https://www.bookbub.com/books/the-little-sushi-chef-by-ty-hutchinson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-little-sushi-chef-by-ty-hutchinson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Red Christmas",
-      "author": "Reginald Hill",
-      "authors": "Reginald Hill",
-      "publisher": "$0.99 (was $17.99)",
-      "category": "BookBub: Thrillers",
-      "description": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794520117/pro_pbid_4344679.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794520117/pro_pbid_4344679.jpg",
-      "source_url": "https://www.bookbub.com/books/red-christmas-by-reginald-hill",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/red-christmas-by-reginald-hill"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Zero Sum Game",
-      "author": "S. L. Huang",
-      "authors": "S. L. Huang",
-      "publisher": "$1.99 (was $15.99)",
-      "category": "BookBub: Thrillers",
-      "description": "Cas Russell’s superhuman mind has made her the world’s deadliest assassin, and she’s not alone in her powers: A vicious telepath is intent on becoming the world’s puppet master. Cas is the only one who can stop him — but has she unknowingly become his first victim?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Cas Russell’s superhuman mind has made her the world’s deadliest assassin, and she’s not alone in her powers: A vicious telepath is intent on becoming the world’s puppet master. Cas is the only one who can stop him — but has she unknowingly become his first victim?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Cas Russell’s superhuman mind has made her the world’s deadliest assassin, and she’s not alone in her powers: A vicious telepath is intent on becoming the world’s puppet master. Cas is the only one who can stop him — but has she unknowingly become his first victim?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434426/pro_pbid_1058560.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797434426/pro_pbid_1058560.jpg",
-      "source_url": "https://www.bookbub.com/books/zero-sum-game-by-s-l-huang",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/zero-sum-game-by-s-l-huang"
         }
       ],
       "sales": ""

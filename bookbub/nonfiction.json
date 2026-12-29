@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "nonfiction",
   "category": "BookBub: General Nonfiction",
-  "updated_at": "2026-12-28T19:35:49.764031+00:00",
+  "updated_at": "2026-12-29T16:53:14.304519+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "We Can Do Hard Things",
+      "author": "Glennon Doyle, Abby Wambach, Amanda Doyle",
+      "authors": "Glennon Doyle, Abby Wambach, Amanda Doyle",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "With over 2,200 five-star ratings on Goodreads, this 2025 New York Times bestseller is a compassionate guidebook to life’s biggest questions. Featuring enriching wisdom from cultural luminaries like Jane Fonda, Roxane Gay, Ina Garten, and many more! “A cheat sheet to living” ( Oprah Daily ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "With over 2,200 five-star ratings on Goodreads, this 2025 New York Times bestseller is a compassionate guidebook to life’s biggest questions. Featuring enriching wisdom from cultural luminaries like Jane Fonda, Roxane Gay, Ina Garten, and many more! “A cheat sheet to living” ( Oprah Daily ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "With over 2,200 five-star ratings on Goodreads, this 2025 New York Times bestseller is a compassionate guidebook to life’s biggest questions. Featuring enriching wisdom from cultural luminaries like Jane Fonda, Roxane Gay, Ina Garten, and many more! “A cheat sheet to living” ( Oprah Daily ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797861578/pro_pbid_6268932.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797861578/pro_pbid_6268932.jpg",
+      "source_url": "https://www.bookbub.com/books/we-can-do-hard-things-by-glennon-doyle-and-amanda-doyle",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/we-can-do-hard-things-by-glennon-doyle-and-amanda-doyle"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Empire of AI",
+      "author": "Karen Hao",
+      "authors": "Karen Hao",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "An investigative journalist pulls back the curtain on Sam Altman’s OpenAI in this “excellent and deeply reported” account ( The New York Times ), a National Book Critics Circle Award winner and New York Times bestseller. “Easily one of the most gripping nonfiction books I’ve ever read” ( Scientific American ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An investigative journalist pulls back the curtain on Sam Altman’s OpenAI in this “excellent and deeply reported” account ( The New York Times ), a National Book Critics Circle Award winner and New York Times bestseller. “Easily one of the most gripping nonfiction books I’ve ever read” ( Scientific American ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An investigative journalist pulls back the curtain on Sam Altman’s OpenAI in this “excellent and deeply reported” account ( The New York Times ), a National Book Critics Circle Award winner and New York Times bestseller. “Easily one of the most gripping nonfiction books I’ve ever read” ( Scientific American ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795555554/pro_pbid_6415016.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795555554/pro_pbid_6415016.jpg",
+      "source_url": "https://www.bookbub.com/books/empire-of-ai-by-karen-hao-2024-12-18",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/empire-of-ai-by-karen-hao-2024-12-18"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Autobiography of Mark Twain",
+      "author": "Mark Twain",
+      "authors": "Mark Twain",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "One of the Modern Library’s 100 Best Nonfiction Books of the 20th Century: In this “full and rewarding” autobiography ( Kirkus Reviews ), a legendary American author reflects on his eventful life — and the changing country around him. “The book as a whole is magnificently alive” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "One of the Modern Library’s 100 Best Nonfiction Books of the 20th Century: In this “full and rewarding” autobiography ( Kirkus Reviews ), a legendary American author reflects on his eventful life — and the changing country around him. “The book as a whole is magnificently alive” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "One of the Modern Library’s 100 Best Nonfiction Books of the 20th Century: In this “full and rewarding” autobiography ( Kirkus Reviews ), a legendary American author reflects on his eventful life — and the changing country around him. “The book as a whole is magnificently alive” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797525817/pro_pbid_482440.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797525817/pro_pbid_482440.jpg",
+      "source_url": "https://www.bookbub.com/books/the-autobiography-of-mark-twain-by-mark-twain",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-autobiography-of-mark-twain-by-mark-twain"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,38 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Fluent in 3 Months",
-      "author": "Benny Lewis",
-      "authors": "Benny Lewis",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "Learn how to master a new language — no matter who, where, or how old you are! This “definitive self-help guide” ( The Guardian ) from a renowned polyglot busts common myths and offers actionable strategies to help you achieve fluency fast. “Language learning has never been easier or more fun” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "summary": "Learn how to master a new language — no matter who, where, or how old you are! This “definitive self-help guide” ( The Guardian ) from a renowned polyglot busts common myths and offers actionable strategies to help you achieve fluency fast. “Language learning has never been easier or more fun” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "blurb": "Learn how to master a new language — no matter who, where, or how old you are! This “definitive self-help guide” ( The Guardian ) from a renowned polyglot busts common myths and offers actionable strategies to help you achieve fluency fast. “Language learning has never been easier or more fun” ( Chicago Tribune ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797444830/pro_pbid_507747.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797444830/pro_pbid_507747.jpg",
-      "source_url": "https://www.bookbub.com/books/fluent-in-3-months-by-benny-lewis",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fluent-in-3-months-by-benny-lewis"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -330,66 +390,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 12,
-      "rank_str": "12",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Quiet Damage",
-      "author": "Jesselyn Cook",
-      "authors": "Jesselyn Cook",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "How do QAnon and other conspiracy theories take hold? This read follows five American families that have been transformed by conspiracy theories, exploring their psychology and how those impacted can cope. “Excellent… This is the intimate side of the cold civil war America has been stuck in for nearly a decade” ( The New York Times ).\n\nAvailable on: Amazon",
-      "summary": "How do QAnon and other conspiracy theories take hold? This read follows five American families that have been transformed by conspiracy theories, exploring their psychology and how those impacted can cope. “Excellent… This is the intimate side of the cold civil war America has been stuck in for nearly a decade” ( The New York Times ).\n\nAvailable on: Amazon",
-      "blurb": "How do QAnon and other conspiracy theories take hold? This read follows five American families that have been transformed by conspiracy theories, exploring their psychology and how those impacted can cope. “Excellent… This is the intimate side of the cold civil war America has been stuck in for nearly a decade” ( The New York Times ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612771/pro_pbid_5779418.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612771/pro_pbid_5779418.jpg",
-      "source_url": "https://www.bookbub.com/books/the-quiet-damage-by-jesselyn-cook",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-quiet-damage-by-jesselyn-cook"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Book of Humans",
-      "author": "Adam Rutherford",
-      "authors": "Adam Rutherford",
-      "publisher": "$1.99 (was $17.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "In this “engaging” and “accessible” account ( Library Journal ), a science writer provides a comprehensive exploration of the relationship between humans and other animals. “A refreshing and perspective-altering view of the complex history of life on Earth” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this “engaging” and “accessible” account ( Library Journal ), a science writer provides a comprehensive exploration of the relationship between humans and other animals. “A refreshing and perspective-altering view of the complex history of life on Earth” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this “engaging” and “accessible” account ( Library Journal ), a science writer provides a comprehensive exploration of the relationship between humans and other animals. “A refreshing and perspective-altering view of the complex history of life on Earth” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796162145/pro_pbid_4225213.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796162145/pro_pbid_4225213.jpg",
-      "source_url": "https://www.bookbub.com/books/the-book-of-humans-by-adam-rutherford",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-book-of-humans-by-adam-rutherford"
         }
       ],
       "sales": ""
@@ -431,6 +431,36 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "The Book of Humans",
+      "author": "Adam Rutherford",
+      "authors": "Adam Rutherford",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "In this “engaging” and “accessible” account ( Library Journal ), a science writer provides a comprehensive exploration of the relationship between humans and other animals. “A refreshing and perspective-altering view of the complex history of life on Earth” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this “engaging” and “accessible” account ( Library Journal ), a science writer provides a comprehensive exploration of the relationship between humans and other animals. “A refreshing and perspective-altering view of the complex history of life on Earth” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this “engaging” and “accessible” account ( Library Journal ), a science writer provides a comprehensive exploration of the relationship between humans and other animals. “A refreshing and perspective-altering view of the complex history of life on Earth” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796162145/pro_pbid_4225213.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796162145/pro_pbid_4225213.jpg",
+      "source_url": "https://www.bookbub.com/books/the-book-of-humans-by-adam-rutherford",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-book-of-humans-by-adam-rutherford"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "No Better Friend",
       "author": "Robert Weintraub",
       "authors": "Robert Weintraub",
@@ -455,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -616,9 +646,9 @@
       "authors": "Eugene Ehrlich",
       "publisher": "$1.99 (was $25.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "Do you love wonderful, unusual, or esoteric adjectives? Discover more than 850 of the best — with definitions and examples — in this guide to an often misunderstood part of speech that will help enliven your sentences!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Do you love wonderful, unusual, or esoteric adjectives? Discover more than 850 of the best — with definitions and examples — in this guide to an often misunderstood part of speech that will help enliven your sentences!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Do you love wonderful, unusual, or esoteric adjectives? Discover more than 850 of the best — with definitions and examples — in this guide to an often misunderstood part of speech that will help enliven your sentences!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Do you love wonderful, unusual, or esoteric adjectives? Discover more than 850 of the best — with definitions and examples — in this guide to an often misunderstood part of speech that will help enliven your sentences!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "Do you love wonderful, unusual, or esoteric adjectives? Discover more than 850 of the best — with definitions and examples — in this guide to an often misunderstood part of speech that will help enliven your sentences!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "Do you love wonderful, unusual, or esoteric adjectives? Discover more than 850 of the best — with definitions and examples — in this guide to an often misunderstood part of speech that will help enliven your sentences!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -635,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -646,9 +676,9 @@
       "authors": "Hannah Arendt",
       "publisher": "$1.99 (was $19.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "An influential philosopher and political theorist reflects on important figures of the early 20th century in this thought-provoking book. “Each [essay is] a model of clarity, weight, gravity… Each superbly centered on the moods, manners, works… of 10 exemplary men and women” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "An influential philosopher and political theorist reflects on important figures of the early 20th century in this thought-provoking book. “Each [essay is] a model of clarity, weight, gravity… Each superbly centered on the moods, manners, works… of 10 exemplary men and women” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "An influential philosopher and political theorist reflects on important figures of the early 20th century in this thought-provoking book. “Each [essay is] a model of clarity, weight, gravity… Each superbly centered on the moods, manners, works… of 10 exemplary men and women” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "An influential philosopher and political theorist reflects on important figures of the early 20th century in this thought-provoking book. “Each [essay is] a model of clarity, weight, gravity… Each superbly centered on the moods, manners, works… of 10 exemplary men and women” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "An influential philosopher and political theorist reflects on important figures of the early 20th century in this thought-provoking book. “Each [essay is] a model of clarity, weight, gravity… Each superbly centered on the moods, manners, works… of 10 exemplary men and women” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "An influential philosopher and political theorist reflects on important figures of the early 20th century in this thought-provoking book. “Each [essay is] a model of clarity, weight, gravity… Each superbly centered on the moods, manners, works… of 10 exemplary men and women” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -665,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -960,36 +990,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/love-math-by-edward-frenkel"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 33,
-      "rank_str": "33",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Words That Matter",
-      "author": "O, The Oprah Magazine",
-      "authors": "O, The Oprah Magazine",
-      "publisher": "$1.99 (was $17.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "The editors of O, The Oprah Magazine have gathered penetrating wisdom from historical figures, spiritual leaders, Nobel Prize winners, and other notable names in this inspiring book of life lessons. Featuring contributions from Maya Angelou, Eckhart Tolle, Elie Wiesel, and more!\n\nAvailable on: Amazon",
-      "summary": "The editors of O, The Oprah Magazine have gathered penetrating wisdom from historical figures, spiritual leaders, Nobel Prize winners, and other notable names in this inspiring book of life lessons. Featuring contributions from Maya Angelou, Eckhart Tolle, Elie Wiesel, and more!\n\nAvailable on: Amazon",
-      "blurb": "The editors of O, The Oprah Magazine have gathered penetrating wisdom from historical figures, spiritual leaders, Nobel Prize winners, and other notable names in this inspiring book of life lessons. Featuring contributions from Maya Angelou, Eckhart Tolle, Elie Wiesel, and more!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796144958/pro_pbid_34615.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796144958/pro_pbid_34615.jpg",
-      "source_url": "https://www.bookbub.com/books/words-that-matter-by-o-the-oprah-magazine",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/words-that-matter-by-o-the-oprah-magazine"
         }
       ],
       "sales": ""
