@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "nonfiction",
   "category": "BookBub: General Nonfiction",
-  "updated_at": "2026-12-29T16:53:14.304519+00:00",
+  "updated_at": "2026-12-31T16:53:40.829683+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "We Can Do Hard Things",
-      "author": "Glennon Doyle, Abby Wambach, Amanda Doyle",
-      "authors": "Glennon Doyle, Abby Wambach, Amanda Doyle",
-      "publisher": "$2.99 (was $14.99)",
+      "title": "The Devil at His Elbow",
+      "author": "Valerie Bauerlein",
+      "authors": "Valerie Bauerlein",
+      "publisher": "$2.99 (was $11.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "With over 2,200 five-star ratings on Goodreads, this 2025 New York Times bestseller is a compassionate guidebook to life’s biggest questions. Featuring enriching wisdom from cultural luminaries like Jane Fonda, Roxane Gay, Ina Garten, and many more! “A cheat sheet to living” ( Oprah Daily ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "With over 2,200 five-star ratings on Goodreads, this 2025 New York Times bestseller is a compassionate guidebook to life’s biggest questions. Featuring enriching wisdom from cultural luminaries like Jane Fonda, Roxane Gay, Ina Garten, and many more! “A cheat sheet to living” ( Oprah Daily ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "With over 2,200 five-star ratings on Goodreads, this 2025 New York Times bestseller is a compassionate guidebook to life’s biggest questions. Featuring enriching wisdom from cultural luminaries like Jane Fonda, Roxane Gay, Ina Garten, and many more! “A cheat sheet to living” ( Oprah Daily ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "The world watched as high-powered attorney Alex Murdaugh was convicted of murdering his wife and son — and almost walked free. This instant New York Times bestseller offers a “blistering, unforgettable” inside look (Robert Kolker, author of Hidden Valley Road ) at South Carolina’s trial of the century.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "The world watched as high-powered attorney Alex Murdaugh was convicted of murdering his wife and son — and almost walked free. This instant New York Times bestseller offers a “blistering, unforgettable” inside look (Robert Kolker, author of Hidden Valley Road ) at South Carolina’s trial of the century.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "The world watched as high-powered attorney Alex Murdaugh was convicted of murdering his wife and son — and almost walked free. This instant New York Times bestseller offers a “blistering, unforgettable” inside look (Robert Kolker, author of Hidden Valley Road ) at South Carolina’s trial of the century.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797861578/pro_pbid_6268932.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797861578/pro_pbid_6268932.jpg",
-      "source_url": "https://www.bookbub.com/books/we-can-do-hard-things-by-glennon-doyle-and-amanda-doyle",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1744279296/pro_pbid_5998889.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1744279296/pro_pbid_5998889.jpg",
+      "source_url": "https://www.bookbub.com/books/the-devil-at-his-elbow-by-valerie-bauerlein",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/we-can-do-hard-things-by-glennon-doyle-and-amanda-doyle"
+          "url": "https://www.bookbub.com/books/the-devil-at-his-elbow-by-valerie-bauerlein"
         }
       ],
       "sales": ""
@@ -37,6 +37,216 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Hidden Machinery",
+      "author": "Margot Livesey",
+      "authors": "Margot Livesey",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "A New York Times bestselling author reveals the brilliance behind great works of literature, from Jane Austen to Virginia Woolf. “Would-be writers will find this both useful and inspiring, while general readers can simply enjoy Livesey’s keen insights and engaging prose” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestselling author reveals the brilliance behind great works of literature, from Jane Austen to Virginia Woolf. “Would-be writers will find this both useful and inspiring, while general readers can simply enjoy Livesey’s keen insights and engaging prose” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestselling author reveals the brilliance behind great works of literature, from Jane Austen to Virginia Woolf. “Would-be writers will find this both useful and inspiring, while general readers can simply enjoy Livesey’s keen insights and engaging prose” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794523815/pro_pbid_3635559.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794523815/pro_pbid_3635559.jpg",
+      "source_url": "https://www.bookbub.com/books/the-hidden-machinery-by-margot-livesey",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-hidden-machinery-by-margot-livesey"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "They Stole a City",
+      "author": "Lauren Collins",
+      "authors": "Lauren Collins",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Named a Best Book of 2026 by The New Yorker , The Economist , and more: This “extraordinary” New York Times bestseller (Patrick Radden Keefe) interweaves the stories of four Southern families across 125 years, tracing the long-lasting impacts of an 1898 white supremacist massacre. “An urgent, unsettling history that we need now” (Tiya Miles).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Named a Best Book of 2026 by The New Yorker , The Economist , and more: This “extraordinary” New York Times bestseller (Patrick Radden Keefe) interweaves the stories of four Southern families across 125 years, tracing the long-lasting impacts of an 1898 white supremacist massacre. “An urgent, unsettling history that we need now” (Tiya Miles).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Named a Best Book of 2026 by The New Yorker , The Economist , and more: This “extraordinary” New York Times bestseller (Patrick Radden Keefe) interweaves the stories of four Southern families across 125 years, tracing the long-lasting impacts of an 1898 white supremacist massacre. “An urgent, unsettling history that we need now” (Tiya Miles).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797350884/pro_pbid_6845099.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797350884/pro_pbid_6845099.jpg",
+      "source_url": "https://www.bookbub.com/books/they-stole-a-city-by-lauren-collins",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/they-stole-a-city-by-lauren-collins"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Q",
+      "author": "Lani Watson",
+      "authors": "Lani Watson",
+      "publisher": "$6.99 (was $16.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Recommended by Daniel H. Pink (” Q is one of those rare books that hands you back a capability you didn’t realize you’d lost”), The Wall Street Journal , and The Guardian ! Our world wants answers — but does the true power lie in questions? This groundbreaking handbook named a Best Book of 2026 by Publishers Weekly offers practical tips for implementing a transformative shift.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Recommended by Daniel H. Pink (” Q is one of those rare books that hands you back a capability you didn’t realize you’d lost”), The Wall Street Journal , and The Guardian ! Our world wants answers — but does the true power lie in questions? This groundbreaking handbook named a Best Book of 2026 by Publishers Weekly offers practical tips for implementing a transformative shift.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Recommended by Daniel H. Pink (” Q is one of those rare books that hands you back a capability you didn’t realize you’d lost”), The Wall Street Journal , and The Guardian ! Our world wants answers — but does the true power lie in questions? This groundbreaking handbook named a Best Book of 2026 by Publishers Weekly offers practical tips for implementing a transformative shift.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797260439/pro_pbid_6872322.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797260439/pro_pbid_6872322.jpg",
+      "source_url": "https://www.bookbub.com/books/q-by-lani-watson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/q-by-lani-watson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Remember",
+      "author": "Lisa Genova",
+      "authors": "Lisa Genova",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "In this New York Times bestseller, a world-renowned neuroscientist explores how memory works — and outlines ways to protect it. “An engaging and edifying read” ( New York Times bestselling author Steven Pinker) with over 6,600 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this New York Times bestseller, a world-renowned neuroscientist explores how memory works — and outlines ways to protect it. “An engaging and edifying read” ( New York Times bestselling author Steven Pinker) with over 6,600 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this New York Times bestseller, a world-renowned neuroscientist explores how memory works — and outlines ways to protect it. “An engaging and edifying read” ( New York Times bestselling author Steven Pinker) with over 6,600 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797864205/pro_pbid_4665688.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797864205/pro_pbid_4665688.jpg",
+      "source_url": "https://www.bookbub.com/books/remember-by-lisa-genova",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/remember-by-lisa-genova"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Dinosaurs in the Attic",
+      "author": "Douglas Preston",
+      "authors": "Douglas Preston",
+      "publisher": "$1.99 (was $23.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Discover the stories behind the American Museum of Natural History’s extensive collection in this “raucous and heroic history of one of America’s best-loved museums” ( Chicago Tribune ) — a captivating read from a #1 New York Times bestselling author! “A rare treat… Utterly wonderful to museum buffs” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Discover the stories behind the American Museum of Natural History’s extensive collection in this “raucous and heroic history of one of America’s best-loved museums” ( Chicago Tribune ) — a captivating read from a #1 New York Times bestselling author! “A rare treat… Utterly wonderful to museum buffs” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Discover the stories behind the American Museum of Natural History’s extensive collection in this “raucous and heroic history of one of America’s best-loved museums” ( Chicago Tribune ) — a captivating read from a #1 New York Times bestselling author! “A rare treat… Utterly wonderful to museum buffs” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796164072/pro_pbid_183535.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796164072/pro_pbid_183535.jpg",
+      "source_url": "https://www.bookbub.com/books/dinosaurs-in-the-attic-by-douglas-preston",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/dinosaurs-in-the-attic-by-douglas-preston"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Peculiar Questions and Practical Answers",
+      "author": "New York Public Library",
+      "authors": "New York Public Library",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "How much did Napoleon’s brain weigh? How many seeds are in a watermelon? The New York Public Library’s staff shares their answers to some of the most unusual questions they’ve been asked in this gem of a read that “inspir[es] awe, laughter and provid[es] a snapshot of people’s interests” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "How much did Napoleon’s brain weigh? How many seeds are in a watermelon? The New York Public Library’s staff shares their answers to some of the most unusual questions they’ve been asked in this gem of a read that “inspir[es] awe, laughter and provid[es] a snapshot of people’s interests” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "How much did Napoleon’s brain weigh? How many seeds are in a watermelon? The New York Public Library’s staff shares their answers to some of the most unusual questions they’ve been asked in this gem of a read that “inspir[es] awe, laughter and provid[es] a snapshot of people’s interests” ( New York Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797618328/pro_pbid_4333373.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797618328/pro_pbid_4333373.jpg",
+      "source_url": "https://www.bookbub.com/books/peculiar-questions-and-practical-answers-by-new-york-public-library",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/peculiar-questions-and-practical-answers-by-new-york-public-library"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Leaky Aqueducts, Battle Pigeons, and Mystery Cults",
+      "author": "Garrett Ryan",
+      "authors": "Garrett Ryan",
+      "publisher": "$1.99 (was $15.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "What did gladiators do in retirement? Why was the meaning of hieroglyphs forgotten? How much would it cost to build the Colosseum today? Discover the sometimes surprising, always fascinating answers to these questions and more in this fun, irreverent guide to the ancient Greek and Roman world. A 2026 release!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "What did gladiators do in retirement? Why was the meaning of hieroglyphs forgotten? How much would it cost to build the Colosseum today? Discover the sometimes surprising, always fascinating answers to these questions and more in this fun, irreverent guide to the ancient Greek and Roman world. A 2026 release!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "What did gladiators do in retirement? Why was the meaning of hieroglyphs forgotten? How much would it cost to build the Colosseum today? Discover the sometimes surprising, always fascinating answers to these questions and more in this fun, irreverent guide to the ancient Greek and Roman world. A 2026 release!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797348573/pro_pbid_6852682.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797348573/pro_pbid_6852682.jpg",
+      "source_url": "https://www.bookbub.com/books/leaky-aqueducts-battle-pigeons-and-mystery-cults-by-garrett-ryan",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/leaky-aqueducts-battle-pigeons-and-mystery-cults-by-garrett-ryan"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +275,38 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 10,
+      "rank_str": "10",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "We Can Do Hard Things",
+      "author": "Glennon Doyle, Abby Wambach, Amanda Doyle",
+      "authors": "Glennon Doyle, Abby Wambach, Amanda Doyle",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "With over 2,200 five-star ratings on Goodreads, this 2025 New York Times bestseller is a compassionate guidebook to life’s biggest questions. Featuring enriching wisdom from cultural luminaries like Jane Fonda, Roxane Gay, Ina Garten, and many more! “A cheat sheet to living” ( Oprah Daily ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "With over 2,200 five-star ratings on Goodreads, this 2025 New York Times bestseller is a compassionate guidebook to life’s biggest questions. Featuring enriching wisdom from cultural luminaries like Jane Fonda, Roxane Gay, Ina Garten, and many more! “A cheat sheet to living” ( Oprah Daily ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "With over 2,200 five-star ratings on Goodreads, this 2025 New York Times bestseller is a compassionate guidebook to life’s biggest questions. Featuring enriching wisdom from cultural luminaries like Jane Fonda, Roxane Gay, Ina Garten, and many more! “A cheat sheet to living” ( Oprah Daily ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797861578/pro_pbid_6268932.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797861578/pro_pbid_6268932.jpg",
+      "source_url": "https://www.bookbub.com/books/we-can-do-hard-things-by-glennon-doyle-and-amanda-doyle",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/we-can-do-hard-things-by-glennon-doyle-and-amanda-doyle"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Book of Charlie",
-      "author": "David Von Drehle",
-      "authors": "David Von Drehle",
-      "publisher": "$2.99 (was $13.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "Discover the “splendid American life” ( The Wall Street Journal ) of 109-year-old Charlie White, whose remarkable story is chronicled by his next-door neighbor in this New York Times bestseller. “In every era, an author writes a genuinely original, formula-shattering book. David Von Drehle has done this in The Book of Charlie ” (Bob Woodward).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Discover the “splendid American life” ( The Wall Street Journal ) of 109-year-old Charlie White, whose remarkable story is chronicled by his next-door neighbor in this New York Times bestseller. “In every era, an author writes a genuinely original, formula-shattering book. David Von Drehle has done this in The Book of Charlie ” (Bob Woodward).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Discover the “splendid American life” ( The Wall Street Journal ) of 109-year-old Charlie White, whose remarkable story is chronicled by his next-door neighbor in this New York Times bestseller. “In every era, an author writes a genuinely original, formula-shattering book. David Von Drehle has done this in The Book of Charlie ” (Bob Woodward).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797458617/pro_pbid_5192858.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797458617/pro_pbid_5192858.jpg",
-      "source_url": "https://www.bookbub.com/books/the-book-of-charlie-by-david-von-drehle",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-book-of-charlie-by-david-von-drehle"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +365,38 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 13,
+      "rank_str": "13",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Book of Charlie",
+      "author": "David Von Drehle",
+      "authors": "David Von Drehle",
+      "publisher": "$2.99 (was $13.99)",
+      "category": "BookBub: General Nonfiction",
+      "description": "Discover the “splendid American life” ( The Wall Street Journal ) of 109-year-old Charlie White, whose remarkable story is chronicled by his next-door neighbor in this New York Times bestseller. “In every era, an author writes a genuinely original, formula-shattering book. David Von Drehle has done this in The Book of Charlie ” (Bob Woodward).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "Discover the “splendid American life” ( The Wall Street Journal ) of 109-year-old Charlie White, whose remarkable story is chronicled by his next-door neighbor in this New York Times bestseller. “In every era, an author writes a genuinely original, formula-shattering book. David Von Drehle has done this in The Book of Charlie ” (Bob Woodward).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "Discover the “splendid American life” ( The Wall Street Journal ) of 109-year-old Charlie White, whose remarkable story is chronicled by his next-door neighbor in this New York Times bestseller. “In every era, an author writes a genuinely original, formula-shattering book. David Von Drehle has done this in The Book of Charlie ” (Bob Woodward).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797458617/pro_pbid_5192858.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797458617/pro_pbid_5192858.jpg",
+      "source_url": "https://www.bookbub.com/books/the-book-of-charlie-by-david-von-drehle",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-book-of-charlie-by-david-von-drehle"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,38 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Human Code",
-      "author": "Amr Fowzy",
-      "authors": "Amr Fowzy",
-      "publisher": "Free! (was $6.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "Your online behavior affects what companies know about you — and how they evolve. This thought-provoking recent release explores the rapidly evolving connections between personal data, artificial intelligence, and targeted advertising.\n\nAvailable on: Amazon",
-      "summary": "Your online behavior affects what companies know about you — and how they evolve. This thought-provoking recent release explores the rapidly evolving connections between personal data, artificial intelligence, and targeted advertising.\n\nAvailable on: Amazon",
-      "blurb": "Your online behavior affects what companies know about you — and how they evolve. This thought-provoking recent release explores the rapidly evolving connections between personal data, artificial intelligence, and targeted advertising.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798201780/pro_pbid_7376180.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798201780/pro_pbid_7376180.jpg",
-      "source_url": "https://www.bookbub.com/books/human-code-by-amr-fowzy",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/human-code-by-amr-fowzy"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -226,9 +436,9 @@
       "authors": "Safiya Sinclair",
       "publisher": "$1.99 (was $13.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "A National Book Critics Circle Award winner named a Best Book of 2023 by NPR, Time , and many more: Forbidden from wearing pants, having friends, or developing opinions of her own, Safiya Sinclair was ruled by her domineering father’s rigid religious views — but she was determined to escape. “Impossible to put down” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A National Book Critics Circle Award winner named a Best Book of 2023 by NPR, Time , and many more: Forbidden from wearing pants, having friends, or developing opinions of her own, Safiya Sinclair was ruled by her domineering father’s rigid religious views — but she was determined to escape. “Impossible to put down” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A National Book Critics Circle Award winner named a Best Book of 2023 by NPR, Time , and many more: Forbidden from wearing pants, having friends, or developing opinions of her own, Safiya Sinclair was ruled by her domineering father’s rigid religious views — but she was determined to escape. “Impossible to put down” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A National Book Critics Circle Award winner named a Best Book of 2023 by NPR, Time , and many more: Forbidden from wearing pants, having friends, or developing opinions of her own, Safiya Sinclair was ruled by her domineering father’s rigid religious views — but she was determined to escape. “Impossible to put down” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "A National Book Critics Circle Award winner named a Best Book of 2023 by NPR, Time , and many more: Forbidden from wearing pants, having friends, or developing opinions of her own, Safiya Sinclair was ruled by her domineering father’s rigid religious views — but she was determined to escape. “Impossible to put down” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "A National Book Critics Circle Award winner named a Best Book of 2023 by NPR, Time , and many more: Forbidden from wearing pants, having friends, or developing opinions of her own, Safiya Sinclair was ruled by her domineering father’s rigid religious views — but she was determined to escape. “Impossible to put down” ( People ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -245,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -376,9 +586,9 @@
       "authors": "Evan Gershkovich",
       "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "summary": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "blurb": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -395,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -586,9 +796,9 @@
       "authors": "David Livingstone Smith",
       "publisher": "$1.99 (was $19.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "Are all people capable of violence? This provocative read surveys millions of years to argue that humans are hardwired by evolution to fight one another. “From its opening sentence, Smith’s book demands the reader’s attention… Crisp and sobering” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Are all people capable of violence? This provocative read surveys millions of years to argue that humans are hardwired by evolution to fight one another. “From its opening sentence, Smith’s book demands the reader’s attention… Crisp and sobering” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Are all people capable of violence? This provocative read surveys millions of years to argue that humans are hardwired by evolution to fight one another. “From its opening sentence, Smith’s book demands the reader’s attention… Crisp and sobering” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Are all people capable of violence? This provocative read surveys millions of years to argue that humans are hardwired by evolution to fight one another. “From its opening sentence, Smith’s book demands the reader’s attention… Crisp and sobering” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "summary": "Are all people capable of violence? This provocative read surveys millions of years to argue that humans are hardwired by evolution to fight one another. “From its opening sentence, Smith’s book demands the reader’s attention… Crisp and sobering” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "blurb": "Are all people capable of violence? This provocative read surveys millions of years to argue that humans are hardwired by evolution to fight one another. “From its opening sentence, Smith’s book demands the reader’s attention… Crisp and sobering” ( Publishers Weekly ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -605,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -616,9 +826,9 @@
       "authors": "Lori Gottlieb",
       "publisher": "$1.99 (was $17.49)",
       "category": "BookBub: General Nonfiction",
-      "description": "This New York Times bestseller with over 228,000 five-star Goodreads ratings is in development for a TV series starring Eva Longoria! A therapist offers a humorous behind-the-scenes look at her work in a memoir hailed as “wise, warm, smart, and funny. You must read this book” (Susan Cain, author of Quiet ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This New York Times bestseller with over 228,000 five-star Goodreads ratings is in development for a TV series starring Eva Longoria! A therapist offers a humorous behind-the-scenes look at her work in a memoir hailed as “wise, warm, smart, and funny. You must read this book” (Susan Cain, author of Quiet ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This New York Times bestseller with over 228,000 five-star Goodreads ratings is in development for a TV series starring Eva Longoria! A therapist offers a humorous behind-the-scenes look at her work in a memoir hailed as “wise, warm, smart, and funny. You must read this book” (Susan Cain, author of Quiet ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This New York Times bestseller with over 228,000 five-star Goodreads ratings is in development for a TV series starring Eva Longoria! A therapist offers a humorous behind-the-scenes look at her work in a memoir hailed as “wise, warm, smart, and funny. You must read this book” (Susan Cain, author of Quiet ).\n\nAvailable on: Amazon",
+      "summary": "This New York Times bestseller with over 228,000 five-star Goodreads ratings is in development for a TV series starring Eva Longoria! A therapist offers a humorous behind-the-scenes look at her work in a memoir hailed as “wise, warm, smart, and funny. You must read this book” (Susan Cain, author of Quiet ).\n\nAvailable on: Amazon",
+      "blurb": "This New York Times bestseller with over 228,000 five-star Goodreads ratings is in development for a TV series starring Eva Longoria! A therapist offers a humorous behind-the-scenes look at her work in a memoir hailed as “wise, warm, smart, and funny. You must read this book” (Susan Cain, author of Quiet ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -635,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -646,9 +856,9 @@
       "authors": "Eugene Ehrlich",
       "publisher": "$1.99 (was $25.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "Do you love wonderful, unusual, or esoteric adjectives? Discover more than 850 of the best — with definitions and examples — in this guide to an often misunderstood part of speech that will help enliven your sentences!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "Do you love wonderful, unusual, or esoteric adjectives? Discover more than 850 of the best — with definitions and examples — in this guide to an often misunderstood part of speech that will help enliven your sentences!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "Do you love wonderful, unusual, or esoteric adjectives? Discover more than 850 of the best — with definitions and examples — in this guide to an often misunderstood part of speech that will help enliven your sentences!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "description": "Do you love wonderful, unusual, or esoteric adjectives? Discover more than 850 of the best — with definitions and examples — in this guide to an often misunderstood part of speech that will help enliven your sentences!\n\nAvailable on: Amazon",
+      "summary": "Do you love wonderful, unusual, or esoteric adjectives? Discover more than 850 of the best — with definitions and examples — in this guide to an often misunderstood part of speech that will help enliven your sentences!\n\nAvailable on: Amazon",
+      "blurb": "Do you love wonderful, unusual, or esoteric adjectives? Discover more than 850 of the best — with definitions and examples — in this guide to an often misunderstood part of speech that will help enliven your sentences!\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -665,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -676,9 +886,9 @@
       "authors": "Hannah Arendt",
       "publisher": "$1.99 (was $19.99)",
       "category": "BookBub: General Nonfiction",
-      "description": "An influential philosopher and political theorist reflects on important figures of the early 20th century in this thought-provoking book. “Each [essay is] a model of clarity, weight, gravity… Each superbly centered on the moods, manners, works… of 10 exemplary men and women” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "summary": "An influential philosopher and political theorist reflects on important figures of the early 20th century in this thought-provoking book. “Each [essay is] a model of clarity, weight, gravity… Each superbly centered on the moods, manners, works… of 10 exemplary men and women” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "blurb": "An influential philosopher and political theorist reflects on important figures of the early 20th century in this thought-provoking book. “Each [essay is] a model of clarity, weight, gravity… Each superbly centered on the moods, manners, works… of 10 exemplary men and women” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "description": "An influential philosopher and political theorist reflects on important figures of the early 20th century in this thought-provoking book. “Each [essay is] a model of clarity, weight, gravity… Each superbly centered on the moods, manners, works… of 10 exemplary men and women” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon",
+      "summary": "An influential philosopher and political theorist reflects on important figures of the early 20th century in this thought-provoking book. “Each [essay is] a model of clarity, weight, gravity… Each superbly centered on the moods, manners, works… of 10 exemplary men and women” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon",
+      "blurb": "An influential philosopher and political theorist reflects on important figures of the early 20th century in this thought-provoking book. “Each [essay is] a model of clarity, weight, gravity… Each superbly centered on the moods, manners, works… of 10 exemplary men and women” ( Kirkus Reviews starred review).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -695,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,38 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Lost States",
-      "author": "Michael J. Trinklein",
-      "authors": "Michael J. Trinklein",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: General Nonfiction",
-      "description": "“A fascinating, funny book” ( The New Yorker ): We hardly talk about them today, but why didn’t proposed states like West Florida, Texlahoma, and Transylvania become reality? Learn what school left out in this read that’s “recommended for history, geography, and general trivia buffs” ( Library Journal ).\n\nAvailable on: Amazon",
-      "summary": "“A fascinating, funny book” ( The New Yorker ): We hardly talk about them today, but why didn’t proposed states like West Florida, Texlahoma, and Transylvania become reality? Learn what school left out in this read that’s “recommended for history, geography, and general trivia buffs” ( Library Journal ).\n\nAvailable on: Amazon",
-      "blurb": "“A fascinating, funny book” ( The New Yorker ): We hardly talk about them today, but why didn’t proposed states like West Florida, Texlahoma, and Transylvania become reality? Learn what school left out in this read that’s “recommended for history, geography, and general trivia buffs” ( Library Journal ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796151926/pro_pbid_1043696.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796151926/pro_pbid_1043696.jpg",
-      "source_url": "https://www.bookbub.com/books/lost-states-by-michael-j-trinklein",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/lost-states-by-michael-j-trinklein"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

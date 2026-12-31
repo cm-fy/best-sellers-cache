@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "history",
   "category": "BookBub: History",
-  "updated_at": "2026-12-29T16:53:14.304519+00:00",
+  "updated_at": "2026-12-31T16:53:40.829683+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Lost Kingdom",
+      "author": "Julia Flynn Siler",
+      "authors": "Julia Flynn Siler",
+      "publisher": "$1.99 (was $11.73)",
+      "category": "BookBub: History",
+      "description": "In this “real gem of a book” (Douglas Brinkley), a New York Times bestselling author chronicles the 19th-century annexation of Hawaii by the United States — and the queen who tried desperately to save her kingdom. “An important chapter in our national history, one that most Americans don’t know but should” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this “real gem of a book” (Douglas Brinkley), a New York Times bestselling author chronicles the 19th-century annexation of Hawaii by the United States — and the queen who tried desperately to save her kingdom. “An important chapter in our national history, one that most Americans don’t know but should” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this “real gem of a book” (Douglas Brinkley), a New York Times bestselling author chronicles the 19th-century annexation of Hawaii by the United States — and the queen who tried desperately to save her kingdom. “An important chapter in our national history, one that most Americans don’t know but should” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797513006/pro_pbid_720206.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797513006/pro_pbid_720206.jpg",
+      "source_url": "https://www.bookbub.com/books/lost-kingdom-by-julia-flynn-siler",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/lost-kingdom-by-julia-flynn-siler"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "They Stole a City",
+      "author": "Lauren Collins",
+      "authors": "Lauren Collins",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: History",
+      "description": "Named a Best Book of 2026 by The New Yorker , The Economist , and more: This “extraordinary” New York Times bestseller (Patrick Radden Keefe) interweaves the stories of four Southern families across 125 years, tracing the long-lasting impacts of an 1898 white supremacist massacre. “An urgent, unsettling history that we need now” (Tiya Miles).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Named a Best Book of 2026 by The New Yorker , The Economist , and more: This “extraordinary” New York Times bestseller (Patrick Radden Keefe) interweaves the stories of four Southern families across 125 years, tracing the long-lasting impacts of an 1898 white supremacist massacre. “An urgent, unsettling history that we need now” (Tiya Miles).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Named a Best Book of 2026 by The New Yorker , The Economist , and more: This “extraordinary” New York Times bestseller (Patrick Radden Keefe) interweaves the stories of four Southern families across 125 years, tracing the long-lasting impacts of an 1898 white supremacist massacre. “An urgent, unsettling history that we need now” (Tiya Miles).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797350884/pro_pbid_6845099.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797350884/pro_pbid_6845099.jpg",
+      "source_url": "https://www.bookbub.com/books/they-stole-a-city-by-lauren-collins",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/they-stole-a-city-by-lauren-collins"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Hirohito and the Making of Modern Japan",
+      "author": "Herbert P. Bix",
+      "authors": "Herbert P. Bix",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: History",
+      "description": "Winner of the Pulitzer Prize: This “superb” account ( The New Yorker ) of Japanese emperor Hirohito’s life and 63-year reign reevaluates his role in World War II and his impact on modern Japan. “A stunning portrait… Political biography at its most compelling” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Winner of the Pulitzer Prize: This “superb” account ( The New Yorker ) of Japanese emperor Hirohito’s life and 63-year reign reevaluates his role in World War II and his impact on modern Japan. “A stunning portrait… Political biography at its most compelling” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Winner of the Pulitzer Prize: This “superb” account ( The New Yorker ) of Japanese emperor Hirohito’s life and 63-year reign reevaluates his role in World War II and his impact on modern Japan. “A stunning portrait… Political biography at its most compelling” ( Publishers Weekly starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797608866/pro_pbid_278859.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797608866/pro_pbid_278859.jpg",
+      "source_url": "https://www.bookbub.com/books/hirohito-and-the-making-of-modern-japan-by-herbert-p-bix",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/hirohito-and-the-making-of-modern-japan-by-herbert-p-bix"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Leaky Aqueducts, Battle Pigeons, and Mystery Cults",
+      "author": "Garrett Ryan",
+      "authors": "Garrett Ryan",
+      "publisher": "$1.99 (was $15.99)",
+      "category": "BookBub: History",
+      "description": "What did gladiators do in retirement? Why was the meaning of hieroglyphs forgotten? How much would it cost to build the Colosseum today? Discover the sometimes surprising, always fascinating answers to these questions and more in this fun, irreverent guide to the ancient Greek and Roman world. A 2026 release!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "What did gladiators do in retirement? Why was the meaning of hieroglyphs forgotten? How much would it cost to build the Colosseum today? Discover the sometimes surprising, always fascinating answers to these questions and more in this fun, irreverent guide to the ancient Greek and Roman world. A 2026 release!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "What did gladiators do in retirement? Why was the meaning of hieroglyphs forgotten? How much would it cost to build the Colosseum today? Discover the sometimes surprising, always fascinating answers to these questions and more in this fun, irreverent guide to the ancient Greek and Roman world. A 2026 release!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797348573/pro_pbid_6852682.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797348573/pro_pbid_6852682.jpg",
+      "source_url": "https://www.bookbub.com/books/leaky-aqueducts-battle-pigeons-and-mystery-cults-by-garrett-ryan",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/leaky-aqueducts-battle-pigeons-and-mystery-cults-by-garrett-ryan"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -76,9 +196,9 @@
       "authors": "David Von Drehle",
       "publisher": "$2.99 (was $13.99)",
       "category": "BookBub: History",
-      "description": "Discover the “splendid American life” ( The Wall Street Journal ) of 109-year-old Charlie White, whose remarkable story is chronicled by his next-door neighbor in this New York Times bestseller. “In every era, an author writes a genuinely original, formula-shattering book. David Von Drehle has done this in The Book of Charlie ” (Bob Woodward).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Discover the “splendid American life” ( The Wall Street Journal ) of 109-year-old Charlie White, whose remarkable story is chronicled by his next-door neighbor in this New York Times bestseller. “In every era, an author writes a genuinely original, formula-shattering book. David Von Drehle has done this in The Book of Charlie ” (Bob Woodward).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Discover the “splendid American life” ( The Wall Street Journal ) of 109-year-old Charlie White, whose remarkable story is chronicled by his next-door neighbor in this New York Times bestseller. “In every era, an author writes a genuinely original, formula-shattering book. David Von Drehle has done this in The Book of Charlie ” (Bob Woodward).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Discover the “splendid American life” ( The Wall Street Journal ) of 109-year-old Charlie White, whose remarkable story is chronicled by his next-door neighbor in this New York Times bestseller. “In every era, an author writes a genuinely original, formula-shattering book. David Von Drehle has done this in The Book of Charlie ” (Bob Woodward).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "Discover the “splendid American life” ( The Wall Street Journal ) of 109-year-old Charlie White, whose remarkable story is chronicled by his next-door neighbor in this New York Times bestseller. “In every era, an author writes a genuinely original, formula-shattering book. David Von Drehle has done this in The Book of Charlie ” (Bob Woodward).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "Discover the “splendid American life” ( The Wall Street Journal ) of 109-year-old Charlie White, whose remarkable story is chronicled by his next-door neighbor in this New York Times bestseller. “In every era, an author writes a genuinely original, formula-shattering book. David Von Drehle has done this in The Book of Charlie ” (Bob Woodward).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -95,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +365,38 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "When the Sea Came Alive",
+      "author": "Garrett M. Graff",
+      "authors": "Garrett M. Graff",
+      "publisher": "$2.99 (was $16.99)",
+      "category": "BookBub: History",
+      "description": "An “absolutely gripping” New York Times bestseller ( The Washington Post ): Witness D-Day through the eyes of soldiers, civilians, and more in this “deeply moving” oral history that “adds so much to our knowledge of what that day was like” (#1 New York Times bestselling author Chris Bohjalian).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "An “absolutely gripping” New York Times bestseller ( The Washington Post ): Witness D-Day through the eyes of soldiers, civilians, and more in this “deeply moving” oral history that “adds so much to our knowledge of what that day was like” (#1 New York Times bestselling author Chris Bohjalian).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "An “absolutely gripping” New York Times bestseller ( The Washington Post ): Witness D-Day through the eyes of soldiers, civilians, and more in this “deeply moving” oral history that “adds so much to our knowledge of what that day was like” (#1 New York Times bestselling author Chris Bohjalian).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797268283/pro_pbid_5852307.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797268283/pro_pbid_5852307.jpg",
+      "source_url": "https://www.bookbub.com/books/when-the-sea-came-alive-by-garrett-m-graff",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/when-the-sea-came-alive-by-garrett-m-graff"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,38 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "When the Sea Came Alive",
-      "author": "Garrett M. Graff",
-      "authors": "Garrett M. Graff",
-      "publisher": "$2.99 (was $16.99)",
-      "category": "BookBub: History",
-      "description": "An “absolutely gripping” New York Times bestseller ( The Washington Post ): Witness D-Day through the eyes of soldiers, civilians, and more in this “deeply moving” oral history that “adds so much to our knowledge of what that day was like” (#1 New York Times bestselling author Chris Bohjalian).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "An “absolutely gripping” New York Times bestseller ( The Washington Post ): Witness D-Day through the eyes of soldiers, civilians, and more in this “deeply moving” oral history that “adds so much to our knowledge of what that day was like” (#1 New York Times bestselling author Chris Bohjalian).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "An “absolutely gripping” New York Times bestseller ( The Washington Post ): Witness D-Day through the eyes of soldiers, civilians, and more in this “deeply moving” oral history that “adds so much to our knowledge of what that day was like” (#1 New York Times bestselling author Chris Bohjalian).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797268283/pro_pbid_5852307.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797268283/pro_pbid_5852307.jpg",
-      "source_url": "https://www.bookbub.com/books/when-the-sea-came-alive-by-garrett-m-graff",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/when-the-sea-came-alive-by-garrett-m-graff"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -346,9 +466,9 @@
       "authors": "Walter Isaacson, Evan Thomas",
       "publisher": "$2.99 (was $12.99)",
       "category": "BookBub: History",
-      "description": "In the tumultuous years following World War II, six close friends would shape US diplomacy for a generation. This “superbly written” account ( Library Journal ) from two New York Times bestselling authors “must be read if we are to understand the postwar world” (Pulitzer Prize–winning author Robert A. Caro).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In the tumultuous years following World War II, six close friends would shape US diplomacy for a generation. This “superbly written” account ( Library Journal ) from two New York Times bestselling authors “must be read if we are to understand the postwar world” (Pulitzer Prize–winning author Robert A. Caro).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In the tumultuous years following World War II, six close friends would shape US diplomacy for a generation. This “superbly written” account ( Library Journal ) from two New York Times bestselling authors “must be read if we are to understand the postwar world” (Pulitzer Prize–winning author Robert A. Caro).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In the tumultuous years following World War II, six close friends would shape US diplomacy for a generation. This “superbly written” account ( Library Journal ) from two New York Times bestselling authors “must be read if we are to understand the postwar world” (Pulitzer Prize–winning author Robert A. Caro).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "In the tumultuous years following World War II, six close friends would shape US diplomacy for a generation. This “superbly written” account ( Library Journal ) from two New York Times bestselling authors “must be read if we are to understand the postwar world” (Pulitzer Prize–winning author Robert A. Caro).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "In the tumultuous years following World War II, six close friends would shape US diplomacy for a generation. This “superbly written” account ( Library Journal ) from two New York Times bestselling authors “must be read if we are to understand the postwar world” (Pulitzer Prize–winning author Robert A. Caro).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -365,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -646,9 +766,9 @@
       "authors": "Michael Massing",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: History",
-      "description": "In 1516, a revised version of the New Testament seemed poised to transform the West. But its translator, Desiderius Erasmus, has largely been lost to history — thanks to his bitter rivalry with Martin Luther, the founder of Protestantism. This “riveting dual biography reveals the social, political, and religious tensions roiling 16th-century Europe” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In 1516, a revised version of the New Testament seemed poised to transform the West. But its translator, Desiderius Erasmus, has largely been lost to history — thanks to his bitter rivalry with Martin Luther, the founder of Protestantism. This “riveting dual biography reveals the social, political, and religious tensions roiling 16th-century Europe” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In 1516, a revised version of the New Testament seemed poised to transform the West. But its translator, Desiderius Erasmus, has largely been lost to history — thanks to his bitter rivalry with Martin Luther, the founder of Protestantism. This “riveting dual biography reveals the social, political, and religious tensions roiling 16th-century Europe” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In 1516, a revised version of the New Testament seemed poised to transform the West. But its translator, Desiderius Erasmus, has largely been lost to history — thanks to his bitter rivalry with Martin Luther, the founder of Protestantism. This “riveting dual biography reveals the social, political, and religious tensions roiling 16th-century Europe” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "summary": "In 1516, a revised version of the New Testament seemed poised to transform the West. But its translator, Desiderius Erasmus, has largely been lost to history — thanks to his bitter rivalry with Martin Luther, the founder of Protestantism. This “riveting dual biography reveals the social, political, and religious tensions roiling 16th-century Europe” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "blurb": "In 1516, a revised version of the New Testament seemed poised to transform the West. But its translator, Desiderius Erasmus, has largely been lost to history — thanks to his bitter rivalry with Martin Luther, the founder of Protestantism. This “riveting dual biography reveals the social, political, and religious tensions roiling 16th-century Europe” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -665,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -676,9 +796,9 @@
       "authors": "Julia Lovell",
       "publisher": "$1.99 (was $9.99)",
       "category": "BookBub: History",
-      "description": "“Dramatic, eye-opening” ( Booklist ): In 1839, Britain launched its first Opium War against China — a decision that would impact geopolitics for generations to come. “Excellent… For those seeking a blow-by-blow account of the conflict, this book will more than satisfy” ( Daily Beast ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Dramatic, eye-opening” ( Booklist ): In 1839, Britain launched its first Opium War against China — a decision that would impact geopolitics for generations to come. “Excellent… For those seeking a blow-by-blow account of the conflict, this book will more than satisfy” ( Daily Beast ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Dramatic, eye-opening” ( Booklist ): In 1839, Britain launched its first Opium War against China — a decision that would impact geopolitics for generations to come. “Excellent… For those seeking a blow-by-blow account of the conflict, this book will more than satisfy” ( Daily Beast ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“Dramatic, eye-opening” ( Booklist ): In 1839, Britain launched its first Opium War against China — a decision that would impact geopolitics for generations to come. “Excellent… For those seeking a blow-by-blow account of the conflict, this book will more than satisfy” ( Daily Beast ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "summary": "“Dramatic, eye-opening” ( Booklist ): In 1839, Britain launched its first Opium War against China — a decision that would impact geopolitics for generations to come. “Excellent… For those seeking a blow-by-blow account of the conflict, this book will more than satisfy” ( Daily Beast ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "blurb": "“Dramatic, eye-opening” ( Booklist ): In 1839, Britain launched its first Opium War against China — a decision that would impact geopolitics for generations to come. “Excellent… For those seeking a blow-by-blow account of the conflict, this book will more than satisfy” ( Daily Beast ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -695,38 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Americans at D-Day",
-      "author": "John C. McManus",
-      "authors": "John C. McManus",
-      "publisher": "$1.99 (was $11.35)",
-      "category": "BookBub: History",
-      "description": "‘’Far more gripping than Saving Private Ryan ” ( New York Times bestselling author Walter J. Boyne): What were the Normandy landings really like? Drawing on firsthand accounts from US troops, this must-read narrative history “vividly portrays the brutality of the conflict” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "‘’Far more gripping than Saving Private Ryan ” ( New York Times bestselling author Walter J. Boyne): What were the Normandy landings really like? Drawing on firsthand accounts from US troops, this must-read narrative history “vividly portrays the brutality of the conflict” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "‘’Far more gripping than Saving Private Ryan ” ( New York Times bestselling author Walter J. Boyne): What were the Normandy landings really like? Drawing on firsthand accounts from US troops, this must-read narrative history “vividly portrays the brutality of the conflict” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796832224/pro_pbid_421139.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796832224/pro_pbid_421139.jpg",
-      "source_url": "https://www.bookbub.com/books/the-americans-at-d-day-by-john-c-mcmanus",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-americans-at-d-day-by-john-c-mcmanus"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -736,9 +826,9 @@
       "authors": "David Williams",
       "publisher": "$1.99 (was $19.99)",
       "category": "BookBub: History",
-      "description": "“Absolutely essential Civil War reading” ( Booklist starred review): While the South battled the North during the Civil War, it also faced an internal conflict. Chronicling the little-known history of anti-secession Southerners, this book “will be a revelation even to professional historians” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Absolutely essential Civil War reading” ( Booklist starred review): While the South battled the North during the Civil War, it also faced an internal conflict. Chronicling the little-known history of anti-secession Southerners, this book “will be a revelation even to professional historians” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Absolutely essential Civil War reading” ( Booklist starred review): While the South battled the North during the Civil War, it also faced an internal conflict. Chronicling the little-known history of anti-secession Southerners, this book “will be a revelation even to professional historians” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“Absolutely essential Civil War reading” ( Booklist starred review): While the South battled the North during the Civil War, it also faced an internal conflict. Chronicling the little-known history of anti-secession Southerners, this book “will be a revelation even to professional historians” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "summary": "“Absolutely essential Civil War reading” ( Booklist starred review): While the South battled the North during the Civil War, it also faced an internal conflict. Chronicling the little-known history of anti-secession Southerners, this book “will be a revelation even to professional historians” ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "blurb": "“Absolutely essential Civil War reading” ( Booklist starred review): While the South battled the North during the Civil War, it also faced an internal conflict. Chronicling the little-known history of anti-secession Southerners, this book “will be a revelation even to professional historians” ( Publishers Weekly ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -826,9 +916,9 @@
       "authors": "Robert Marshall",
       "publisher": "$1.99 (was $7.99)",
       "category": "BookBub: History",
-      "description": "As the Nazis swept through Europe, a small group of Jewish Poles fled to the sewers, where they lived for 14 months — with a single sanitation worker as their sole connection to the outside world. This gripping volume tells their extraordinary true story of survival.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "As the Nazis swept through Europe, a small group of Jewish Poles fled to the sewers, where they lived for 14 months — with a single sanitation worker as their sole connection to the outside world. This gripping volume tells their extraordinary true story of survival.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "As the Nazis swept through Europe, a small group of Jewish Poles fled to the sewers, where they lived for 14 months — with a single sanitation worker as their sole connection to the outside world. This gripping volume tells their extraordinary true story of survival.\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "description": "As the Nazis swept through Europe, a small group of Jewish Poles fled to the sewers, where they lived for 14 months — with a single sanitation worker as their sole connection to the outside world. This gripping volume tells their extraordinary true story of survival.\n\nAvailable on: Amazon",
+      "summary": "As the Nazis swept through Europe, a small group of Jewish Poles fled to the sewers, where they lived for 14 months — with a single sanitation worker as their sole connection to the outside world. This gripping volume tells their extraordinary true story of survival.\n\nAvailable on: Amazon",
+      "blurb": "As the Nazis swept through Europe, a small group of Jewish Poles fled to the sewers, where they lived for 14 months — with a single sanitation worker as their sole connection to the outside world. This gripping volume tells their extraordinary true story of survival.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -845,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,38 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Lost States",
-      "author": "Michael J. Trinklein",
-      "authors": "Michael J. Trinklein",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: History",
-      "description": "“A fascinating, funny book” ( The New Yorker ): We hardly talk about them today, but why didn’t proposed states like West Florida, Texlahoma, and Transylvania become reality? Learn what school left out in this read that’s “recommended for history, geography, and general trivia buffs” ( Library Journal ).\n\nAvailable on: Amazon",
-      "summary": "“A fascinating, funny book” ( The New Yorker ): We hardly talk about them today, but why didn’t proposed states like West Florida, Texlahoma, and Transylvania become reality? Learn what school left out in this read that’s “recommended for history, geography, and general trivia buffs” ( Library Journal ).\n\nAvailable on: Amazon",
-      "blurb": "“A fascinating, funny book” ( The New Yorker ): We hardly talk about them today, but why didn’t proposed states like West Florida, Texlahoma, and Transylvania become reality? Learn what school left out in this read that’s “recommended for history, geography, and general trivia buffs” ( Library Journal ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796151926/pro_pbid_1043696.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796151926/pro_pbid_1043696.jpg",
-      "source_url": "https://www.bookbub.com/books/lost-states-by-michael-j-trinklein",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/lost-states-by-michael-j-trinklein"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,38 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Fire in the Lake",
-      "author": "Frances FitzGerald",
-      "authors": "Frances FitzGerald",
-      "publisher": "$1.99 (was $11.49)",
-      "category": "BookBub: History",
-      "description": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon",
-      "summary": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon",
-      "blurb": "Winner of the Pulitzer Prize and National Book Award: This landmark study of Vietnam explores the country’s culture and politics, the legacy of French colonial rule, and the devastating impact of US intervention. “Magnificent… The first book I would recommend to anyone to read on Vietnam” ( The New York Review of Books ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796309914/pro_pbid_659768.jpg",
-      "source_url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fire-in-the-lake-by-frances-fitzgerald"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1200,36 +1230,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-black-death-by-john-hatcher"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Grand Improvisation",
-      "author": "Derek Leebaert",
-      "authors": "Derek Leebaert",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: History",
-      "description": "This “riveting” read ( The Wall Street Journal ) examines the postwar struggle for dominance between the waning British Empire and the increasingly powerful United States. “Rich with revealing details, anecdotes, and brilliantly wrought portraits of the key personalities” (Pulitzer Prize–winning author Liaquat Ahamed).\n\nAvailable on: Amazon",
-      "summary": "This “riveting” read ( The Wall Street Journal ) examines the postwar struggle for dominance between the waning British Empire and the increasingly powerful United States. “Rich with revealing details, anecdotes, and brilliantly wrought portraits of the key personalities” (Pulitzer Prize–winning author Liaquat Ahamed).\n\nAvailable on: Amazon",
-      "blurb": "This “riveting” read ( The Wall Street Journal ) examines the postwar struggle for dominance between the waning British Empire and the increasingly powerful United States. “Rich with revealing details, anecdotes, and brilliantly wrought portraits of the key personalities” (Pulitzer Prize–winning author Liaquat Ahamed).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796074604/pro_pbid_4081296.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796074604/pro_pbid_4081296.jpg",
-      "source_url": "https://www.bookbub.com/books/grand-improvisation-by-derek-leebaert",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/grand-improvisation-by-derek-leebaert"
         }
       ],
       "sales": ""

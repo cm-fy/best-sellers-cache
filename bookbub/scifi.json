@@ -2,11 +2,161 @@
   "source": "BookBub Deals",
   "slug": "scifi",
   "category": "BookBub: Science Fiction",
-  "updated_at": "2026-12-29T16:53:14.304519+00:00",
+  "updated_at": "2026-12-31T16:53:40.829683+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Invisible Man",
+      "author": "H. G. Wells",
+      "authors": "H. G. Wells",
+      "publisher": "$1.99 (was $6.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "From one of the most influential science fiction authors of all time: When scientist Griffin discovers the means to make himself invisible — and fails in reversing the procedure — his condition unleashes a string of terrifying events that cast a dark shadow over his small village… A classic tale with over 44,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From one of the most influential science fiction authors of all time: When scientist Griffin discovers the means to make himself invisible — and fails in reversing the procedure — his condition unleashes a string of terrifying events that cast a dark shadow over his small village… A classic tale with over 44,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From one of the most influential science fiction authors of all time: When scientist Griffin discovers the means to make himself invisible — and fails in reversing the procedure — his condition unleashes a string of terrifying events that cast a dark shadow over his small village… A classic tale with over 44,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796165499/pro_pbid_827090.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796165499/pro_pbid_827090.jpg",
+      "source_url": "https://www.bookbub.com/books/the-invisible-man-by-h-g-wells-2018-12-23",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-invisible-man-by-h-g-wells-2018-12-23"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Hard SF Renaissance",
+      "author": "Collected Authors",
+      "authors": "Collected Authors",
+      "publisher": "$1.99 (was $23.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "Get lost in this collection of hard science fiction featuring classic and contemporary works alike! Including stories from Arthur C. Clarke, Ted Chiang, Joe Haldeman, and more, this “colossal anthology” compiled by World Fantasy Award–winning editors is hailed as “a sterling achievement” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Get lost in this collection of hard science fiction featuring classic and contemporary works alike! Including stories from Arthur C. Clarke, Ted Chiang, Joe Haldeman, and more, this “colossal anthology” compiled by World Fantasy Award–winning editors is hailed as “a sterling achievement” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Get lost in this collection of hard science fiction featuring classic and contemporary works alike! Including stories from Arthur C. Clarke, Ted Chiang, Joe Haldeman, and more, this “colossal anthology” compiled by World Fantasy Award–winning editors is hailed as “a sterling achievement” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796164587/pro_pbid_357714.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796164587/pro_pbid_357714.jpg",
+      "source_url": "https://www.bookbub.com/books/the-hard-sf-renaissance-by-kathryn-cramer-and-david-g-hartwell",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-hard-sf-renaissance-by-kathryn-cramer-and-david-g-hartwell"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Immortal King Rao",
+      "author": "Vauhini Vara",
+      "authors": "Vauhini Vara",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "A Pulitzer Prize finalist and “monumental achievement” ( The New York Times ): When Athena, the daughter of a successful CEO who was born to coconut farmers in a tiny Indian village, is given access to her father’s memories, she must reckon with his winding journey and with the most ambitious creation of his life: Athena herself.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A Pulitzer Prize finalist and “monumental achievement” ( The New York Times ): When Athena, the daughter of a successful CEO who was born to coconut farmers in a tiny Indian village, is given access to her father’s memories, she must reckon with his winding journey and with the most ambitious creation of his life: Athena herself.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A Pulitzer Prize finalist and “monumental achievement” ( The New York Times ): When Athena, the daughter of a successful CEO who was born to coconut farmers in a tiny Indian village, is given access to her father’s memories, she must reckon with his winding journey and with the most ambitious creation of his life: Athena herself.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796163844/pro_pbid_5067187.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796163844/pro_pbid_5067187.jpg",
+      "source_url": "https://www.bookbub.com/books/the-immortal-king-rao-by-vauhini-vara-2022-08-02",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-immortal-king-rao-by-vauhini-vara-2022-08-02"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Scent of Metal",
+      "author": "Sabrina Chase",
+      "authors": "Sabrina Chase",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "On a quest to investigate alien technology underneath Pluto’s surface, scientist Lea awakens the mysterious device at the core of her mission — and is launched into an unbelievable adventure across the galaxy…\n\nAvailable on: Amazon",
+      "summary": "On a quest to investigate alien technology underneath Pluto’s surface, scientist Lea awakens the mysterious device at the core of her mission — and is launched into an unbelievable adventure across the galaxy…\n\nAvailable on: Amazon",
+      "blurb": "On a quest to investigate alien technology underneath Pluto’s surface, scientist Lea awakens the mysterious device at the core of her mission — and is launched into an unbelievable adventure across the galaxy…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010196/pro_pbid_1967384.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797010196/pro_pbid_1967384.jpg",
+      "source_url": "https://www.bookbub.com/books/the-scent-of-metal-by-sabrina-chase",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-scent-of-metal-by-sabrina-chase"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Moon Dance",
+      "author": "J.R. Rain",
+      "authors": "J.R. Rain",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "A fast-paced series starter from a USA Today bestselling author: Private investigator and recently turned vampire Samantha Moon realizes her latest client may not be what he seems in this gripping paranormal mystery with over 4,600 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
+      "summary": "A fast-paced series starter from a USA Today bestselling author: Private investigator and recently turned vampire Samantha Moon realizes her latest client may not be what he seems in this gripping paranormal mystery with over 4,600 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
+      "blurb": "A fast-paced series starter from a USA Today bestselling author: Private investigator and recently turned vampire Samantha Moon realizes her latest client may not be what he seems in this gripping paranormal mystery with over 4,600 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798556031/pro_pbid_2695.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798556031/pro_pbid_2695.jpg",
+      "source_url": "https://www.bookbub.com/books/moon-dance-by-j-r-rain",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/moon-dance-by-j-r-rain"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -76,9 +226,9 @@
       "authors": "Helen Phillips",
       "publisher": "$1.99 (was $13.99)",
       "category": "BookBub: Science Fiction",
-      "description": "A gripping dystopian read from “one of our most gifted and interesting writers” (Emily St. John Mandel): In a climate-ravaged near future, struggling mother May seeks respite in the city’s idyllic Botanical Garden — but there’s no escaping a sinister threat… “Readers won’t be able to look away” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A gripping dystopian read from “one of our most gifted and interesting writers” (Emily St. John Mandel): In a climate-ravaged near future, struggling mother May seeks respite in the city’s idyllic Botanical Garden — but there’s no escaping a sinister threat… “Readers won’t be able to look away” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A gripping dystopian read from “one of our most gifted and interesting writers” (Emily St. John Mandel): In a climate-ravaged near future, struggling mother May seeks respite in the city’s idyllic Botanical Garden — but there’s no escaping a sinister threat… “Readers won’t be able to look away” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A gripping dystopian read from “one of our most gifted and interesting writers” (Emily St. John Mandel): In a climate-ravaged near future, struggling mother May seeks respite in the city’s idyllic Botanical Garden — but there’s no escaping a sinister threat… “Readers won’t be able to look away” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "A gripping dystopian read from “one of our most gifted and interesting writers” (Emily St. John Mandel): In a climate-ravaged near future, struggling mother May seeks respite in the city’s idyllic Botanical Garden — but there’s no escaping a sinister threat… “Readers won’t be able to look away” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "A gripping dystopian read from “one of our most gifted and interesting writers” (Emily St. John Mandel): In a climate-ravaged near future, struggling mother May seeks respite in the city’s idyllic Botanical Garden — but there’s no escaping a sinister threat… “Readers won’t be able to look away” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -95,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,38 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Earth: Last Sanctuary",
-      "author": "Christian Kallias",
-      "authors": "Christian Kallias",
-      "publisher": "Free! (was $3.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Perfect for fans of Star Wars : After Lieutenant Chase Athanatos narrowly escapes the wrath of the Obsidian Empire, he hides out on Earth — a planet doomed to go extinct unless Chase discovers the ancient power coursing through his veins…\n\nAvailable on: Amazon",
-      "summary": "Perfect for fans of Star Wars : After Lieutenant Chase Athanatos narrowly escapes the wrath of the Obsidian Empire, he hides out on Earth — a planet doomed to go extinct unless Chase discovers the ancient power coursing through his veins…\n\nAvailable on: Amazon",
-      "blurb": "Perfect for fans of Star Wars : After Lieutenant Chase Athanatos narrowly escapes the wrath of the Obsidian Empire, he hides out on Earth — a planet doomed to go extinct unless Chase discovers the ancient power coursing through his veins…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1550864507/pro_pbid_1206133.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1550864507/pro_pbid_1206133.jpg",
-      "source_url": "https://www.bookbub.com/books/earth-last-sanctuary-by-christian-kallias",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/earth-last-sanctuary-by-christian-kallias"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,38 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Inside the Dream Prison",
-      "author": "Joe Canzano",
-      "authors": "Joe Canzano",
-      "publisher": "$0.99 (was $2.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "After being convicted of murder, revolutionary Markla is given a frightening sentence: 1,000 realistic nightmares, artificially manufactured in the Dream Prison. Her friend Rune is determined to help her escape, but that means going against everyone from mysterious subversives to the keepers of society…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "After being convicted of murder, revolutionary Markla is given a frightening sentence: 1,000 realistic nightmares, artificially manufactured in the Dream Prison. Her friend Rune is determined to help her escape, but that means going against everyone from mysterious subversives to the keepers of society…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "After being convicted of murder, revolutionary Markla is given a frightening sentence: 1,000 realistic nightmares, artificially manufactured in the Dream Prison. Her friend Rune is determined to help her escape, but that means going against everyone from mysterious subversives to the keepers of society…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1745575249/pro_pbid_5615195.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1745575249/pro_pbid_5615195.jpg",
-      "source_url": "https://www.bookbub.com/books/inside-the-dream-prison-by-joe-canzano",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/inside-the-dream-prison-by-joe-canzano"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,38 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Fermi’s Requiem",
-      "author": "Joel Sassone",
-      "authors": "Joel Sassone",
-      "publisher": "Free! (was $5.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Thirty years in the future, as Earth rapidly deteriorates, a Miami astrophysicist discovers the existence of life around other stars… But is it a threat? And will humanity survive to find out? Follow a cast of ordinary and extraordinary people as they come face-to-face with the extraterrestrial in this page-turning sci-fi novel.\n\nAvailable on: Amazon",
-      "summary": "Thirty years in the future, as Earth rapidly deteriorates, a Miami astrophysicist discovers the existence of life around other stars… But is it a threat? And will humanity survive to find out? Follow a cast of ordinary and extraordinary people as they come face-to-face with the extraterrestrial in this page-turning sci-fi novel.\n\nAvailable on: Amazon",
-      "blurb": "Thirty years in the future, as Earth rapidly deteriorates, a Miami astrophysicist discovers the existence of life around other stars… But is it a threat? And will humanity survive to find out? Follow a cast of ordinary and extraordinary people as they come face-to-face with the extraterrestrial in this page-turning sci-fi novel.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795462977/pro_pbid_7323587.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795462977/pro_pbid_7323587.jpg",
-      "source_url": "https://www.bookbub.com/books/fermi-s-requiem-by-joel-sassone",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/fermi-s-requiem-by-joel-sassone"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,38 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Robot Detective",
-      "author": "Shawn Goodman",
-      "authors": "Shawn Goodman",
-      "publisher": "$0.99 (was $2.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Tensions between humans and synthetics are coming to a boiling point — but robot detective Nick Schneider refuses to hide who he is. With his synthetic skin cast aside, Schneider must unravel a deadly web of corruption as he serves a city that hates him… An engrossing work of hard-boiled sci-fi noir.\n\nAvailable on: Amazon",
-      "summary": "Tensions between humans and synthetics are coming to a boiling point — but robot detective Nick Schneider refuses to hide who he is. With his synthetic skin cast aside, Schneider must unravel a deadly web of corruption as he serves a city that hates him… An engrossing work of hard-boiled sci-fi noir.\n\nAvailable on: Amazon",
-      "blurb": "Tensions between humans and synthetics are coming to a boiling point — but robot detective Nick Schneider refuses to hide who he is. With his synthetic skin cast aside, Schneider must unravel a deadly web of corruption as he serves a city that hates him… An engrossing work of hard-boiled sci-fi noir.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779116435/pro_pbid_6335531.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779116435/pro_pbid_6335531.jpg",
-      "source_url": "https://www.bookbub.com/books/robot-detective-by-shawn-goodman",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/robot-detective-by-shawn-goodman"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -466,9 +496,9 @@
       "authors": "Isaac Asimov",
       "publisher": "$1.99 (was $9.99)",
       "category": "BookBub: Science Fiction",
-      "description": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "summary": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "blurb": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "description": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "summary": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "blurb": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon, Barnes & Noble, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -485,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -690,36 +720,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-past-is-red-by-catherynne-m-valente"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Yiddish Policemen’s Union",
-      "author": "Michael Chabon",
-      "authors": "Michael Chabon",
-      "publisher": "$1.99 (was $15.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "In this #1 New York Times bestseller and “novel of towering achievement” ( The New York Times ) from a Pulitzer Prize–winning author, a murder investigation turns a vibrant Yiddish community in the Alaskan panhandle upside down. “Extraordinary… Deeply entertaining… Breathtaking” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this #1 New York Times bestseller and “novel of towering achievement” ( The New York Times ) from a Pulitzer Prize–winning author, a murder investigation turns a vibrant Yiddish community in the Alaskan panhandle upside down. “Extraordinary… Deeply entertaining… Breathtaking” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this #1 New York Times bestseller and “novel of towering achievement” ( The New York Times ) from a Pulitzer Prize–winning author, a murder investigation turns a vibrant Yiddish community in the Alaskan panhandle upside down. “Extraordinary… Deeply entertaining… Breathtaking” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743760898/pro_pbid_5220.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743760898/pro_pbid_5220.jpg",
-      "source_url": "https://www.bookbub.com/books/the-yiddish-policemen-s-union-by-michael-chabon",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-yiddish-policemen-s-union-by-michael-chabon"
         }
       ],
       "sales": ""
@@ -881,36 +881,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "To Live Again and The Second Trip: Two Complete Novels",
-      "author": "Robert Silverberg",
-      "authors": "Robert Silverberg",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon",
-      "summary": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon",
-      "blurb": "In the future, consciousness is not as immutable as it seems — and in this pair of novels, two men reap unexpected consequences from their immortality. Powerful figures clamor to claim the soul of banking mogul Paul Kaufmann and an extensive personality rehabilitation may not be enough for Paul Macy in these works from a Hugo Award–winning author.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796145825/pro_pbid_106938.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796145825/pro_pbid_106938.jpg",
-      "source_url": "https://www.bookbub.com/books/to-live-again-and-the-second-trip-two-complete-novels-by-robert-silverberg",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/to-live-again-and-the-second-trip-two-complete-novels-by-robert-silverberg"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 31,
-      "rank_str": "31",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "Breaker",
       "author": "Gerry Eugene",
       "authors": "Gerry Eugene",
@@ -935,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1006,9 +976,9 @@
       "authors": "Philip K. Dick",
       "publisher": "$1.99 (was $10.99)",
       "category": "BookBub: Science Fiction",
-      "description": "“Masterful tales” ( Publishers Weekly ) from the author of such classics as “The Minority Report” — one of the stories included in this iconic sci-fi collection. From a man who’s trapped in another time to a community struggling to defeat its own robots, discover unforgettable characters and remarkable journeys in this anthology.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Masterful tales” ( Publishers Weekly ) from the author of such classics as “The Minority Report” — one of the stories included in this iconic sci-fi collection. From a man who’s trapped in another time to a community struggling to defeat its own robots, discover unforgettable characters and remarkable journeys in this anthology.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Masterful tales” ( Publishers Weekly ) from the author of such classics as “The Minority Report” — one of the stories included in this iconic sci-fi collection. From a man who’s trapped in another time to a community struggling to defeat its own robots, discover unforgettable characters and remarkable journeys in this anthology.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“Masterful tales” ( Publishers Weekly ) from the author of such classics as “The Minority Report” — one of the stories included in this iconic sci-fi collection. From a man who’s trapped in another time to a community struggling to defeat its own robots, discover unforgettable characters and remarkable journeys in this anthology.\n\nAvailable on: Amazon",
+      "summary": "“Masterful tales” ( Publishers Weekly ) from the author of such classics as “The Minority Report” — one of the stories included in this iconic sci-fi collection. From a man who’s trapped in another time to a community struggling to defeat its own robots, discover unforgettable characters and remarkable journeys in this anthology.\n\nAvailable on: Amazon",
+      "blurb": "“Masterful tales” ( Publishers Weekly ) from the author of such classics as “The Minority Report” — one of the stories included in this iconic sci-fi collection. From a man who’s trapped in another time to a community struggling to defeat its own robots, discover unforgettable characters and remarkable journeys in this anthology.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -1025,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1230,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/between-mountain-and-sea-by-louisa-locke"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Shadetree Witness",
+      "author": "Eric Michael Craig",
+      "authors": "Eric Michael Craig",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "This page-turning sci-fi is a brand-new release! Anthony Wolfe is overseeing mining operations on a remote planet during an unusual and fatal explosion. Certain it’s more than just a tragic accident, he investigates — and finds a galaxy-spanning secret…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "summary": "This page-turning sci-fi is a brand-new release! Anthony Wolfe is overseeing mining operations on a remote planet during an unusual and fatal explosion. Certain it’s more than just a tragic accident, he investigates — and finds a galaxy-spanning secret…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "blurb": "This page-turning sci-fi is a brand-new release! Anthony Wolfe is overseeing mining operations on a remote planet during an unusual and fatal explosion. Certain it’s more than just a tragic accident, he investigates — and finds a galaxy-spanning secret…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1788188927/pro_pbid_7231286.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1788188927/pro_pbid_7231286.jpg",
+      "source_url": "https://www.bookbub.com/books/shadetree-witness-by-eric-michael-craig",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/shadetree-witness-by-eric-michael-craig"
         }
       ],
       "sales": ""

@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "ya",
   "category": "BookBub: Teen & Young Adult",
-  "updated_at": "2026-12-29T16:53:14.304519+00:00",
+  "updated_at": "2026-12-31T16:53:40.829683+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Golden Compass",
-      "author": "Philip Pullman",
-      "authors": "Philip Pullman",
-      "publisher": "$2.99 (was $6.99)",
+      "title": "Mica Powers and the Legend of the Superstitions",
+      "author": "M.S.V. Walker",
+      "authors": "M.S.V. Walker",
+      "publisher": "$0.99 (was $4.99)",
       "category": "BookBub: Teen & Young Adult",
-      "description": "A dazzling #1 New York Times bestseller that inspired an HBO original series: Lyra risks everything on a daring quest to the North — a land of clever witches, intelligent polar bears, and unimaginable danger. “Marvelous… Elegant and challenging” ( The New Yorker ), with over 685,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A dazzling #1 New York Times bestseller that inspired an HBO original series: Lyra risks everything on a daring quest to the North — a land of clever witches, intelligent polar bears, and unimaginable danger. “Marvelous… Elegant and challenging” ( The New Yorker ), with over 685,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A dazzling #1 New York Times bestseller that inspired an HBO original series: Lyra risks everything on a daring quest to the North — a land of clever witches, intelligent polar bears, and unimaginable danger. “Marvelous… Elegant and challenging” ( The New Yorker ), with over 685,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“Electrifying… An action-packed, character-rich YA fantasy” ( Publishers Weekly ): As teen Mica waits impatiently for his supernatural powers to emerge, he must race through the Arizona desert to stop an ancient legend from falling into the wrong hands!\n\nAvailable on: Amazon, Google, Kobo",
+      "summary": "“Electrifying… An action-packed, character-rich YA fantasy” ( Publishers Weekly ): As teen Mica waits impatiently for his supernatural powers to emerge, he must race through the Arizona desert to stop an ancient legend from falling into the wrong hands!\n\nAvailable on: Amazon, Google, Kobo",
+      "blurb": "“Electrifying… An action-packed, character-rich YA fantasy” ( Publishers Weekly ): As teen Mica waits impatiently for his supernatural powers to emerge, he must race through the Arizona desert to stop an ancient legend from falling into the wrong hands!\n\nAvailable on: Amazon, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1746871412/pro_pbid_318032.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1746871412/pro_pbid_318032.jpg",
-      "source_url": "https://www.bookbub.com/books/the-golden-compass-by-philip-pullman",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797514184/pro_pbid_6717151.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797514184/pro_pbid_6717151.jpg",
+      "source_url": "https://www.bookbub.com/books/mica-powers-and-the-legend-of-the-superstitions-by-m-s-v-walker",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-golden-compass-by-philip-pullman"
+          "url": "https://www.bookbub.com/books/mica-powers-and-the-legend-of-the-superstitions-by-m-s-v-walker"
         }
       ],
       "sales": ""
@@ -37,6 +37,96 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Waking in Time",
+      "author": "Angie Stanton",
+      "authors": "Angie Stanton",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "A “well-constructed narrative… The Time Traveler’s Wife for a teen audience” ( School Library Journal ): As Abbi travels backward through time, Will journeys forward — but can they find each other along the way? “I couldn’t turn the pages fast enough” ( New York Times bestselling author Tracey Garvis Graves).\n\nAvailable on: Amazon",
+      "summary": "A “well-constructed narrative… The Time Traveler’s Wife for a teen audience” ( School Library Journal ): As Abbi travels backward through time, Will journeys forward — but can they find each other along the way? “I couldn’t turn the pages fast enough” ( New York Times bestselling author Tracey Garvis Graves).\n\nAvailable on: Amazon",
+      "blurb": "A “well-constructed narrative… The Time Traveler’s Wife for a teen audience” ( School Library Journal ): As Abbi travels backward through time, Will journeys forward — but can they find each other along the way? “I couldn’t turn the pages fast enough” ( New York Times bestselling author Tracey Garvis Graves).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797515462/pro_pbid_5074289.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797515462/pro_pbid_5074289.jpg",
+      "source_url": "https://www.bookbub.com/books/waking-in-time-by-angie-stanton",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/waking-in-time-by-angie-stanton"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Better Than the Movies",
+      "author": "Lynn Painter",
+      "authors": "Lynn Painter",
+      "publisher": "$2.99 (was $9.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "A New York Times bestseller and BookTok sensation with over 443,000 five-star Goodreads ratings! When Liz’s crush moves back to town, she’s determined to secure a prom date with him — and enlists the help of her annoying neighbor, Wes. But as they work to get Liz noticed, she may find what she wants in someone else…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A New York Times bestseller and BookTok sensation with over 443,000 five-star Goodreads ratings! When Liz’s crush moves back to town, she’s determined to secure a prom date with him — and enlists the help of her annoying neighbor, Wes. But as they work to get Liz noticed, she may find what she wants in someone else…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A New York Times bestseller and BookTok sensation with over 443,000 five-star Goodreads ratings! When Liz’s crush moves back to town, she’s determined to secure a prom date with him — and enlists the help of her annoying neighbor, Wes. But as they work to get Liz noticed, she may find what she wants in someone else…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751450458/pro_pbid_4713652.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751450458/pro_pbid_4713652.jpg",
+      "source_url": "https://www.bookbub.com/books/better-than-the-movies-by-lynn-painter",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/better-than-the-movies-by-lynn-painter"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Witch Around and Find Out",
+      "author": "Ina Voloshyn",
+      "authors": "Ina Voloshyn",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "Witch Eva needs to hide her magic abilities for three weeks until her mom gets back from her honeymoon. That’s not so easy considering she has to live under the same roof as the groom’s three sons, including Alex — the sarcastic youngest who has a secret of his own…\n\nAvailable on: Amazon",
+      "summary": "Witch Eva needs to hide her magic abilities for three weeks until her mom gets back from her honeymoon. That’s not so easy considering she has to live under the same roof as the groom’s three sons, including Alex — the sarcastic youngest who has a secret of his own…\n\nAvailable on: Amazon",
+      "blurb": "Witch Eva needs to hide her magic abilities for three weeks until her mom gets back from her honeymoon. That’s not so easy considering she has to live under the same roof as the groom’s three sons, including Alex — the sarcastic youngest who has a secret of his own…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793734773/pro_pbid_7334396.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793734773/pro_pbid_7334396.jpg",
+      "source_url": "https://www.bookbub.com/books/witch-around-and-find-out-by-ina-voloshyn",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/witch-around-and-find-out-by-ina-voloshyn"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,38 +155,38 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Amped",
-      "author": "Kevin Hardman",
-      "authors": "Kevin Hardman",
-      "publisher": "$0.99 (was $6.99)",
+      "title": "The Golden Compass",
+      "author": "Philip Pullman",
+      "authors": "Philip Pullman",
+      "publisher": "$2.99 (was $6.99)",
       "category": "BookBub: Teen & Young Adult",
-      "description": "Electra has had special powers since she was a baby — but as a foundling raised by a superhero team, her past is a mystery. As Electra sets out to uncover her origins, she must confront dangerous enemies who want to use her as a tool for world domination…\n\nAvailable on: Amazon",
-      "summary": "Electra has had special powers since she was a baby — but as a foundling raised by a superhero team, her past is a mystery. As Electra sets out to uncover her origins, she must confront dangerous enemies who want to use her as a tool for world domination…\n\nAvailable on: Amazon",
-      "blurb": "Electra has had special powers since she was a baby — but as a foundling raised by a superhero team, her past is a mystery. As Electra sets out to uncover her origins, she must confront dangerous enemies who want to use her as a tool for world domination…\n\nAvailable on: Amazon",
+      "description": "A dazzling #1 New York Times bestseller that inspired an HBO original series: Lyra risks everything on a daring quest to the North — a land of clever witches, intelligent polar bears, and unimaginable danger. “Marvelous… Elegant and challenging” ( The New Yorker ), with over 685,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A dazzling #1 New York Times bestseller that inspired an HBO original series: Lyra risks everything on a daring quest to the North — a land of clever witches, intelligent polar bears, and unimaginable danger. “Marvelous… Elegant and challenging” ( The New Yorker ), with over 685,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A dazzling #1 New York Times bestseller that inspired an HBO original series: Lyra risks everything on a daring quest to the North — a land of clever witches, intelligent polar bears, and unimaginable danger. “Marvelous… Elegant and challenging” ( The New Yorker ), with over 685,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751386743/pro_pbid_3597234.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751386743/pro_pbid_3597234.jpg",
-      "source_url": "https://www.bookbub.com/books/amped-by-kevin-hardman",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1746871412/pro_pbid_318032.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1746871412/pro_pbid_318032.jpg",
+      "source_url": "https://www.bookbub.com/books/the-golden-compass-by-philip-pullman",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/amped-by-kevin-hardman"
+          "url": "https://www.bookbub.com/books/the-golden-compass-by-philip-pullman"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,38 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Amped",
+      "author": "Kevin Hardman",
+      "authors": "Kevin Hardman",
+      "publisher": "$0.99 (was $6.99)",
+      "category": "BookBub: Teen & Young Adult",
+      "description": "Electra has had special powers since she was a baby — but as a foundling raised by a superhero team, her past is a mystery. As Electra sets out to uncover her origins, she must confront dangerous enemies who want to use her as a tool for world domination…\n\nAvailable on: Amazon",
+      "summary": "Electra has had special powers since she was a baby — but as a foundling raised by a superhero team, her past is a mystery. As Electra sets out to uncover her origins, she must confront dangerous enemies who want to use her as a tool for world domination…\n\nAvailable on: Amazon",
+      "blurb": "Electra has had special powers since she was a baby — but as a foundling raised by a superhero team, her past is a mystery. As Electra sets out to uncover her origins, she must confront dangerous enemies who want to use her as a tool for world domination…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751386743/pro_pbid_3597234.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751386743/pro_pbid_3597234.jpg",
+      "source_url": "https://www.bookbub.com/books/amped-by-kevin-hardman",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/amped-by-kevin-hardman"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,38 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Lost Clone: The Complete Series",
-      "author": "Jordan Rivet",
-      "authors": "Jordan Rivet",
-      "publisher": "$0.99 (was $12.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "A riveting complete box set! Offered an irresistible deal by a powerful tycoon, abandoned clone Jane secretly steps into the role of his son’s late best friend. But when she uncovers what the girl was investigating — and that her death was no accident — Jane falls into a world of danger…\n\nAvailable on: Amazon",
-      "summary": "A riveting complete box set! Offered an irresistible deal by a powerful tycoon, abandoned clone Jane secretly steps into the role of his son’s late best friend. But when she uncovers what the girl was investigating — and that her death was no accident — Jane falls into a world of danger…\n\nAvailable on: Amazon",
-      "blurb": "A riveting complete box set! Offered an irresistible deal by a powerful tycoon, abandoned clone Jane secretly steps into the role of his son’s late best friend. But when she uncovers what the girl was investigating — and that her death was no accident — Jane falls into a world of danger…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1772009466/pro_pbid_7043712.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1772009466/pro_pbid_7043712.jpg",
-      "source_url": "https://www.bookbub.com/books/the-lost-clone-the-complete-series-by-jordan-rivet",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-lost-clone-the-complete-series-by-jordan-rivet"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -346,9 +436,9 @@
       "authors": "Kristin Cast",
       "publisher": "$1.99 (was $9.99)",
       "category": "BookBub: Teen & Young Adult",
-      "description": "From a New York Times bestselling author: In the future, the Key Corporation has instituted strict laws that forbid humans from touching. But when nurse Elodie and rebel Aiden cross paths, they unravel sinister secrets… Featuring “twist after unexpected twist” ( New York Times bestselling author Pintip Dunn).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a New York Times bestselling author: In the future, the Key Corporation has instituted strict laws that forbid humans from touching. But when nurse Elodie and rebel Aiden cross paths, they unravel sinister secrets… Featuring “twist after unexpected twist” ( New York Times bestselling author Pintip Dunn).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a New York Times bestselling author: In the future, the Key Corporation has instituted strict laws that forbid humans from touching. But when nurse Elodie and rebel Aiden cross paths, they unravel sinister secrets… Featuring “twist after unexpected twist” ( New York Times bestselling author Pintip Dunn).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From a New York Times bestselling author: In the future, the Key Corporation has instituted strict laws that forbid humans from touching. But when nurse Elodie and rebel Aiden cross paths, they unravel sinister secrets… Featuring “twist after unexpected twist” ( New York Times bestselling author Pintip Dunn).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "summary": "From a New York Times bestselling author: In the future, the Key Corporation has instituted strict laws that forbid humans from touching. But when nurse Elodie and rebel Aiden cross paths, they unravel sinister secrets… Featuring “twist after unexpected twist” ( New York Times bestselling author Pintip Dunn).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "blurb": "From a New York Times bestselling author: In the future, the Key Corporation has instituted strict laws that forbid humans from touching. But when nurse Elodie and rebel Aiden cross paths, they unravel sinister secrets… Featuring “twist after unexpected twist” ( New York Times bestselling author Pintip Dunn).\n\nAvailable on: Amazon, Barnes & Noble, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -365,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -376,9 +466,9 @@
       "authors": "Jane Yolen",
       "publisher": "$1.99 (was $7.59)",
       "category": "BookBub: Teen & Young Adult",
-      "description": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "description": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Barnes & Noble",
+      "summary": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Barnes & Noble",
+      "blurb": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Barnes & Noble",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -395,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -690,96 +780,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/murder-on-the-intergalactic-railway-by-kate-macleod"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Superhero’s Son Omnibus Volume 1: Books 1–3",
-      "author": "Lucas Flint",
-      "authors": "Lucas Flint",
-      "publisher": "Free! (was $9.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "A fast-paced box set! As the son of a legendary hero, 17-year-old Kevin must master his powers — and learn to rely on a team — as he faces a bully’s supervillain dad, a dangerous conspiracy, and a planetary crisis.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A fast-paced box set! As the son of a legendary hero, 17-year-old Kevin must master his powers — and learn to rely on a team — as he faces a bully’s supervillain dad, a dangerous conspiracy, and a planetary crisis.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A fast-paced box set! As the son of a legendary hero, 17-year-old Kevin must master his powers — and learn to rely on a team — as he faces a bully’s supervillain dad, a dangerous conspiracy, and a planetary crisis.\n\nAvailable on: Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1775677315/pro_pbid_3671998.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1775677315/pro_pbid_3671998.jpg",
-      "source_url": "https://www.bookbub.com/books/the-superhero-s-son-omnibus-volume-1-books-1-3-by-lucas-flint",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-superhero-s-son-omnibus-volume-1-books-1-3-by-lucas-flint"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Daughter of Fate",
-      "author": "Aaron Hodges",
-      "authors": "Aaron Hodges",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "After the people of her village are kidnapped — including her mother — Pela must find a way to rescue them. Can she convince her uncle, a former warrior, to raise his sword once again and help defeat the Knights of Alana? A breathtaking epic fantasy that kicks off a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "After the people of her village are kidnapped — including her mother — Pela must find a way to rescue them. Can she convince her uncle, a former warrior, to raise his sword once again and help defeat the Knights of Alana? A breathtaking epic fantasy that kicks off a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "After the people of her village are kidnapped — including her mother — Pela must find a way to rescue them. Can she convince her uncle, a former warrior, to raise his sword once again and help defeat the Knights of Alana? A breathtaking epic fantasy that kicks off a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1744732596/pro_pbid_4382062.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1744732596/pro_pbid_4382062.jpg",
-      "source_url": "https://www.bookbub.com/books/daughter-of-fate-by-aaron-hodges",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/daughter-of-fate-by-aaron-hodges"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Rae of Hope",
-      "author": "W.J. May",
-      "authors": "W.J. May",
-      "publisher": "Free! (was $5.99)",
-      "category": "BookBub: Teen & Young Adult",
-      "description": "With over 1,800 five-star ratings on Goodreads: Rae uncovers a mysterious family secret when she accepts a scholarship to a prestigious boarding school. Now she must choose — will she succumb to dark powers, or fight to undo the evil in her family’s past?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "With over 1,800 five-star ratings on Goodreads: Rae uncovers a mysterious family secret when she accepts a scholarship to a prestigious boarding school. Now she must choose — will she succumb to dark powers, or fight to undo the evil in her family’s past?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "With over 1,800 five-star ratings on Goodreads: Rae uncovers a mysterious family secret when she accepts a scholarship to a prestigious boarding school. Now she must choose — will she succumb to dark powers, or fight to undo the evil in her family’s past?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794587895/pro_pbid_8001.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794587895/pro_pbid_8001.jpg",
-      "source_url": "https://www.bookbub.com/books/rae-of-hope-by-w-j-may",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/rae-of-hope-by-w-j-may"
         }
       ],
       "sales": ""

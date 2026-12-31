@@ -2,11 +2,281 @@
   "source": "BookBub Deals",
   "slug": "historical",
   "category": "BookBub: Historical Fiction",
-  "updated_at": "2026-12-29T16:53:14.304519+00:00",
+  "updated_at": "2026-12-31T16:53:40.829683+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Mysterious Death of Junetta Plum",
+      "author": "Valerie Wilson Wesley",
+      "authors": "Valerie Wilson Wesley",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "Just as Harriet Stone, a liberated Black woman, and her biracial foster child are settling into her cousin’s sprawling boardinghouse for women, Harriet finds the proprietress dead at the bottom of the stairs… A “smart, appealing historical mystery” ( Library Journal starred review) that kicks off a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "Just as Harriet Stone, a liberated Black woman, and her biracial foster child are settling into her cousin’s sprawling boardinghouse for women, Harriet finds the proprietress dead at the bottom of the stairs… A “smart, appealing historical mystery” ( Library Journal starred review) that kicks off a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "Just as Harriet Stone, a liberated Black woman, and her biracial foster child are settling into her cousin’s sprawling boardinghouse for women, Harriet finds the proprietress dead at the bottom of the stairs… A “smart, appealing historical mystery” ( Library Journal starred review) that kicks off a series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776199563/pro_pbid_6549296.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1776199563/pro_pbid_6549296.jpg",
+      "source_url": "https://www.bookbub.com/books/the-mysterious-death-of-junetta-plum-by-valerie-wilson-wesley",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-mysterious-death-of-junetta-plum-by-valerie-wilson-wesley"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "James",
+      "author": "Percival Everett",
+      "authors": "Percival Everett",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "A 2025 Pulitzer Prize winner, #1 New York Times bestseller, National Book Award winner, and certified “masterpiece” ( Chicago Tribune ): Follow the story of Huck Finn from the perspective of Jim, an enslaved man who accompanies Huck down the Mississippi river. “Who should read this book? Every single person in the country” (Ann Patchett).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A 2025 Pulitzer Prize winner, #1 New York Times bestseller, National Book Award winner, and certified “masterpiece” ( Chicago Tribune ): Follow the story of Huck Finn from the perspective of Jim, an enslaved man who accompanies Huck down the Mississippi river. “Who should read this book? Every single person in the country” (Ann Patchett).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A 2025 Pulitzer Prize winner, #1 New York Times bestseller, National Book Award winner, and certified “masterpiece” ( Chicago Tribune ): Follow the story of Huck Finn from the perspective of Jim, an enslaved man who accompanies Huck down the Mississippi river. “Who should read this book? Every single person in the country” (Ann Patchett).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797868608/pro_pbid_5753570.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797868608/pro_pbid_5753570.jpg",
+      "source_url": "https://www.bookbub.com/books/james-by-percival-everett-2025-11-20",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/james-by-percival-everett-2025-11-20"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Plowman Family Sagas: Books 1–2",
+      "author": "Millie Vigor",
+      "authors": "Millie Vigor",
+      "publisher": "$0.99 (was $2.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "In 1939, Dorrie is alone in her cottage, with only her faithful dog for company. Meeting handsome farmer Garnet transforms her world — but World War II takes him to France, he’s reported missing, and a surprising revelation upends her life once again… A gripping historical box set.\n\nAvailable on: Amazon",
+      "summary": "In 1939, Dorrie is alone in her cottage, with only her faithful dog for company. Meeting handsome farmer Garnet transforms her world — but World War II takes him to France, he’s reported missing, and a surprising revelation upends her life once again… A gripping historical box set.\n\nAvailable on: Amazon",
+      "blurb": "In 1939, Dorrie is alone in her cottage, with only her faithful dog for company. Meeting handsome farmer Garnet transforms her world — but World War II takes him to France, he’s reported missing, and a surprising revelation upends her life once again… A gripping historical box set.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845452/pro_pbid_7351453.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845452/pro_pbid_7351453.jpg",
+      "source_url": "https://www.bookbub.com/books/the-plowman-family-sagas-books-1-2-by-millie-vigor",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-plowman-family-sagas-books-1-2-by-millie-vigor"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Titanic Sisters",
+      "author": "Patricia Falvey",
+      "authors": "Patricia Falvey",
+      "publisher": "$1.99 (was $7.97)",
+      "category": "BookBub: Historical Fiction",
+      "description": "An “enchanting saga” ( Publishers Weekly ) from a USA Today bestselling author: Eager for a new life in the US, Irish sisters Nora and Delia set sail on the Titanic — but after tragedy strikes, Nora is presumed dead. When Delia takes her place as a governess for a wealthy family, her deception has shocking consequences…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An “enchanting saga” ( Publishers Weekly ) from a USA Today bestselling author: Eager for a new life in the US, Irish sisters Nora and Delia set sail on the Titanic — but after tragedy strikes, Nora is presumed dead. When Delia takes her place as a governess for a wealthy family, her deception has shocking consequences…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An “enchanting saga” ( Publishers Weekly ) from a USA Today bestselling author: Eager for a new life in the US, Irish sisters Nora and Delia set sail on the Titanic — but after tragedy strikes, Nora is presumed dead. When Delia takes her place as a governess for a wealthy family, her deception has shocking consequences…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742551253/pro_pbid_4389539.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742551253/pro_pbid_4389539.jpg",
+      "source_url": "https://www.bookbub.com/books/the-titanic-sisters-by-patricia-falvey",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-titanic-sisters-by-patricia-falvey"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Lonesome Road",
+      "author": "Patricia Wentworth",
+      "authors": "Patricia Wentworth",
+      "publisher": "$0.99 (was $9.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "After inheriting her father’s fortune, a woman finds her life threatened — and only governess turned sleuth Miss Maud Silver can identify the culprit! “Miss Silver has her place in detective fiction as surely as Lord Peter Wimsey or Hercule Poirot” ( Manchester Evening News ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "After inheriting her father’s fortune, a woman finds her life threatened — and only governess turned sleuth Miss Maud Silver can identify the culprit! “Miss Silver has her place in detective fiction as surely as Lord Peter Wimsey or Hercule Poirot” ( Manchester Evening News ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "After inheriting her father’s fortune, a woman finds her life threatened — and only governess turned sleuth Miss Maud Silver can identify the culprit! “Miss Silver has her place in detective fiction as surely as Lord Peter Wimsey or Hercule Poirot” ( Manchester Evening News ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797865993/pro_pbid_136701.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797865993/pro_pbid_136701.jpg",
+      "source_url": "https://www.bookbub.com/books/lonesome-road-by-patricia-wentworth",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/lonesome-road-by-patricia-wentworth"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Royal Witch",
+      "author": "Philippa Gregory",
+      "authors": "Philippa Gregory",
+      "publisher": "$6.99 (was $14.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "The #1 New York Times bestselling “queen of royal fiction” ( USA Today ) defends her title with an indelible “portrait of the bold life of a woman overlooked by historians” ( Kirkus Reviews ). Eleanor Cobham comes to the court of Henry V with minor ambitions — but her sphere of influence will grow past all expectations… “A brilliant, essential read” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "The #1 New York Times bestselling “queen of royal fiction” ( USA Today ) defends her title with an indelible “portrait of the bold life of a woman overlooked by historians” ( Kirkus Reviews ). Eleanor Cobham comes to the court of Henry V with minor ambitions — but her sphere of influence will grow past all expectations… “A brilliant, essential read” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "The #1 New York Times bestselling “queen of royal fiction” ( USA Today ) defends her title with an indelible “portrait of the bold life of a woman overlooked by historians” ( Kirkus Reviews ). Eleanor Cobham comes to the court of Henry V with minor ambitions — but her sphere of influence will grow past all expectations… “A brilliant, essential read” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797260638/pro_pbid_7068696.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797260638/pro_pbid_7068696.jpg",
+      "source_url": "https://www.bookbub.com/books/royal-witch-by-philippa-gregory",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/royal-witch-by-philippa-gregory"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Women of a Promiscuous Nature",
+      "author": "Donna Everhart",
+      "authors": "Donna Everhart",
+      "publisher": "$1.99 (was $8.24)",
+      "category": "BookBub: Historical Fiction",
+      "description": "“Unforgettable” ( Library Journal ): In 1940s North Carolina, Ruth is accused of promiscuity and sent to a women’s colony filled with shocking abuses. But Ruth is determined to fight back… “Book clubs will find themselves discussing [this] late into the night, and readers will long remember the remarkable women” (Lisa Wingate).\n\nAvailable on: Amazon",
+      "summary": "“Unforgettable” ( Library Journal ): In 1940s North Carolina, Ruth is accused of promiscuity and sent to a women’s colony filled with shocking abuses. But Ruth is determined to fight back… “Book clubs will find themselves discussing [this] late into the night, and readers will long remember the remarkable women” (Lisa Wingate).\n\nAvailable on: Amazon",
+      "blurb": "“Unforgettable” ( Library Journal ): In 1940s North Carolina, Ruth is accused of promiscuity and sent to a women’s colony filled with shocking abuses. But Ruth is determined to fight back… “Book clubs will find themselves discussing [this] late into the night, and readers will long remember the remarkable women” (Lisa Wingate).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797864312/pro_pbid_6586310.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797864312/pro_pbid_6586310.jpg",
+      "source_url": "https://www.bookbub.com/books/women-of-a-promiscuous-nature-by-donna-everhart",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/women-of-a-promiscuous-nature-by-donna-everhart"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Secret Sewing Society",
+      "author": "Siobhan Curham",
+      "authors": "Siobhan Curham",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "In Nazi-occupied Ukraine, Zirka and her cousin Perla risk everything to sew secret messages for the resistance in their traditional embroidery. Decades later, Zirka’s granddaughter Ana uncovers a diary filled with family secrets… A captivating dual-timeline novel and 2026 release!\n\nAvailable on: Amazon",
+      "summary": "In Nazi-occupied Ukraine, Zirka and her cousin Perla risk everything to sew secret messages for the resistance in their traditional embroidery. Decades later, Zirka’s granddaughter Ana uncovers a diary filled with family secrets… A captivating dual-timeline novel and 2026 release!\n\nAvailable on: Amazon",
+      "blurb": "In Nazi-occupied Ukraine, Zirka and her cousin Perla risk everything to sew secret messages for the resistance in their traditional embroidery. Decades later, Zirka’s granddaughter Ana uncovers a diary filled with family secrets… A captivating dual-timeline novel and 2026 release!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1771023052/pro_pbid_7029891.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1771023052/pro_pbid_7029891.jpg",
+      "source_url": "https://www.bookbub.com/books/the-secret-sewing-society-by-siobhan-curham",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-secret-sewing-society-by-siobhan-curham"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 9,
+      "rank_str": "9",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "David Copperfield",
+      "author": "Charles Dickens",
+      "authors": "Charles Dickens",
+      "publisher": "$1.99 (was $6.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "From the celebrated author of beloved classics including Great Expectations and Oliver Twist : Follow along as David Copperfield is shipped away to boarding school, discovers his calling as a writer, and finds his wife over the course of three decades. “If you sift the world’s prose literature, Dickens will remain; sift Dickens, David Copperfield will remain” (Leo Tolstoy).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the celebrated author of beloved classics including Great Expectations and Oliver Twist : Follow along as David Copperfield is shipped away to boarding school, discovers his calling as a writer, and finds his wife over the course of three decades. “If you sift the world’s prose literature, Dickens will remain; sift Dickens, David Copperfield will remain” (Leo Tolstoy).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the celebrated author of beloved classics including Great Expectations and Oliver Twist : Follow along as David Copperfield is shipped away to boarding school, discovers his calling as a writer, and finds his wife over the course of three decades. “If you sift the world’s prose literature, Dickens will remain; sift Dickens, David Copperfield will remain” (Leo Tolstoy).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797863929/pro_pbid_4566685.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797863929/pro_pbid_4566685.jpg",
+      "source_url": "https://www.bookbub.com/books/david-copperfield-by-charles-dickens-2020-03-06",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/david-copperfield-by-charles-dickens-2020-03-06"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,38 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Forty Rules of Love",
-      "author": "Elif Shafak",
-      "authors": "Elif Shafak",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "In this “gorgeous, jeweled, luxurious book” ( The Times ) with over 99,000 five-star Goodreads ratings, a fascinating manuscript leads Ella Rubenstein on a transformative journey! A “captivating and wise” international bestseller (Associated Press) from the author of There Are Rivers in the Sky .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this “gorgeous, jeweled, luxurious book” ( The Times ) with over 99,000 five-star Goodreads ratings, a fascinating manuscript leads Ella Rubenstein on a transformative journey! A “captivating and wise” international bestseller (Associated Press) from the author of There Are Rivers in the Sky .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this “gorgeous, jeweled, luxurious book” ( The Times ) with over 99,000 five-star Goodreads ratings, a fascinating manuscript leads Ella Rubenstein on a transformative journey! A “captivating and wise” international bestseller (Associated Press) from the author of There Are Rivers in the Sky .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605400/pro_pbid_838067.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605400/pro_pbid_838067.jpg",
-      "source_url": "https://www.bookbub.com/books/the-forty-rules-of-love-by-elif-shafak",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-forty-rules-of-love-by-elif-shafak"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +335,38 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Born to Be Killed",
-      "author": "William W. Johnstone, J.A. Johnstone",
-      "authors": "William W. Johnstone, J.A. Johnstone",
-      "publisher": "$1.99 (was $13.56)",
+      "title": "The Forty Rules of Love",
+      "author": "Elif Shafak",
+      "authors": "Elif Shafak",
+      "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "Mountain man Smoke Jensen knows his way around a wagon train, but this one is different — for one thing, it’s made up of exclusively Civil War widows and orphans. Smoke agrees to be their protection as they head west to Wyoming Territory, but nothing about this journey will be simple… An action-packed entry in a New York Times bestselling series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Mountain man Smoke Jensen knows his way around a wagon train, but this one is different — for one thing, it’s made up of exclusively Civil War widows and orphans. Smoke agrees to be their protection as they head west to Wyoming Territory, but nothing about this journey will be simple… An action-packed entry in a New York Times bestselling series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Mountain man Smoke Jensen knows his way around a wagon train, but this one is different — for one thing, it’s made up of exclusively Civil War widows and orphans. Smoke agrees to be their protection as they head west to Wyoming Territory, but nothing about this journey will be simple… An action-packed entry in a New York Times bestselling series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In this “gorgeous, jeweled, luxurious book” ( The Times ) with over 99,000 five-star Goodreads ratings, a fascinating manuscript leads Ella Rubenstein on a transformative journey! A “captivating and wise” international bestseller (Associated Press) from the author of There Are Rivers in the Sky .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In this “gorgeous, jeweled, luxurious book” ( The Times ) with over 99,000 five-star Goodreads ratings, a fascinating manuscript leads Ella Rubenstein on a transformative journey! A “captivating and wise” international bestseller (Associated Press) from the author of There Are Rivers in the Sky .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In this “gorgeous, jeweled, luxurious book” ( The Times ) with over 99,000 five-star Goodreads ratings, a fascinating manuscript leads Ella Rubenstein on a transformative journey! A “captivating and wise” international bestseller (Associated Press) from the author of There Are Rivers in the Sky .\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797525699/pro_pbid_7087974.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797525699/pro_pbid_7087974.jpg",
-      "source_url": "https://www.bookbub.com/books/born-to-be-killed-by-william-w-johnstone-and-j-a-johnstone",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605400/pro_pbid_838067.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605400/pro_pbid_838067.jpg",
+      "source_url": "https://www.bookbub.com/books/the-forty-rules-of-love-by-elif-shafak",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/born-to-be-killed-by-william-w-johnstone-and-j-a-johnstone"
+          "url": "https://www.bookbub.com/books/the-forty-rules-of-love-by-elif-shafak"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,38 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "American Hagwon",
-      "author": "Min Jin Lee",
-      "authors": "Min Jin Lee",
-      "publisher": "$4.99 (was $15.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "Chosen as a Best Book of 2026 by Barack Obama, The New York Times , NPR, and over a dozen others, this recently released instant New York Times bestseller from the author of Pachinko follows a Korean family as they start anew in California. “I didn’t think Pachinko could be topped. Then I read American Hagwon ” (NPR).\n\nAvailable on: Barnes & Noble, Apple Books, Google",
-      "summary": "Chosen as a Best Book of 2026 by Barack Obama, The New York Times , NPR, and over a dozen others, this recently released instant New York Times bestseller from the author of Pachinko follows a Korean family as they start anew in California. “I didn’t think Pachinko could be topped. Then I read American Hagwon ” (NPR).\n\nAvailable on: Barnes & Noble, Apple Books, Google",
-      "blurb": "Chosen as a Best Book of 2026 by Barack Obama, The New York Times , NPR, and over a dozen others, this recently released instant New York Times bestseller from the author of Pachinko follows a Korean family as they start anew in California. “I didn’t think Pachinko could be topped. Then I read American Hagwon ” (NPR).\n\nAvailable on: Barnes & Noble, Apple Books, Google",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797522105/pro_pbid_6980462.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797522105/pro_pbid_6980462.jpg",
-      "source_url": "https://www.bookbub.com/books/american-hagwon-by-min-jin-lee",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/american-hagwon-by-min-jin-lee"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,38 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "All the Forgivenesses",
-      "author": "Elizabeth Hardinger",
-      "authors": "Elizabeth Hardinger",
-      "publisher": "$0.99 (was $8.81)",
-      "category": "BookBub: Historical Fiction",
-      "description": "Perfect for fans of Demon Copperhead : In 1900s Appalachia, teenage Bertie must learn to care for her young siblings after a devastating tragedy shatters her family. Can she reckon with her painful past to find a more hopeful future? “Will stay with readers long after they’ve finished” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "summary": "Perfect for fans of Demon Copperhead : In 1900s Appalachia, teenage Bertie must learn to care for her young siblings after a devastating tragedy shatters her family. Can she reckon with her painful past to find a more hopeful future? “Will stay with readers long after they’ve finished” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "blurb": "Perfect for fans of Demon Copperhead : In 1900s Appalachia, teenage Bertie must learn to care for her young siblings after a devastating tragedy shatters her family. Can she reckon with her painful past to find a more hopeful future? “Will stay with readers long after they’ve finished” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1740222085/pro_pbid_4277740.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1740222085/pro_pbid_4277740.jpg",
-      "source_url": "https://www.bookbub.com/books/all-the-forgivenesses-by-elizabeth-hardinger",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/all-the-forgivenesses-by-elizabeth-hardinger"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,38 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Vanishing Woman",
-      "author": "Doug Peterson",
-      "authors": "Doug Peterson",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "A riveting historical tale based on a true story! Heading north to escape slavery, Ellen, a biracial woman, poses as a white man while her husband, William, pretends to be enslaved by her. But the couple’s daring journey to freedom eventually draws attention all the way from the White House…\n\nAvailable on: Amazon",
-      "summary": "A riveting historical tale based on a true story! Heading north to escape slavery, Ellen, a biracial woman, poses as a white man while her husband, William, pretends to be enslaved by her. But the couple’s daring journey to freedom eventually draws attention all the way from the White House…\n\nAvailable on: Amazon",
-      "blurb": "A riveting historical tale based on a true story! Heading north to escape slavery, Ellen, a biracial woman, poses as a white man while her husband, William, pretends to be enslaved by her. But the couple’s daring journey to freedom eventually draws attention all the way from the White House…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1737284417/pro_pbid_4668728.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1737284417/pro_pbid_4668728.jpg",
-      "source_url": "https://www.bookbub.com/books/the-vanishing-woman-by-doug-peterson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-vanishing-woman-by-doug-peterson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,38 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Crucible",
-      "author": "Arthur Miller",
-      "authors": "Arthur Miller",
-      "publisher": "$1.99 (was $7.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "This haunting classic is a Pulitzer Prize–winning writer’s “masterpiece” ( The Guardian ): When Elizabeth Proctor is accused of being a witch in 17th-century Salem, the New England town descends into a shocking mix of fear and revenge.\n\nAvailable on: Amazon",
-      "summary": "This haunting classic is a Pulitzer Prize–winning writer’s “masterpiece” ( The Guardian ): When Elizabeth Proctor is accused of being a witch in 17th-century Salem, the New England town descends into a shocking mix of fear and revenge.\n\nAvailable on: Amazon",
-      "blurb": "This haunting classic is a Pulitzer Prize–winning writer’s “masterpiece” ( The Guardian ): When Elizabeth Proctor is accused of being a witch in 17th-century Salem, the New England town descends into a shocking mix of fear and revenge.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443566/pro_pbid_4978610.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443566/pro_pbid_4978610.jpg",
-      "source_url": "https://www.bookbub.com/books/the-crucible-by-arthur-miller",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-crucible-by-arthur-miller"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,38 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Only the Beautiful",
-      "author": "Susan Meissner",
-      "authors": "Susan Meissner",
-      "publisher": "$2.99 (was $10.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "When Helen returns to the US after World War II, she searches for Rosanne, the grieving orphan she befriended long ago — and uncovers a horrific secret… “Characters step off the page and into history” (Lisa Wingate) in this “nuanced and heartbreaking tale” you can “expect to read through tear-filled eyes” ( Library Journal ).\n\nAvailable on: Amazon",
-      "summary": "When Helen returns to the US after World War II, she searches for Rosanne, the grieving orphan she befriended long ago — and uncovers a horrific secret… “Characters step off the page and into history” (Lisa Wingate) in this “nuanced and heartbreaking tale” you can “expect to read through tear-filled eyes” ( Library Journal ).\n\nAvailable on: Amazon",
-      "blurb": "When Helen returns to the US after World War II, she searches for Rosanne, the grieving orphan she befriended long ago — and uncovers a horrific secret… “Characters step off the page and into history” (Lisa Wingate) in this “nuanced and heartbreaking tale” you can “expect to read through tear-filled eyes” ( Library Journal ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1744279439/pro_pbid_5117881.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1744279439/pro_pbid_5117881.jpg",
-      "source_url": "https://www.bookbub.com/books/only-the-beautiful-by-susan-meissner",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/only-the-beautiful-by-susan-meissner"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -646,9 +736,9 @@
       "authors": "Helen Zenna Smith",
       "publisher": "$1.99 (was $9.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "This “clever” and “brilliantly written” classic ( Library Journal ) follows a group of British women who volunteer as ambulance drivers during the Great War — and abruptly face the grueling conditions of the front lines. “The reader… is immediately gripped” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This “clever” and “brilliantly written” classic ( Library Journal ) follows a group of British women who volunteer as ambulance drivers during the Great War — and abruptly face the grueling conditions of the front lines. “The reader… is immediately gripped” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This “clever” and “brilliantly written” classic ( Library Journal ) follows a group of British women who volunteer as ambulance drivers during the Great War — and abruptly face the grueling conditions of the front lines. “The reader… is immediately gripped” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This “clever” and “brilliantly written” classic ( Library Journal ) follows a group of British women who volunteer as ambulance drivers during the Great War — and abruptly face the grueling conditions of the front lines. “The reader… is immediately gripped” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
+      "summary": "This “clever” and “brilliantly written” classic ( Library Journal ) follows a group of British women who volunteer as ambulance drivers during the Great War — and abruptly face the grueling conditions of the front lines. “The reader… is immediately gripped” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
+      "blurb": "This “clever” and “brilliantly written” classic ( Library Journal ) follows a group of British women who volunteer as ambulance drivers during the Great War — and abruptly face the grueling conditions of the front lines. “The reader… is immediately gripped” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -676,9 +766,9 @@
       "authors": "Ralph Compton",
       "publisher": "$0.99 (was $24.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "Leaving Missouri behind, Gavin and his band of cowboys are driving thousands of cattle to Santa Fe. The long stretch of rugged terrain ahead is dangerous enough, but with outlaws and other threats lurking in the shadows, the journey proves deadly…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Leaving Missouri behind, Gavin and his band of cowboys are driving thousands of cattle to Santa Fe. The long stretch of rugged terrain ahead is dangerous enough, but with outlaws and other threats lurking in the shadows, the journey proves deadly…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Leaving Missouri behind, Gavin and his band of cowboys are driving thousands of cattle to Santa Fe. The long stretch of rugged terrain ahead is dangerous enough, but with outlaws and other threats lurking in the shadows, the journey proves deadly…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Leaving Missouri behind, Gavin and his band of cowboys are driving thousands of cattle to Santa Fe. The long stretch of rugged terrain ahead is dangerous enough, but with outlaws and other threats lurking in the shadows, the journey proves deadly…\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "summary": "Leaving Missouri behind, Gavin and his band of cowboys are driving thousands of cattle to Santa Fe. The long stretch of rugged terrain ahead is dangerous enough, but with outlaws and other threats lurking in the shadows, the journey proves deadly…\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "blurb": "Leaving Missouri behind, Gavin and his band of cowboys are driving thousands of cattle to Santa Fe. The long stretch of rugged terrain ahead is dangerous enough, but with outlaws and other threats lurking in the shadows, the journey proves deadly…\n\nAvailable on: Amazon, Barnes & Noble, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -695,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -706,9 +796,9 @@
       "authors": "Umberto Eco",
       "publisher": "$1.99 (was $11.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "In medieval Italy, a self-proclaimed gifted liar saves a historian’s life — and proceeds to spin a tale of adventure, intrigue, and strange creatures. But does the notorious Baudolino speak the truth? “Compulsively readable” ( The New York Times Book Review ), with over 7,400 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "In medieval Italy, a self-proclaimed gifted liar saves a historian’s life — and proceeds to spin a tale of adventure, intrigue, and strange creatures. But does the notorious Baudolino speak the truth? “Compulsively readable” ( The New York Times Book Review ), with over 7,400 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "In medieval Italy, a self-proclaimed gifted liar saves a historian’s life — and proceeds to spin a tale of adventure, intrigue, and strange creatures. But does the notorious Baudolino speak the truth? “Compulsively readable” ( The New York Times Book Review ), with over 7,400 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "description": "In medieval Italy, a self-proclaimed gifted liar saves a historian’s life — and proceeds to spin a tale of adventure, intrigue, and strange creatures. But does the notorious Baudolino speak the truth? “Compulsively readable” ( The New York Times Book Review ), with over 7,400 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
+      "summary": "In medieval Italy, a self-proclaimed gifted liar saves a historian’s life — and proceeds to spin a tale of adventure, intrigue, and strange creatures. But does the notorious Baudolino speak the truth? “Compulsively readable” ( The New York Times Book Review ), with over 7,400 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
+      "blurb": "In medieval Italy, a self-proclaimed gifted liar saves a historian’s life — and proceeds to spin a tale of adventure, intrigue, and strange creatures. But does the notorious Baudolino speak the truth? “Compulsively readable” ( The New York Times Book Review ), with over 7,400 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,38 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Yiddish Policemen’s Union",
-      "author": "Michael Chabon",
-      "authors": "Michael Chabon",
-      "publisher": "$1.99 (was $15.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "In this #1 New York Times bestseller and “novel of towering achievement” ( The New York Times ) from a Pulitzer Prize–winning author, a murder investigation turns a vibrant Yiddish community in the Alaskan panhandle upside down. “Extraordinary… Deeply entertaining… Breathtaking” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this #1 New York Times bestseller and “novel of towering achievement” ( The New York Times ) from a Pulitzer Prize–winning author, a murder investigation turns a vibrant Yiddish community in the Alaskan panhandle upside down. “Extraordinary… Deeply entertaining… Breathtaking” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this #1 New York Times bestseller and “novel of towering achievement” ( The New York Times ) from a Pulitzer Prize–winning author, a murder investigation turns a vibrant Yiddish community in the Alaskan panhandle upside down. “Extraordinary… Deeply entertaining… Breathtaking” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743760898/pro_pbid_5220.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1743760898/pro_pbid_5220.jpg",
-      "source_url": "https://www.bookbub.com/books/the-yiddish-policemen-s-union-by-michael-chabon",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-yiddish-policemen-s-union-by-michael-chabon"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,38 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Vanishing Act of Esme Lennox",
-      "author": "Maggie O’Farrell",
-      "authors": "Maggie O’Farrell",
-      "publisher": "$1.99 (was $14.49)",
-      "category": "BookBub: Historical Fiction",
-      "description": "An “actually unputdownable” novel (Ali Smith) from the New York Times bestselling author of Hamnet and The Marriage Portrait : When Iris meets the great-aunt she never knew existed, they untangle a web of family secrets together. “Terrific… I will be thinking about it for a long time” (Audrey Niffenegger, author of The Time Traveler’s Wife ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "An “actually unputdownable” novel (Ali Smith) from the New York Times bestselling author of Hamnet and The Marriage Portrait : When Iris meets the great-aunt she never knew existed, they untangle a web of family secrets together. “Terrific… I will be thinking about it for a long time” (Audrey Niffenegger, author of The Time Traveler’s Wife ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "An “actually unputdownable” novel (Ali Smith) from the New York Times bestselling author of Hamnet and The Marriage Portrait : When Iris meets the great-aunt she never knew existed, they untangle a web of family secrets together. “Terrific… I will be thinking about it for a long time” (Audrey Niffenegger, author of The Time Traveler’s Wife ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796511976/pro_pbid_8790.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796511976/pro_pbid_8790.jpg",
-      "source_url": "https://www.bookbub.com/books/the-vanishing-act-of-esme-lennox-by-maggie-o-farrell",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-vanishing-act-of-esme-lennox-by-maggie-o-farrell"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1230,36 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-fire-agent-by-david-baerwald"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Children to a Degree",
-      "author": "Horst Christian",
-      "authors": "Horst Christian",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "Based on a true story: As a young boy in 1930s Germany, Karl is fed propaganda at school — even as his family teaches him differently at home. When he’s conscripted into the Hitler Youth, he’s faced with a poignant choice between right and wrong in this powerful coming-of-age tale.\n\nAvailable on: Barnes & Noble, Apple Books",
-      "summary": "Based on a true story: As a young boy in 1930s Germany, Karl is fed propaganda at school — even as his family teaches him differently at home. When he’s conscripted into the Hitler Youth, he’s faced with a poignant choice between right and wrong in this powerful coming-of-age tale.\n\nAvailable on: Barnes & Noble, Apple Books",
-      "blurb": "Based on a true story: As a young boy in 1930s Germany, Karl is fed propaganda at school — even as his family teaches him differently at home. When he’s conscripted into the Hitler Youth, he’s faced with a poignant choice between right and wrong in this powerful coming-of-age tale.\n\nAvailable on: Barnes & Noble, Apple Books",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790008616/pro_pbid_9886.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1790008616/pro_pbid_9886.jpg",
-      "source_url": "https://www.bookbub.com/books/children-to-a-degree-by-horst-christian",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/children-to-a-degree-by-horst-christian"
         }
       ],
       "sales": ""
