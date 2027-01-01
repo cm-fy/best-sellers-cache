@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "fantasy",
   "category": "BookBub: Fantasy",
-  "updated_at": "2026-12-31T16:53:40.829683+00:00",
+  "updated_at": "2027-01-01T16:59:53.712869+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "A Man of His Word: The Complete Series",
+      "author": "Dave Duncan",
+      "authors": "Dave Duncan",
+      "publisher": "$2.99 (was $31.99)",
+      "category": "BookBub: Fantasy",
+      "description": "An immersive box set from “one of the leading masters of epic fantasy” ( Publishers Weekly ): Princess Inos and stable hand Rap find love and adventure in a world full of magic, even as mysterious forces try to keep them apart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An immersive box set from “one of the leading masters of epic fantasy” ( Publishers Weekly ): Princess Inos and stable hand Rap find love and adventure in a world full of magic, even as mysterious forces try to keep them apart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An immersive box set from “one of the leading masters of epic fantasy” ( Publishers Weekly ): Princess Inos and stable hand Rap find love and adventure in a world full of magic, even as mysterious forces try to keep them apart…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796824090/pro_pbid_3953888.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796824090/pro_pbid_3953888.jpg",
+      "source_url": "https://www.bookbub.com/books/a-man-of-his-word-the-complete-series-by-dave-duncan",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/a-man-of-his-word-the-complete-series-by-dave-duncan"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Dance of Open Hearts",
+      "author": "A.R.  Larson",
+      "authors": "A.R.  Larson",
+      "publisher": "$0.99 (was $2.99)",
+      "category": "BookBub: Fantasy",
+      "description": "Upon the arrival of a talking cat from another dimension, Elly is swept up in a rescue mission on another world! With the odds against her, she faces a king who wants to use a teleportation machine to save his people — while dooming everyone else…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "Upon the arrival of a talking cat from another dimension, Elly is swept up in a rescue mission on another world! With the odds against her, she faces a king who wants to use a teleportation machine to save his people — while dooming everyone else…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "Upon the arrival of a talking cat from another dimension, Elly is swept up in a rescue mission on another world! With the odds against her, she faces a king who wants to use a teleportation machine to save his people — while dooming everyone else…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792076226/pro_pbid_7044746.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792076226/pro_pbid_7044746.jpg",
+      "source_url": "https://www.bookbub.com/books/the-dance-of-open-hearts-by-a-r-larson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-dance-of-open-hearts-by-a-r-larson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Grimmest Curse",
+      "author": "Stella Dendrite, Artemis Dark",
+      "authors": "Stella Dendrite, Artemis Dark",
+      "publisher": "Free! (was $4.99)",
+      "category": "BookBub: Fantasy",
+      "description": "As a newly trained Fairytale Enforcement Agent, Lyric Reed is dropped into a chaotic magical world. In between fixing stories and dodging curses, she meets the Grimm brothers — powerful men with mysterious pasts and little patience for rookie agents… A laugh-out loud romp that kicks off a series!\n\nAvailable on: Amazon",
+      "summary": "As a newly trained Fairytale Enforcement Agent, Lyric Reed is dropped into a chaotic magical world. In between fixing stories and dodging curses, she meets the Grimm brothers — powerful men with mysterious pasts and little patience for rookie agents… A laugh-out loud romp that kicks off a series!\n\nAvailable on: Amazon",
+      "blurb": "As a newly trained Fairytale Enforcement Agent, Lyric Reed is dropped into a chaotic magical world. In between fixing stories and dodging curses, she meets the Grimm brothers — powerful men with mysterious pasts and little patience for rookie agents… A laugh-out loud romp that kicks off a series!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798720058/pro_pbid_7256254.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798720058/pro_pbid_7256254.jpg",
+      "source_url": "https://www.bookbub.com/books/grimmest-curse-by-stella-dendrite-and-artemis-dark",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/grimmest-curse-by-stella-dendrite-and-artemis-dark"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Hollow Boys",
+      "author": "Douglas Smith",
+      "authors": "Douglas Smith",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Fantasy",
+      "description": "“A fun supernatural tale” ( Kirkus Reviews ) that’s first in a series: Years after surviving a dangerous jungle expedition that left him with an impossible ability, Will joins a search for the children who are vanishing from his city — a hunt that will set him on a collision course with an ancient evil…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "“A fun supernatural tale” ( Kirkus Reviews ) that’s first in a series: Years after surviving a dangerous jungle expedition that left him with an impossible ability, Will joins a search for the children who are vanishing from his city — a hunt that will set him on a collision course with an ancient evil…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "“A fun supernatural tale” ( Kirkus Reviews ) that’s first in a series: Years after surviving a dangerous jungle expedition that left him with an impossible ability, Will joins a search for the children who are vanishing from his city — a hunt that will set him on a collision course with an ancient evil…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797870980/pro_pbid_5195877.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797870980/pro_pbid_5195877.jpg",
+      "source_url": "https://www.bookbub.com/books/the-hollow-boys-by-douglas-smith",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-hollow-boys-by-douglas-smith"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,68 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Midnight Train",
-      "author": "Matt Haig",
-      "authors": "Matt Haig",
-      "publisher": "$6.99 (was $14.99)",
-      "category": "BookBub: Fantasy",
-      "description": "The author of literary sensation The Midnight Library “achieves modern classic status” ( Christian Science Monitor ) with this smash-hit NPR Best Book of 2026 and New York Times bestseller that’s earned over 31,000 five-star Goodreads ratings! Having lived a full life with many regrets, an octogenarian boards a mysterious train that will take him through his past from a new perspective… “Life-affirming” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "summary": "The author of literary sensation The Midnight Library “achieves modern classic status” ( Christian Science Monitor ) with this smash-hit NPR Best Book of 2026 and New York Times bestseller that’s earned over 31,000 five-star Goodreads ratings! Having lived a full life with many regrets, an octogenarian boards a mysterious train that will take him through his past from a new perspective… “Life-affirming” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "blurb": "The author of literary sensation The Midnight Library “achieves modern classic status” ( Christian Science Monitor ) with this smash-hit NPR Best Book of 2026 and New York Times bestseller that’s earned over 31,000 five-star Goodreads ratings! Having lived a full life with many regrets, an octogenarian boards a mysterious train that will take him through his past from a new perspective… “Life-affirming” ( The New York Times Book Review ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797505604/pro_pbid_6812667.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797505604/pro_pbid_6812667.jpg",
-      "source_url": "https://www.bookbub.com/books/the-midnight-train-by-matt-haig-2025-10-11",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-midnight-train-by-matt-haig-2025-10-11"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Riftborne",
-      "author": "Parker Lennox, Bree Grenwich",
-      "authors": "Parker Lennox, Bree Grenwich",
-      "publisher": "$1.99 (was $8.54)",
-      "category": "BookBub: Fantasy",
-      "description": "A BookTok sensation and USA Today bestseller with over 10,000 five-star Goodreads ratings: When Fia’s secret power is revealed, she is forced to join a military guard of magic wielders run by mysterious General Ashford… “Has everything I love in romantasy” ( New York Times bestselling author Demi Winters).\n\nAvailable on: Amazon",
-      "summary": "A BookTok sensation and USA Today bestseller with over 10,000 five-star Goodreads ratings: When Fia’s secret power is revealed, she is forced to join a military guard of magic wielders run by mysterious General Ashford… “Has everything I love in romantasy” ( New York Times bestselling author Demi Winters).\n\nAvailable on: Amazon",
-      "blurb": "A BookTok sensation and USA Today bestseller with over 10,000 five-star Goodreads ratings: When Fia’s secret power is revealed, she is forced to join a military guard of magic wielders run by mysterious General Ashford… “Has everything I love in romantasy” ( New York Times bestselling author Demi Winters).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792787424/pro_pbid_7056779.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792787424/pro_pbid_7056779.jpg",
-      "source_url": "https://www.bookbub.com/books/riftborne-by-bree-grenwich-and-parker-lennox-2026-12-15",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/riftborne-by-bree-grenwich-and-parker-lennox-2026-12-15"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,38 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Last Harbinger",
-      "author": "Jeff Wheeler",
-      "authors": "Jeff Wheeler",
-      "publisher": "$2.99 (was $5.99)",
-      "category": "BookBub: Fantasy",
-      "description": "From a Wall Street Journal bestselling author: As Princess Maia sets out to save the royal line, she’s joined by rakish soldier Hastings as her bodyguard. With revolution brewing and an ancient threat emerging, the world’s fate rests on their shoulders…\n\nAvailable on: Amazon",
-      "summary": "From a Wall Street Journal bestselling author: As Princess Maia sets out to save the royal line, she’s joined by rakish soldier Hastings as her bodyguard. With revolution brewing and an ancient threat emerging, the world’s fate rests on their shoulders…\n\nAvailable on: Amazon",
-      "blurb": "From a Wall Street Journal bestselling author: As Princess Maia sets out to save the royal line, she’s joined by rakish soldier Hastings as her bodyguard. With revolution brewing and an ancient threat emerging, the world’s fate rests on their shoulders…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796124162/pro_pbid_7192846.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796124162/pro_pbid_7192846.jpg",
-      "source_url": "https://www.bookbub.com/books/the-last-harbinger-by-jeff-wheeler",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-last-harbinger-by-jeff-wheeler"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -600,36 +630,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/before-the-coffee-gets-cold-a-toshikazu-kawaguchi-book-set-by-toshikazu-kawaguchi"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 21,
-      "rank_str": "21",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Blacktail",
-      "author": "Scott Hawkins",
-      "authors": "Scott Hawkins",
-      "publisher": "$2.99 (was $13.99)",
-      "category": "BookBub: Fantasy",
-      "description": "“Unexpected and utterly wonderful” ( The New York Times ): When men invade his wooded home and kill his mate, wolf Blacktail sets out to awaken the Forest God… and destroy humanity. This “mesmerizing and strange” recent release is “one to sit with long after it ends” ( New York Times bestselling author Olivie Blake).\n\nAvailable on: Amazon",
-      "summary": "“Unexpected and utterly wonderful” ( The New York Times ): When men invade his wooded home and kill his mate, wolf Blacktail sets out to awaken the Forest God… and destroy humanity. This “mesmerizing and strange” recent release is “one to sit with long after it ends” ( New York Times bestselling author Olivie Blake).\n\nAvailable on: Amazon",
-      "blurb": "“Unexpected and utterly wonderful” ( The New York Times ): When men invade his wooded home and kill his mate, wolf Blacktail sets out to awaken the Forest God… and destroy humanity. This “mesmerizing and strange” recent release is “one to sit with long after it ends” ( New York Times bestselling author Olivie Blake).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1785859357/pro_pbid_6965619.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1785859357/pro_pbid_6965619.jpg",
-      "source_url": "https://www.bookbub.com/books/blacktail-by-scott-hawkins",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/blacktail-by-scott-hawkins"
         }
       ],
       "sales": ""
@@ -881,66 +881,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Lords and Ladies",
-      "author": "Terry Pratchett",
-      "authors": "Terry Pratchett",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Fantasy",
-      "description": "An uproarious fantasy from a New York Times bestselling author hailed as “incredibly funny” and “compulsively readable” ( The Times ): Will the magic and mischief of a midsummer’s night spoil the royal wedding of King Verence and witch Magrat? “Pratchett’s Discworld books have made millions of people happy” ( The Guardian ).\n\nAvailable on: Amazon",
-      "summary": "An uproarious fantasy from a New York Times bestselling author hailed as “incredibly funny” and “compulsively readable” ( The Times ): Will the magic and mischief of a midsummer’s night spoil the royal wedding of King Verence and witch Magrat? “Pratchett’s Discworld books have made millions of people happy” ( The Guardian ).\n\nAvailable on: Amazon",
-      "blurb": "An uproarious fantasy from a New York Times bestselling author hailed as “incredibly funny” and “compulsively readable” ( The Times ): Will the magic and mischief of a midsummer’s night spoil the royal wedding of King Verence and witch Magrat? “Pratchett’s Discworld books have made millions of people happy” ( The Guardian ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612222/pro_pbid_261958.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795612222/pro_pbid_261958.jpg",
-      "source_url": "https://www.bookbub.com/books/lords-and-ladies-by-terry-pratchett",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/lords-and-ladies-by-terry-pratchett"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 31,
-      "rank_str": "31",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Sword of the Rightful King",
-      "author": "Jane Yolen",
-      "authors": "Jane Yolen",
-      "publisher": "$1.99 (was $7.59)",
-      "category": "BookBub: Fantasy",
-      "description": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Barnes & Noble",
-      "summary": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Barnes & Noble",
-      "blurb": "“A page-turning tale of magic and adventure, betrayal, loyalty, and love” ( School Library Journal starred review): When magician Merlin places a sword in a stone for newly crowned King Arthur, he doesn’t expect someone else to remove it first. “Spellbinding… A standout in this enormous canon” ( Publishers Weekly ).\n\nAvailable on: Barnes & Noble",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830143/pro_pbid_363541.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796830143/pro_pbid_363541.jpg",
-      "source_url": "https://www.bookbub.com/books/sword-of-the-rightful-king-by-jane-yolen",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/sword-of-the-rightful-king-by-jane-yolen"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 32,
-      "rank_str": "32",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "Stealing Infinity",
       "author": "Alyson Noël",
       "authors": "Alyson Noël",
@@ -965,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1200,66 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/wolves-by-c-gockel"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 41,
+      "rank_str": "41",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Blood of Requiem",
+      "author": "Daniel Arenson",
+      "authors": "Daniel Arenson",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Fantasy",
+      "description": "First in an epic fantasy series, with over 1,100 five-star Goodreads ratings: The powerful and ancient kingdom of Requiem ruled the land and skies — until being destroyed by a tyrant army. But now, its survivors are preparing to take flight and reclaim what’s theirs…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "First in an epic fantasy series, with over 1,100 five-star Goodreads ratings: The powerful and ancient kingdom of Requiem ruled the land and skies — until being destroyed by a tyrant army. But now, its survivors are preparing to take flight and reclaim what’s theirs…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "First in an epic fantasy series, with over 1,100 five-star Goodreads ratings: The powerful and ancient kingdom of Requiem ruled the land and skies — until being destroyed by a tyrant army. But now, its survivors are preparing to take flight and reclaim what’s theirs…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763687633/pro_pbid_3995.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1763687633/pro_pbid_3995.jpg",
+      "source_url": "https://www.bookbub.com/books/blood-of-requiem-by-daniel-arenson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/blood-of-requiem-by-daniel-arenson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Witch’s Bell",
+      "author": "Odette C. Bell",
+      "authors": "Odette C. Bell",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Fantasy",
+      "description": "An enchanted bookstore owner by day and consultant witch by night, Ebony helps detective Nate and the local police solve magical crimes. But one mistake costs her all her powers, and a darkness is closing in…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An enchanted bookstore owner by day and consultant witch by night, Ebony helps detective Nate and the local police solve magical crimes. But one mistake costs her all her powers, and a darkness is closing in…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An enchanted bookstore owner by day and consultant witch by night, Ebony helps detective Nate and the local police solve magical crimes. But one mistake costs her all her powers, and a darkness is closing in…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1764141828/pro_pbid_1152108.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1764141828/pro_pbid_1152108.jpg",
+      "source_url": "https://www.bookbub.com/books/witch-s-bell-by-odette-c-bell",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/witch-s-bell-by-odette-c-bell"
         }
       ],
       "sales": ""

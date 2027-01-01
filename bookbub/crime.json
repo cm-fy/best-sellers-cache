@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "crime",
   "category": "BookBub: Crime Fiction",
-  "updated_at": "2026-12-31T16:53:40.829683+00:00",
+  "updated_at": "2027-01-01T16:59:53.712869+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "His & Hers",
+      "author": "Alice Feeney",
+      "authors": "Alice Feeney",
+      "publisher": "$2.99 (was $11.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "From the New York Times bestselling author of Rock Paper Scissors comes “a masterpiece of misdirection” ( Publishers Weekly ) that inspired a hit show on Netflix! When a woman is murdered in a seemingly peaceful small town, reporter Anna and detective Jack are drawn into a twisting investigation. With over 151,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the New York Times bestselling author of Rock Paper Scissors comes “a masterpiece of misdirection” ( Publishers Weekly ) that inspired a hit show on Netflix! When a woman is murdered in a seemingly peaceful small town, reporter Anna and detective Jack are drawn into a twisting investigation. With over 151,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the New York Times bestselling author of Rock Paper Scissors comes “a masterpiece of misdirection” ( Publishers Weekly ) that inspired a hit show on Netflix! When a woman is murdered in a seemingly peaceful small town, reporter Anna and detective Jack are drawn into a twisting investigation. With over 151,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797870417/pro_pbid_4377394.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797870417/pro_pbid_4377394.jpg",
+      "source_url": "https://www.bookbub.com/books/his-hers-by-alice-feeney-2027-01-01",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/his-hers-by-alice-feeney-2027-01-01"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Doomsday Butcher",
+      "author": "S.E. Stitcher",
+      "authors": "S.E. Stitcher",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "New York, 1993: Rookie FBI agent Cole Chambers tackles a chilling case when four corpses are found in an amusement park in a disturbing twist on the Book of Revelation. As the body count climbs, Cole races to stop a killer before the next prophecy comes true… A series starter!\n\nAvailable on: Amazon",
+      "summary": "New York, 1993: Rookie FBI agent Cole Chambers tackles a chilling case when four corpses are found in an amusement park in a disturbing twist on the Book of Revelation. As the body count climbs, Cole races to stop a killer before the next prophecy comes true… A series starter!\n\nAvailable on: Amazon",
+      "blurb": "New York, 1993: Rookie FBI agent Cole Chambers tackles a chilling case when four corpses are found in an amusement park in a disturbing twist on the Book of Revelation. As the body count climbs, Cole races to stop a killer before the next prophecy comes true… A series starter!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794245246/pro_pbid_6516376.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794245246/pro_pbid_6516376.jpg",
+      "source_url": "https://www.bookbub.com/books/the-doomsday-butcher-by-s-e-stitcher",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-doomsday-butcher-by-s-e-stitcher"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "River’s Edge",
+      "author": "Kate Gable",
+      "authors": "Kate Gable",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "When two mothers disappear without a trace in Charlottesville, Virginia, FBI agent River Collins races to find answers — only to come face-to-face with her own terrifying past. Twenty years ago, River escaped her captor… Is he still watching her every move?\n\nAvailable on: Amazon",
+      "summary": "When two mothers disappear without a trace in Charlottesville, Virginia, FBI agent River Collins races to find answers — only to come face-to-face with her own terrifying past. Twenty years ago, River escaped her captor… Is he still watching her every move?\n\nAvailable on: Amazon",
+      "blurb": "When two mothers disappear without a trace in Charlottesville, Virginia, FBI agent River Collins races to find answers — only to come face-to-face with her own terrifying past. Twenty years ago, River escaped her captor… Is he still watching her every move?\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796314193/pro_pbid_6389830.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796314193/pro_pbid_6389830.jpg",
+      "source_url": "https://www.bookbub.com/books/river-s-edge-by-kate-gable",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/river-s-edge-by-kate-gable"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -46,9 +136,9 @@
       "authors": "Gregg Olsen",
       "publisher": "$1.99 (was $16.96)",
       "category": "BookBub: Crime Fiction",
-      "description": "From the New York Times bestselling author of If You Tell : CSI investigator Hannah can’t forget the brutal murder of her mother 20 years ago. But when the killer resurfaces, she’ll do whatever it takes to bury her dark memories for good. “Olsen will scare you — and you’ll love it” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the New York Times bestselling author of If You Tell : CSI investigator Hannah can’t forget the brutal murder of her mother 20 years ago. But when the killer resurfaces, she’ll do whatever it takes to bury her dark memories for good. “Olsen will scare you — and you’ll love it” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the New York Times bestselling author of If You Tell : CSI investigator Hannah can’t forget the brutal murder of her mother 20 years ago. But when the killer resurfaces, she’ll do whatever it takes to bury her dark memories for good. “Olsen will scare you — and you’ll love it” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From the New York Times bestselling author of If You Tell : CSI investigator Hannah can’t forget the brutal murder of her mother 20 years ago. But when the killer resurfaces, she’ll do whatever it takes to bury her dark memories for good. “Olsen will scare you — and you’ll love it” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "summary": "From the New York Times bestselling author of If You Tell : CSI investigator Hannah can’t forget the brutal murder of her mother 20 years ago. But when the killer resurfaces, she’ll do whatever it takes to bury her dark memories for good. “Olsen will scare you — and you’ll love it” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "blurb": "From the New York Times bestselling author of If You Tell : CSI investigator Hannah can’t forget the brutal murder of her mother 20 years ago. But when the killer resurfaces, she’ll do whatever it takes to bury her dark memories for good. “Olsen will scare you — and you’ll love it” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,68 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "All the Colors of the Dark",
-      "author": "Chris Whitaker",
-      "authors": "Chris Whitaker",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "This New York Times bestseller and “instant modern classic” (NPR) is “an absolutely must-read novel” (Gillian Flynn). In a quiet Missouri town disturbed by a string of abductions, an unlikely boy saves the daughter of a powerful family — and the consequences echo for decades. “Kept me frantically turning the pages” (Kristin Hannah).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This New York Times bestseller and “instant modern classic” (NPR) is “an absolutely must-read novel” (Gillian Flynn). In a quiet Missouri town disturbed by a string of abductions, an unlikely boy saves the daughter of a powerful family — and the consequences echo for decades. “Kept me frantically turning the pages” (Kristin Hannah).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This New York Times bestseller and “instant modern classic” (NPR) is “an absolutely must-read novel” (Gillian Flynn). In a quiet Missouri town disturbed by a string of abductions, an unlikely boy saves the daughter of a powerful family — and the consequences echo for decades. “Kept me frantically turning the pages” (Kristin Hannah).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797863870/pro_pbid_5890185.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797863870/pro_pbid_5890185.jpg",
-      "source_url": "https://www.bookbub.com/books/all-the-colors-of-the-dark-by-chris-whitaker-2024-10-02",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/all-the-colors-of-the-dark-by-chris-whitaker-2024-10-02"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "No Song for the Dead",
-      "author": "Jussi Adler-Olsen, Line Holm, Stine Bolther",
-      "authors": "Jussi Adler-Olsen, Line Holm, Stine Bolther",
-      "publisher": "$6.99 (was $14.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "Hungry for season two of the hit Netflix show Dept. Q ? Satisfy your craving with this “brilliant” ( Booklist ), “excellent” page-turner ( Library Journal ), the latest entry in a New York Times bestselling series heralded as a “crime fiction tour de force” ( Publishers Weekly ). Mørck has retired from his position as head of Department Q. But a disturbing audio recording and a strange murder will pull him back in…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "Hungry for season two of the hit Netflix show Dept. Q ? Satisfy your craving with this “brilliant” ( Booklist ), “excellent” page-turner ( Library Journal ), the latest entry in a New York Times bestselling series heralded as a “crime fiction tour de force” ( Publishers Weekly ). Mørck has retired from his position as head of Department Q. But a disturbing audio recording and a strange murder will pull him back in…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "Hungry for season two of the hit Netflix show Dept. Q ? Satisfy your craving with this “brilliant” ( Booklist ), “excellent” page-turner ( Library Journal ), the latest entry in a New York Times bestselling series heralded as a “crime fiction tour de force” ( Publishers Weekly ). Mørck has retired from his position as head of Department Q. But a disturbing audio recording and a strange murder will pull him back in…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1775661356/pro_pbid_6957656.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1775661356/pro_pbid_6957656.jpg",
-      "source_url": "https://www.bookbub.com/books/no-song-for-the-dead-by-jussi-adler-olsen-and-line-holm",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/no-song-for-the-dead-by-jussi-adler-olsen-and-line-holm"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,61 +335,31 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Chain Reaction",
-      "author": "Lee Child, Andrew Child",
-      "authors": "Lee Child, Andrew Child",
-      "publisher": "$7.99 (was $9.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "The legendary Jack Reacher — who inspired a hit Prime Video series — is back in a newly released New York Times bestseller featuring “one of the more mysterious cases he’s ever been involved in” ( Parade ). When a covert federal agent is brutally murdered, Reacher heads to a remote Colorado town with a population of four to untangle the truth… “A piece of pure thriller-writing gold” (Lisa Jewell).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "The legendary Jack Reacher — who inspired a hit Prime Video series — is back in a newly released New York Times bestseller featuring “one of the more mysterious cases he’s ever been involved in” ( Parade ). When a covert federal agent is brutally murdered, Reacher heads to a remote Colorado town with a population of four to untangle the truth… “A piece of pure thriller-writing gold” (Lisa Jewell).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "The legendary Jack Reacher — who inspired a hit Prime Video series — is back in a newly released New York Times bestseller featuring “one of the more mysterious cases he’s ever been involved in” ( Parade ). When a covert federal agent is brutally murdered, Reacher heads to a remote Colorado town with a population of four to untangle the truth… “A piece of pure thriller-writing gold” (Lisa Jewell).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798536250/pro_pbid_7008245.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798536250/pro_pbid_7008245.jpg",
-      "source_url": "https://www.bookbub.com/books/chain-reaction-by-lee-child-and-andrew-child",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/chain-reaction-by-lee-child-and-andrew-child"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 12,
       "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Stolen Mercy",
-      "author": "Dan Lawton",
-      "authors": "Dan Lawton",
-      "publisher": "$0.99 (was $4.99)",
+      "title": "All the Colors of the Dark",
+      "author": "Chris Whitaker",
+      "authors": "Chris Whitaker",
+      "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: Crime Fiction",
-      "description": "In this riveting crime thriller, a house in a quiet neighborhood in Massachusetts harbors a mysterious artifact — one that Marco and his friend Antonio are determined to find. But they’re not the only ones looking for the valuable prize… and some will kill to possess its secrets.\n\nAvailable on: Amazon",
-      "summary": "In this riveting crime thriller, a house in a quiet neighborhood in Massachusetts harbors a mysterious artifact — one that Marco and his friend Antonio are determined to find. But they’re not the only ones looking for the valuable prize… and some will kill to possess its secrets.\n\nAvailable on: Amazon",
-      "blurb": "In this riveting crime thriller, a house in a quiet neighborhood in Massachusetts harbors a mysterious artifact — one that Marco and his friend Antonio are determined to find. But they’re not the only ones looking for the valuable prize… and some will kill to possess its secrets.\n\nAvailable on: Amazon",
+      "description": "This New York Times bestseller and “instant modern classic” (NPR) is “an absolutely must-read novel” (Gillian Flynn). In a quiet Missouri town disturbed by a string of abductions, an unlikely boy saves the daughter of a powerful family — and the consequences echo for decades. “Kept me frantically turning the pages” (Kristin Hannah).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This New York Times bestseller and “instant modern classic” (NPR) is “an absolutely must-read novel” (Gillian Flynn). In a quiet Missouri town disturbed by a string of abductions, an unlikely boy saves the daughter of a powerful family — and the consequences echo for decades. “Kept me frantically turning the pages” (Kristin Hannah).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This New York Times bestseller and “instant modern classic” (NPR) is “an absolutely must-read novel” (Gillian Flynn). In a quiet Missouri town disturbed by a string of abductions, an unlikely boy saves the daughter of a powerful family — and the consequences echo for decades. “Kept me frantically turning the pages” (Kristin Hannah).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796123959/pro_pbid_4500589.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796123959/pro_pbid_4500589.jpg",
-      "source_url": "https://www.bookbub.com/books/stolen-mercy-by-dan-lawton",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797863870/pro_pbid_5890185.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797863870/pro_pbid_5890185.jpg",
+      "source_url": "https://www.bookbub.com/books/all-the-colors-of-the-dark-by-chris-whitaker-2024-10-02",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/stolen-mercy-by-dan-lawton"
+          "url": "https://www.bookbub.com/books/all-the-colors-of-the-dark-by-chris-whitaker-2024-10-02"
         }
       ],
       "sales": ""
@@ -431,25 +431,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "A Dead Draw",
-      "author": "Robert Dugoni",
-      "authors": "Robert Dugoni",
-      "publisher": "$2.99 (was $5.99)",
+      "title": "Stolen Mercy",
+      "author": "Dan Lawton",
+      "authors": "Dan Lawton",
+      "publisher": "$0.99 (was $4.99)",
       "category": "BookBub: Crime Fiction",
-      "description": "From a New York Times bestselling author: When a dangerous killer tied to her sister’s murder walks free, Detective Tracy Crosswhite retreats to her hometown. But when her family is threatened, Tracy must confront her past — and use every skill to stop him. “Propulsive” ( Publishers Weekly ), with over 9,700 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
-      "summary": "From a New York Times bestselling author: When a dangerous killer tied to her sister’s murder walks free, Detective Tracy Crosswhite retreats to her hometown. But when her family is threatened, Tracy must confront her past — and use every skill to stop him. “Propulsive” ( Publishers Weekly ), with over 9,700 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
-      "blurb": "From a New York Times bestselling author: When a dangerous killer tied to her sister’s murder walks free, Detective Tracy Crosswhite retreats to her hometown. But when her family is threatened, Tracy must confront her past — and use every skill to stop him. “Propulsive” ( Publishers Weekly ), with over 9,700 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
+      "description": "In this riveting crime thriller, a house in a quiet neighborhood in Massachusetts harbors a mysterious artifact — one that Marco and his friend Antonio are determined to find. But they’re not the only ones looking for the valuable prize… and some will kill to possess its secrets.\n\nAvailable on: Amazon",
+      "summary": "In this riveting crime thriller, a house in a quiet neighborhood in Massachusetts harbors a mysterious artifact — one that Marco and his friend Antonio are determined to find. But they’re not the only ones looking for the valuable prize… and some will kill to possess its secrets.\n\nAvailable on: Amazon",
+      "blurb": "In this riveting crime thriller, a house in a quiet neighborhood in Massachusetts harbors a mysterious artifact — one that Marco and his friend Antonio are determined to find. But they’re not the only ones looking for the valuable prize… and some will kill to possess its secrets.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796124246/pro_pbid_6426868.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796124246/pro_pbid_6426868.jpg",
-      "source_url": "https://www.bookbub.com/books/a-dead-draw-by-robert-dugoni",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796123959/pro_pbid_4500589.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796123959/pro_pbid_4500589.jpg",
+      "source_url": "https://www.bookbub.com/books/stolen-mercy-by-dan-lawton",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-dead-draw-by-robert-dugoni"
+          "url": "https://www.bookbub.com/books/stolen-mercy-by-dan-lawton"
         }
       ],
       "sales": ""
@@ -671,66 +671,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Untamed Coast",
-      "author": "Kevin C. Morris",
-      "authors": "Kevin C. Morris",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605541/pro_pbid_6941900.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605541/pro_pbid_6941900.jpg",
-      "source_url": "https://www.bookbub.com/books/untamed-coast-by-kevin-c-morris",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/untamed-coast-by-kevin-c-morris"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Year of the Locust",
-      "author": "Terry Hayes",
-      "authors": "Terry Hayes",
-      "publisher": "$2.99 (was $16.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "An “absolutely brilliant, tension-filled tour de force” (Brad Thor): Meet Kane Walker, a seasoned spy whose high-stakes missions send him to the most dangerous corners of the world… “Set your expectations high and then prepare to have them blown away!” (Jack Carr).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "An “absolutely brilliant, tension-filled tour de force” (Brad Thor): Meet Kane Walker, a seasoned spy whose high-stakes missions send him to the most dangerous corners of the world… “Set your expectations high and then prepare to have them blown away!” (Jack Carr).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "An “absolutely brilliant, tension-filled tour de force” (Brad Thor): Meet Kane Walker, a seasoned spy whose high-stakes missions send him to the most dangerous corners of the world… “Set your expectations high and then prepare to have them blown away!” (Jack Carr).\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519308/pro_pbid_611345.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519308/pro_pbid_611345.jpg",
-      "source_url": "https://www.bookbub.com/books/the-year-of-the-locust-by-terry-hayes",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-year-of-the-locust-by-terry-hayes"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "The Maid’s Secret",
       "author": "Nita Prose",
       "authors": "Nita Prose",
@@ -755,8 +695,38 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 24,
+      "rank_str": "24",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Untamed Coast",
+      "author": "Kevin C. Morris",
+      "authors": "Kevin C. Morris",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605541/pro_pbid_6941900.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605541/pro_pbid_6941900.jpg",
+      "source_url": "https://www.bookbub.com/books/untamed-coast-by-kevin-c-morris",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/untamed-coast-by-kevin-c-morris"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -766,9 +736,9 @@
       "authors": "Harlan Coben",
       "publisher": "$1.99 (was $9.99)",
       "category": "BookBub: Crime Fiction",
-      "description": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon",
+      "summary": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon",
+      "blurb": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,38 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Bayou Savages",
-      "author": "Nola Triad",
-      "authors": "Nola Triad",
-      "publisher": "$0.99 (was $2.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "A “modern-day Robin Hood tale that’s also a touching meditation on found family” ( Kirkus Reviews ) set in New Orleans: When four misfits stumble upon a priceless painting lifted in a heist decades before, they face danger not only from shadowy government agents, but from within their own community…\n\nAvailable on: Amazon",
-      "summary": "A “modern-day Robin Hood tale that’s also a touching meditation on found family” ( Kirkus Reviews ) set in New Orleans: When four misfits stumble upon a priceless painting lifted in a heist decades before, they face danger not only from shadowy government agents, but from within their own community…\n\nAvailable on: Amazon",
-      "blurb": "A “modern-day Robin Hood tale that’s also a touching meditation on found family” ( Kirkus Reviews ) set in New Orleans: When four misfits stumble upon a priceless painting lifted in a heist decades before, they face danger not only from shadowy government agents, but from within their own community…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781470214/pro_pbid_7165523.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781470214/pro_pbid_7165523.jpg",
-      "source_url": "https://www.bookbub.com/books/bayou-savages-by-nola-triad",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/bayou-savages-by-nola-triad"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,68 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Murder Most Final",
-      "author": "Faith Martin",
-      "authors": "Faith Martin",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "Hillary Greene solves cold cases for her former department in Oxfordshire. Ten years ago, 16-year-old Angela Manning was found dead — with absolutely no forensic evidence, no weapon, and only the testimony of an elderly witness. But someone out there will still do anything to keep Hillary from the truth…\n\nAvailable on: Amazon",
-      "summary": "Hillary Greene solves cold cases for her former department in Oxfordshire. Ten years ago, 16-year-old Angela Manning was found dead — with absolutely no forensic evidence, no weapon, and only the testimony of an elderly witness. But someone out there will still do anything to keep Hillary from the truth…\n\nAvailable on: Amazon",
-      "blurb": "Hillary Greene solves cold cases for her former department in Oxfordshire. Ten years ago, 16-year-old Angela Manning was found dead — with absolutely no forensic evidence, no weapon, and only the testimony of an elderly witness. But someone out there will still do anything to keep Hillary from the truth…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845153/pro_pbid_7351432.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845153/pro_pbid_7351432.jpg",
-      "source_url": "https://www.bookbub.com/books/murder-most-final-by-faith-martin",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/murder-most-final-by-faith-martin"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 32,
-      "rank_str": "32",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Middletide",
-      "author": "Sarah Crouch",
-      "authors": "Sarah Crouch",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: Crime Fiction",
-      "description": "“An amazing, twisted mystery with a stunning conclusion” (William Kent Krueger): When struggling writer Elijah returns to the small town of his childhood, he falls under a cloud of suspicion when the body of a beautiful young doctor is found on his property — in an uncanny echo of the plot of his novel…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "summary": "“An amazing, twisted mystery with a stunning conclusion” (William Kent Krueger): When struggling writer Elijah returns to the small town of his childhood, he falls under a cloud of suspicion when the body of a beautiful young doctor is found on his property — in an uncanny echo of the plot of his novel…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "blurb": "“An amazing, twisted mystery with a stunning conclusion” (William Kent Krueger): When struggling writer Elijah returns to the small town of his childhood, he falls under a cloud of suspicion when the body of a beautiful young doctor is found on his property — in an uncanny echo of the plot of his novel…\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797457202/pro_pbid_5852173.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797457202/pro_pbid_5852173.jpg",
-      "source_url": "https://www.bookbub.com/books/middletide-by-sarah-crouch",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/middletide-by-sarah-crouch"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -976,9 +856,9 @@
       "authors": "David Baldacci",
       "publisher": "$1.99 (was $10.99)",
       "category": "BookBub: Crime Fiction",
-      "description": "A #1 New York Times bestseller that “packs a genuine punch” ( Booklist ): When a powerful defense contractor hatches a dangerous plan with worldwide implications, a covert intelligence agent and a down-on-her-luck journalist race to uncover the truth… “When Baldacci is on fire, nobody can touch him” ( Booklist starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A #1 New York Times bestseller that “packs a genuine punch” ( Booklist ): When a powerful defense contractor hatches a dangerous plan with worldwide implications, a covert intelligence agent and a down-on-her-luck journalist race to uncover the truth… “When Baldacci is on fire, nobody can touch him” ( Booklist starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A #1 New York Times bestseller that “packs a genuine punch” ( Booklist ): When a powerful defense contractor hatches a dangerous plan with worldwide implications, a covert intelligence agent and a down-on-her-luck journalist race to uncover the truth… “When Baldacci is on fire, nobody can touch him” ( Booklist starred review).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A #1 New York Times bestseller that “packs a genuine punch” ( Booklist ): When a powerful defense contractor hatches a dangerous plan with worldwide implications, a covert intelligence agent and a down-on-her-luck journalist race to uncover the truth… “When Baldacci is on fire, nobody can touch him” ( Booklist starred review).\n\nAvailable on: Amazon",
+      "summary": "A #1 New York Times bestseller that “packs a genuine punch” ( Booklist ): When a powerful defense contractor hatches a dangerous plan with worldwide implications, a covert intelligence agent and a down-on-her-luck journalist race to uncover the truth… “When Baldacci is on fire, nobody can touch him” ( Booklist starred review).\n\nAvailable on: Amazon",
+      "blurb": "A #1 New York Times bestseller that “packs a genuine punch” ( Booklist ): When a powerful defense contractor hatches a dangerous plan with worldwide implications, a covert intelligence agent and a down-on-her-luck journalist race to uncover the truth… “When Baldacci is on fire, nobody can touch him” ( Booklist starred review).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -995,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1140,126 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/adam-s-rib-by-antonio-manzini"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 39,
+      "rank_str": "39",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "White Elephant",
+      "author": "Trish Harnetiaux",
+      "authors": "Trish Harnetiaux",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "A game of white elephant at a booming real estate company’s holiday party is always rife with luxury items and cutthroat competition. But this year, a bizarre gift — a cowboy statue — appears, and one person recognizes it as a murder weapon he used long ago… A gripping holiday read packed with twists!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A game of white elephant at a booming real estate company’s holiday party is always rife with luxury items and cutthroat competition. But this year, a bizarre gift — a cowboy statue — appears, and one person recognizes it as a murder weapon he used long ago… A gripping holiday read packed with twists!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A game of white elephant at a booming real estate company’s holiday party is always rife with luxury items and cutthroat competition. But this year, a bizarre gift — a cowboy statue — appears, and one person recognizes it as a murder weapon he used long ago… A gripping holiday read packed with twists!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086319/pro_pbid_4136420.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086319/pro_pbid_4136420.jpg",
+      "source_url": "https://www.bookbub.com/books/white-elephant-by-emily-raymond-and-to-be-confirmed-staff",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/white-elephant-by-emily-raymond-and-to-be-confirmed-staff"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 40,
+      "rank_str": "40",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Red Christmas",
+      "author": "Reginald Hill",
+      "authors": "Reginald Hill",
+      "publisher": "$0.99 (was $17.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "summary": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "blurb": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794520117/pro_pbid_4344679.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794520117/pro_pbid_4344679.jpg",
+      "source_url": "https://www.bookbub.com/books/red-christmas-by-reginald-hill",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/red-christmas-by-reginald-hill"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 41,
+      "rank_str": "41",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Last Place You Look",
+      "author": "Louisa Scarr",
+      "authors": "Louisa Scarr",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "When DC Freya West is called to a crime scene in a hotel room, she realizes that the murder victim is her married lover. As her personal and professional lives intersect in a shocking way, the very investigation will be put on the line… A series starter!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "When DC Freya West is called to a crime scene in a hotel room, she realizes that the murder victim is her married lover. As her personal and professional lives intersect in a shocking way, the very investigation will be put on the line… A series starter!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "When DC Freya West is called to a crime scene in a hotel room, she realizes that the murder victim is her married lover. As her personal and professional lives intersect in a shocking way, the very investigation will be put on the line… A series starter!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794520185/pro_pbid_6801755.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794520185/pro_pbid_6801755.jpg",
+      "source_url": "https://www.bookbub.com/books/last-place-you-look-by-louisa-scarr-2025-11-18",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/last-place-you-look-by-louisa-scarr-2025-11-18"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Zero Days",
+      "author": "Ruth Ware",
+      "authors": "Ruth Ware",
+      "publisher": "$2.99 (was $13.99)",
+      "category": "BookBub: Crime Fiction",
+      "description": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432665/pro_pbid_5192959.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432665/pro_pbid_5192959.jpg",
+      "source_url": "https://www.bookbub.com/books/zero-days-by-ruth-ware-2022-10-10",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/zero-days-by-ruth-ware-2022-10-10"
         }
       ],
       "sales": ""
