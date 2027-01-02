@@ -2,11 +2,221 @@
   "source": "BookBub Deals",
   "slug": "free",
   "category": "BookBub: Free Ebooks",
-  "updated_at": "2027-01-01T16:59:53.712869+00:00",
+  "updated_at": "2027-01-02T12:55:22.838087+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Time Spring",
+      "author": "John A. Heldt",
+      "authors": "John A. Heldt",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "After returning to his late mother’s home, Nick Robinson discovers an infamous ancestor’s secret diary. Its entries reveal the existence of a nearby time spring — and when he travels to the past with his roommate, they find themselves trapped in 1943 during World War II…\n\nAvailable on: Amazon",
+      "summary": "After returning to his late mother’s home, Nick Robinson discovers an infamous ancestor’s secret diary. Its entries reveal the existence of a nearby time spring — and when he travels to the past with his roommate, they find themselves trapped in 1943 during World War II…\n\nAvailable on: Amazon",
+      "blurb": "After returning to his late mother’s home, Nick Robinson discovers an infamous ancestor’s secret diary. Its entries reveal the existence of a nearby time spring — and when he travels to the past with his roommate, they find themselves trapped in 1943 during World War II…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792936830/pro_pbid_7322167.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792936830/pro_pbid_7322167.jpg",
+      "source_url": "https://www.bookbub.com/books/the-time-spring-by-john-a-heldt",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-time-spring-by-john-a-heldt"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "An Icicle Made for Two",
+      "author": "J.P. Sterling",
+      "authors": "J.P. Sterling",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "A joy-filled romantic comedy: When Mapleton gets its own hockey team, single mom Ruth can’t wait for her son’s tryout! She definitely didn’t expect to share a surprising connection with the team’s billionaire owner, Bill — or that she’d be completely unable to resist it…\n\nAvailable on: Amazon",
+      "summary": "A joy-filled romantic comedy: When Mapleton gets its own hockey team, single mom Ruth can’t wait for her son’s tryout! She definitely didn’t expect to share a surprising connection with the team’s billionaire owner, Bill — or that she’d be completely unable to resist it…\n\nAvailable on: Amazon",
+      "blurb": "A joy-filled romantic comedy: When Mapleton gets its own hockey team, single mom Ruth can’t wait for her son’s tryout! She definitely didn’t expect to share a surprising connection with the team’s billionaire owner, Bill — or that she’d be completely unable to resist it…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793804475/pro_pbid_6962684.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793804475/pro_pbid_6962684.jpg",
+      "source_url": "https://www.bookbub.com/books/an-icicle-made-for-two-by-j-p-sterling",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/an-icicle-made-for-two-by-j-p-sterling"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Claimed by Blackmoor",
+      "author": "Jane Merritt",
+      "authors": "Jane Merritt",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "In the Scottish Highlands to catalogue the genealogical archives of the reclusive Sinclair family, Isla MacBride stumbles across her own surname in the records. As winter descends, the walls close in, and she suspects the enigmatic Caileen Sinclair may not be her ally — since he should have died 200 years ago…\n\nAvailable on: Amazon",
+      "summary": "In the Scottish Highlands to catalogue the genealogical archives of the reclusive Sinclair family, Isla MacBride stumbles across her own surname in the records. As winter descends, the walls close in, and she suspects the enigmatic Caileen Sinclair may not be her ally — since he should have died 200 years ago…\n\nAvailable on: Amazon",
+      "blurb": "In the Scottish Highlands to catalogue the genealogical archives of the reclusive Sinclair family, Isla MacBride stumbles across her own surname in the records. As winter descends, the walls close in, and she suspects the enigmatic Caileen Sinclair may not be her ally — since he should have died 200 years ago…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1784308626/pro_pbid_7204327.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1784308626/pro_pbid_7204327.jpg",
+      "source_url": "https://www.bookbub.com/books/claimed-by-blackmoor-by-jane-merritt",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/claimed-by-blackmoor-by-jane-merritt"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Providence Place",
+      "author": "Matthew Tait",
+      "authors": "Matthew Tait",
+      "publisher": "Free! (was $2.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Perfect for fans of Paul Tremblay: Filmmaker Dillon thinks a run-down, abandoned school in Rhode Island is the perfect place for his next movie. He recruits three former students and a janitor — but soon, the entire project descends into an unimaginable nightmare…\n\nAvailable on: Amazon",
+      "summary": "Perfect for fans of Paul Tremblay: Filmmaker Dillon thinks a run-down, abandoned school in Rhode Island is the perfect place for his next movie. He recruits three former students and a janitor — but soon, the entire project descends into an unimaginable nightmare…\n\nAvailable on: Amazon",
+      "blurb": "Perfect for fans of Paul Tremblay: Filmmaker Dillon thinks a run-down, abandoned school in Rhode Island is the perfect place for his next movie. He recruits three former students and a janitor — but soon, the entire project descends into an unimaginable nightmare…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797458945/pro_pbid_4014093.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797458945/pro_pbid_4014093.jpg",
+      "source_url": "https://www.bookbub.com/books/providence-place-by-matthew-tait",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/providence-place-by-matthew-tait"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Wish List",
+      "author": "Carin Hart",
+      "authors": "Carin Hart",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "When Noelle makes a list of five men she wants eliminated for the wrongs they’ve dealt her, hit man Patrick — her secret stalker — decides to fulfill her wish. A year later, Patrick has completed his mission, and he’s ready to claim his reward…\n\nAvailable on: Amazon",
+      "summary": "When Noelle makes a list of five men she wants eliminated for the wrongs they’ve dealt her, hit man Patrick — her secret stalker — decides to fulfill her wish. A year later, Patrick has completed his mission, and he’s ready to claim his reward…\n\nAvailable on: Amazon",
+      "blurb": "When Noelle makes a list of five men she wants eliminated for the wrongs they’ve dealt her, hit man Patrick — her secret stalker — decides to fulfill her wish. A year later, Patrick has completed his mission, and he’s ready to claim his reward…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794654240/pro_pbid_6992284.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794654240/pro_pbid_6992284.jpg",
+      "source_url": "https://www.bookbub.com/books/the-wish-list-by-carin-hart",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-wish-list-by-carin-hart"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Notes of Unspoken Words",
+      "author": "Michelle Dare",
+      "authors": "Michelle Dare",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "Reed has been in love with his stepbrother, Casper, for years, and he knows Casper feels the same way — but he’ll never admit it. A chance encounter with lost soul Elic will change their lives forever… because he could be the piece they’ve been missing all along. A steamy ménage series starter!\n\nAvailable on: Amazon",
+      "summary": "Reed has been in love with his stepbrother, Casper, for years, and he knows Casper feels the same way — but he’ll never admit it. A chance encounter with lost soul Elic will change their lives forever… because he could be the piece they’ve been missing all along. A steamy ménage series starter!\n\nAvailable on: Amazon",
+      "blurb": "Reed has been in love with his stepbrother, Casper, for years, and he knows Casper feels the same way — but he’ll never admit it. A chance encounter with lost soul Elic will change their lives forever… because he could be the piece they’ve been missing all along. A steamy ménage series starter!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796240459/pro_pbid_5762966.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796240459/pro_pbid_5762966.jpg",
+      "source_url": "https://www.bookbub.com/books/notes-of-unspoken-words-by-michelle-dare",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/notes-of-unspoken-words-by-michelle-dare"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Southern Souls",
+      "author": "Sarah Lauer Nakawatase",
+      "authors": "Sarah Lauer Nakawatase",
+      "publisher": "Free! (was $6.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "In this spooky read, widowed mother Jamie moves her family to a Southern mansion haunted by troubled ghosts. As her connection with handsome local farmer Derek begins to blossom, a malevolent spirit tightens its hold on Jamie’s son — threatening to destroy both her family and her chance at love.\n\nAvailable on: Amazon",
+      "summary": "In this spooky read, widowed mother Jamie moves her family to a Southern mansion haunted by troubled ghosts. As her connection with handsome local farmer Derek begins to blossom, a malevolent spirit tightens its hold on Jamie’s son — threatening to destroy both her family and her chance at love.\n\nAvailable on: Amazon",
+      "blurb": "In this spooky read, widowed mother Jamie moves her family to a Southern mansion haunted by troubled ghosts. As her connection with handsome local farmer Derek begins to blossom, a malevolent spirit tightens its hold on Jamie’s son — threatening to destroy both her family and her chance at love.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1774873288/pro_pbid_6965559.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1774873288/pro_pbid_6965559.jpg",
+      "source_url": "https://www.bookbub.com/books/southern-souls-by-sarah-lauer-nakawatase",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/southern-souls-by-sarah-lauer-nakawatase"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -46,9 +256,9 @@
       "authors": "Piper  F.A.",
       "publisher": "Free! (was $0.99)",
       "category": "BookBub: Free Ebooks",
-      "description": "First in a series: The day alpha Kane and free-spirited Lila’s fated mate bond snapped into place should have been the happiest of their lives — instead, Kade severed the bond and sent Lila fleeing into the human world. Five years later, an emergency brings her back to the pack… and shows Kade how wrong he was to let her go.\n\nAvailable on: Amazon",
-      "summary": "First in a series: The day alpha Kane and free-spirited Lila’s fated mate bond snapped into place should have been the happiest of their lives — instead, Kade severed the bond and sent Lila fleeing into the human world. Five years later, an emergency brings her back to the pack… and shows Kade how wrong he was to let her go.\n\nAvailable on: Amazon",
-      "blurb": "First in a series: The day alpha Kane and free-spirited Lila’s fated mate bond snapped into place should have been the happiest of their lives — instead, Kade severed the bond and sent Lila fleeing into the human world. Five years later, an emergency brings her back to the pack… and shows Kade how wrong he was to let her go.\n\nAvailable on: Amazon",
+      "description": "First in a series: The day alpha Kade and free-spirited Lila’s fated mate bond snapped into place should have been the happiest of their lives — instead, Kade severed the bond and sent Lila fleeing into the human world. Five years later, an emergency brings her back to the pack… and shows Kade how wrong he was to let her go.\n\nAvailable on: Amazon",
+      "summary": "First in a series: The day alpha Kade and free-spirited Lila’s fated mate bond snapped into place should have been the happiest of their lives — instead, Kade severed the bond and sent Lila fleeing into the human world. Five years later, an emergency brings her back to the pack… and shows Kade how wrong he was to let her go.\n\nAvailable on: Amazon",
+      "blurb": "First in a series: The day alpha Kade and free-spirited Lila’s fated mate bond snapped into place should have been the happiest of their lives — instead, Kade severed the bond and sent Lila fleeing into the human world. Five years later, an emergency brings her back to the pack… and shows Kade how wrong he was to let her go.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -65,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Zen Entrepreneur & The Dream",
-      "author": "Rizwan Virk",
-      "authors": "Rizwan Virk",
-      "publisher": "Free! (was $9.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "This compelling, recently released look into what it’s like to launch a start-up is based on a true story! When a young entrepreneur sets out on a business venture, he earns his first million dollars, loses his first love, and learns to integrate his spiritual life with his work…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "This compelling, recently released look into what it’s like to launch a start-up is based on a true story! When a young entrepreneur sets out on a business venture, he earns his first million dollars, loses his first love, and learns to integrate his spiritual life with his work…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "This compelling, recently released look into what it’s like to launch a start-up is based on a true story! When a young entrepreneur sets out on a business venture, he earns his first million dollars, loses his first love, and learns to integrate his spiritual life with his work…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791220971/pro_pbid_7259676.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791220971/pro_pbid_7259676.jpg",
-      "source_url": "https://www.bookbub.com/books/the-zen-entrepreneur-the-dream-by-rizwan-virk",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-zen-entrepreneur-the-dream-by-rizwan-virk"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +335,38 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 12,
+      "rank_str": "12",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Zen Entrepreneur & The Dream",
+      "author": "Rizwan Virk",
+      "authors": "Rizwan Virk",
+      "publisher": "Free! (was $9.99)",
+      "category": "BookBub: Free Ebooks",
+      "description": "This compelling, recently released look into what it’s like to launch a start-up is based on a true story! When a young entrepreneur sets out on a business venture, he earns his first million dollars, loses his first love, and learns to integrate his spiritual life with his work…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "This compelling, recently released look into what it’s like to launch a start-up is based on a true story! When a young entrepreneur sets out on a business venture, he earns his first million dollars, loses his first love, and learns to integrate his spiritual life with his work…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "This compelling, recently released look into what it’s like to launch a start-up is based on a true story! When a young entrepreneur sets out on a business venture, he earns his first million dollars, loses his first love, and learns to integrate his spiritual life with his work…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791220971/pro_pbid_7259676.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791220971/pro_pbid_7259676.jpg",
+      "source_url": "https://www.bookbub.com/books/the-zen-entrepreneur-the-dream-by-rizwan-virk",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-zen-entrepreneur-the-dream-by-rizwan-virk"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,38 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Reluctantly Yours",
-      "author": "Erin Hawkins",
-      "authors": "Erin Hawkins",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A red-hot romance with over 6,000 five-star ratings on Goodreads! To further his career, brooding media mogul Barrett needs to find a fake girlfriend — so he sets his sights on Chloe, his mother’s fiery assistant. But the chemistry between them proves to be all too real…\n\nAvailable on: Amazon",
-      "summary": "A red-hot romance with over 6,000 five-star ratings on Goodreads! To further his career, brooding media mogul Barrett needs to find a fake girlfriend — so he sets his sights on Chloe, his mother’s fiery assistant. But the chemistry between them proves to be all too real…\n\nAvailable on: Amazon",
-      "blurb": "A red-hot romance with over 6,000 five-star ratings on Goodreads! To further his career, brooding media mogul Barrett needs to find a fake girlfriend — so he sets his sights on Chloe, his mother’s fiery assistant. But the chemistry between them proves to be all too real…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798478545/pro_pbid_5082838.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798478545/pro_pbid_5082838.jpg",
-      "source_url": "https://www.bookbub.com/books/reluctantly-yours-by-erin-hawkins",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/reluctantly-yours-by-erin-hawkins"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,38 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Caroline Saves the Blacksmith",
-      "author": "Nina Jarrett",
-      "authors": "Nina Jarrett",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "The night before Christmas, dressmaker Caroline agrees to help ruggedly handsome blacksmith William after he suffers an injury. Both have sworn off love, but they can’t seem to stay away from each other… An enchanting romance!\n\nAvailable on: Amazon",
-      "summary": "The night before Christmas, dressmaker Caroline agrees to help ruggedly handsome blacksmith William after he suffers an injury. Both have sworn off love, but they can’t seem to stay away from each other… An enchanting romance!\n\nAvailable on: Amazon",
-      "blurb": "The night before Christmas, dressmaker Caroline agrees to help ruggedly handsome blacksmith William after he suffers an injury. Both have sworn off love, but they can’t seem to stay away from each other… An enchanting romance!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796164279/pro_pbid_5625441.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796164279/pro_pbid_5625441.jpg",
-      "source_url": "https://www.bookbub.com/books/caroline-saves-the-blacksmith-by-nina-jarrett",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/caroline-saves-the-blacksmith-by-nina-jarrett"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,38 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Releasing the Anointing",
-      "author": "James Tan",
-      "authors": "James Tan",
-      "publisher": "Free! (was $9.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Through the anointing, you can fully experience God’s presence and power. This read explores how to embrace His anointing power in order to purify from within, strengthen your faith, and seize your divine purpose.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "summary": "Through the anointing, you can fully experience God’s presence and power. This read explores how to embrace His anointing power in order to purify from within, strengthen your faith, and seize your divine purpose.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "blurb": "Through the anointing, you can fully experience God’s presence and power. This read explores how to embrace His anointing power in order to purify from within, strengthen your faith, and seize your divine purpose.\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1745920886/pro_pbid_6326382.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1745920886/pro_pbid_6326382.jpg",
-      "source_url": "https://www.bookbub.com/books/releasing-the-anointing-by-james-tan",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/releasing-the-anointing-by-james-tan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,38 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "One Last Child",
-      "author": "Anni Taylor",
-      "authors": "Anni Taylor",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A few years after five children disappeared during a nursery school picnic, four return. What happened to them — and why isn’t homicide detective Kate Wakeland’s granddaughter among the survivors? An unnerving psychological thriller with over 7,500 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "summary": "A few years after five children disappeared during a nursery school picnic, four return. What happened to them — and why isn’t homicide detective Kate Wakeland’s granddaughter among the survivors? An unnerving psychological thriller with over 7,500 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "blurb": "A few years after five children disappeared during a nursery school picnic, four return. What happened to them — and why isn’t homicide detective Kate Wakeland’s granddaughter among the survivors? An unnerving psychological thriller with over 7,500 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796814177/pro_pbid_4532407.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796814177/pro_pbid_4532407.jpg",
-      "source_url": "https://www.bookbub.com/books/one-last-child-by-anni-taylor",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/one-last-child-by-anni-taylor"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,38 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Moon Dance",
-      "author": "J.R. Rain",
-      "authors": "J.R. Rain",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "A fast-paced series starter from a USA Today bestselling author: Private investigator and recently turned vampire Samantha Moon realizes her latest client may not be what he seems in this gripping paranormal mystery with over 4,600 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "summary": "A fast-paced series starter from a USA Today bestselling author: Private investigator and recently turned vampire Samantha Moon realizes her latest client may not be what he seems in this gripping paranormal mystery with over 4,600 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "blurb": "A fast-paced series starter from a USA Today bestselling author: Private investigator and recently turned vampire Samantha Moon realizes her latest client may not be what he seems in this gripping paranormal mystery with over 4,600 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798556031/pro_pbid_2695.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798556031/pro_pbid_2695.jpg",
-      "source_url": "https://www.bookbub.com/books/moon-dance-by-j-r-rain",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/moon-dance-by-j-r-rain"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,38 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Spin the Bottle",
-      "author": "Bryce Gibson",
-      "authors": "Bryce Gibson",
-      "publisher": "Free! (was $6.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Still haunted by the unspeakable tragedy that changed his life, widower Aiden is furious and horrified to recognize the Spin the Bottle app on his 17-year-old daughter’s phone. It’s the game that unleashed horror 30 years ago… and it’s still hungry.\n\nAvailable on: Amazon",
-      "summary": "Still haunted by the unspeakable tragedy that changed his life, widower Aiden is furious and horrified to recognize the Spin the Bottle app on his 17-year-old daughter’s phone. It’s the game that unleashed horror 30 years ago… and it’s still hungry.\n\nAvailable on: Amazon",
-      "blurb": "Still haunted by the unspeakable tragedy that changed his life, widower Aiden is furious and horrified to recognize the Spin the Bottle app on his 17-year-old daughter’s phone. It’s the game that unleashed horror 30 years ago… and it’s still hungry.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1765471565/pro_pbid_5754068.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1765471565/pro_pbid_5754068.jpg",
-      "source_url": "https://www.bookbub.com/books/spin-the-bottle-by-bryce-gibson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/spin-the-bottle-by-bryce-gibson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1140,36 +1170,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/chosen-prey-by-cheyenne-mccray-2023-01-17"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 39,
-      "rank_str": "39",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Planet Urth",
-      "author": "Jennifer Martucci, Christopher Martucci",
-      "authors": "Jennifer Martucci, Christopher Martucci",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Free Ebooks",
-      "description": "Avery and her little sister June fear they are the only humans left in a world dominated by dangerous mutants. But the sisters soon discover they’re not alone — and now, Avery has even more lives to protect. A dystopian thrill-ride with over 3,100 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "summary": "Avery and her little sister June fear they are the only humans left in a world dominated by dangerous mutants. But the sisters soon discover they’re not alone — and now, Avery has even more lives to protect. A dystopian thrill-ride with over 3,100 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "blurb": "Avery and her little sister June fear they are the only humans left in a world dominated by dangerous mutants. But the sisters soon discover they’re not alone — and now, Avery has even more lives to protect. A dystopian thrill-ride with over 3,100 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797439805/pro_pbid_9971.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797439805/pro_pbid_9971.jpg",
-      "source_url": "https://www.bookbub.com/books/planet-urth-by-jennifer-martucci-and-christopher-martucci",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/planet-urth-by-jennifer-martucci-and-christopher-martucci"
         }
       ],
       "sales": ""

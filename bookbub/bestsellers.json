@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "bestsellers",
   "category": "BookBub: Bestsellers",
-  "updated_at": "2027-01-01T16:59:53.712869+00:00",
+  "updated_at": "2027-01-02T12:55:22.838087+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "His & Hers",
-      "author": "Alice Feeney",
-      "authors": "Alice Feeney",
-      "publisher": "$2.99 (was $11.99)",
+      "title": "A Wolf Called Romeo",
+      "author": "Nick Jans",
+      "authors": "Nick Jans",
+      "publisher": "$1.99 (was $10.63)",
       "category": "BookBub: Bestsellers",
-      "description": "From the New York Times bestselling author of Rock Paper Scissors comes “a masterpiece of misdirection” ( Publishers Weekly ) that inspired a hit show on Netflix! When a woman is murdered in a seemingly peaceful small town, reporter Anna and detective Jack are drawn into a twisting investigation. With over 151,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the New York Times bestselling author of Rock Paper Scissors comes “a masterpiece of misdirection” ( Publishers Weekly ) that inspired a hit show on Netflix! When a woman is murdered in a seemingly peaceful small town, reporter Anna and detective Jack are drawn into a twisting investigation. With over 151,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the New York Times bestselling author of Rock Paper Scissors comes “a masterpiece of misdirection” ( Publishers Weekly ) that inspired a hit show on Netflix! When a woman is murdered in a seemingly peaceful small town, reporter Anna and detective Jack are drawn into a twisting investigation. With over 151,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“One of the best books I’ve read in a great many years” ( New York Times bestselling author Elizabeth Marshall Thomas): When a wild black wolf began living and playing alongside local dogs, an Alaska community was changed forever. “No nature writer can top [Jans] in terms of sheer emotional force” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“One of the best books I’ve read in a great many years” ( New York Times bestselling author Elizabeth Marshall Thomas): When a wild black wolf began living and playing alongside local dogs, an Alaska community was changed forever. “No nature writer can top [Jans] in terms of sheer emotional force” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“One of the best books I’ve read in a great many years” ( New York Times bestselling author Elizabeth Marshall Thomas): When a wild black wolf began living and playing alongside local dogs, an Alaska community was changed forever. “No nature writer can top [Jans] in terms of sheer emotional force” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797870417/pro_pbid_4377394.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797870417/pro_pbid_4377394.jpg",
-      "source_url": "https://www.bookbub.com/books/his-hers-by-alice-feeney-2027-01-01",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872395/pro_pbid_374912.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872395/pro_pbid_374912.jpg",
+      "source_url": "https://www.bookbub.com/books/a-wolf-called-romeo-by-nick-jans",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/his-hers-by-alice-feeney-2027-01-01"
+          "url": "https://www.bookbub.com/books/a-wolf-called-romeo-by-nick-jans"
         }
       ],
       "sales": ""
@@ -37,6 +37,96 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Listen for the Lie",
+      "author": "Amy Tintera",
+      "authors": "Amy Tintera",
+      "publisher": "$2.99 (was $11.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "This “world-class whodunit” (Stephen King) is a New York Times bestseller and Good Morning America Book Club pick! Years after Lucy was found wandering the streets of her Texas town covered in her best friend’s blood, a true crime podcast makes her the center of its investigation… “Will keep you guessing” (Alice Feeney).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “world-class whodunit” (Stephen King) is a New York Times bestseller and Good Morning America Book Club pick! Years after Lucy was found wandering the streets of her Texas town covered in her best friend’s blood, a true crime podcast makes her the center of its investigation… “Will keep you guessing” (Alice Feeney).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “world-class whodunit” (Stephen King) is a New York Times bestseller and Good Morning America Book Club pick! Years after Lucy was found wandering the streets of her Texas town covered in her best friend’s blood, a true crime podcast makes her the center of its investigation… “Will keep you guessing” (Alice Feeney).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871738/pro_pbid_5721670.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871738/pro_pbid_5721670.jpg",
+      "source_url": "https://www.bookbub.com/books/listen-for-the-lie-by-amy-tintera",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/listen-for-the-lie-by-amy-tintera"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Hollow Bones",
+      "author": "Jodi Picoult",
+      "authors": "Jodi Picoult",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "A recently released #1 New York Times bestseller that’s “impressive, important, and fun to read” ( Kirkus Reviews ): Having lost her mother as a toddler, Molly dedicates her life to emergency services. But a shocking revelation leaves her reckoning with tragedy once more… “Powerful and deeply affecting” ( Booklist ), with over 57,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A recently released #1 New York Times bestseller that’s “impressive, important, and fun to read” ( Kirkus Reviews ): Having lost her mother as a toddler, Molly dedicates her life to emergency services. But a shocking revelation leaves her reckoning with tragedy once more… “Powerful and deeply affecting” ( Booklist ), with over 57,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A recently released #1 New York Times bestseller that’s “impressive, important, and fun to read” ( Kirkus Reviews ): Having lost her mother as a toddler, Molly dedicates her life to emergency services. But a shocking revelation leaves her reckoning with tragedy once more… “Powerful and deeply affecting” ( Booklist ), with over 57,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871796/pro_pbid_6975342.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871796/pro_pbid_6975342.jpg",
+      "source_url": "https://www.bookbub.com/books/hollow-bones-by-jodi-picoult",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/hollow-bones-by-jodi-picoult"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Pirate Latitudes",
+      "author": "Michael Crichton",
+      "authors": "Michael Crichton",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "“Great entertainment” (Cleveland Plain Dealer ) from a #1 New York Times bestselling titan of suspense! Eyeing a Spanish ship filled with gold, Captain Charles Hunter and his crew embark on a treasure hunt of legendary proportions. “Crichton’s ultimate adventure” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Great entertainment” (Cleveland Plain Dealer ) from a #1 New York Times bestselling titan of suspense! Eyeing a Spanish ship filled with gold, Captain Charles Hunter and his crew embark on a treasure hunt of legendary proportions. “Crichton’s ultimate adventure” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Great entertainment” (Cleveland Plain Dealer ) from a #1 New York Times bestselling titan of suspense! Eyeing a Spanish ship filled with gold, Captain Charles Hunter and his crew embark on a treasure hunt of legendary proportions. “Crichton’s ultimate adventure” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872310/pro_pbid_19217.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872310/pro_pbid_19217.jpg",
+      "source_url": "https://www.bookbub.com/books/pirate-latitudes-by-michael-crichton",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/pirate-latitudes-by-michael-crichton"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,38 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "His & Hers",
+      "author": "Alice Feeney",
+      "authors": "Alice Feeney",
+      "publisher": "$2.99 (was $11.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "From the New York Times bestselling author of Rock Paper Scissors comes “a masterpiece of misdirection” ( Publishers Weekly ) that inspired a hit show on Netflix! When a woman is murdered in a seemingly peaceful small town, reporter Anna and detective Jack are drawn into a twisting investigation. With over 151,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From the New York Times bestselling author of Rock Paper Scissors comes “a masterpiece of misdirection” ( Publishers Weekly ) that inspired a hit show on Netflix! When a woman is murdered in a seemingly peaceful small town, reporter Anna and detective Jack are drawn into a twisting investigation. With over 151,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From the New York Times bestselling author of Rock Paper Scissors comes “a masterpiece of misdirection” ( Publishers Weekly ) that inspired a hit show on Netflix! When a woman is murdered in a seemingly peaceful small town, reporter Anna and detective Jack are drawn into a twisting investigation. With over 151,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797870417/pro_pbid_4377394.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797870417/pro_pbid_4377394.jpg",
+      "source_url": "https://www.bookbub.com/books/his-hers-by-alice-feeney-2027-01-01",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/his-hers-by-alice-feeney-2027-01-01"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,38 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Women of a Promiscuous Nature",
-      "author": "Donna Everhart",
-      "authors": "Donna Everhart",
-      "publisher": "$1.99 (was $8.24)",
-      "category": "BookBub: Bestsellers",
-      "description": "“Unforgettable” ( Library Journal ): In 1940s North Carolina, Ruth is accused of promiscuity and sent to a women’s colony filled with shocking abuses. But Ruth is determined to fight back… “Book clubs will find themselves discussing [this] late into the night, and readers will long remember the remarkable women” (Lisa Wingate).\n\nAvailable on: Amazon",
-      "summary": "“Unforgettable” ( Library Journal ): In 1940s North Carolina, Ruth is accused of promiscuity and sent to a women’s colony filled with shocking abuses. But Ruth is determined to fight back… “Book clubs will find themselves discussing [this] late into the night, and readers will long remember the remarkable women” (Lisa Wingate).\n\nAvailable on: Amazon",
-      "blurb": "“Unforgettable” ( Library Journal ): In 1940s North Carolina, Ruth is accused of promiscuity and sent to a women’s colony filled with shocking abuses. But Ruth is determined to fight back… “Book clubs will find themselves discussing [this] late into the night, and readers will long remember the remarkable women” (Lisa Wingate).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797864312/pro_pbid_6586310.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797864312/pro_pbid_6586310.jpg",
-      "source_url": "https://www.bookbub.com/books/women-of-a-promiscuous-nature-by-donna-everhart",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/women-of-a-promiscuous-nature-by-donna-everhart"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,8 +305,38 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 11,
+      "rank_str": "11",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Women of a Promiscuous Nature",
+      "author": "Donna Everhart",
+      "authors": "Donna Everhart",
+      "publisher": "$1.99 (was $8.24)",
+      "category": "BookBub: Bestsellers",
+      "description": "“Unforgettable” ( Library Journal ): In 1940s North Carolina, Ruth is accused of promiscuity and sent to a women’s colony filled with shocking abuses. But Ruth is determined to fight back… “Book clubs will find themselves discussing [this] late into the night, and readers will long remember the remarkable women” (Lisa Wingate).\n\nAvailable on: Amazon",
+      "summary": "“Unforgettable” ( Library Journal ): In 1940s North Carolina, Ruth is accused of promiscuity and sent to a women’s colony filled with shocking abuses. But Ruth is determined to fight back… “Book clubs will find themselves discussing [this] late into the night, and readers will long remember the remarkable women” (Lisa Wingate).\n\nAvailable on: Amazon",
+      "blurb": "“Unforgettable” ( Library Journal ): In 1940s North Carolina, Ruth is accused of promiscuity and sent to a women’s colony filled with shocking abuses. But Ruth is determined to fight back… “Book clubs will find themselves discussing [this] late into the night, and readers will long remember the remarkable women” (Lisa Wingate).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797864312/pro_pbid_6586310.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797864312/pro_pbid_6586310.jpg",
+      "source_url": "https://www.bookbub.com/books/women-of-a-promiscuous-nature-by-donna-everhart",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/women-of-a-promiscuous-nature-by-donna-everhart"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,38 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Remain",
-      "author": "Nicholas Sparks, M. Night Shyamalan",
-      "authors": "Nicholas Sparks, M. Night Shyamalan",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "From a powerhouse duo comes a #1 New York Times bestseller soon to be a film starring Jake Gyllenhaal! While staying at a historic Cape Cod bed-and-breakfast, grieving architect Tate crosses paths with a mysterious woman who upends his quiet life… “Brilliant” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a powerhouse duo comes a #1 New York Times bestseller soon to be a film starring Jake Gyllenhaal! While staying at a historic Cape Cod bed-and-breakfast, grieving architect Tate crosses paths with a mysterious woman who upends his quiet life… “Brilliant” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a powerhouse duo comes a #1 New York Times bestseller soon to be a film starring Jake Gyllenhaal! While staying at a historic Cape Cod bed-and-breakfast, grieving architect Tate crosses paths with a mysterious woman who upends his quiet life… “Brilliant” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797525537/pro_pbid_6522037.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797525537/pro_pbid_6522037.jpg",
-      "source_url": "https://www.bookbub.com/books/remain-by-nicholas-sparks-and-m-night-shyamalan",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/remain-by-nicholas-sparks-and-m-night-shyamalan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,38 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Empire of AI",
-      "author": "Karen Hao",
-      "authors": "Karen Hao",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "An investigative journalist pulls back the curtain on Sam Altman’s OpenAI in this “excellent and deeply reported” account ( The New York Times ), a National Book Critics Circle Award winner and New York Times bestseller. “Easily one of the most gripping nonfiction books I’ve ever read” ( Scientific American ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "An investigative journalist pulls back the curtain on Sam Altman’s OpenAI in this “excellent and deeply reported” account ( The New York Times ), a National Book Critics Circle Award winner and New York Times bestseller. “Easily one of the most gripping nonfiction books I’ve ever read” ( Scientific American ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "An investigative journalist pulls back the curtain on Sam Altman’s OpenAI in this “excellent and deeply reported” account ( The New York Times ), a National Book Critics Circle Award winner and New York Times bestseller. “Easily one of the most gripping nonfiction books I’ve ever read” ( Scientific American ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795555554/pro_pbid_6415016.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795555554/pro_pbid_6415016.jpg",
-      "source_url": "https://www.bookbub.com/books/empire-of-ai-by-karen-hao-2024-12-18",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/empire-of-ai-by-karen-hao-2024-12-18"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +455,68 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Remain",
+      "author": "Nicholas Sparks, M. Night Shyamalan",
+      "authors": "Nicholas Sparks, M. Night Shyamalan",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "From a powerhouse duo comes a #1 New York Times bestseller soon to be a film starring Jake Gyllenhaal! While staying at a historic Cape Cod bed-and-breakfast, grieving architect Tate crosses paths with a mysterious woman who upends his quiet life… “Brilliant” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a powerhouse duo comes a #1 New York Times bestseller soon to be a film starring Jake Gyllenhaal! While staying at a historic Cape Cod bed-and-breakfast, grieving architect Tate crosses paths with a mysterious woman who upends his quiet life… “Brilliant” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a powerhouse duo comes a #1 New York Times bestseller soon to be a film starring Jake Gyllenhaal! While staying at a historic Cape Cod bed-and-breakfast, grieving architect Tate crosses paths with a mysterious woman who upends his quiet life… “Brilliant” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797525537/pro_pbid_6522037.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797525537/pro_pbid_6522037.jpg",
+      "source_url": "https://www.bookbub.com/books/remain-by-nicholas-sparks-and-m-night-shyamalan",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/remain-by-nicholas-sparks-and-m-night-shyamalan"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 17,
+      "rank_str": "17",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Empire of AI",
+      "author": "Karen Hao",
+      "authors": "Karen Hao",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "An investigative journalist pulls back the curtain on Sam Altman’s OpenAI in this “excellent and deeply reported” account ( The New York Times ), a National Book Critics Circle Award winner and New York Times bestseller. “Easily one of the most gripping nonfiction books I’ve ever read” ( Scientific American ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An investigative journalist pulls back the curtain on Sam Altman’s OpenAI in this “excellent and deeply reported” account ( The New York Times ), a National Book Critics Circle Award winner and New York Times bestseller. “Easily one of the most gripping nonfiction books I’ve ever read” ( Scientific American ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An investigative journalist pulls back the curtain on Sam Altman’s OpenAI in this “excellent and deeply reported” account ( The New York Times ), a National Book Critics Circle Award winner and New York Times bestseller. “Easily one of the most gripping nonfiction books I’ve ever read” ( Scientific American ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795555554/pro_pbid_6415016.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795555554/pro_pbid_6415016.jpg",
+      "source_url": "https://www.bookbub.com/books/empire-of-ai-by-karen-hao-2024-12-18",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/empire-of-ai-by-karen-hao-2024-12-18"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,38 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Maid’s Secret",
-      "author": "Nita Prose",
-      "authors": "Nita Prose",
-      "publisher": "$2.99 (was $12.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795613419/pro_pbid_6135146.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795613419/pro_pbid_6135146.jpg",
-      "source_url": "https://www.bookbub.com/books/the-maid-s-secret-by-nita-prose",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-maid-s-secret-by-nita-prose"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -496,9 +586,9 @@
       "authors": "Kristin Hannah",
       "publisher": "$2.99 (was $9.99)",
       "category": "BookBub: Bestsellers",
-      "description": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon",
+      "summary": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon",
+      "blurb": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -515,38 +605,38 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Swift and Saddled",
-      "author": "Lyla Sage",
-      "authors": "Lyla Sage",
-      "publisher": "$1.99 (was $7.99)",
+      "title": "The Maid’s Secret",
+      "author": "Nita Prose",
+      "authors": "Nita Prose",
+      "publisher": "$2.99 (was $12.99)",
       "category": "BookBub: Bestsellers",
-      "description": "The author of BookTok sensation Done and Dusted delivers a western romance “brimming with delicious tension” (Elsie Silver)! When sexy rancher Weston turns out to be Ada’s new boss, their forbidden attraction is palpable — and irresistible. “Wrapped me up in a welcoming embrace and never let me go” (Hannah Bonam-Young).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "The author of BookTok sensation Done and Dusted delivers a western romance “brimming with delicious tension” (Elsie Silver)! When sexy rancher Weston turns out to be Ada’s new boss, their forbidden attraction is palpable — and irresistible. “Wrapped me up in a welcoming embrace and never let me go” (Hannah Bonam-Young).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "The author of BookTok sensation Done and Dusted delivers a western romance “brimming with delicious tension” (Elsie Silver)! When sexy rancher Weston turns out to be Ada’s new boss, their forbidden attraction is palpable — and irresistible. “Wrapped me up in a welcoming embrace and never let me go” (Hannah Bonam-Young).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon",
+      "summary": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon",
+      "blurb": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1765403635/pro_pbid_5789274.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1765403635/pro_pbid_5789274.jpg",
-      "source_url": "https://www.bookbub.com/books/swift-and-saddled-by-lyla-sage",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795613419/pro_pbid_6135146.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795613419/pro_pbid_6135146.jpg",
+      "source_url": "https://www.bookbub.com/books/the-maid-s-secret-by-nita-prose",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/swift-and-saddled-by-lyla-sage"
+          "url": "https://www.bookbub.com/books/the-maid-s-secret-by-nita-prose"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -556,9 +646,9 @@
       "authors": "Emma Cline",
       "publisher": "$1.99 (was $13.99)",
       "category": "BookBub: Bestsellers",
-      "description": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon",
+      "summary": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon",
+      "blurb": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -575,38 +665,38 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Win",
-      "author": "Harlan Coben",
-      "authors": "Harlan Coben",
-      "publisher": "$1.99 (was $9.99)",
+      "title": "Swift and Saddled",
+      "author": "Lyla Sage",
+      "authors": "Lyla Sage",
+      "publisher": "$1.99 (was $7.99)",
       "category": "BookBub: Bestsellers",
-      "description": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon",
-      "summary": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon",
-      "blurb": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon",
+      "description": "The author of BookTok sensation Done and Dusted delivers a western romance “brimming with delicious tension” (Elsie Silver)! When sexy rancher Weston turns out to be Ada’s new boss, their forbidden attraction is palpable — and irresistible. “Wrapped me up in a welcoming embrace and never let me go” (Hannah Bonam-Young).\n\nAvailable on: Amazon",
+      "summary": "The author of BookTok sensation Done and Dusted delivers a western romance “brimming with delicious tension” (Elsie Silver)! When sexy rancher Weston turns out to be Ada’s new boss, their forbidden attraction is palpable — and irresistible. “Wrapped me up in a welcoming embrace and never let me go” (Hannah Bonam-Young).\n\nAvailable on: Amazon",
+      "blurb": "The author of BookTok sensation Done and Dusted delivers a western romance “brimming with delicious tension” (Elsie Silver)! When sexy rancher Weston turns out to be Ada’s new boss, their forbidden attraction is palpable — and irresistible. “Wrapped me up in a welcoming embrace and never let me go” (Hannah Bonam-Young).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758513841/pro_pbid_4629992.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758513841/pro_pbid_4629992.jpg",
-      "source_url": "https://www.bookbub.com/books/win-by-harlan-coben-2020-06-17",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1765403635/pro_pbid_5789274.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1765403635/pro_pbid_5789274.jpg",
+      "source_url": "https://www.bookbub.com/books/swift-and-saddled-by-lyla-sage",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/win-by-harlan-coben-2020-06-17"
+          "url": "https://www.bookbub.com/books/swift-and-saddled-by-lyla-sage"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -616,9 +706,9 @@
       "authors": "Sue Grafton",
       "publisher": "$2.99 (was $7.99)",
       "category": "BookBub: Bestsellers",
-      "description": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon",
+      "summary": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon",
+      "blurb": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -646,9 +736,9 @@
       "authors": "James A. Michener",
       "publisher": "$2.99 (was $14.99)",
       "category": "BookBub: Bestsellers",
-      "description": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon",
+      "summary": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon",
+      "blurb": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -676,9 +766,9 @@
       "authors": "Fannie Flagg",
       "publisher": "$2.99 (was $10.99)",
       "category": "BookBub: Bestsellers",
-      "description": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "summary": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "blurb": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -695,38 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Big Little Truths",
-      "author": "Liane Moriarty",
-      "authors": "Liane Moriarty",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "From the author of Big Little Lies comes an instant #1 New York Times bestseller and Reese’s Book Club pick soon to be a new season of the hit HBO show! When the principal of their children’s school receives a disturbing package in the mail, the lives of five mothers are turned upside down. “Warm, funny, shocking” (Chris Whitaker, author of All the Colors of the Dark ).\n\nAvailable on: Amazon",
-      "summary": "From the author of Big Little Lies comes an instant #1 New York Times bestseller and Reese’s Book Club pick soon to be a new season of the hit HBO show! When the principal of their children’s school receives a disturbing package in the mail, the lives of five mothers are turned upside down. “Warm, funny, shocking” (Chris Whitaker, author of All the Colors of the Dark ).\n\nAvailable on: Amazon",
-      "blurb": "From the author of Big Little Lies comes an instant #1 New York Times bestseller and Reese’s Book Club pick soon to be a new season of the hit HBO show! When the principal of their children’s school receives a disturbing package in the mail, the lives of five mothers are turned upside down. “Warm, funny, shocking” (Chris Whitaker, author of All the Colors of the Dark ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797456775/pro_pbid_7048035.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797456775/pro_pbid_7048035.jpg",
-      "source_url": "https://www.bookbub.com/books/big-little-truths-by-liane-moriarty",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/big-little-truths-by-liane-moriarty"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,38 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "This Cursed Beautiful Land",
-      "author": "Evan Gershkovich",
-      "authors": "Evan Gershkovich",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "summary": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "blurb": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443859/pro_pbid_7048037.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443859/pro_pbid_7048037.jpg",
-      "source_url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,38 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "This Cursed Beautiful Land",
+      "author": "Evan Gershkovich",
+      "authors": "Evan Gershkovich",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "summary": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "blurb": "An NPR and New Yorker Best Book of 2026, this New York Times bestseller has earned praise from Erik Larson, Patrick Radden Keefe, and Jon Stewart, who calls it “a phenomenal book.” An American journalist wrongly imprisoned in Russia for 16 months documents his experience in an “extraordinary” memoir ( The New Yorker ).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443859/pro_pbid_7048037.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797443859/pro_pbid_7048037.jpg",
+      "source_url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/this-cursed-beautiful-land-by-evan-gershkovich"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -990,66 +1050,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/family-tree-by-susan-wiggs"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 34,
-      "rank_str": "34",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Maya’s Notebook",
-      "author": "Isabel Allende",
-      "authors": "Isabel Allende",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605272/pro_pbid_716207.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605272/pro_pbid_716207.jpg",
-      "source_url": "https://www.bookbub.com/books/maya-s-notebook-by-isabel-allende",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/maya-s-notebook-by-isabel-allende"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 35,
-      "rank_str": "35",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "No Better Friend",
-      "author": "Robert Weintraub",
-      "authors": "Robert Weintraub",
-      "publisher": "$1.99 (was $11.93)",
-      "category": "BookBub: Bestsellers",
-      "description": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797437780/pro_pbid_439607.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797437780/pro_pbid_439607.jpg",
-      "source_url": "https://www.bookbub.com/books/no-better-friend-by-robert-weintraub",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/no-better-friend-by-robert-weintraub"
         }
       ],
       "sales": ""
@@ -1091,6 +1091,66 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
+      "title": "No Better Friend",
+      "author": "Robert Weintraub",
+      "authors": "Robert Weintraub",
+      "publisher": "$1.99 (was $11.93)",
+      "category": "BookBub: Bestsellers",
+      "description": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797437780/pro_pbid_439607.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797437780/pro_pbid_439607.jpg",
+      "source_url": "https://www.bookbub.com/books/no-better-friend-by-robert-weintraub",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/no-better-friend-by-robert-weintraub"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 38,
+      "rank_str": "38",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Maya’s Notebook",
+      "author": "Isabel Allende",
+      "authors": "Isabel Allende",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Bestsellers",
+      "description": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605272/pro_pbid_716207.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605272/pro_pbid_716207.jpg",
+      "source_url": "https://www.bookbub.com/books/maya-s-notebook-by-isabel-allende",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/maya-s-notebook-by-isabel-allende"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 39,
+      "rank_str": "39",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
       "title": "Firelight",
       "author": "Kristen Callihan",
       "authors": "Kristen Callihan",
@@ -1115,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1200,66 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/contact-by-carl-sagan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Boleyn Inheritance",
-      "author": "Philippa Gregory",
-      "authors": "Philippa Gregory",
-      "publisher": "$2.99 (was $16.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "A New York Times bestseller from “the queen of royal fiction” ( USA Today ) who brought us The Other Boleyn Girl ! Three ambitious women — Jane Boleyn, Katherine Howard, and Anne of Cleves — vie for love, freedom, and security in King Henry VIII’s court. With over 26,900 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller from “the queen of royal fiction” ( USA Today ) who brought us The Other Boleyn Girl ! Three ambitious women — Jane Boleyn, Katherine Howard, and Anne of Cleves — vie for love, freedom, and security in King Henry VIII’s court. With over 26,900 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller from “the queen of royal fiction” ( USA Today ) who brought us The Other Boleyn Girl ! Three ambitious women — Jane Boleyn, Katherine Howard, and Anne of Cleves — vie for love, freedom, and security in King Henry VIII’s court. With over 26,900 five-star ratings on Goodreads.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796743321/pro_pbid_349484.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796743321/pro_pbid_349484.jpg",
-      "source_url": "https://www.bookbub.com/books/the-boleyn-inheritance-by-philippa-gregory-2018-10-24",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-boleyn-inheritance-by-philippa-gregory-2018-10-24"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Run",
-      "author": "Ann Patchett",
-      "authors": "Ann Patchett",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: Bestsellers",
-      "description": "From the author of Tom Lake comes a “luminous” New York Times bestseller ( Booklist ) hailed as “engaging, surprising, provocative” ( The Washington Post ). During a New England blizzard, a shocking accident sets a widower and his two sons on an unexpected course. “Makes the reader sad to come to the last page” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the author of Tom Lake comes a “luminous” New York Times bestseller ( Booklist ) hailed as “engaging, surprising, provocative” ( The Washington Post ). During a New England blizzard, a shocking accident sets a widower and his two sons on an unexpected course. “Makes the reader sad to come to the last page” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the author of Tom Lake comes a “luminous” New York Times bestseller ( Booklist ) hailed as “engaging, surprising, provocative” ( The Washington Post ). During a New England blizzard, a shocking accident sets a widower and his two sons on an unexpected course. “Makes the reader sad to come to the last page” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794256261/pro_pbid_258289.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794256261/pro_pbid_258289.jpg",
-      "source_url": "https://www.bookbub.com/books/run-by-ann-patchett",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/run-by-ann-patchett"
         }
       ],
       "sales": ""

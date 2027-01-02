@@ -2,11 +2,161 @@
   "source": "BookBub Deals",
   "slug": "thrillers",
   "category": "BookBub: Thrillers",
-  "updated_at": "2027-01-01T16:59:53.712869+00:00",
+  "updated_at": "2027-01-02T12:55:22.838087+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Listen for the Lie",
+      "author": "Amy Tintera",
+      "authors": "Amy Tintera",
+      "publisher": "$2.99 (was $11.99)",
+      "category": "BookBub: Thrillers",
+      "description": "This “world-class whodunit” (Stephen King) is a New York Times bestseller and Good Morning America Book Club pick! Years after Lucy was found wandering the streets of her Texas town covered in her best friend’s blood, a true crime podcast makes her the center of its investigation… “Will keep you guessing” (Alice Feeney).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “world-class whodunit” (Stephen King) is a New York Times bestseller and Good Morning America Book Club pick! Years after Lucy was found wandering the streets of her Texas town covered in her best friend’s blood, a true crime podcast makes her the center of its investigation… “Will keep you guessing” (Alice Feeney).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “world-class whodunit” (Stephen King) is a New York Times bestseller and Good Morning America Book Club pick! Years after Lucy was found wandering the streets of her Texas town covered in her best friend’s blood, a true crime podcast makes her the center of its investigation… “Will keep you guessing” (Alice Feeney).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871738/pro_pbid_5721670.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871738/pro_pbid_5721670.jpg",
+      "source_url": "https://www.bookbub.com/books/listen-for-the-lie-by-amy-tintera",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/listen-for-the-lie-by-amy-tintera"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Pirate Latitudes",
+      "author": "Michael Crichton",
+      "authors": "Michael Crichton",
+      "publisher": "$1.99 (was $14.99)",
+      "category": "BookBub: Thrillers",
+      "description": "“Great entertainment” (Cleveland Plain Dealer ) from a #1 New York Times bestselling titan of suspense! Eyeing a Spanish ship filled with gold, Captain Charles Hunter and his crew embark on a treasure hunt of legendary proportions. “Crichton’s ultimate adventure” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“Great entertainment” (Cleveland Plain Dealer ) from a #1 New York Times bestselling titan of suspense! Eyeing a Spanish ship filled with gold, Captain Charles Hunter and his crew embark on a treasure hunt of legendary proportions. “Crichton’s ultimate adventure” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“Great entertainment” (Cleveland Plain Dealer ) from a #1 New York Times bestselling titan of suspense! Eyeing a Spanish ship filled with gold, Captain Charles Hunter and his crew embark on a treasure hunt of legendary proportions. “Crichton’s ultimate adventure” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872310/pro_pbid_19217.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872310/pro_pbid_19217.jpg",
+      "source_url": "https://www.bookbub.com/books/pirate-latitudes-by-michael-crichton",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/pirate-latitudes-by-michael-crichton"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Where There’s Smoke",
+      "author": "Sandra Brown",
+      "authors": "Sandra Brown",
+      "publisher": "$1.99 (was $7.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From a #1 New York Times bestselling author: When Lara, a determined doctor, and Key, a rebellious oil dynasty heir, collide in a small Texas town, they become entangled in a web of corruption, secrets, and passion. With over 4,000 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "From a #1 New York Times bestselling author: When Lara, a determined doctor, and Key, a rebellious oil dynasty heir, collide in a small Texas town, they become entangled in a web of corruption, secrets, and passion. With over 4,000 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "From a #1 New York Times bestselling author: When Lara, a determined doctor, and Key, a rebellious oil dynasty heir, collide in a small Texas town, they become entangled in a web of corruption, secrets, and passion. With over 4,000 five-star ratings on Goodreads!\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797868442/pro_pbid_62014.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797868442/pro_pbid_62014.jpg",
+      "source_url": "https://www.bookbub.com/books/where-there-s-smoke-by-sandra-brown",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/where-there-s-smoke-by-sandra-brown"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Hummingbird",
+      "author": "Michael Tuggle",
+      "authors": "Michael Tuggle",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Thrillers",
+      "description": "Homeland Security agent Jake Hardy has made a career of hunting down human traffickers — but he’s never stopped looking for the man who took his twin sister, Catherine. Twenty years after the day that changed his life, Jake finally finds a lead… and begins to uncover a chilling secret society.\n\nAvailable on: Amazon",
+      "summary": "Homeland Security agent Jake Hardy has made a career of hunting down human traffickers — but he’s never stopped looking for the man who took his twin sister, Catherine. Twenty years after the day that changed his life, Jake finally finds a lead… and begins to uncover a chilling secret society.\n\nAvailable on: Amazon",
+      "blurb": "Homeland Security agent Jake Hardy has made a career of hunting down human traffickers — but he’s never stopped looking for the man who took his twin sister, Catherine. Twenty years after the day that changed his life, Jake finally finds a lead… and begins to uncover a chilling secret society.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872210/pro_pbid_6830653.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872210/pro_pbid_6830653.jpg",
+      "source_url": "https://www.bookbub.com/books/hummingbird-by-michael-tuggle",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/hummingbird-by-michael-tuggle"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Resident Murder",
+      "author": "Jessi Kroft",
+      "authors": "Jessi Kroft",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Thrillers",
+      "description": "Manhattan doctor Kylie Saunders is in the middle of a challenging training program when she meets fellow physician Blake Weathers. But despite his seemingly perfect exterior, Kylie can’t help but feel that something is off… A brutal murder lands Kylie in the middle of a chilling investigation in this riveting thriller.\n\nAvailable on: Amazon",
+      "summary": "Manhattan doctor Kylie Saunders is in the middle of a challenging training program when she meets fellow physician Blake Weathers. But despite his seemingly perfect exterior, Kylie can’t help but feel that something is off… A brutal murder lands Kylie in the middle of a chilling investigation in this riveting thriller.\n\nAvailable on: Amazon",
+      "blurb": "Manhattan doctor Kylie Saunders is in the middle of a challenging training program when she meets fellow physician Blake Weathers. But despite his seemingly perfect exterior, Kylie can’t help but feel that something is off… A brutal murder lands Kylie in the middle of a chilling investigation in this riveting thriller.\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872286/pro_pbid_6933683.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872286/pro_pbid_6933683.jpg",
+      "source_url": "https://www.bookbub.com/books/the-resident-murder-by-jessi-kroft",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-resident-murder-by-jessi-kroft"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +305,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -196,9 +346,9 @@
       "authors": "Gregg Olsen",
       "publisher": "$1.99 (was $16.96)",
       "category": "BookBub: Thrillers",
-      "description": "From the New York Times bestselling author of If You Tell : CSI investigator Hannah can’t forget the brutal murder of her mother 20 years ago. But when the killer resurfaces, she’ll do whatever it takes to bury her dark memories for good. “Olsen will scare you — and you’ll love it” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "summary": "From the New York Times bestselling author of If You Tell : CSI investigator Hannah can’t forget the brutal murder of her mother 20 years ago. But when the killer resurfaces, she’ll do whatever it takes to bury her dark memories for good. “Olsen will scare you — and you’ll love it” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "blurb": "From the New York Times bestselling author of If You Tell : CSI investigator Hannah can’t forget the brutal murder of her mother 20 years ago. But when the killer resurfaces, she’ll do whatever it takes to bury her dark memories for good. “Olsen will scare you — and you’ll love it” (Lee Child).\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "description": "From the New York Times bestselling author of If You Tell : CSI investigator Hannah can’t forget the brutal murder of her mother 20 years ago. But when the killer resurfaces, she’ll do whatever it takes to bury her dark memories for good. “Olsen will scare you — and you’ll love it” (Lee Child).\n\nAvailable on: Amazon",
+      "summary": "From the New York Times bestselling author of If You Tell : CSI investigator Hannah can’t forget the brutal murder of her mother 20 years ago. But when the killer resurfaces, she’ll do whatever it takes to bury her dark memories for good. “Olsen will scare you — and you’ll love it” (Lee Child).\n\nAvailable on: Amazon",
+      "blurb": "From the New York Times bestselling author of If You Tell : CSI investigator Hannah can’t forget the brutal murder of her mother 20 years ago. But when the killer resurfaces, she’ll do whatever it takes to bury her dark memories for good. “Olsen will scare you — and you’ll love it” (Lee Child).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -215,38 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Toxic Friend",
-      "author": "Nicole Trope",
-      "authors": "Nicole Trope",
-      "publisher": "$0.99 (was $3.99)",
-      "category": "BookBub: Thrillers",
-      "description": "Though they seem like the best of friends, Victoria and Reese have built their relationship on a giant lie. But someone from their past is watching them — and waiting to make them pay…\n\nAvailable on: Amazon",
-      "summary": "Though they seem like the best of friends, Victoria and Reese have built their relationship on a giant lie. But someone from their past is watching them — and waiting to make them pay…\n\nAvailable on: Amazon",
-      "blurb": "Though they seem like the best of friends, Victoria and Reese have built their relationship on a giant lie. But someone from their past is watching them — and waiting to make them pay…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1786040099/pro_pbid_7180214.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1786040099/pro_pbid_7180214.jpg",
-      "source_url": "https://www.bookbub.com/books/the-toxic-friend-by-nicole-trope",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-toxic-friend-by-nicole-trope"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,38 +395,38 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Those Who Are Gone",
-      "author": "Laurie R. King",
-      "authors": "Laurie R. King",
-      "publisher": "$1.99 (was $13.99)",
+      "title": "The Toxic Friend",
+      "author": "Nicole Trope",
+      "authors": "Nicole Trope",
+      "publisher": "$0.99 (was $3.99)",
       "category": "BookBub: Thrillers",
-      "description": "From a New York Times bestselling author: When San Francisco homicide detective Raquel Laing joins the Cold Case Unit, she jumps at the chance to investigate her own traumatic past… “King has the mechanics of a police procedural down pat, and she heightens suspense with chapters from the perspective of an unnamed killer” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From a New York Times bestselling author: When San Francisco homicide detective Raquel Laing joins the Cold Case Unit, she jumps at the chance to investigate her own traumatic past… “King has the mechanics of a police procedural down pat, and she heightens suspense with chapters from the perspective of an unnamed killer” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From a New York Times bestselling author: When San Francisco homicide detective Raquel Laing joins the Cold Case Unit, she jumps at the chance to investigate her own traumatic past… “King has the mechanics of a police procedural down pat, and she heightens suspense with chapters from the perspective of an unnamed killer” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "Though they seem like the best of friends, Victoria and Reese have built their relationship on a giant lie. But someone from their past is watching them — and waiting to make them pay…\n\nAvailable on: Amazon",
+      "summary": "Though they seem like the best of friends, Victoria and Reese have built their relationship on a giant lie. But someone from their past is watching them — and waiting to make them pay…\n\nAvailable on: Amazon",
+      "blurb": "Though they seem like the best of friends, Victoria and Reese have built their relationship on a giant lie. But someone from their past is watching them — and waiting to make them pay…\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795555607/pro_pbid_6957694.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795555607/pro_pbid_6957694.jpg",
-      "source_url": "https://www.bookbub.com/books/those-who-are-gone-by-laurie-r-king",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1786040099/pro_pbid_7180214.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1786040099/pro_pbid_7180214.jpg",
+      "source_url": "https://www.bookbub.com/books/the-toxic-friend-by-nicole-trope",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/those-who-are-gone-by-laurie-r-king"
+          "url": "https://www.bookbub.com/books/the-toxic-friend-by-nicole-trope"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +455,38 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 16,
+      "rank_str": "16",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Those Who Are Gone",
+      "author": "Laurie R. King",
+      "authors": "Laurie R. King",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Thrillers",
+      "description": "From a New York Times bestselling author: When San Francisco homicide detective Raquel Laing joins the Cold Case Unit, she jumps at the chance to investigate her own traumatic past… “King has the mechanics of a police procedural down pat, and she heightens suspense with chapters from the perspective of an unnamed killer” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a New York Times bestselling author: When San Francisco homicide detective Raquel Laing joins the Cold Case Unit, she jumps at the chance to investigate her own traumatic past… “King has the mechanics of a police procedural down pat, and she heightens suspense with chapters from the perspective of an unnamed killer” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a New York Times bestselling author: When San Francisco homicide detective Raquel Laing joins the Cold Case Unit, she jumps at the chance to investigate her own traumatic past… “King has the mechanics of a police procedural down pat, and she heightens suspense with chapters from the perspective of an unnamed killer” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795555607/pro_pbid_6957694.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795555607/pro_pbid_6957694.jpg",
+      "source_url": "https://www.bookbub.com/books/those-who-are-gone-by-laurie-r-king",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/those-who-are-gone-by-laurie-r-king"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,68 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Girlfriend",
-      "author": "K. L. Slater",
-      "authors": "K. L. Slater",
-      "publisher": "$0.99 (was $3.99)",
-      "category": "BookBub: Thrillers",
-      "description": "Jennifer is still reeling from the death of her husband, Cole, when a mysterious woman shows up on her doorstep, holding a baby and making a chilling claim: She is Cole’s girlfriend, and she owns Jennifer’s house…\n\nAvailable on: Amazon",
-      "summary": "Jennifer is still reeling from the death of her husband, Cole, when a mysterious woman shows up on her doorstep, holding a baby and making a chilling claim: She is Cole’s girlfriend, and she owns Jennifer’s house…\n\nAvailable on: Amazon",
-      "blurb": "Jennifer is still reeling from the death of her husband, Cole, when a mysterious woman shows up on her doorstep, holding a baby and making a chilling claim: She is Cole’s girlfriend, and she owns Jennifer’s house…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794935529/pro_pbid_5200258.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794935529/pro_pbid_5200258.jpg",
-      "source_url": "https://www.bookbub.com/books/the-girlfriend-by-k-l-slater",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-girlfriend-by-k-l-slater"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 14,
-      "rank_str": "14",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "One Last Child",
-      "author": "Anni Taylor",
-      "authors": "Anni Taylor",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Thrillers",
-      "description": "A few years after five children disappeared during a nursery school picnic, four return. What happened to them — and why isn’t homicide detective Kate Wakeland’s granddaughter among the survivors? An unnerving psychological thriller with over 7,500 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "summary": "A few years after five children disappeared during a nursery school picnic, four return. What happened to them — and why isn’t homicide detective Kate Wakeland’s granddaughter among the survivors? An unnerving psychological thriller with over 7,500 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "blurb": "A few years after five children disappeared during a nursery school picnic, four return. What happened to them — and why isn’t homicide detective Kate Wakeland’s granddaughter among the survivors? An unnerving psychological thriller with over 7,500 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796814177/pro_pbid_4532407.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796814177/pro_pbid_4532407.jpg",
-      "source_url": "https://www.bookbub.com/books/one-last-child-by-anni-taylor",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/one-last-child-by-anni-taylor"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,38 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Complete Detective April Fisher Mysteries",
-      "author": "C. J. Grayson",
-      "authors": "C. J. Grayson",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Thrillers",
-      "description": "In this gritty collection of Manchester-set mysteries, Detective April Fisher’s dedication to her job pits her against dangerous killers and seemingly impossible odds… This three-book box set follows April and her steadfast partner, DS Matthew Phillips, through twisting investigations.\n\nAvailable on: Amazon",
-      "summary": "In this gritty collection of Manchester-set mysteries, Detective April Fisher’s dedication to her job pits her against dangerous killers and seemingly impossible odds… This three-book box set follows April and her steadfast partner, DS Matthew Phillips, through twisting investigations.\n\nAvailable on: Amazon",
-      "blurb": "In this gritty collection of Manchester-set mysteries, Detective April Fisher’s dedication to her job pits her against dangerous killers and seemingly impossible odds… This three-book box set follows April and her steadfast partner, DS Matthew Phillips, through twisting investigations.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797522166/pro_pbid_7351435.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797522166/pro_pbid_7351435.jpg",
-      "source_url": "https://www.bookbub.com/books/the-complete-detective-april-fisher-mysteries-by-c-j-grayson",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-complete-detective-april-fisher-mysteries-by-c-j-grayson"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -736,9 +796,9 @@
       "authors": "Nita Prose",
       "publisher": "$2.99 (was $12.99)",
       "category": "BookBub: Thrillers",
-      "description": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon",
+      "summary": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon",
+      "blurb": "The wildly popular #1 New York Times bestselling series soon to be a film starring Florence Pugh returns with a “glorious” installment (Lucy Foley). After an antiques show reveals that hotel maid Molly’s family heirloom is a priceless treasure, it’s stolen! Does a long-forgotten diary hold the key to its recovery?\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -755,38 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Win",
-      "author": "Harlan Coben",
-      "authors": "Harlan Coben",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Thrillers",
-      "description": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon",
-      "summary": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon",
-      "blurb": "This #1 New York Times bestseller kicks off a series! What connects a stolen painting, a mysterious suitcase, and a dead New Yorker to two of the FBI’s coldest cases? The answer begins with one man — Windsor “Win” Horne Lockwood III. “Coben never, ever lets you down” (Lee Child).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758513841/pro_pbid_4629992.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1758513841/pro_pbid_4629992.jpg",
-      "source_url": "https://www.bookbub.com/books/win-by-harlan-coben-2020-06-17",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/win-by-harlan-coben-2020-06-17"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -796,9 +826,9 @@
       "authors": "Sue Grafton",
       "publisher": "$2.99 (was $7.99)",
       "category": "BookBub: Thrillers",
-      "description": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon",
+      "summary": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon",
+      "blurb": "A #1 New York Times bestseller that “will entertain you, enlighten you, amaze you, and leave you breathless” ( Richmond Times-Dispatch )! A serial killer takes lives without leaving a trace. Can Kinsey Millhone solve the case before time runs out? “Grafton has never been better” ( Booklist ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -815,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1156,9 +1186,9 @@
       "authors": "Reginald Hill",
       "publisher": "$0.99 (was $17.99)",
       "category": "BookBub: Thrillers",
-      "description": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "summary": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
-      "blurb": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon, Barnes & Noble, Kobo",
+      "description": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon",
+      "summary": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon",
+      "blurb": "From the author of the Dalziel & Pascoe series, who “has raised the classical British murder mystery to new heights” ( The New York Times Book Review ): At an isolated hotel in the English countryside, Arabella gets closer to charming host Boswell. But when the guests are snowed in, she begins to question his motives…\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -1175,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1186,9 +1216,9 @@
       "authors": "S. L. Huang",
       "publisher": "$1.99 (was $15.99)",
       "category": "BookBub: Thrillers",
-      "description": "Cas Russell’s superhuman mind has made her the world’s deadliest assassin, and she’s not alone in her powers: A vicious telepath is intent on becoming the world’s puppet master. Cas is the only one who can stop him — but has she unknowingly become his first victim?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
-      "summary": "Cas Russell’s superhuman mind has made her the world’s deadliest assassin, and she’s not alone in her powers: A vicious telepath is intent on becoming the world’s puppet master. Cas is the only one who can stop him — but has she unknowingly become his first victim?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
-      "blurb": "Cas Russell’s superhuman mind has made her the world’s deadliest assassin, and she’s not alone in her powers: A vicious telepath is intent on becoming the world’s puppet master. Cas is the only one who can stop him — but has she unknowingly become his first victim?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books",
+      "description": "Cas Russell’s superhuman mind has made her the world’s deadliest assassin, and she’s not alone in her powers: A vicious telepath is intent on becoming the world’s puppet master. Cas is the only one who can stop him — but has she unknowingly become his first victim?\n\nAvailable on: Amazon",
+      "summary": "Cas Russell’s superhuman mind has made her the world’s deadliest assassin, and she’s not alone in her powers: A vicious telepath is intent on becoming the world’s puppet master. Cas is the only one who can stop him — but has she unknowingly become his first victim?\n\nAvailable on: Amazon",
+      "blurb": "Cas Russell’s superhuman mind has made her the world’s deadliest assassin, and she’s not alone in her powers: A vicious telepath is intent on becoming the world’s puppet master. Cas is the only one who can stop him — but has she unknowingly become his first victim?\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -1205,8 +1235,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1230,36 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-nameless-ones-by-john-connolly-2021-02-01"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Zero Days",
-      "author": "Ruth Ware",
-      "authors": "Ruth Ware",
-      "publisher": "$2.99 (was $13.99)",
-      "category": "BookBub: Thrillers",
-      "description": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "summary": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "blurb": "This “pulse-pounding” instant New York Times bestseller is “Ruth Ware like you’ve never read her before” (David Baldacci)! When her husband is found dead, Jack becomes the prime suspect — launching her into a desperate race for the truth… “Ware’s latest thriller will not disappoint” ( Booklist ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432665/pro_pbid_5192959.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797432665/pro_pbid_5192959.jpg",
-      "source_url": "https://www.bookbub.com/books/zero-days-by-ruth-ware-2022-10-10",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/zero-days-by-ruth-ware-2022-10-10"
         }
       ],
       "sales": ""

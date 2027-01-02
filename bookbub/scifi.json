@@ -2,11 +2,71 @@
   "source": "BookBub Deals",
   "slug": "scifi",
   "category": "BookBub: Science Fiction",
-  "updated_at": "2027-01-01T16:59:53.712869+00:00",
+  "updated_at": "2027-01-02T12:55:22.838087+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Neuromancer",
+      "author": "William Gibson",
+      "authors": "William Gibson",
+      "publisher": "$2.99 (was $12.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "A Hugo and Nebula Award winner hailed as “a revolutionary novel” ( Publishers Weekly ): Case, a down-and-out digital outlaw, is plunged into a deadly high-tech conspiracy in this modern sci-fi classic with over 135,000 five-star ratings on Goodreads. “Unforgettable” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A Hugo and Nebula Award winner hailed as “a revolutionary novel” ( Publishers Weekly ): Case, a down-and-out digital outlaw, is plunged into a deadly high-tech conspiracy in this modern sci-fi classic with over 135,000 five-star ratings on Goodreads. “Unforgettable” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A Hugo and Nebula Award winner hailed as “a revolutionary novel” ( Publishers Weekly ): Case, a down-and-out digital outlaw, is plunged into a deadly high-tech conspiracy in this modern sci-fi classic with over 135,000 five-star ratings on Goodreads. “Unforgettable” ( Chicago Sun-Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797455504/pro_pbid_17643.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797455504/pro_pbid_17643.jpg",
+      "source_url": "https://www.bookbub.com/books/neuromancer-by-william-gibson",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/neuromancer-by-william-gibson"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Taming of the Shrew",
+      "author": "William Shakespeare, Ted Neill",
+      "authors": "William Shakespeare, Ted Neill",
+      "publisher": "$0.99 (was $3.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "While deciding whether to resurrect humanity, an advanced machine civilization stages one of Shakespeare’s plays and puts human-like construct Janine in a realistic simulation. As The Taming of the Shrew unfolds around her, judgment awaits as to whether humankind will find salvation or oblivion…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "summary": "While deciding whether to resurrect humanity, an advanced machine civilization stages one of Shakespeare’s plays and puts human-like construct Janine in a realistic simulation. As The Taming of the Shrew unfolds around her, judgment awaits as to whether humankind will find salvation or oblivion…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "blurb": "While deciding whether to resurrect humanity, an advanced machine civilization stages one of Shakespeare’s plays and puts human-like construct Janine in a realistic simulation. As The Taming of the Shrew unfolds around her, judgment awaits as to whether humankind will find salvation or oblivion…\n\nAvailable on: Amazon, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783352971/pro_pbid_7172344.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1783352971/pro_pbid_7172344.jpg",
+      "source_url": "https://www.bookbub.com/books/the-taming-of-the-shrew-by-ted-neill-and-william-shakespeare",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-taming-of-the-shrew-by-ted-neill-and-william-shakespeare"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,8 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,38 +275,8 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Moon Dance",
-      "author": "J.R. Rain",
-      "authors": "J.R. Rain",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "A fast-paced series starter from a USA Today bestselling author: Private investigator and recently turned vampire Samantha Moon realizes her latest client may not be what he seems in this gripping paranormal mystery with over 4,600 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "summary": "A fast-paced series starter from a USA Today bestselling author: Private investigator and recently turned vampire Samantha Moon realizes her latest client may not be what he seems in this gripping paranormal mystery with over 4,600 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "blurb": "A fast-paced series starter from a USA Today bestselling author: Private investigator and recently turned vampire Samantha Moon realizes her latest client may not be what he seems in this gripping paranormal mystery with over 4,600 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798556031/pro_pbid_2695.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798556031/pro_pbid_2695.jpg",
-      "source_url": "https://www.bookbub.com/books/moon-dance-by-j-r-rain",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/moon-dance-by-j-r-rain"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -256,9 +286,9 @@
       "authors": "John Scalzi",
       "publisher": "$2.99 (was $12.99)",
       "category": "BookBub: Science Fiction",
-      "description": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon",
+      "summary": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon",
+      "blurb": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -275,36 +305,6 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Planet Urth",
-      "author": "Jennifer Martucci, Christopher Martucci",
-      "authors": "Jennifer Martucci, Christopher Martucci",
-      "publisher": "Free! (was $0.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Avery and her little sister June fear they are the only humans left in a world dominated by dangerous mutants. But the sisters soon discover they’re not alone — and now, Avery has even more lives to protect. A dystopian thrill-ride with over 3,100 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "summary": "Avery and her little sister June fear they are the only humans left in a world dominated by dangerous mutants. But the sisters soon discover they’re not alone — and now, Avery has even more lives to protect. A dystopian thrill-ride with over 3,100 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "blurb": "Avery and her little sister June fear they are the only humans left in a world dominated by dangerous mutants. But the sisters soon discover they’re not alone — and now, Avery has even more lives to protect. A dystopian thrill-ride with over 3,100 five-star ratings on Amazon.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797439805/pro_pbid_9971.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797439805/pro_pbid_9971.jpg",
-      "source_url": "https://www.bookbub.com/books/planet-urth-by-jennifer-martucci-and-christopher-martucci",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/planet-urth-by-jennifer-martucci-and-christopher-martucci"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 11,
       "rank_str": "11",
       "rankLastWeek": 0,
@@ -316,9 +316,9 @@
       "authors": "Isaac Asimov",
       "publisher": "$2.99 (was $12.99)",
       "category": "BookBub: Science Fiction",
-      "description": "This classic series starter presents the electrifying story of an Earth student who rebels against a tyrannical interstellar empire! “Clear writing and excellent suspense… A welcome addition to the science fiction lists” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This classic series starter presents the electrifying story of an Earth student who rebels against a tyrannical interstellar empire! “Clear writing and excellent suspense… A welcome addition to the science fiction lists” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This classic series starter presents the electrifying story of an Earth student who rebels against a tyrannical interstellar empire! “Clear writing and excellent suspense… A welcome addition to the science fiction lists” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This classic series starter presents the electrifying story of an Earth student who rebels against a tyrannical interstellar empire! “Clear writing and excellent suspense… A welcome addition to the science fiction lists” ( The New York Times ).\n\nAvailable on: Amazon",
+      "summary": "This classic series starter presents the electrifying story of an Earth student who rebels against a tyrannical interstellar empire! “Clear writing and excellent suspense… A welcome addition to the science fiction lists” ( The New York Times ).\n\nAvailable on: Amazon",
+      "blurb": "This classic series starter presents the electrifying story of an Earth student who rebels against a tyrannical interstellar empire! “Clear writing and excellent suspense… A welcome addition to the science fiction lists” ( The New York Times ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -436,9 +436,9 @@
       "authors": "Isaac Asimov",
       "publisher": "$1.99 (was $9.99)",
       "category": "BookBub: Science Fiction",
-      "description": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "summary": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "blurb": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "description": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon",
+      "summary": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon",
+      "blurb": "Rescued as a child after a devastating space pirate attack, David Starr grows up shaped by loss and determination. Now a brilliant young scientist and interplanetary agent, he’s sent undercover to Mars to investigate a mass poisoning… The first book in a series from the Hugo Award–winning author of I, Robot !\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -466,9 +466,9 @@
       "authors": "Robert Charles Wilson",
       "publisher": "$1.99 (was $17.99)",
       "category": "BookBub: Science Fiction",
-      "description": "From “the finest science fiction author now writing” (Stephen King): In an alternate 21st century, Cassie Klyne discovers the chilling, otherworldly truth about the peace that has gripped Earth since the only world war… A “deeply thoughtful” sci-fi novel ( Publishers Weekly ) from a Hugo Award–winning author.\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "summary": "From “the finest science fiction author now writing” (Stephen King): In an alternate 21st century, Cassie Klyne discovers the chilling, otherworldly truth about the peace that has gripped Earth since the only world war… A “deeply thoughtful” sci-fi novel ( Publishers Weekly ) from a Hugo Award–winning author.\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "blurb": "From “the finest science fiction author now writing” (Stephen King): In an alternate 21st century, Cassie Klyne discovers the chilling, otherworldly truth about the peace that has gripped Earth since the only world war… A “deeply thoughtful” sci-fi novel ( Publishers Weekly ) from a Hugo Award–winning author.\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "description": "From “the finest science fiction author now writing” (Stephen King): In an alternate 21st century, Cassie Klyne discovers the chilling, otherworldly truth about the peace that has gripped Earth since the only world war… A “deeply thoughtful” sci-fi novel ( Publishers Weekly ) from a Hugo Award–winning author.\n\nAvailable on: Amazon",
+      "summary": "From “the finest science fiction author now writing” (Stephen King): In an alternate 21st century, Cassie Klyne discovers the chilling, otherworldly truth about the peace that has gripped Earth since the only world war… A “deeply thoughtful” sci-fi novel ( Publishers Weekly ) from a Hugo Award–winning author.\n\nAvailable on: Amazon",
+      "blurb": "From “the finest science fiction author now writing” (Stephen King): In an alternate 21st century, Cassie Klyne discovers the chilling, otherworldly truth about the peace that has gripped Earth since the only world war… A “deeply thoughtful” sci-fi novel ( Publishers Weekly ) from a Hugo Award–winning author.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -487,36 +487,6 @@
     {
       "rank": 17,
       "rank_str": "17",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Yuletide Universe",
-      "author": "Collected Authors",
-      "authors": "Collected Authors",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Science Fiction",
-      "description": "Get a speculative spin on your typical Christmas story with this diverse anthology curated by a Hugo Award–nominated editor. Includes unconventional Yuletide tales from award-winning authors including Harlan Ellison, Anne McCaffrey, and Connie Willis!\n\nAvailable on: Barnes & Noble, Kobo",
-      "summary": "Get a speculative spin on your typical Christmas story with this diverse anthology curated by a Hugo Award–nominated editor. Includes unconventional Yuletide tales from award-winning authors including Harlan Ellison, Anne McCaffrey, and Connie Willis!\n\nAvailable on: Barnes & Noble, Kobo",
-      "blurb": "Get a speculative spin on your typical Christmas story with this diverse anthology curated by a Hugo Award–nominated editor. Includes unconventional Yuletide tales from award-winning authors including Harlan Ellison, Anne McCaffrey, and Connie Willis!\n\nAvailable on: Barnes & Noble, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796160814/pro_pbid_573273.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796160814/pro_pbid_573273.jpg",
-      "source_url": "https://www.bookbub.com/books/a-yuletide-universe-by-brian-m-thomsen-and-clive-barker",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-yuletide-universe-by-brian-m-thomsen-and-clive-barker"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 18,
-      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -586,9 +556,9 @@
       "authors": "Orson Scott Card",
       "publisher": "$1.99 (was $9.99)",
       "category": "BookBub: Science Fiction",
-      "description": "From the #1 New York Times bestselling author of Ender’s Game : Laz has the ability to jump between parallel worlds and versions of his own consciousness — but everything changes when he wakes up in an abandoned cloning facility. “Richly textured… [The] characters are relatable and likable” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the #1 New York Times bestselling author of Ender’s Game : Laz has the ability to jump between parallel worlds and versions of his own consciousness — but everything changes when he wakes up in an abandoned cloning facility. “Richly textured… [The] characters are relatable and likable” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the #1 New York Times bestselling author of Ender’s Game : Laz has the ability to jump between parallel worlds and versions of his own consciousness — but everything changes when he wakes up in an abandoned cloning facility. “Richly textured… [The] characters are relatable and likable” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "From the #1 New York Times bestselling author of Ender’s Game : Laz has the ability to jump between parallel worlds and versions of his own consciousness — but everything changes when he wakes up in an abandoned cloning facility. “Richly textured… [The] characters are relatable and likable” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "From the #1 New York Times bestselling author of Ender’s Game : Laz has the ability to jump between parallel worlds and versions of his own consciousness — but everything changes when he wakes up in an abandoned cloning facility. “Richly textured… [The] characters are relatable and likable” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "From the #1 New York Times bestselling author of Ender’s Game : Laz has the ability to jump between parallel worlds and versions of his own consciousness — but everything changes when he wakes up in an abandoned cloning facility. “Richly textured… [The] characters are relatable and likable” ( School Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -605,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1230,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/dinosaur-lake-by-kathryn-meyer-griffith"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Quantum Tangle",
+      "author": "Chris Reher",
+      "authors": "Chris Reher",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Science Fiction",
+      "description": "After a wrong turn, Sethran Kada awakens in a far-flung galaxy with an alien aboard his ship. Her people are in danger — and when Sethran discovers the ruling Commonwealth’s deadly invasion plot, he flies into rebel territory with no plan but to stay alive and save a species.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "After a wrong turn, Sethran Kada awakens in a far-flung galaxy with an alien aboard his ship. Her people are in danger — and when Sethran discovers the ruling Commonwealth’s deadly invasion plot, he flies into rebel territory with no plan but to stay alive and save a species.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "After a wrong turn, Sethran Kada awakens in a far-flung galaxy with an alien aboard his ship. Her people are in danger — and when Sethran discovers the ruling Commonwealth’s deadly invasion plot, he flies into rebel territory with no plan but to stay alive and save a species.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1782136267/pro_pbid_18786.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1782136267/pro_pbid_18786.jpg",
+      "source_url": "https://www.bookbub.com/books/quantum-tangle-by-chris-reher",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/quantum-tangle-by-chris-reher"
         }
       ],
       "sales": ""

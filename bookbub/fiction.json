@@ -2,11 +2,161 @@
   "source": "BookBub Deals",
   "slug": "fiction",
   "category": "BookBub: Literary Fiction",
-  "updated_at": "2027-01-01T16:59:53.712869+00:00",
+  "updated_at": "2027-01-02T12:55:22.838087+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Lolita",
+      "author": "Vladimir Nabokov",
+      "authors": "Vladimir Nabokov",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "This “immaculate and disturbing masterpiece” (NPR) with over 338,000 five-star Goodreads ratings explores the repercussions of one man’s shocking obsession. “An authentic work of art… Revealing and indispensable” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “immaculate and disturbing masterpiece” (NPR) with over 338,000 five-star Goodreads ratings explores the repercussions of one man’s shocking obsession. “An authentic work of art… Revealing and indispensable” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “immaculate and disturbing masterpiece” (NPR) with over 338,000 five-star Goodreads ratings explores the repercussions of one man’s shocking obsession. “An authentic work of art… Revealing and indispensable” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871869/pro_pbid_325916.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871869/pro_pbid_325916.jpg",
+      "source_url": "https://www.bookbub.com/books/lolita-by-vladimir-nabokov",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/lolita-by-vladimir-nabokov"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Hollow Bones",
+      "author": "Jodi Picoult",
+      "authors": "Jodi Picoult",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "A recently released #1 New York Times bestseller that’s “impressive, important, and fun to read” ( Kirkus Reviews ): Having lost her mother as a toddler, Molly dedicates her life to emergency services. But a shocking revelation leaves her reckoning with tragedy once more… “Powerful and deeply affecting” ( Booklist ), with over 57,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A recently released #1 New York Times bestseller that’s “impressive, important, and fun to read” ( Kirkus Reviews ): Having lost her mother as a toddler, Molly dedicates her life to emergency services. But a shocking revelation leaves her reckoning with tragedy once more… “Powerful and deeply affecting” ( Booklist ), with over 57,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A recently released #1 New York Times bestseller that’s “impressive, important, and fun to read” ( Kirkus Reviews ): Having lost her mother as a toddler, Molly dedicates her life to emergency services. But a shocking revelation leaves her reckoning with tragedy once more… “Powerful and deeply affecting” ( Booklist ), with over 57,000 five-star Goodreads ratings.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871796/pro_pbid_6975342.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871796/pro_pbid_6975342.jpg",
+      "source_url": "https://www.bookbub.com/books/hollow-bones-by-jodi-picoult",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/hollow-bones-by-jodi-picoult"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Ghost Wall",
+      "author": "Sarah Moss",
+      "authors": "Sarah Moss",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "“An instant classic” (Emma Donoghue) with over 6,400 five-star Goodreads ratings: Silvie and her father join an Iron Age reenactment trip in the Northern England wilderness! “ Ghost Wall requires you to put your life on hold while you finish it” (Maggie O’Farrell).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“An instant classic” (Emma Donoghue) with over 6,400 five-star Goodreads ratings: Silvie and her father join an Iron Age reenactment trip in the Northern England wilderness! “ Ghost Wall requires you to put your life on hold while you finish it” (Maggie O’Farrell).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“An instant classic” (Emma Donoghue) with over 6,400 five-star Goodreads ratings: Silvie and her father join an Iron Age reenactment trip in the Northern England wilderness! “ Ghost Wall requires you to put your life on hold while you finish it” (Maggie O’Farrell).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797869025/pro_pbid_4149827.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797869025/pro_pbid_4149827.jpg",
+      "source_url": "https://www.bookbub.com/books/ghost-wall-by-sarah-moss",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/ghost-wall-by-sarah-moss"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Library of Lost Dollhouses",
+      "author": "Elise Hooper",
+      "authors": "Elise Hooper",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "An “absolute gem” (Fiona Davis) that’s perfect for book clubs! In the library where she works, Tildy finds a hidden room containing two long-forgotten dollhouses — and sets out to unravel their secret history… “This beautiful page-turner kept me reading all night” (Janet Skeslien Charles, author of The Paris Library ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An “absolute gem” (Fiona Davis) that’s perfect for book clubs! In the library where she works, Tildy finds a hidden room containing two long-forgotten dollhouses — and sets out to unravel their secret history… “This beautiful page-turner kept me reading all night” (Janet Skeslien Charles, author of The Paris Library ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An “absolute gem” (Fiona Davis) that’s perfect for book clubs! In the library where she works, Tildy finds a hidden room containing two long-forgotten dollhouses — and sets out to unravel their secret history… “This beautiful page-turner kept me reading all night” (Janet Skeslien Charles, author of The Paris Library ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1771502529/pro_pbid_6128668.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1771502529/pro_pbid_6128668.jpg",
+      "source_url": "https://www.bookbub.com/books/the-library-of-lost-dollhouses-by-elise-hooper",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-library-of-lost-dollhouses-by-elise-hooper"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Island",
+      "author": "Alistair MacLeod",
+      "authors": "Alistair MacLeod",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "“A remarkable reading experience” ( The New York Times ): In this “cinematic” collection (Joyce Carol Oates) from “a wonderfully talented writer” (Margaret Atwood), children come of age, families clash, and lives intertwine on a remote Nova Scotian island. “Deeply touching and memorable” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“A remarkable reading experience” ( The New York Times ): In this “cinematic” collection (Joyce Carol Oates) from “a wonderfully talented writer” (Margaret Atwood), children come of age, families clash, and lives intertwine on a remote Nova Scotian island. “Deeply touching and memorable” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“A remarkable reading experience” ( The New York Times ): In this “cinematic” collection (Joyce Carol Oates) from “a wonderfully talented writer” (Margaret Atwood), children come of age, families clash, and lives intertwine on a remote Nova Scotian island. “Deeply touching and memorable” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797867810/pro_pbid_66436.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797867810/pro_pbid_66436.jpg",
+      "source_url": "https://www.bookbub.com/books/island-by-alistair-macleod",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/island-by-alistair-macleod"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,38 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "James",
-      "author": "Percival Everett",
-      "authors": "Percival Everett",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "A 2025 Pulitzer Prize winner, #1 New York Times bestseller, National Book Award winner, and certified “masterpiece” ( Chicago Tribune ): Follow the story of Huck Finn from the perspective of Jim, an enslaved man who accompanies Huck down the Mississippi river. “Who should read this book? Every single person in the country” (Ann Patchett).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A 2025 Pulitzer Prize winner, #1 New York Times bestseller, National Book Award winner, and certified “masterpiece” ( Chicago Tribune ): Follow the story of Huck Finn from the perspective of Jim, an enslaved man who accompanies Huck down the Mississippi river. “Who should read this book? Every single person in the country” (Ann Patchett).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A 2025 Pulitzer Prize winner, #1 New York Times bestseller, National Book Award winner, and certified “masterpiece” ( Chicago Tribune ): Follow the story of Huck Finn from the perspective of Jim, an enslaved man who accompanies Huck down the Mississippi river. “Who should read this book? Every single person in the country” (Ann Patchett).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797868608/pro_pbid_5753570.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797868608/pro_pbid_5753570.jpg",
-      "source_url": "https://www.bookbub.com/books/james-by-percival-everett-2025-11-20",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/james-by-percival-everett-2025-11-20"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,8 +275,38 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
+      "rank": 10,
+      "rank_str": "10",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "James",
+      "author": "Percival Everett",
+      "authors": "Percival Everett",
+      "publisher": "$2.99 (was $14.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "A 2025 Pulitzer Prize winner, #1 New York Times bestseller, National Book Award winner, and certified “masterpiece” ( Chicago Tribune ): Follow the story of Huck Finn from the perspective of Jim, an enslaved man who accompanies Huck down the Mississippi river. “Who should read this book? Every single person in the country” (Ann Patchett).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A 2025 Pulitzer Prize winner, #1 New York Times bestseller, National Book Award winner, and certified “masterpiece” ( Chicago Tribune ): Follow the story of Huck Finn from the perspective of Jim, an enslaved man who accompanies Huck down the Mississippi river. “Who should read this book? Every single person in the country” (Ann Patchett).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A 2025 Pulitzer Prize winner, #1 New York Times bestseller, National Book Award winner, and certified “masterpiece” ( Chicago Tribune ): Follow the story of Huck Finn from the perspective of Jim, an enslaved man who accompanies Huck down the Mississippi river. “Who should read this book? Every single person in the country” (Ann Patchett).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797868608/pro_pbid_5753570.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797868608/pro_pbid_5753570.jpg",
+      "source_url": "https://www.bookbub.com/books/james-by-percival-everett-2025-11-20",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/james-by-percival-everett-2025-11-20"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -185,38 +335,8 @@
       "sales": ""
     },
     {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Immortal King Rao",
-      "author": "Vauhini Vara",
-      "authors": "Vauhini Vara",
-      "publisher": "$1.99 (was $17.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "A Pulitzer Prize finalist and “monumental achievement” ( The New York Times ): When Athena, the daughter of a successful CEO who was born to coconut farmers in a tiny Indian village, is given access to her father’s memories, she must reckon with his winding journey and with the most ambitious creation of his life: Athena herself.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A Pulitzer Prize finalist and “monumental achievement” ( The New York Times ): When Athena, the daughter of a successful CEO who was born to coconut farmers in a tiny Indian village, is given access to her father’s memories, she must reckon with his winding journey and with the most ambitious creation of his life: Athena herself.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A Pulitzer Prize finalist and “monumental achievement” ( The New York Times ): When Athena, the daughter of a successful CEO who was born to coconut farmers in a tiny Indian village, is given access to her father’s memories, she must reckon with his winding journey and with the most ambitious creation of his life: Athena herself.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796163844/pro_pbid_5067187.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796163844/pro_pbid_5067187.jpg",
-      "source_url": "https://www.bookbub.com/books/the-immortal-king-rao-by-vauhini-vara-2022-08-02",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-immortal-king-rao-by-vauhini-vara-2022-08-02"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,38 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Griffin Sisters’ Greatest Hits",
-      "author": "Jennifer Weiner",
-      "authors": "Jennifer Weiner",
-      "publisher": "$2.99 (was $9.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "A 2025 New York Times bestseller and “irresistible multigenerational tale” ( Booklist ): Reclusive Cassie hides away in remote Alaska while her estranged sister, Zoe, has settled into life as a suburban mom. But then Zoe’s daughter sets out to unravel their long-buried past… With over 12,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A 2025 New York Times bestseller and “irresistible multigenerational tale” ( Booklist ): Reclusive Cassie hides away in remote Alaska while her estranged sister, Zoe, has settled into life as a suburban mom. But then Zoe’s daughter sets out to unravel their long-buried past… With over 12,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A 2025 New York Times bestseller and “irresistible multigenerational tale” ( Booklist ): Reclusive Cassie hides away in remote Alaska while her estranged sister, Zoe, has settled into life as a suburban mom. But then Zoe’s daughter sets out to unravel their long-buried past… With over 12,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797349393/pro_pbid_6144272.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797349393/pro_pbid_6144272.jpg",
-      "source_url": "https://www.bookbub.com/books/the-griffin-sisters-greatest-hits-by-jennifer-weiner",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-griffin-sisters-greatest-hits-by-jennifer-weiner"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -305,8 +395,68 @@
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 14,
+      "rank_str": "14",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Immortal King Rao",
+      "author": "Vauhini Vara",
+      "authors": "Vauhini Vara",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "A Pulitzer Prize finalist and “monumental achievement” ( The New York Times ): When Athena, the daughter of a successful CEO who was born to coconut farmers in a tiny Indian village, is given access to her father’s memories, she must reckon with his winding journey and with the most ambitious creation of his life: Athena herself.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A Pulitzer Prize finalist and “monumental achievement” ( The New York Times ): When Athena, the daughter of a successful CEO who was born to coconut farmers in a tiny Indian village, is given access to her father’s memories, she must reckon with his winding journey and with the most ambitious creation of his life: Athena herself.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A Pulitzer Prize finalist and “monumental achievement” ( The New York Times ): When Athena, the daughter of a successful CEO who was born to coconut farmers in a tiny Indian village, is given access to her father’s memories, she must reckon with his winding journey and with the most ambitious creation of his life: Athena herself.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796163844/pro_pbid_5067187.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796163844/pro_pbid_5067187.jpg",
+      "source_url": "https://www.bookbub.com/books/the-immortal-king-rao-by-vauhini-vara-2022-08-02",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-immortal-king-rao-by-vauhini-vara-2022-08-02"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 15,
+      "rank_str": "15",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Griffin Sisters’ Greatest Hits",
+      "author": "Jennifer Weiner",
+      "authors": "Jennifer Weiner",
+      "publisher": "$2.99 (was $9.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "A 2025 New York Times bestseller and “irresistible multigenerational tale” ( Booklist ): Reclusive Cassie hides away in remote Alaska while her estranged sister, Zoe, has settled into life as a suburban mom. But then Zoe’s daughter sets out to unravel their long-buried past… With over 12,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A 2025 New York Times bestseller and “irresistible multigenerational tale” ( Booklist ): Reclusive Cassie hides away in remote Alaska while her estranged sister, Zoe, has settled into life as a suburban mom. But then Zoe’s daughter sets out to unravel their long-buried past… With over 12,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A 2025 New York Times bestseller and “irresistible multigenerational tale” ( Booklist ): Reclusive Cassie hides away in remote Alaska while her estranged sister, Zoe, has settled into life as a suburban mom. But then Zoe’s daughter sets out to unravel their long-buried past… With over 12,000 five-star Goodreads ratings!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797349393/pro_pbid_6144272.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797349393/pro_pbid_6144272.jpg",
+      "source_url": "https://www.bookbub.com/books/the-griffin-sisters-greatest-hits-by-jennifer-weiner",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-griffin-sisters-greatest-hits-by-jennifer-weiner"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -365,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,68 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Switzy",
-      "author": "Emma Cline",
-      "authors": "Emma Cline",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797456777/pro_pbid_6957629.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797456777/pro_pbid_6957629.jpg",
-      "source_url": "https://www.bookbub.com/books/switzy-by-emma-cline",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/switzy-by-emma-cline"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 18,
-      "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Summer Island",
-      "author": "Kristin Hannah",
-      "authors": "Kristin Hannah",
-      "publisher": "$2.99 (was $9.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519081/pro_pbid_216481.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519081/pro_pbid_216481.jpg",
-      "source_url": "https://www.bookbub.com/books/summer-island-by-kristin-hannah",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/summer-island-by-kristin-hannah"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -556,9 +646,9 @@
       "authors": "Kevin C. Morris",
       "publisher": "$1.99 (was $13.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "summary": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon",
+      "blurb": "This “bold, intricately plotted” recent release “truly shines” (Kate Quinn)! When a widower drifting along Alaska on his boat picks up a distress signal, it draws him to an uninhabited island — where secrets from across three timelines collide… A “heartwarming” page-turner ( Publishers Weekly ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -575,8 +665,68 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 23,
+      "rank_str": "23",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Switzy",
+      "author": "Emma Cline",
+      "authors": "Emma Cline",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon",
+      "summary": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon",
+      "blurb": "This recent release from the author of The Guest was named one of Barack Obama’s favorite books of 2026 — as well as Best Book of the Year by over a dozen publications! Aging father, friend, and retired businessman David lives out his last days on one final pilgrimage. “Will probably stay with me forever” ( The Guardian ).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797456777/pro_pbid_6957629.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797456777/pro_pbid_6957629.jpg",
+      "source_url": "https://www.bookbub.com/books/switzy-by-emma-cline",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/switzy-by-emma-cline"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 24,
+      "rank_str": "24",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Summer Island",
+      "author": "Kristin Hannah",
+      "authors": "Kristin Hannah",
+      "publisher": "$2.99 (was $9.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon",
+      "summary": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon",
+      "blurb": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519081/pro_pbid_216481.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519081/pro_pbid_216481.jpg",
+      "source_url": "https://www.bookbub.com/books/summer-island-by-kristin-hannah",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/summer-island-by-kristin-hannah"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -586,9 +736,9 @@
       "authors": "James A. Michener",
       "publisher": "$2.99 (was $14.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon",
+      "summary": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon",
+      "blurb": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -605,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -616,9 +766,9 @@
       "authors": "Fannie Flagg",
       "publisher": "$2.99 (was $10.99)",
       "category": "BookBub: Literary Fiction",
-      "description": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "summary": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
+      "blurb": "In this New York Times bestseller from the author of Fried Green Tomatoes at the Whistle Stop Cafe , retiree Bud Threadgoode makes one last bid to revisit the Southern railway town of his youth. “A sweet ol’ novel… Reading [it] is like entering a second childhood” ( Kirkus Reviews ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -635,38 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Big Little Truths",
-      "author": "Liane Moriarty",
-      "authors": "Liane Moriarty",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "From the author of Big Little Lies comes an instant #1 New York Times bestseller and Reese’s Book Club pick soon to be a new season of the hit HBO show! When the principal of their children’s school receives a disturbing package in the mail, the lives of five mothers are turned upside down. “Warm, funny, shocking” (Chris Whitaker, author of All the Colors of the Dark ).\n\nAvailable on: Amazon",
-      "summary": "From the author of Big Little Lies comes an instant #1 New York Times bestseller and Reese’s Book Club pick soon to be a new season of the hit HBO show! When the principal of their children’s school receives a disturbing package in the mail, the lives of five mothers are turned upside down. “Warm, funny, shocking” (Chris Whitaker, author of All the Colors of the Dark ).\n\nAvailable on: Amazon",
-      "blurb": "From the author of Big Little Lies comes an instant #1 New York Times bestseller and Reese’s Book Club pick soon to be a new season of the hit HBO show! When the principal of their children’s school receives a disturbing package in the mail, the lives of five mothers are turned upside down. “Warm, funny, shocking” (Chris Whitaker, author of All the Colors of the Dark ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797456775/pro_pbid_7048035.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797456775/pro_pbid_7048035.jpg",
-      "source_url": "https://www.bookbub.com/books/big-little-truths-by-liane-moriarty",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/big-little-truths-by-liane-moriarty"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,38 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Maya’s Notebook",
-      "author": "Isabel Allende",
-      "authors": "Isabel Allende",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605272/pro_pbid_716207.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605272/pro_pbid_716207.jpg",
-      "source_url": "https://www.bookbub.com/books/maya-s-notebook-by-isabel-allende",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/maya-s-notebook-by-isabel-allende"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +1025,38 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 35,
+      "rank_str": "35",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Maya’s Notebook",
+      "author": "Isabel Allende",
+      "authors": "Isabel Allende",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: Literary Fiction",
+      "description": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “must-read” New York Times bestseller ( Library Journal ) that “enchants” ( Vanity Fair ): In the wake of tragedy, 19-year-old Maya is adrift — until her grandmother sends her to a remote island, where she begins to unlock family secrets… “A captivating read by a great storyteller” ( Chicago Tribune ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605272/pro_pbid_716207.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795605272/pro_pbid_716207.jpg",
+      "source_url": "https://www.bookbub.com/books/maya-s-notebook-by-isabel-allende",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/maya-s-notebook-by-isabel-allende"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,38 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Silence of the Choir",
-      "author": "Mohamed Mbougar Sarr",
-      "authors": "Mohamed Mbougar Sarr",
-      "publisher": "$1.99 (was $9.80)",
-      "category": "BookBub: Literary Fiction",
-      "description": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon",
-      "summary": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon",
-      "blurb": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797293459/pro_pbid_7106815.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797293459/pro_pbid_7106815.jpg",
-      "source_url": "https://www.bookbub.com/books/the-silence-of-the-choir-by-mohamed-mbougar-sarr",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-silence-of-the-choir-by-mohamed-mbougar-sarr"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1205,38 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 41,
+      "rank_str": "41",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Silence of the Choir",
+      "author": "Mohamed Mbougar Sarr",
+      "authors": "Mohamed Mbougar Sarr",
+      "publisher": "$1.99 (was $9.80)",
+      "category": "BookBub: Literary Fiction",
+      "description": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon",
+      "summary": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon",
+      "blurb": "In this New Yorker and Economist Best Book of 2024 from a National Book Award–winning author, 72 refugees are taken in by a small town in the Sicilian countryside. “Will stir your emotions and make you think. A love letter to literature, this novel is already a classic” (#1 New York Times bestselling author Leïla Slimani).\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797293459/pro_pbid_7106815.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797293459/pro_pbid_7106815.jpg",
+      "source_url": "https://www.bookbub.com/books/the-silence-of-the-choir-by-mohamed-mbougar-sarr",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-silence-of-the-choir-by-mohamed-mbougar-sarr"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1140,126 +1260,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-last-chairlift-by-john-irving-2022-02-09"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 39,
-      "rank_str": "39",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Mars Room",
-      "author": "Rachel Kushner",
-      "authors": "Rachel Kushner",
-      "publisher": "$1.99 (was $13.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "This “page-turner” from “one of the most gifted novelists of her generation” ( The New York Times Book Review ) follows a young woman as she adjusts to life in a California prison. A New York Times bestseller and Booker Prize finalist that’s “surprisingly luminous” ( The Wall Street Journal ) and “nearly flawless” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This “page-turner” from “one of the most gifted novelists of her generation” ( The New York Times Book Review ) follows a young woman as she adjusts to life in a California prison. A New York Times bestseller and Booker Prize finalist that’s “surprisingly luminous” ( The Wall Street Journal ) and “nearly flawless” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This “page-turner” from “one of the most gifted novelists of her generation” ( The New York Times Book Review ) follows a young woman as she adjusts to life in a California prison. A New York Times bestseller and Booker Prize finalist that’s “surprisingly luminous” ( The Wall Street Journal ) and “nearly flawless” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796939827/pro_pbid_4064801.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796939827/pro_pbid_4064801.jpg",
-      "source_url": "https://www.bookbub.com/books/the-mars-room-by-rachel-kushner",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-mars-room-by-rachel-kushner"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 40,
-      "rank_str": "40",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Run",
-      "author": "Ann Patchett",
-      "authors": "Ann Patchett",
-      "publisher": "$2.99 (was $14.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "From the author of Tom Lake comes a “luminous” New York Times bestseller ( Booklist ) hailed as “engaging, surprising, provocative” ( The Washington Post ). During a New England blizzard, a shocking accident sets a widower and his two sons on an unexpected course. “Makes the reader sad to come to the last page” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "From the author of Tom Lake comes a “luminous” New York Times bestseller ( Booklist ) hailed as “engaging, surprising, provocative” ( The Washington Post ). During a New England blizzard, a shocking accident sets a widower and his two sons on an unexpected course. “Makes the reader sad to come to the last page” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "From the author of Tom Lake comes a “luminous” New York Times bestseller ( Booklist ) hailed as “engaging, surprising, provocative” ( The Washington Post ). During a New England blizzard, a shocking accident sets a widower and his two sons on an unexpected course. “Makes the reader sad to come to the last page” ( Financial Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794256261/pro_pbid_258289.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794256261/pro_pbid_258289.jpg",
-      "source_url": "https://www.bookbub.com/books/run-by-ann-patchett",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/run-by-ann-patchett"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 41,
-      "rank_str": "41",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Deeper Love Inside",
-      "author": "Sister Souljah",
-      "authors": "Sister Souljah",
-      "publisher": "$2.99 (was $8.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "After Porsche Santiaga’s wealthy family falls apart, she refuses to accept her new life in foster care — and she’ll fight tooth and nail to reclaim her birthright. Moving and unforgettable, this New York Times bestselling novel “reads more like a memoir than fiction” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "After Porsche Santiaga’s wealthy family falls apart, she refuses to accept her new life in foster care — and she’ll fight tooth and nail to reclaim her birthright. Moving and unforgettable, this New York Times bestselling novel “reads more like a memoir than fiction” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "After Porsche Santiaga’s wealthy family falls apart, she refuses to accept her new life in foster care — and she’ll fight tooth and nail to reclaim her birthright. Moving and unforgettable, this New York Times bestselling novel “reads more like a memoir than fiction” ( Kirkus Reviews ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796939871/pro_pbid_550312.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796939871/pro_pbid_550312.jpg",
-      "source_url": "https://www.bookbub.com/books/a-deeper-love-inside-by-sister-souljah",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-deeper-love-inside-by-sister-souljah"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 42,
-      "rank_str": "42",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Ohio",
-      "author": "Stephen Markley",
-      "authors": "Stephen Markley",
-      "publisher": "$1.99 (was $14.99)",
-      "category": "BookBub: Literary Fiction",
-      "description": "In this “extraordinary” novel ( The New York Times Book Review ) that “pulls the reader in and never lets go” (NPR), four very different former classmates return to their hometown on the same night — where their stories collide in a shocking act… “A book that has stayed with me ever since I put it down” (Seth Meyers).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In this “extraordinary” novel ( The New York Times Book Review ) that “pulls the reader in and never lets go” (NPR), four very different former classmates return to their hometown on the same night — where their stories collide in a shocking act… “A book that has stayed with me ever since I put it down” (Seth Meyers).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In this “extraordinary” novel ( The New York Times Book Review ) that “pulls the reader in and never lets go” (NPR), four very different former classmates return to their hometown on the same night — where their stories collide in a shocking act… “A book that has stayed with me ever since I put it down” (Seth Meyers).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086241/pro_pbid_4064304.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086241/pro_pbid_4064304.jpg",
-      "source_url": "https://www.bookbub.com/books/ohio-by-stephen-markley",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ohio-by-stephen-markley"
         }
       ],
       "sales": ""

@@ -2,11 +2,101 @@
   "source": "BookBub Deals",
   "slug": "romance",
   "category": "BookBub: Contemporary Romance",
-  "updated_at": "2027-01-01T16:59:53.712869+00:00",
+  "updated_at": "2027-01-02T12:55:22.838087+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Creed Legacy",
+      "author": "Linda Lael Miller",
+      "authors": "Linda Lael Miller",
+      "publisher": "$1.99 (was $11.49)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "From a #1 New York Times bestselling author: After a run-in with his estranged twin, cowboy Brody returns home to his family’s land. The bad boy has always preferred a life on the move, but could Carolyn be the one to tame his restless heart and get him to put down real roots?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a #1 New York Times bestselling author: After a run-in with his estranged twin, cowboy Brody returns home to his family’s land. The bad boy has always preferred a life on the move, but could Carolyn be the one to tame his restless heart and get him to put down real roots?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a #1 New York Times bestselling author: After a run-in with his estranged twin, cowboy Brody returns home to his family’s land. The bad boy has always preferred a life on the move, but could Carolyn be the one to tame his restless heart and get him to put down real roots?\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797630815/pro_pbid_554294.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797630815/pro_pbid_554294.jpg",
+      "source_url": "https://www.bookbub.com/books/the-creed-legacy-by-linda-lael-miller-2023-09-28",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-creed-legacy-by-linda-lael-miller-2023-09-28"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "An Icicle Made for Two",
+      "author": "J.P. Sterling",
+      "authors": "J.P. Sterling",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "A joy-filled romantic comedy: When Mapleton gets its own hockey team, single mom Ruth can’t wait for her son’s tryout! She definitely didn’t expect to share a surprising connection with the team’s billionaire owner, Bill — or that she’d be completely unable to resist it…\n\nAvailable on: Amazon",
+      "summary": "A joy-filled romantic comedy: When Mapleton gets its own hockey team, single mom Ruth can’t wait for her son’s tryout! She definitely didn’t expect to share a surprising connection with the team’s billionaire owner, Bill — or that she’d be completely unable to resist it…\n\nAvailable on: Amazon",
+      "blurb": "A joy-filled romantic comedy: When Mapleton gets its own hockey team, single mom Ruth can’t wait for her son’s tryout! She definitely didn’t expect to share a surprising connection with the team’s billionaire owner, Bill — or that she’d be completely unable to resist it…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793804475/pro_pbid_6962684.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1793804475/pro_pbid_6962684.jpg",
+      "source_url": "https://www.bookbub.com/books/an-icicle-made-for-two-by-j-p-sterling",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/an-icicle-made-for-two-by-j-p-sterling"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Notes of Unspoken Words",
+      "author": "Michelle Dare",
+      "authors": "Michelle Dare",
+      "publisher": "Free! (was $5.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "Reed has been in love with his stepbrother, Casper, for years, and he knows Casper feels the same way — but he’ll never admit it. A chance encounter with lost soul Elic will change their lives forever… because he could be the piece they’ve been missing all along. A steamy ménage series starter!\n\nAvailable on: Amazon",
+      "summary": "Reed has been in love with his stepbrother, Casper, for years, and he knows Casper feels the same way — but he’ll never admit it. A chance encounter with lost soul Elic will change their lives forever… because he could be the piece they’ve been missing all along. A steamy ménage series starter!\n\nAvailable on: Amazon",
+      "blurb": "Reed has been in love with his stepbrother, Casper, for years, and he knows Casper feels the same way — but he’ll never admit it. A chance encounter with lost soul Elic will change their lives forever… because he could be the piece they’ve been missing all along. A steamy ménage series starter!\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796240459/pro_pbid_5762966.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796240459/pro_pbid_5762966.jpg",
+      "source_url": "https://www.bookbub.com/books/notes-of-unspoken-words-by-michelle-dare",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/notes-of-unspoken-words-by-michelle-dare"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -76,9 +166,9 @@
       "authors": "Lena Hendrix",
       "publisher": "$0.99 (was $8.99)",
       "category": "BookBub: Contemporary Romance",
-      "description": "With over 8,500 five-star ratings on Goodreads: Sunny single mom Sloane Robinson couldn’t be more different from her boss, brooding Abel King… but when Abel’s painful past puts his lakeside Michigan brewery in jeopardy, Sloane proposes a mutually beneficial marriage of convenience!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "With over 8,500 five-star ratings on Goodreads: Sunny single mom Sloane Robinson couldn’t be more different from her boss, brooding Abel King… but when Abel’s painful past puts his lakeside Michigan brewery in jeopardy, Sloane proposes a mutually beneficial marriage of convenience!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "With over 8,500 five-star ratings on Goodreads: Sunny single mom Sloane Robinson couldn’t be more different from her boss, brooding Abel King… but when Abel’s painful past puts his lakeside Michigan brewery in jeopardy, Sloane proposes a mutually beneficial marriage of convenience!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "With over 8,500 five-star ratings on Goodreads: Sunny single mom Sloane Robinson couldn’t be more different from her boss, brooding Abel King… but when Abel’s painful past puts his lakeside Michigan brewery in jeopardy, Sloane proposes a mutually beneficial marriage of convenience!\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "summary": "With over 8,500 five-star ratings on Goodreads: Sunny single mom Sloane Robinson couldn’t be more different from her boss, brooding Abel King… but when Abel’s painful past puts his lakeside Michigan brewery in jeopardy, Sloane proposes a mutually beneficial marriage of convenience!\n\nAvailable on: Amazon, Barnes & Noble, Google",
+      "blurb": "With over 8,500 five-star ratings on Goodreads: Sunny single mom Sloane Robinson couldn’t be more different from her boss, brooding Abel King… but when Abel’s painful past puts his lakeside Michigan brewery in jeopardy, Sloane proposes a mutually beneficial marriage of convenience!\n\nAvailable on: Amazon, Barnes & Noble, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -95,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -155,68 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Snowfall on Cedar Trail",
-      "author": "Annie Rains",
-      "authors": "Annie Rains",
-      "publisher": "$3.99 (was $9.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "As snow falls on Sweetwater Springs, North Carolina, handsome police chief Alex Baker offers to help widowed florist Halona Locklear give her little boy the perfect Christmas… A heartwarming holiday romance from a New York Times bestselling author hailed as “a gifted storyteller” (RaeAnne Thayne).\n\nAvailable on: Amazon",
-      "summary": "As snow falls on Sweetwater Springs, North Carolina, handsome police chief Alex Baker offers to help widowed florist Halona Locklear give her little boy the perfect Christmas… A heartwarming holiday romance from a New York Times bestselling author hailed as “a gifted storyteller” (RaeAnne Thayne).\n\nAvailable on: Amazon",
-      "blurb": "As snow falls on Sweetwater Springs, North Carolina, handsome police chief Alex Baker offers to help widowed florist Halona Locklear give her little boy the perfect Christmas… A heartwarming holiday romance from a New York Times bestselling author hailed as “a gifted storyteller” (RaeAnne Thayne).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1718124229/pro_pbid_4316185.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1718124229/pro_pbid_4316185.jpg",
-      "source_url": "https://www.bookbub.com/books/snowfall-on-cedar-trail-by-annie-rains",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/snowfall-on-cedar-trail-by-annie-rains"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Sleight Before Christmas",
-      "author": "Kate Stewart",
-      "authors": "Kate Stewart",
-      "publisher": "$1.99 (was $9.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "With over 7,000 five-star ratings on Goodreads: Always overwhelmed by their two kids, Thatch and Serena have never felt more disconnected — but Thatch is determined to reignite their flame. And a holiday trip to Triple Falls could change everything… A hilarious and emotional Christmas romance from a New York Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "summary": "With over 7,000 five-star ratings on Goodreads: Always overwhelmed by their two kids, Thatch and Serena have never felt more disconnected — but Thatch is determined to reignite their flame. And a holiday trip to Triple Falls could change everything… A hilarious and emotional Christmas romance from a New York Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "blurb": "With over 7,000 five-star ratings on Goodreads: Always overwhelmed by their two kids, Thatch and Serena have never felt more disconnected — but Thatch is determined to reignite their flame. And a holiday trip to Triple Falls could change everything… A hilarious and emotional Christmas romance from a New York Times bestselling author!\n\nAvailable on: Amazon, Barnes & Noble, Google",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791201670/pro_pbid_6841613.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1791201670/pro_pbid_6841613.jpg",
-      "source_url": "https://www.bookbub.com/books/the-sleight-before-christmas-by-kate-stewart",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-sleight-before-christmas-by-kate-stewart"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -245,61 +275,31 @@
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Reluctantly Yours",
-      "author": "Erin Hawkins",
-      "authors": "Erin Hawkins",
-      "publisher": "Free! (was $4.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "A red-hot romance with over 6,000 five-star ratings on Goodreads! To further his career, brooding media mogul Barrett needs to find a fake girlfriend — so he sets his sights on Chloe, his mother’s fiery assistant. But the chemistry between them proves to be all too real…\n\nAvailable on: Amazon",
-      "summary": "A red-hot romance with over 6,000 five-star ratings on Goodreads! To further his career, brooding media mogul Barrett needs to find a fake girlfriend — so he sets his sights on Chloe, his mother’s fiery assistant. But the chemistry between them proves to be all too real…\n\nAvailable on: Amazon",
-      "blurb": "A red-hot romance with over 6,000 five-star ratings on Goodreads! To further his career, brooding media mogul Barrett needs to find a fake girlfriend — so he sets his sights on Chloe, his mother’s fiery assistant. But the chemistry between them proves to be all too real…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798478545/pro_pbid_5082838.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798478545/pro_pbid_5082838.jpg",
-      "source_url": "https://www.bookbub.com/books/reluctantly-yours-by-erin-hawkins",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/reluctantly-yours-by-erin-hawkins"
-        }
-      ],
-      "sales": ""
-    },
-    {
       "rank": 10,
       "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Better Than the Movies",
-      "author": "Lynn Painter",
-      "authors": "Lynn Painter",
-      "publisher": "$2.99 (was $9.99)",
+      "title": "See You Next Tuesday",
+      "author": "Kate Stayman-London",
+      "authors": "Kate Stayman-London",
+      "publisher": "$2.99 (was $11.99)",
       "category": "BookBub: Contemporary Romance",
-      "description": "A New York Times bestseller and BookTok sensation with over 443,000 five-star Goodreads ratings! When Liz’s crush moves back to town, she’s determined to secure a prom date with him — and enlists the help of her annoying neighbor, Wes. But as they work to get Liz noticed, she may find what she wants in someone else…\n\nAvailable on: Amazon",
-      "summary": "A New York Times bestseller and BookTok sensation with over 443,000 five-star Goodreads ratings! When Liz’s crush moves back to town, she’s determined to secure a prom date with him — and enlists the help of her annoying neighbor, Wes. But as they work to get Liz noticed, she may find what she wants in someone else…\n\nAvailable on: Amazon",
-      "blurb": "A New York Times bestseller and BookTok sensation with over 443,000 five-star Goodreads ratings! When Liz’s crush moves back to town, she’s determined to secure a prom date with him — and enlists the help of her annoying neighbor, Wes. But as they work to get Liz noticed, she may find what she wants in someone else…\n\nAvailable on: Amazon",
+      "description": "The West Wing meets The Hating Game in this Kirkus Reviews Best Book of 2026! As they work together through a decade of elections, campaign staffers Anya and Gabe clash — until they can’t fight their attraction any longer. “Packs intense yearning that brings heart and heat” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "The West Wing meets The Hating Game in this Kirkus Reviews Best Book of 2026! As they work together through a decade of elections, campaign staffers Anya and Gabe clash — until they can’t fight their attraction any longer. “Packs intense yearning that brings heart and heat” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "The West Wing meets The Hating Game in this Kirkus Reviews Best Book of 2026! As they work together through a decade of elections, campaign staffers Anya and Gabe clash — until they can’t fight their attraction any longer. “Packs intense yearning that brings heart and heat” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751450458/pro_pbid_4713652.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1751450458/pro_pbid_4713652.jpg",
-      "source_url": "https://www.bookbub.com/books/better-than-the-movies-by-lynn-painter",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795555639/pro_pbid_6957693.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795555639/pro_pbid_6957693.jpg",
+      "source_url": "https://www.bookbub.com/books/see-you-next-tuesday-by-kate-stayman-london",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/better-than-the-movies-by-lynn-painter"
+          "url": "https://www.bookbub.com/books/see-you-next-tuesday-by-kate-stayman-london"
         }
       ],
       "sales": ""
@@ -341,36 +341,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "See You Next Tuesday",
-      "author": "Kate Stayman-London",
-      "authors": "Kate Stayman-London",
-      "publisher": "$2.99 (was $11.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "The West Wing meets The Hating Game in this Kirkus Reviews Best Book of 2026! As they work together through a decade of elections, campaign staffers Anya and Gabe clash — until they can’t fight their attraction any longer. “Packs intense yearning that brings heart and heat” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "The West Wing meets The Hating Game in this Kirkus Reviews Best Book of 2026! As they work together through a decade of elections, campaign staffers Anya and Gabe clash — until they can’t fight their attraction any longer. “Packs intense yearning that brings heart and heat” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "The West Wing meets The Hating Game in this Kirkus Reviews Best Book of 2026! As they work together through a decade of elections, campaign staffers Anya and Gabe clash — until they can’t fight their attraction any longer. “Packs intense yearning that brings heart and heat” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795555639/pro_pbid_6957693.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795555639/pro_pbid_6957693.jpg",
-      "source_url": "https://www.bookbub.com/books/see-you-next-tuesday-by-kate-stayman-london",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/see-you-next-tuesday-by-kate-stayman-london"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "A Season of Angels",
       "author": "Debbie Macomber",
       "authors": "Debbie Macomber",
@@ -395,8 +365,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -515,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -545,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -575,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -796,9 +766,9 @@
       "authors": "Kristin Hannah",
       "publisher": "$2.99 (was $9.99)",
       "category": "BookBub: Contemporary Romance",
-      "description": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon",
+      "summary": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon",
+      "blurb": "A New York Times bestseller from the author of The Nightingale : Nora and her daughter Ruby haven’t talked in nearly a decade — until an accident leads to a transformative reunion at their idyllic island retreat. “A warm and touching story” ( Library Journal ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -815,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -826,9 +796,9 @@
       "authors": "Lyla Sage",
       "publisher": "$1.99 (was $7.99)",
       "category": "BookBub: Contemporary Romance",
-      "description": "The author of BookTok sensation Done and Dusted delivers a western romance “brimming with delicious tension” (Elsie Silver)! When sexy rancher Weston turns out to be Ada’s new boss, their forbidden attraction is palpable — and irresistible. “Wrapped me up in a welcoming embrace and never let me go” (Hannah Bonam-Young).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "The author of BookTok sensation Done and Dusted delivers a western romance “brimming with delicious tension” (Elsie Silver)! When sexy rancher Weston turns out to be Ada’s new boss, their forbidden attraction is palpable — and irresistible. “Wrapped me up in a welcoming embrace and never let me go” (Hannah Bonam-Young).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "The author of BookTok sensation Done and Dusted delivers a western romance “brimming with delicious tension” (Elsie Silver)! When sexy rancher Weston turns out to be Ada’s new boss, their forbidden attraction is palpable — and irresistible. “Wrapped me up in a welcoming embrace and never let me go” (Hannah Bonam-Young).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "The author of BookTok sensation Done and Dusted delivers a western romance “brimming with delicious tension” (Elsie Silver)! When sexy rancher Weston turns out to be Ada’s new boss, their forbidden attraction is palpable — and irresistible. “Wrapped me up in a welcoming embrace and never let me go” (Hannah Bonam-Young).\n\nAvailable on: Amazon",
+      "summary": "The author of BookTok sensation Done and Dusted delivers a western romance “brimming with delicious tension” (Elsie Silver)! When sexy rancher Weston turns out to be Ada’s new boss, their forbidden attraction is palpable — and irresistible. “Wrapped me up in a welcoming embrace and never let me go” (Hannah Bonam-Young).\n\nAvailable on: Amazon",
+      "blurb": "The author of BookTok sensation Done and Dusted delivers a western romance “brimming with delicious tension” (Elsie Silver)! When sexy rancher Weston turns out to be Ada’s new boss, their forbidden attraction is palpable — and irresistible. “Wrapped me up in a welcoming embrace and never let me go” (Hannah Bonam-Young).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -845,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,38 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "In Good Company",
-      "author": "Kat Singleton",
-      "authors": "Kat Singleton",
-      "publisher": "$0.99 (was $5.99)",
-      "category": "BookBub: Contemporary Romance",
-      "description": "Being hired as wealthy Cal’s private chef in the Hamptons is a dream job for Lucy — even if he is her ex’s older brother. Lucy knows she should keep her distance from her new boss, but Cal has other plans… With over 8,800 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
-      "summary": "Being hired as wealthy Cal’s private chef in the Hamptons is a dream job for Lucy — even if he is her ex’s older brother. Lucy knows she should keep her distance from her new boss, but Cal has other plans… With over 8,800 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
-      "blurb": "Being hired as wealthy Cal’s private chef in the Hamptons is a dream job for Lucy — even if he is her ex’s older brother. Lucy knows she should keep her distance from her new boss, but Cal has other plans… With over 8,800 five-star ratings on Goodreads!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797615686/pro_pbid_6519951.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797615686/pro_pbid_6519951.jpg",
-      "source_url": "https://www.bookbub.com/books/in-good-company-by-kat-singleton",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/in-good-company-by-kat-singleton"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1200,66 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/echo-lake-by-carla-neggers-2021-06-26"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 41,
+      "rank_str": "41",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "One Wish in Manhattan",
+      "author": "Mandy Baggot",
+      "authors": "Mandy Baggot",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "Hayley’s nine-year-old daughter, Angel, has just one Christmas wish: to meet her dad. When the two travel to New York for the holidays to find him, they cross paths with jaded billionaire Oliver — who finds himself wishing for a family to call his own…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Hayley’s nine-year-old daughter, Angel, has just one Christmas wish: to meet her dad. When the two travel to New York for the holidays to find him, they cross paths with jaded billionaire Oliver — who finds himself wishing for a family to call his own…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Hayley’s nine-year-old daughter, Angel, has just one Christmas wish: to meet her dad. When the two travel to New York for the holidays to find him, they cross paths with jaded billionaire Oliver — who finds himself wishing for a family to call his own…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086382/pro_pbid_1499175.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1795086382/pro_pbid_1499175.jpg",
+      "source_url": "https://www.bookbub.com/books/one-wish-in-manhattan-by-mandy-baggot",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/one-wish-in-manhattan-by-mandy-baggot"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Christmas at Eden Manor",
+      "author": "Noelle Adams",
+      "authors": "Noelle Adams",
+      "publisher": "Free! (was $3.99)",
+      "category": "BookBub: Contemporary Romance",
+      "description": "From a USA Today bestselling author comes a heartfelt holiday romance! When Brie spends a week with Cyrus, an alluring older man, neither expects love to take them by surprise — until Christmas brings them together again…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "From a USA Today bestselling author comes a heartfelt holiday romance! When Brie spends a week with Cyrus, an alluring older man, neither expects love to take them by surprise — until Christmas brings them together again…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "From a USA Today bestselling author comes a heartfelt holiday romance! When Brie spends a week with Cyrus, an alluring older man, neither expects love to take them by surprise — until Christmas brings them together again…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796913437/pro_pbid_3594696.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796913437/pro_pbid_3594696.jpg",
+      "source_url": "https://www.bookbub.com/books/christmas-at-eden-manor-by-noelle-adams",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/christmas-at-eden-manor-by-noelle-adams"
         }
       ],
       "sales": ""

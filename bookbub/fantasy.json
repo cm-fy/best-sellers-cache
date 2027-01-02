@@ -2,11 +2,41 @@
   "source": "BookBub Deals",
   "slug": "fantasy",
   "category": "BookBub: Fantasy",
-  "updated_at": "2027-01-01T16:59:53.712869+00:00",
+  "updated_at": "2027-01-02T12:55:22.838087+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Carnivores of Light and Darkness",
+      "author": "Alan Dean Foster",
+      "authors": "Alan Dean Foster",
+      "publisher": "$1.99 (was $11.99)",
+      "category": "BookBub: Fantasy",
+      "description": "Driven by a dying stranger’s plea, herdsman Etjole Ehomba embarks on a quest that will lead him into a dangerous, impossible realm. A #1 New York Times bestselling author “shows off his fertile imagination… It is top-drawer Foster, featuring a fast-paced mix of wry humor, high fantasy, and amazing new places and creatures” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "Driven by a dying stranger’s plea, herdsman Etjole Ehomba embarks on a quest that will lead him into a dangerous, impossible realm. A #1 New York Times bestselling author “shows off his fertile imagination… It is top-drawer Foster, featuring a fast-paced mix of wry humor, high fantasy, and amazing new places and creatures” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "Driven by a dying stranger’s plea, herdsman Etjole Ehomba embarks on a quest that will lead him into a dangerous, impossible realm. A #1 New York Times bestselling author “shows off his fertile imagination… It is top-drawer Foster, featuring a fast-paced mix of wry humor, high fantasy, and amazing new places and creatures” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796850769/pro_pbid_5793465.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796850769/pro_pbid_5793465.jpg",
+      "source_url": "https://www.bookbub.com/books/carnivores-of-light-and-darkness-by-alan-dean-foster-2023-10-24",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/carnivores-of-light-and-darkness-by-alan-dean-foster-2023-10-24"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +65,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -120,36 +150,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-hollow-boys-by-douglas-smith"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Mica Powers and the Legend of the Superstitions",
-      "author": "M.S.V. Walker",
-      "authors": "M.S.V. Walker",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Fantasy",
-      "description": "“Electrifying… An action-packed, character-rich YA fantasy” ( Publishers Weekly ): As teen Mica waits impatiently for his supernatural powers to emerge, he must race through the Arizona desert to stop an ancient legend from falling into the wrong hands!\n\nAvailable on: Amazon, Google, Kobo",
-      "summary": "“Electrifying… An action-packed, character-rich YA fantasy” ( Publishers Weekly ): As teen Mica waits impatiently for his supernatural powers to emerge, he must race through the Arizona desert to stop an ancient legend from falling into the wrong hands!\n\nAvailable on: Amazon, Google, Kobo",
-      "blurb": "“Electrifying… An action-packed, character-rich YA fantasy” ( Publishers Weekly ): As teen Mica waits impatiently for his supernatural powers to emerge, he must race through the Arizona desert to stop an ancient legend from falling into the wrong hands!\n\nAvailable on: Amazon, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797514184/pro_pbid_6717151.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797514184/pro_pbid_6717151.jpg",
-      "source_url": "https://www.bookbub.com/books/mica-powers-and-the-legend-of-the-superstitions-by-m-s-v-walker",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/mica-powers-and-the-legend-of-the-superstitions-by-m-s-v-walker"
         }
       ],
       "sales": ""
@@ -191,36 +191,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Death’s Detective",
-      "author": "Charlotte E. English",
-      "authors": "Charlotte E. English",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Fantasy",
-      "description": "A suspenseful blend of mystery and magic: Commanded by the Lord of the Dead, Konrad sets out to solve a series of diabolical murders — a quest that takes him to the darkest reaches of an intriguing fantasy world.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A suspenseful blend of mystery and magic: Commanded by the Lord of the Dead, Konrad sets out to solve a series of diabolical murders — a quest that takes him to the darkest reaches of an intriguing fantasy world.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A suspenseful blend of mystery and magic: Commanded by the Lord of the Dead, Konrad sets out to solve a series of diabolical murders — a quest that takes him to the darkest reaches of an intriguing fantasy world.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1762176699/pro_pbid_2317537.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1762176699/pro_pbid_2317537.jpg",
-      "source_url": "https://www.bookbub.com/books/death-s-detective-by-charlotte-e-english",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/death-s-detective-by-charlotte-e-english"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 8,
-      "rank_str": "8",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "The Palace of Lost Memories",
       "author": "C.J. Archer",
       "authors": "C.J. Archer",
@@ -245,8 +215,68 @@
       "sales": ""
     },
     {
+      "rank": 8,
+      "rank_str": "8",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Death’s Detective",
+      "author": "Charlotte E. English",
+      "authors": "Charlotte E. English",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Fantasy",
+      "description": "A suspenseful blend of mystery and magic: Commanded by the Lord of the Dead, Konrad sets out to solve a series of diabolical murders — a quest that takes him to the darkest reaches of an intriguing fantasy world.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A suspenseful blend of mystery and magic: Commanded by the Lord of the Dead, Konrad sets out to solve a series of diabolical murders — a quest that takes him to the darkest reaches of an intriguing fantasy world.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A suspenseful blend of mystery and magic: Commanded by the Lord of the Dead, Konrad sets out to solve a series of diabolical murders — a quest that takes him to the darkest reaches of an intriguing fantasy world.\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1762176699/pro_pbid_2317537.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1762176699/pro_pbid_2317537.jpg",
+      "source_url": "https://www.bookbub.com/books/death-s-detective-by-charlotte-e-english",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/death-s-detective-by-charlotte-e-english"
+        }
+      ],
+      "sales": ""
+    },
+    {
       "rank": 9,
       "rank_str": "9",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Mica Powers and the Legend of the Superstitions",
+      "author": "M.S.V. Walker",
+      "authors": "M.S.V. Walker",
+      "publisher": "$0.99 (was $4.99)",
+      "category": "BookBub: Fantasy",
+      "description": "“Electrifying… An action-packed, character-rich YA fantasy” ( Publishers Weekly ): As teen Mica waits impatiently for his supernatural powers to emerge, he must race through the Arizona desert to stop an ancient legend from falling into the wrong hands!\n\nAvailable on: Amazon, Google, Kobo",
+      "summary": "“Electrifying… An action-packed, character-rich YA fantasy” ( Publishers Weekly ): As teen Mica waits impatiently for his supernatural powers to emerge, he must race through the Arizona desert to stop an ancient legend from falling into the wrong hands!\n\nAvailable on: Amazon, Google, Kobo",
+      "blurb": "“Electrifying… An action-packed, character-rich YA fantasy” ( Publishers Weekly ): As teen Mica waits impatiently for his supernatural powers to emerge, he must race through the Arizona desert to stop an ancient legend from falling into the wrong hands!\n\nAvailable on: Amazon, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797514184/pro_pbid_6717151.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797514184/pro_pbid_6717151.jpg",
+      "source_url": "https://www.bookbub.com/books/mica-powers-and-the-legend-of-the-superstitions-by-m-s-v-walker",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/mica-powers-and-the-legend-of-the-superstitions-by-m-s-v-walker"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -270,36 +300,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/whimsy-wine-and-whiskers-by-r-s-s-rodrigues"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 10,
-      "rank_str": "10",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Moon Dance",
-      "author": "J.R. Rain",
-      "authors": "J.R. Rain",
-      "publisher": "Free! (was $2.99)",
-      "category": "BookBub: Fantasy",
-      "description": "A fast-paced series starter from a USA Today bestselling author: Private investigator and recently turned vampire Samantha Moon realizes her latest client may not be what he seems in this gripping paranormal mystery with over 4,600 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "summary": "A fast-paced series starter from a USA Today bestselling author: Private investigator and recently turned vampire Samantha Moon realizes her latest client may not be what he seems in this gripping paranormal mystery with over 4,600 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "blurb": "A fast-paced series starter from a USA Today bestselling author: Private investigator and recently turned vampire Samantha Moon realizes her latest client may not be what he seems in this gripping paranormal mystery with over 4,600 five-star ratings on Goodreads.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798556031/pro_pbid_2695.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798556031/pro_pbid_2695.jpg",
-      "source_url": "https://www.bookbub.com/books/moon-dance-by-j-r-rain",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/moon-dance-by-j-r-rain"
         }
       ],
       "sales": ""
@@ -401,36 +401,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Kaiju Preservation Society",
-      "author": "John Scalzi",
-      "authors": "John Scalzi",
-      "publisher": "$2.99 (was $12.99)",
-      "category": "BookBub: Fantasy",
-      "description": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792588714/pro_pbid_4824257.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792588714/pro_pbid_4824257.jpg",
-      "source_url": "https://www.bookbub.com/books/the-kaiju-preservation-society-by-john-scalzi",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-kaiju-preservation-society-by-john-scalzi"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 15,
-      "rank_str": "15",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "The Golden Compass",
       "author": "Philip Pullman",
       "authors": "Philip Pullman",
@@ -450,6 +420,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-golden-compass-by-philip-pullman"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 15,
+      "rank_str": "15",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Kaiju Preservation Society",
+      "author": "John Scalzi",
+      "authors": "John Scalzi",
+      "publisher": "$2.99 (was $12.99)",
+      "category": "BookBub: Fantasy",
+      "description": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon",
+      "summary": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon",
+      "blurb": "A New York Times bestseller and Locus Award winner that’s “wonderfully inventive” ( Booklist starred review)! After an unexpected layoff, Jamie gets a mysterious offer for a well-paid job. He can’t afford to turn it down — even if it means working with kaiju, the largest, most dangerous creatures on Earth…\n\nAvailable on: Amazon",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792588714/pro_pbid_4824257.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1792588714/pro_pbid_4824257.jpg",
+      "source_url": "https://www.bookbub.com/books/the-kaiju-preservation-society-by-john-scalzi",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-kaiju-preservation-society-by-john-scalzi"
         }
       ],
       "sales": ""
@@ -491,36 +491,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Rune Knight",
-      "author": "M.R. Kelly",
-      "authors": "M.R. Kelly",
-      "publisher": "$0.99 (was $4.99)",
-      "category": "BookBub: Fantasy",
-      "description": "The first book in a gripping fantasy series: Darg’s long-awaited journey to become a Rune Knight awakens an ancient power. Now he faces a dangerous world of dark prophecies, deadly enemies, and forgotten legacies that could change the fate of Rhineland forever…\n\nAvailable on: Amazon",
-      "summary": "The first book in a gripping fantasy series: Darg’s long-awaited journey to become a Rune Knight awakens an ancient power. Now he faces a dangerous world of dark prophecies, deadly enemies, and forgotten legacies that could change the fate of Rhineland forever…\n\nAvailable on: Amazon",
-      "blurb": "The first book in a gripping fantasy series: Darg’s long-awaited journey to become a Rune Knight awakens an ancient power. Now he faces a dangerous world of dark prophecies, deadly enemies, and forgotten legacies that could change the fate of Rhineland forever…\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796163191/pro_pbid_4751497.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796163191/pro_pbid_4751497.jpg",
-      "source_url": "https://www.bookbub.com/books/rune-knight-by-m-r-kelly",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/rune-knight-by-m-r-kelly"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 18,
-      "rank_str": "18",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "Ghost of the Wastes: Volume 1",
       "author": "JC Anderson",
       "authors": "JC Anderson",
@@ -545,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 19,
-      "rank_str": "19",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -556,9 +526,9 @@
       "authors": "Autumn Krause",
       "publisher": "$2.99 (was $10.99)",
       "category": "BookBub: Fantasy",
-      "description": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon",
+      "summary": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon",
+      "blurb": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -575,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 20,
-      "rank_str": "20",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -605,8 +575,8 @@
       "sales": ""
     },
     {
-      "rank": 21,
-      "rank_str": "21",
+      "rank": 20,
+      "rank_str": "20",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -635,8 +605,8 @@
       "sales": ""
     },
     {
-      "rank": 22,
-      "rank_str": "22",
+      "rank": 21,
+      "rank_str": "21",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -665,8 +635,8 @@
       "sales": ""
     },
     {
-      "rank": 23,
-      "rank_str": "23",
+      "rank": 22,
+      "rank_str": "22",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -695,8 +665,8 @@
       "sales": ""
     },
     {
-      "rank": 24,
-      "rank_str": "24",
+      "rank": 23,
+      "rank_str": "23",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -725,8 +695,8 @@
       "sales": ""
     },
     {
-      "rank": 25,
-      "rank_str": "25",
+      "rank": 24,
+      "rank_str": "24",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -755,8 +725,8 @@
       "sales": ""
     },
     {
-      "rank": 26,
-      "rank_str": "26",
+      "rank": 25,
+      "rank_str": "25",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -785,8 +755,8 @@
       "sales": ""
     },
     {
-      "rank": 27,
-      "rank_str": "27",
+      "rank": 26,
+      "rank_str": "26",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -815,8 +785,8 @@
       "sales": ""
     },
     {
-      "rank": 28,
-      "rank_str": "28",
+      "rank": 27,
+      "rank_str": "27",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -845,8 +815,8 @@
       "sales": ""
     },
     {
-      "rank": 29,
-      "rank_str": "29",
+      "rank": 28,
+      "rank_str": "28",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -875,8 +845,8 @@
       "sales": ""
     },
     {
-      "rank": 30,
-      "rank_str": "30",
+      "rank": 29,
+      "rank_str": "29",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -905,8 +875,8 @@
       "sales": ""
     },
     {
-      "rank": 31,
-      "rank_str": "31",
+      "rank": 30,
+      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -935,8 +905,8 @@
       "sales": ""
     },
     {
-      "rank": 32,
-      "rank_str": "32",
+      "rank": 31,
+      "rank_str": "31",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -965,8 +935,8 @@
       "sales": ""
     },
     {
-      "rank": 33,
-      "rank_str": "33",
+      "rank": 32,
+      "rank_str": "32",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -995,8 +965,8 @@
       "sales": ""
     },
     {
-      "rank": 34,
-      "rank_str": "34",
+      "rank": 33,
+      "rank_str": "33",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1025,8 +995,8 @@
       "sales": ""
     },
     {
-      "rank": 35,
-      "rank_str": "35",
+      "rank": 34,
+      "rank_str": "34",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1055,8 +1025,8 @@
       "sales": ""
     },
     {
-      "rank": 36,
-      "rank_str": "36",
+      "rank": 35,
+      "rank_str": "35",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1085,8 +1055,8 @@
       "sales": ""
     },
     {
-      "rank": 37,
-      "rank_str": "37",
+      "rank": 36,
+      "rank_str": "36",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1115,8 +1085,8 @@
       "sales": ""
     },
     {
-      "rank": 38,
-      "rank_str": "38",
+      "rank": 37,
+      "rank_str": "37",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1145,8 +1115,8 @@
       "sales": ""
     },
     {
-      "rank": 39,
-      "rank_str": "39",
+      "rank": 38,
+      "rank_str": "38",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1175,8 +1145,8 @@
       "sales": ""
     },
     {
-      "rank": 40,
-      "rank_str": "40",
+      "rank": 39,
+      "rank_str": "39",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1205,8 +1175,8 @@
       "sales": ""
     },
     {
-      "rank": 41,
-      "rank_str": "41",
+      "rank": 40,
+      "rank_str": "40",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1235,8 +1205,8 @@
       "sales": ""
     },
     {
-      "rank": 42,
-      "rank_str": "42",
+      "rank": 41,
+      "rank_str": "41",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -1260,6 +1230,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/witch-s-bell-by-odette-c-bell"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 42,
+      "rank_str": "42",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Last of the Firedrakes",
+      "author": "Farah Oomerbhoy",
+      "authors": "Farah Oomerbhoy",
+      "publisher": "Free! (was $0.99)",
+      "category": "BookBub: Fantasy",
+      "description": "“A beautifully drawn fantasy world” ( Kirkus Reviews ): In a dangerous land ruled by ancient magic, orphaned 16-year-old Aurora risks everything to master her gifts and protect her newfound home… With over 1,400 five-star Goodreads ratings, this book opens a spellbinding series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“A beautifully drawn fantasy world” ( Kirkus Reviews ): In a dangerous land ruled by ancient magic, orphaned 16-year-old Aurora risks everything to master her gifts and protect her newfound home… With over 1,400 five-star Goodreads ratings, this book opens a spellbinding series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“A beautifully drawn fantasy world” ( Kirkus Reviews ): In a dangerous land ruled by ancient magic, orphaned 16-year-old Aurora risks everything to master her gifts and protect her newfound home… With over 1,400 five-star Goodreads ratings, this book opens a spellbinding series!\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1777480347/pro_pbid_1198425.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1777480347/pro_pbid_1198425.jpg",
+      "source_url": "https://www.bookbub.com/books/the-last-of-the-firedrakes-by-farah-oomerbhoy",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-last-of-the-firedrakes-by-farah-oomerbhoy"
         }
       ],
       "sales": ""

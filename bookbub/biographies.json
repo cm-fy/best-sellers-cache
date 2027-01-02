@@ -2,11 +2,41 @@
   "source": "BookBub Deals",
   "slug": "biographies",
   "category": "BookBub: Biographies & Memoirs",
-  "updated_at": "2027-01-01T16:59:53.712869+00:00",
+  "updated_at": "2027-01-02T12:55:22.838087+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "A Wolf Called Romeo",
+      "author": "Nick Jans",
+      "authors": "Nick Jans",
+      "publisher": "$1.99 (was $10.63)",
+      "category": "BookBub: Biographies & Memoirs",
+      "description": "“One of the best books I’ve read in a great many years” ( New York Times bestselling author Elizabeth Marshall Thomas): When a wild black wolf began living and playing alongside local dogs, an Alaska community was changed forever. “No nature writer can top [Jans] in terms of sheer emotional force” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“One of the best books I’ve read in a great many years” ( New York Times bestselling author Elizabeth Marshall Thomas): When a wild black wolf began living and playing alongside local dogs, an Alaska community was changed forever. “No nature writer can top [Jans] in terms of sheer emotional force” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“One of the best books I’ve read in a great many years” ( New York Times bestselling author Elizabeth Marshall Thomas): When a wild black wolf began living and playing alongside local dogs, an Alaska community was changed forever. “No nature writer can top [Jans] in terms of sheer emotional force” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872395/pro_pbid_374912.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872395/pro_pbid_374912.jpg",
+      "source_url": "https://www.bookbub.com/books/a-wolf-called-romeo-by-nick-jans",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/a-wolf-called-romeo-by-nick-jans"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +65,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -150,36 +180,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/the-autobiography-of-mark-twain-by-mark-twain"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Buckley",
-      "author": "Sam Tanenhaus",
-      "authors": "Sam Tanenhaus",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: Biographies & Memoirs",
-      "description": "Named a Best Book of 2025 by The New York Times Book Review , The Washington Post , The New Yorker , and many more: This “magnificent” read ( The Times ) chronicles the life of William F. Buckley Jr. — one of the most influential figures in the American conservative movement. “All that a biography could and should be” (Pulitzer Prize–winning author Beverly Gage).\n\nAvailable on: Amazon",
-      "summary": "Named a Best Book of 2025 by The New York Times Book Review , The Washington Post , The New Yorker , and many more: This “magnificent” read ( The Times ) chronicles the life of William F. Buckley Jr. — one of the most influential figures in the American conservative movement. “All that a biography could and should be” (Pulitzer Prize–winning author Beverly Gage).\n\nAvailable on: Amazon",
-      "blurb": "Named a Best Book of 2025 by The New York Times Book Review , The Washington Post , The New Yorker , and many more: This “magnificent” read ( The Times ) chronicles the life of William F. Buckley Jr. — one of the most influential figures in the American conservative movement. “All that a biography could and should be” (Pulitzer Prize–winning author Beverly Gage).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798288288/pro_pbid_6012938.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1798288288/pro_pbid_6012938.jpg",
-      "source_url": "https://www.bookbub.com/books/buckley-by-sam-tanenhaus",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/buckley-by-sam-tanenhaus"
         }
       ],
       "sales": ""
@@ -346,9 +346,9 @@
       "authors": "Robert Weintraub",
       "publisher": "$1.99 (was $11.93)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "A New York Times bestseller: Detained in a prison camp in the Pacific, flight technician Frank Williams found a loyal companion in English pointer Judy — who did all she could to protect Frank and his fellow POWs. This extraordinary World War II narrative is “like a canine version of Unbroken ” (NPR).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -736,9 +736,9 @@
       "authors": "C. W. Goodyear",
       "publisher": "$2.99 (was $16.99)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "summary": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
+      "blurb": "“Ambitious, thorough, supremely researched” ( The Washington Post ): See President James A. Garfield like never before in this sweeping read that explores his life, political contributions, and fateful assassination. “The most comprehensive Garfield biography in almost 50 years, and the most readable ever” ( The Wall Street Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -766,9 +766,9 @@
       "authors": "Bruce Springsteen",
       "publisher": "$2.99 (was $12.99)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "A #1 New York Times bestseller with over 25,500 five-star Goodreads ratings: Legendary rocker Bruce Springsteen reflects on his life, from his imaginative childhood to his days with the E Street Band and beyond, in this “utterly unique, endlessly exhilarating, last-chance-power-drive of a memoir” ( Rolling Stone ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A #1 New York Times bestseller with over 25,500 five-star Goodreads ratings: Legendary rocker Bruce Springsteen reflects on his life, from his imaginative childhood to his days with the E Street Band and beyond, in this “utterly unique, endlessly exhilarating, last-chance-power-drive of a memoir” ( Rolling Stone ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A #1 New York Times bestseller with over 25,500 five-star Goodreads ratings: Legendary rocker Bruce Springsteen reflects on his life, from his imaginative childhood to his days with the E Street Band and beyond, in this “utterly unique, endlessly exhilarating, last-chance-power-drive of a memoir” ( Rolling Stone ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A #1 New York Times bestseller with over 25,500 five-star Goodreads ratings: Legendary rocker Bruce Springsteen reflects on his life, from his imaginative childhood to his days with the E Street Band and beyond, in this “utterly unique, endlessly exhilarating, last-chance-power-drive of a memoir” ( Rolling Stone ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "A #1 New York Times bestseller with over 25,500 five-star Goodreads ratings: Legendary rocker Bruce Springsteen reflects on his life, from his imaginative childhood to his days with the E Street Band and beyond, in this “utterly unique, endlessly exhilarating, last-chance-power-drive of a memoir” ( Rolling Stone ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "A #1 New York Times bestseller with over 25,500 five-star Goodreads ratings: Legendary rocker Bruce Springsteen reflects on his life, from his imaginative childhood to his days with the E Street Band and beyond, in this “utterly unique, endlessly exhilarating, last-chance-power-drive of a memoir” ( Rolling Stone ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -826,9 +826,9 @@
       "authors": "Ann Hagedorn",
       "publisher": "$1.99 (was $13.99)",
       "category": "BookBub: Biographies & Memoirs",
-      "description": "“A historical page-turner of the highest order” ( The Wall Street Journal ): During World War II, American-born George Koval smuggled secrets to the USSR about the Manhattan Project — and helped Soviet scientists produce their own atomic bomb. “Will thrill readers who are drawn to works by Ben Macintyre and Kate Moore” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“A historical page-turner of the highest order” ( The Wall Street Journal ): During World War II, American-born George Koval smuggled secrets to the USSR about the Manhattan Project — and helped Soviet scientists produce their own atomic bomb. “Will thrill readers who are drawn to works by Ben Macintyre and Kate Moore” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“A historical page-turner of the highest order” ( The Wall Street Journal ): During World War II, American-born George Koval smuggled secrets to the USSR about the Manhattan Project — and helped Soviet scientists produce their own atomic bomb. “Will thrill readers who are drawn to works by Ben Macintyre and Kate Moore” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“A historical page-turner of the highest order” ( The Wall Street Journal ): During World War II, American-born George Koval smuggled secrets to the USSR about the Manhattan Project — and helped Soviet scientists produce their own atomic bomb. “Will thrill readers who are drawn to works by Ben Macintyre and Kate Moore” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "“A historical page-turner of the highest order” ( The Wall Street Journal ): During World War II, American-born George Koval smuggled secrets to the USSR about the Manhattan Project — and helped Soviet scientists produce their own atomic bomb. “Will thrill readers who are drawn to works by Ben Macintyre and Kate Moore” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "“A historical page-turner of the highest order” ( The Wall Street Journal ): During World War II, American-born George Koval smuggled secrets to the USSR about the Manhattan Project — and helped Soviet scientists produce their own atomic bomb. “Will thrill readers who are drawn to works by Ben Macintyre and Kate Moore” ( Library Journal ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -847,36 +847,6 @@
     {
       "rank": 29,
       "rank_str": "29",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Loss for Words",
-      "author": "Lou Ann Walker",
-      "authors": "Lou Ann Walker",
-      "publisher": "$1.99 (was $8.54)",
-      "category": "BookBub: Biographies & Memoirs",
-      "description": "“A gem of a book” ( Glamour ): As a child of Deaf adults, Lou Ann Walker grew up moving between two very different cultures — and helping her parents navigate the hearing world. “Readers will come away from this book informed [and] deeply moved” ( People ).\n\nAvailable on: Amazon",
-      "summary": "“A gem of a book” ( Glamour ): As a child of Deaf adults, Lou Ann Walker grew up moving between two very different cultures — and helping her parents navigate the hearing world. “Readers will come away from this book informed [and] deeply moved” ( People ).\n\nAvailable on: Amazon",
-      "blurb": "“A gem of a book” ( Glamour ): As a child of Deaf adults, Lou Ann Walker grew up moving between two very different cultures — and helping her parents navigate the hearing world. “Readers will come away from this book informed [and] deeply moved” ( People ).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796136225/pro_pbid_734280.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796136225/pro_pbid_734280.jpg",
-      "source_url": "https://www.bookbub.com/books/a-loss-for-words-by-lou-ann-walker",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-loss-for-words-by-lou-ann-walker"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 30,
-      "rank_str": "30",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,

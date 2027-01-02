@@ -2,11 +2,131 @@
   "source": "BookBub Deals",
   "slug": "historical",
   "category": "BookBub: Historical Fiction",
-  "updated_at": "2027-01-01T16:59:53.712869+00:00",
+  "updated_at": "2027-01-02T12:55:22.838087+00:00",
   "books": [
     {
       "rank": 1,
       "rank_str": "1",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Lolita",
+      "author": "Vladimir Nabokov",
+      "authors": "Vladimir Nabokov",
+      "publisher": "$1.99 (was $12.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "This “immaculate and disturbing masterpiece” (NPR) with over 338,000 five-star Goodreads ratings explores the repercussions of one man’s shocking obsession. “An authentic work of art… Revealing and indispensable” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “immaculate and disturbing masterpiece” (NPR) with over 338,000 five-star Goodreads ratings explores the repercussions of one man’s shocking obsession. “An authentic work of art… Revealing and indispensable” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “immaculate and disturbing masterpiece” (NPR) with over 338,000 five-star Goodreads ratings explores the repercussions of one man’s shocking obsession. “An authentic work of art… Revealing and indispensable” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871869/pro_pbid_325916.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871869/pro_pbid_325916.jpg",
+      "source_url": "https://www.bookbub.com/books/lolita-by-vladimir-nabokov",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/lolita-by-vladimir-nabokov"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 2,
+      "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Library of Lost Dollhouses",
+      "author": "Elise Hooper",
+      "authors": "Elise Hooper",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "An “absolute gem” (Fiona Davis) that’s perfect for book clubs! In the library where she works, Tildy finds a hidden room containing two long-forgotten dollhouses — and sets out to unravel their secret history… “This beautiful page-turner kept me reading all night” (Janet Skeslien Charles, author of The Paris Library ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "An “absolute gem” (Fiona Davis) that’s perfect for book clubs! In the library where she works, Tildy finds a hidden room containing two long-forgotten dollhouses — and sets out to unravel their secret history… “This beautiful page-turner kept me reading all night” (Janet Skeslien Charles, author of The Paris Library ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "An “absolute gem” (Fiona Davis) that’s perfect for book clubs! In the library where she works, Tildy finds a hidden room containing two long-forgotten dollhouses — and sets out to unravel their secret history… “This beautiful page-turner kept me reading all night” (Janet Skeslien Charles, author of The Paris Library ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1771502529/pro_pbid_6128668.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1771502529/pro_pbid_6128668.jpg",
+      "source_url": "https://www.bookbub.com/books/the-library-of-lost-dollhouses-by-elise-hooper",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-library-of-lost-dollhouses-by-elise-hooper"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Sisters of the Midnight Sun",
+      "author": "Fiona Valpy",
+      "authors": "Fiona Valpy",
+      "publisher": "$1.99 (was $13.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "A stunning recent release: In 1940, Hanna must flee Nazi-occupied Norway for Scotland, where she trains with the resistance. Decades later, Ruby is hired as elderly Hanna’s companion — and uncovers the secrets of her life… “Fans of World War II fiction will have a tough time putting this one down” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A stunning recent release: In 1940, Hanna must flee Nazi-occupied Norway for Scotland, where she trains with the resistance. Decades later, Ruby is hired as elderly Hanna’s companion — and uncovers the secrets of her life… “Fans of World War II fiction will have a tough time putting this one down” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A stunning recent release: In 1940, Hanna must flee Nazi-occupied Norway for Scotland, where she trains with the resistance. Decades later, Ruby is hired as elderly Hanna’s companion — and uncovers the secrets of her life… “Fans of World War II fiction will have a tough time putting this one down” ( Publishers Weekly ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797522496/pro_pbid_6965630.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797522496/pro_pbid_6965630.jpg",
+      "source_url": "https://www.bookbub.com/books/sisters-of-the-midnight-sun-by-fiona-valpy",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/sisters-of-the-midnight-sun-by-fiona-valpy"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 4,
+      "rank_str": "4",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Bobby March Will Live Forever",
+      "author": "Alan Parks",
+      "authors": "Alan Parks",
+      "publisher": "$0.99 (was $17.99)",
+      "category": "BookBub: Historical Fiction",
+      "description": "A “fascinating and dangerous” work of Scottish noir ( The Times ): In 1970s Glasgow, Detective Harry McCoy searches for two missing people. This Edgar Award–winning novel “captures the feel of a city long vanished in a breathless and tense retro crime caper” ( The Sun ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A “fascinating and dangerous” work of Scottish noir ( The Times ): In 1970s Glasgow, Detective Harry McCoy searches for two missing people. This Edgar Award–winning novel “captures the feel of a city long vanished in a breathless and tense retro crime caper” ( The Sun ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A “fascinating and dangerous” work of Scottish noir ( The Times ): In 1970s Glasgow, Detective Harry McCoy searches for two missing people. This Edgar Award–winning novel “captures the feel of a city long vanished in a breathless and tense retro crime caper” ( The Sun ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796850819/pro_pbid_4773158.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1796850819/pro_pbid_4773158.jpg",
+      "source_url": "https://www.bookbub.com/books/bobby-march-will-live-forever-by-alan-parks-2021-03-18",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/bobby-march-will-live-forever-by-alan-parks-2021-03-18"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -35,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 2,
-      "rank_str": "2",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +185,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 7,
+      "rank_str": "7",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +215,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 8,
+      "rank_str": "8",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,68 +245,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Plowman Family Sagas: Books 1–2",
-      "author": "Millie Vigor",
-      "authors": "Millie Vigor",
-      "publisher": "$0.99 (was $2.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "In 1939, Dorrie is alone in her cottage, with only her faithful dog for company. Meeting handsome farmer Garnet transforms her world — but World War II takes him to France, he’s reported missing, and a surprising revelation upends her life once again… A gripping historical box set.\n\nAvailable on: Amazon",
-      "summary": "In 1939, Dorrie is alone in her cottage, with only her faithful dog for company. Meeting handsome farmer Garnet transforms her world — but World War II takes him to France, he’s reported missing, and a surprising revelation upends her life once again… A gripping historical box set.\n\nAvailable on: Amazon",
-      "blurb": "In 1939, Dorrie is alone in her cottage, with only her faithful dog for company. Meeting handsome farmer Garnet transforms her world — but World War II takes him to France, he’s reported missing, and a surprising revelation upends her life once again… A gripping historical box set.\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845452/pro_pbid_7351453.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845452/pro_pbid_7351453.jpg",
-      "source_url": "https://www.bookbub.com/books/the-plowman-family-sagas-books-1-2-by-millie-vigor",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-plowman-family-sagas-books-1-2-by-millie-vigor"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "The Titanic Sisters",
-      "author": "Patricia Falvey",
-      "authors": "Patricia Falvey",
-      "publisher": "$1.99 (was $7.97)",
-      "category": "BookBub: Historical Fiction",
-      "description": "An “enchanting saga” ( Publishers Weekly ) from a USA Today bestselling author: Eager for a new life in the US, Irish sisters Nora and Delia set sail on the Titanic — but after tragedy strikes, Nora is presumed dead. When Delia takes her place as a governess for a wealthy family, her deception has shocking consequences…\n\nAvailable on: Barnes & Noble, Google",
-      "summary": "An “enchanting saga” ( Publishers Weekly ) from a USA Today bestselling author: Eager for a new life in the US, Irish sisters Nora and Delia set sail on the Titanic — but after tragedy strikes, Nora is presumed dead. When Delia takes her place as a governess for a wealthy family, her deception has shocking consequences…\n\nAvailable on: Barnes & Noble, Google",
-      "blurb": "An “enchanting saga” ( Publishers Weekly ) from a USA Today bestselling author: Eager for a new life in the US, Irish sisters Nora and Delia set sail on the Titanic — but after tragedy strikes, Nora is presumed dead. When Delia takes her place as a governess for a wealthy family, her deception has shocking consequences…\n\nAvailable on: Barnes & Noble, Google",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742551253/pro_pbid_4389539.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1742551253/pro_pbid_4389539.jpg",
-      "source_url": "https://www.bookbub.com/books/the-titanic-sisters-by-patricia-falvey",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-titanic-sisters-by-patricia-falvey"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 7,
-      "rank_str": "7",
+      "rank": 9,
+      "rank_str": "9",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -215,38 +275,38 @@
       "sales": ""
     },
     {
-      "rank": 8,
-      "rank_str": "8",
+      "rank": 10,
+      "rank_str": "10",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Royal Witch",
-      "author": "Philippa Gregory",
-      "authors": "Philippa Gregory",
-      "publisher": "$6.99 (was $14.99)",
+      "title": "The Plowman Family Sagas: Books 1–2",
+      "author": "Millie Vigor",
+      "authors": "Millie Vigor",
+      "publisher": "$0.99 (was $2.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "The #1 New York Times bestselling “queen of royal fiction” ( USA Today ) defends her title with an indelible “portrait of the bold life of a woman overlooked by historians” ( Kirkus Reviews ). Eleanor Cobham comes to the court of Henry V with minor ambitions — but her sphere of influence will grow past all expectations… “A brilliant, essential read” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "summary": "The #1 New York Times bestselling “queen of royal fiction” ( USA Today ) defends her title with an indelible “portrait of the bold life of a woman overlooked by historians” ( Kirkus Reviews ). Eleanor Cobham comes to the court of Henry V with minor ambitions — but her sphere of influence will grow past all expectations… “A brilliant, essential read” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
-      "blurb": "The #1 New York Times bestselling “queen of royal fiction” ( USA Today ) defends her title with an indelible “portrait of the bold life of a woman overlooked by historians” ( Kirkus Reviews ). Eleanor Cobham comes to the court of Henry V with minor ambitions — but her sphere of influence will grow past all expectations… “A brilliant, essential read” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "description": "In 1939, Dorrie is alone in her cottage, with only her faithful dog for company. Meeting handsome farmer Garnet transforms her world — but World War II takes him to France, he’s reported missing, and a surprising revelation upends her life once again… A gripping historical box set.\n\nAvailable on: Amazon",
+      "summary": "In 1939, Dorrie is alone in her cottage, with only her faithful dog for company. Meeting handsome farmer Garnet transforms her world — but World War II takes him to France, he’s reported missing, and a surprising revelation upends her life once again… A gripping historical box set.\n\nAvailable on: Amazon",
+      "blurb": "In 1939, Dorrie is alone in her cottage, with only her faithful dog for company. Meeting handsome farmer Garnet transforms her world — but World War II takes him to France, he’s reported missing, and a surprising revelation upends her life once again… A gripping historical box set.\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797260638/pro_pbid_7068696.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797260638/pro_pbid_7068696.jpg",
-      "source_url": "https://www.bookbub.com/books/royal-witch-by-philippa-gregory",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845452/pro_pbid_7351453.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1794845452/pro_pbid_7351453.jpg",
+      "source_url": "https://www.bookbub.com/books/the-plowman-family-sagas-books-1-2-by-millie-vigor",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/royal-witch-by-philippa-gregory"
+          "url": "https://www.bookbub.com/books/the-plowman-family-sagas-books-1-2-by-millie-vigor"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 9,
-      "rank_str": "9",
+      "rank": 11,
+      "rank_str": "11",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -275,38 +335,38 @@
       "sales": ""
     },
     {
-      "rank": 10,
-      "rank_str": "10",
+      "rank": 12,
+      "rank_str": "12",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Secret Sewing Society",
-      "author": "Siobhan Curham",
-      "authors": "Siobhan Curham",
-      "publisher": "$0.99 (was $4.99)",
+      "title": "Royal Witch",
+      "author": "Philippa Gregory",
+      "authors": "Philippa Gregory",
+      "publisher": "$6.99 (was $14.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "In Nazi-occupied Ukraine, Zirka and her cousin Perla risk everything to sew secret messages for the resistance in their traditional embroidery. Decades later, Zirka’s granddaughter Ana uncovers a diary filled with family secrets… A captivating dual-timeline novel and 2026 release!\n\nAvailable on: Amazon",
-      "summary": "In Nazi-occupied Ukraine, Zirka and her cousin Perla risk everything to sew secret messages for the resistance in their traditional embroidery. Decades later, Zirka’s granddaughter Ana uncovers a diary filled with family secrets… A captivating dual-timeline novel and 2026 release!\n\nAvailable on: Amazon",
-      "blurb": "In Nazi-occupied Ukraine, Zirka and her cousin Perla risk everything to sew secret messages for the resistance in their traditional embroidery. Decades later, Zirka’s granddaughter Ana uncovers a diary filled with family secrets… A captivating dual-timeline novel and 2026 release!\n\nAvailable on: Amazon",
+      "description": "The #1 New York Times bestselling “queen of royal fiction” ( USA Today ) defends her title with an indelible “portrait of the bold life of a woman overlooked by historians” ( Kirkus Reviews ). Eleanor Cobham comes to the court of Henry V with minor ambitions — but her sphere of influence will grow past all expectations… “A brilliant, essential read” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "summary": "The #1 New York Times bestselling “queen of royal fiction” ( USA Today ) defends her title with an indelible “portrait of the bold life of a woman overlooked by historians” ( Kirkus Reviews ). Eleanor Cobham comes to the court of Henry V with minor ambitions — but her sphere of influence will grow past all expectations… “A brilliant, essential read” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
+      "blurb": "The #1 New York Times bestselling “queen of royal fiction” ( USA Today ) defends her title with an indelible “portrait of the bold life of a woman overlooked by historians” ( Kirkus Reviews ). Eleanor Cobham comes to the court of Henry V with minor ambitions — but her sphere of influence will grow past all expectations… “A brilliant, essential read” ( The Independent ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1771023052/pro_pbid_7029891.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1771023052/pro_pbid_7029891.jpg",
-      "source_url": "https://www.bookbub.com/books/the-secret-sewing-society-by-siobhan-curham",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797260638/pro_pbid_7068696.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797260638/pro_pbid_7068696.jpg",
+      "source_url": "https://www.bookbub.com/books/royal-witch-by-philippa-gregory",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-secret-sewing-society-by-siobhan-curham"
+          "url": "https://www.bookbub.com/books/royal-witch-by-philippa-gregory"
         }
       ],
       "sales": ""
     },
     {
-      "rank": 11,
-      "rank_str": "11",
+      "rank": 13,
+      "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -335,38 +395,8 @@
       "sales": ""
     },
     {
-      "rank": 12,
-      "rank_str": "12",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Last Call at the Savoy",
-      "author": "Brisa Carleton",
-      "authors": "Brisa Carleton",
-      "publisher": "$1.99 (was $15.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "“An exhilarating, tender read that will leave you smiling” (Fiona Davis): When her pregnant sister is put on bed rest at the legendary Savoy hotel, writer Cinnamon rushes to her side — and becomes enchanted by the forgotten story of Ada Coleman, the hotel’s first woman bartender. “Lift a cocktail to this debut!” (Jodi Picoult).\n\nAvailable on: Amazon",
-      "summary": "“An exhilarating, tender read that will leave you smiling” (Fiona Davis): When her pregnant sister is put on bed rest at the legendary Savoy hotel, writer Cinnamon rushes to her side — and becomes enchanted by the forgotten story of Ada Coleman, the hotel’s first woman bartender. “Lift a cocktail to this debut!” (Jodi Picoult).\n\nAvailable on: Amazon",
-      "blurb": "“An exhilarating, tender read that will leave you smiling” (Fiona Davis): When her pregnant sister is put on bed rest at the legendary Savoy hotel, writer Cinnamon rushes to her side — and becomes enchanted by the forgotten story of Ada Coleman, the hotel’s first woman bartender. “Lift a cocktail to this debut!” (Jodi Picoult).\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779391923/pro_pbid_6522074.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1779391923/pro_pbid_6522074.jpg",
-      "source_url": "https://www.bookbub.com/books/last-call-at-the-savoy-by-brisa-carleton",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/last-call-at-the-savoy-by-brisa-carleton"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 13,
-      "rank_str": "13",
+      "rank": 14,
+      "rank_str": "14",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -395,8 +425,8 @@
       "sales": ""
     },
     {
-      "rank": 14,
-      "rank_str": "14",
+      "rank": 15,
+      "rank_str": "15",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -425,8 +455,8 @@
       "sales": ""
     },
     {
-      "rank": 15,
-      "rank_str": "15",
+      "rank": 16,
+      "rank_str": "16",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -455,8 +485,8 @@
       "sales": ""
     },
     {
-      "rank": 16,
-      "rank_str": "16",
+      "rank": 17,
+      "rank_str": "17",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -485,8 +515,8 @@
       "sales": ""
     },
     {
-      "rank": 17,
-      "rank_str": "17",
+      "rank": 18,
+      "rank_str": "18",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -496,9 +526,9 @@
       "authors": "Autumn Krause",
       "publisher": "$2.99 (was $10.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon",
+      "summary": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon",
+      "blurb": "A recently released, “beautifully rendered” New York Times bestseller “full of heart and feeling” (Stephanie Garber): In 1942, Japanese American teenagers Ren and Violet are forced into a concentration camp by the US government. But a god walks among them — and if they free him, Ren and Violet will earn a divine favor…\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -515,8 +545,8 @@
       "sales": ""
     },
     {
-      "rank": 18,
-      "rank_str": "18",
+      "rank": 19,
+      "rank_str": "19",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -526,9 +556,9 @@
       "authors": "James A. Michener",
       "publisher": "$2.99 (was $14.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon",
+      "summary": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon",
+      "blurb": "This sweeping New York Times bestseller from a Pulitzer Prize–winning author follows the fates of three Polish families across eight centuries. “Engrossing… A page-turner in the grand Michener tradition” ( The Washington Post ).\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -540,36 +570,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/poland-by-james-a-michener"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 19,
-      "rank_str": "19",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "Liberty Street",
-      "author": "Heather Marshall",
-      "authors": "Heather Marshall",
-      "publisher": "$1.99 (was $11.99)",
-      "category": "BookBub: Historical Fiction",
-      "description": "A “timely and explosive” recent release that “will linger long in the memory” (Kate Quinn): After receiving a shocking letter, journalist Emily goes undercover in a prison to investigate. Three decades later, Rachel searches for the identity of remains found in a small-town cemetery… Inspired by true events!\n\nAvailable on: Amazon",
-      "summary": "A “timely and explosive” recent release that “will linger long in the memory” (Kate Quinn): After receiving a shocking letter, journalist Emily goes undercover in a prison to investigate. Three decades later, Rachel searches for the identity of remains found in a small-town cemetery… Inspired by true events!\n\nAvailable on: Amazon",
-      "blurb": "A “timely and explosive” recent release that “will linger long in the memory” (Kate Quinn): After receiving a shocking letter, journalist Emily goes undercover in a prison to investigate. Three decades later, Rachel searches for the identity of remains found in a small-town cemetery… Inspired by true events!\n\nAvailable on: Amazon",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781808995/pro_pbid_6606552.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1781808995/pro_pbid_6606552.jpg",
-      "source_url": "https://www.bookbub.com/books/liberty-street-by-heather-marshall",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/liberty-street-by-heather-marshall"
         }
       ],
       "sales": ""
@@ -1006,9 +1006,9 @@
       "authors": "Lucinda Riley",
       "publisher": "$1.99 (was $14.99)",
       "category": "BookBub: Historical Fiction",
-      "description": "“Sweeping, engrossing” ( Booklist ): During World War II, British undercover agent Constance becomes entangled with an aristocratic French family — and must figure out who to trust. Decades later, Emilie uncovers her family’s wartime secrets after she inherits her childhood home in the French Riviera…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“Sweeping, engrossing” ( Booklist ): During World War II, British undercover agent Constance becomes entangled with an aristocratic French family — and must figure out who to trust. Decades later, Emilie uncovers her family’s wartime secrets after she inherits her childhood home in the French Riviera…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“Sweeping, engrossing” ( Booklist ): During World War II, British undercover agent Constance becomes entangled with an aristocratic French family — and must figure out who to trust. Decades later, Emilie uncovers her family’s wartime secrets after she inherits her childhood home in the French Riviera…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“Sweeping, engrossing” ( Booklist ): During World War II, British undercover agent Constance becomes entangled with an aristocratic French family — and must figure out who to trust. Decades later, Emilie uncovers her family’s wartime secrets after she inherits her childhood home in the French Riviera…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "summary": "“Sweeping, engrossing” ( Booklist ): During World War II, British undercover agent Constance becomes entangled with an aristocratic French family — and must figure out who to trust. Decades later, Emilie uncovers her family’s wartime secrets after she inherits her childhood home in the French Riviera…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
+      "blurb": "“Sweeping, engrossing” ( Booklist ): During World War II, British undercover agent Constance becomes entangled with an aristocratic French family — and must figure out who to trust. Decades later, Emilie uncovers her family’s wartime secrets after she inherits her childhood home in the French Riviera…\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
