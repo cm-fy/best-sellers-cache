@@ -2,7 +2,7 @@
   "source": "BookBub Deals",
   "slug": "all",
   "category": "BookBub: All Ebook Deals",
-  "updated_at": "2027-01-02T12:55:22.838087+00:00",
+  "updated_at": "2027-01-02T15:55:51.430852+00:00",
   "books": [
     {
       "rank": 1,
@@ -11,25 +11,25 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Invisible List",
-      "author": "Ravi Gupta",
-      "authors": "Ravi Gupta",
-      "publisher": "$2.99 (was $13.99)",
+      "title": "Lolita",
+      "author": "Vladimir Nabokov",
+      "authors": "Vladimir Nabokov",
+      "publisher": "$1.99 (was $12.99)",
       "category": "BookBub: All Ebook Deals",
-      "description": "In 2027, learn how to make time for the activities you love! “Full of inspiration and practical, tactical advice” ( New York Times bestselling author Kim Scott), this recent release presents “a framework for making your next 10 years deliberate and meaningful” (Gabriel Wyner, author of Fluent Forever ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "In 2027, learn how to make time for the activities you love! “Full of inspiration and practical, tactical advice” ( New York Times bestselling author Kim Scott), this recent release presents “a framework for making your next 10 years deliberate and meaningful” (Gabriel Wyner, author of Fluent Forever ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "In 2027, learn how to make time for the activities you love! “Full of inspiration and practical, tactical advice” ( New York Times bestselling author Kim Scott), this recent release presents “a framework for making your next 10 years deliberate and meaningful” (Gabriel Wyner, author of Fluent Forever ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "This “immaculate and disturbing masterpiece” (NPR) with over 338,000 five-star Goodreads ratings explores the repercussions of one man’s shocking obsession. “An authentic work of art… Revealing and indispensable” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "This “immaculate and disturbing masterpiece” (NPR) with over 338,000 five-star Goodreads ratings explores the repercussions of one man’s shocking obsession. “An authentic work of art… Revealing and indispensable” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "This “immaculate and disturbing masterpiece” (NPR) with over 338,000 five-star Goodreads ratings explores the repercussions of one man’s shocking obsession. “An authentic work of art… Revealing and indispensable” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871824/pro_pbid_6976929.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871824/pro_pbid_6976929.jpg",
-      "source_url": "https://www.bookbub.com/books/the-invisible-list-by-ravi-gupta",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871869/pro_pbid_325916.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871869/pro_pbid_325916.jpg",
+      "source_url": "https://www.bookbub.com/books/lolita-by-vladimir-nabokov",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-invisible-list-by-ravi-gupta"
+          "url": "https://www.bookbub.com/books/lolita-by-vladimir-nabokov"
         }
       ],
       "sales": ""
@@ -37,6 +37,36 @@
     {
       "rank": 2,
       "rank_str": "2",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "Ghost Wall",
+      "author": "Sarah Moss",
+      "authors": "Sarah Moss",
+      "publisher": "$1.99 (was $9.99)",
+      "category": "BookBub: All Ebook Deals",
+      "description": "“An instant classic” (Emma Donoghue) with over 6,400 five-star Goodreads ratings: Silvie and her father join an Iron Age reenactment trip in the Northern England wilderness! “ Ghost Wall requires you to put your life on hold while you finish it” (Maggie O’Farrell).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“An instant classic” (Emma Donoghue) with over 6,400 five-star Goodreads ratings: Silvie and her father join an Iron Age reenactment trip in the Northern England wilderness! “ Ghost Wall requires you to put your life on hold while you finish it” (Maggie O’Farrell).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“An instant classic” (Emma Donoghue) with over 6,400 five-star Goodreads ratings: Silvie and her father join an Iron Age reenactment trip in the Northern England wilderness! “ Ghost Wall requires you to put your life on hold while you finish it” (Maggie O’Farrell).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797869025/pro_pbid_4149827.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797869025/pro_pbid_4149827.jpg",
+      "source_url": "https://www.bookbub.com/books/ghost-wall-by-sarah-moss",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/ghost-wall-by-sarah-moss"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 3,
+      "rank_str": "3",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -65,8 +95,8 @@
       "sales": ""
     },
     {
-      "rank": 3,
-      "rank_str": "3",
+      "rank": 4,
+      "rank_str": "4",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -95,8 +125,8 @@
       "sales": ""
     },
     {
-      "rank": 4,
-      "rank_str": "4",
+      "rank": 5,
+      "rank_str": "5",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -125,8 +155,8 @@
       "sales": ""
     },
     {
-      "rank": 5,
-      "rank_str": "5",
+      "rank": 6,
+      "rank_str": "6",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
@@ -150,36 +180,6 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/how-to-change-your-mind-by-michael-pollan"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 6,
-      "rank_str": "6",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
-      "title": "A Wolf Called Romeo",
-      "author": "Nick Jans",
-      "authors": "Nick Jans",
-      "publisher": "$1.99 (was $10.63)",
-      "category": "BookBub: All Ebook Deals",
-      "description": "“One of the best books I’ve read in a great many years” ( New York Times bestselling author Elizabeth Marshall Thomas): When a wild black wolf began living and playing alongside local dogs, an Alaska community was changed forever. “No nature writer can top [Jans] in terms of sheer emotional force” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“One of the best books I’ve read in a great many years” ( New York Times bestselling author Elizabeth Marshall Thomas): When a wild black wolf began living and playing alongside local dogs, an Alaska community was changed forever. “No nature writer can top [Jans] in terms of sheer emotional force” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“One of the best books I’ve read in a great many years” ( New York Times bestselling author Elizabeth Marshall Thomas): When a wild black wolf began living and playing alongside local dogs, an Alaska community was changed forever. “No nature writer can top [Jans] in terms of sheer emotional force” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872395/pro_pbid_374912.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872395/pro_pbid_374912.jpg",
-      "source_url": "https://www.bookbub.com/books/a-wolf-called-romeo-by-nick-jans",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/a-wolf-called-romeo-by-nick-jans"
         }
       ],
       "sales": ""
@@ -311,36 +311,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Lolita",
-      "author": "Vladimir Nabokov",
-      "authors": "Vladimir Nabokov",
-      "publisher": "$1.99 (was $12.99)",
-      "category": "BookBub: All Ebook Deals",
-      "description": "This “immaculate and disturbing masterpiece” (NPR) with over 338,000 five-star Goodreads ratings explores the repercussions of one man’s shocking obsession. “An authentic work of art… Revealing and indispensable” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "This “immaculate and disturbing masterpiece” (NPR) with over 338,000 five-star Goodreads ratings explores the repercussions of one man’s shocking obsession. “An authentic work of art… Revealing and indispensable” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "This “immaculate and disturbing masterpiece” (NPR) with over 338,000 five-star Goodreads ratings explores the repercussions of one man’s shocking obsession. “An authentic work of art… Revealing and indispensable” ( San Francisco Chronicle ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871869/pro_pbid_325916.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871869/pro_pbid_325916.jpg",
-      "source_url": "https://www.bookbub.com/books/lolita-by-vladimir-nabokov",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/lolita-by-vladimir-nabokov"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 12,
-      "rank_str": "12",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "The Library of Lost Dollhouses",
       "author": "Elise Hooper",
       "authors": "Elise Hooper",
@@ -365,31 +335,61 @@
       "sales": ""
     },
     {
+      "rank": 12,
+      "rank_str": "12",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Invisible List",
+      "author": "Ravi Gupta",
+      "authors": "Ravi Gupta",
+      "publisher": "$2.99 (was $13.99)",
+      "category": "BookBub: All Ebook Deals",
+      "description": "In 2027, learn how to make time for the activities you love! “Full of inspiration and practical, tactical advice” ( New York Times bestselling author Kim Scott), this recent release presents “a framework for making your next 10 years deliberate and meaningful” (Gabriel Wyner, author of Fluent Forever ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "In 2027, learn how to make time for the activities you love! “Full of inspiration and practical, tactical advice” ( New York Times bestselling author Kim Scott), this recent release presents “a framework for making your next 10 years deliberate and meaningful” (Gabriel Wyner, author of Fluent Forever ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "In 2027, learn how to make time for the activities you love! “Full of inspiration and practical, tactical advice” ( New York Times bestselling author Kim Scott), this recent release presents “a framework for making your next 10 years deliberate and meaningful” (Gabriel Wyner, author of Fluent Forever ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871824/pro_pbid_6976929.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797871824/pro_pbid_6976929.jpg",
+      "source_url": "https://www.bookbub.com/books/the-invisible-list-by-ravi-gupta",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-invisible-list-by-ravi-gupta"
+        }
+      ],
+      "sales": ""
+    },
+    {
       "rank": 13,
       "rank_str": "13",
       "rankLastWeek": 0,
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "Ghost Wall",
-      "author": "Sarah Moss",
-      "authors": "Sarah Moss",
-      "publisher": "$1.99 (was $9.99)",
+      "title": "A Wolf Called Romeo",
+      "author": "Nick Jans",
+      "authors": "Nick Jans",
+      "publisher": "$1.99 (was $10.63)",
       "category": "BookBub: All Ebook Deals",
-      "description": "“An instant classic” (Emma Donoghue) with over 6,400 five-star Goodreads ratings: Silvie and her father join an Iron Age reenactment trip in the Northern England wilderness! “ Ghost Wall requires you to put your life on hold while you finish it” (Maggie O’Farrell).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "“An instant classic” (Emma Donoghue) with over 6,400 five-star Goodreads ratings: Silvie and her father join an Iron Age reenactment trip in the Northern England wilderness! “ Ghost Wall requires you to put your life on hold while you finish it” (Maggie O’Farrell).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "“An instant classic” (Emma Donoghue) with over 6,400 five-star Goodreads ratings: Silvie and her father join an Iron Age reenactment trip in the Northern England wilderness! “ Ghost Wall requires you to put your life on hold while you finish it” (Maggie O’Farrell).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "description": "“One of the best books I’ve read in a great many years” ( New York Times bestselling author Elizabeth Marshall Thomas): When a wild black wolf began living and playing alongside local dogs, an Alaska community was changed forever. “No nature writer can top [Jans] in terms of sheer emotional force” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "“One of the best books I’ve read in a great many years” ( New York Times bestselling author Elizabeth Marshall Thomas): When a wild black wolf began living and playing alongside local dogs, an Alaska community was changed forever. “No nature writer can top [Jans] in terms of sheer emotional force” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "“One of the best books I’ve read in a great many years” ( New York Times bestselling author Elizabeth Marshall Thomas): When a wild black wolf began living and playing alongside local dogs, an Alaska community was changed forever. “No nature writer can top [Jans] in terms of sheer emotional force” ( The New York Times ).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
       "isbn": "",
       "isbn13": "",
       "pages": "",
       "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797869025/pro_pbid_4149827.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797869025/pro_pbid_4149827.jpg",
-      "source_url": "https://www.bookbub.com/books/ghost-wall-by-sarah-moss",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872395/pro_pbid_374912.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797872395/pro_pbid_374912.jpg",
+      "source_url": "https://www.bookbub.com/books/a-wolf-called-romeo-by-nick-jans",
       "buyLinks": [
         {
           "name": "BookBub",
-          "url": "https://www.bookbub.com/books/ghost-wall-by-sarah-moss"
+          "url": "https://www.bookbub.com/books/a-wolf-called-romeo-by-nick-jans"
         }
       ],
       "sales": ""
@@ -641,36 +641,6 @@
       "previous_rank": "",
       "weeksOnList": 0,
       "weeks_on_list": "",
-      "title": "The Decline of Magic",
-      "author": "Michael Hunter",
-      "authors": "Michael Hunter",
-      "publisher": "$1.99 (was $17.99)",
-      "category": "BookBub: All Ebook Deals",
-      "description": "A Financial Times Best Book of 2020: This “provocative and enjoyably readable” volume ( History Today ) challenges the conventional wisdom that scientific thought replaced superstition in Enlightenment-era England. “Learned, lucid, acute, and balanced… Deserves to become another classic” (Peter Burke).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "summary": "A Financial Times Best Book of 2020: This “provocative and enjoyably readable” volume ( History Today ) challenges the conventional wisdom that scientific thought replaced superstition in Enlightenment-era England. “Learned, lucid, acute, and balanced… Deserves to become another classic” (Peter Burke).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "blurb": "A Financial Times Best Book of 2020: This “provocative and enjoyably readable” volume ( History Today ) challenges the conventional wisdom that scientific thought replaced superstition in Enlightenment-era England. “Learned, lucid, acute, and balanced… Deserves to become another classic” (Peter Burke).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
-      "isbn": "",
-      "isbn13": "",
-      "pages": "",
-      "num_pages": "",
-      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519745/pro_pbid_4523716.jpg",
-      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519745/pro_pbid_4523716.jpg",
-      "source_url": "https://www.bookbub.com/books/the-decline-of-magic-by-michael-hunter",
-      "buyLinks": [
-        {
-          "name": "BookBub",
-          "url": "https://www.bookbub.com/books/the-decline-of-magic-by-michael-hunter"
-        }
-      ],
-      "sales": ""
-    },
-    {
-      "rank": 23,
-      "rank_str": "23",
-      "rankLastWeek": 0,
-      "previous_rank": "",
-      "weeksOnList": 0,
-      "weeks_on_list": "",
       "title": "Factory Town",
       "author": "Jon Bassoff",
       "authors": "Jon Bassoff",
@@ -690,6 +660,36 @@
         {
           "name": "BookBub",
           "url": "https://www.bookbub.com/books/factory-town-by-jon-bassoff-2026-07-27"
+        }
+      ],
+      "sales": ""
+    },
+    {
+      "rank": 23,
+      "rank_str": "23",
+      "rankLastWeek": 0,
+      "previous_rank": "",
+      "weeksOnList": 0,
+      "weeks_on_list": "",
+      "title": "The Decline of Magic",
+      "author": "Michael Hunter",
+      "authors": "Michael Hunter",
+      "publisher": "$1.99 (was $17.99)",
+      "category": "BookBub: All Ebook Deals",
+      "description": "A Financial Times Best Book of 2020: This “provocative and enjoyably readable” volume ( History Today ) challenges the conventional wisdom that scientific thought replaced superstition in Enlightenment-era England. “Learned, lucid, acute, and balanced… Deserves to become another classic” (Peter Burke).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "summary": "A Financial Times Best Book of 2020: This “provocative and enjoyably readable” volume ( History Today ) challenges the conventional wisdom that scientific thought replaced superstition in Enlightenment-era England. “Learned, lucid, acute, and balanced… Deserves to become another classic” (Peter Burke).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "blurb": "A Financial Times Best Book of 2020: This “provocative and enjoyably readable” volume ( History Today ) challenges the conventional wisdom that scientific thought replaced superstition in Enlightenment-era England. “Learned, lucid, acute, and balanced… Deserves to become another classic” (Peter Burke).\n\nAvailable on: Amazon, Barnes & Noble, Apple Books, Google, Kobo",
+      "isbn": "",
+      "isbn13": "",
+      "pages": "",
+      "num_pages": "",
+      "cover_url": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519745/pro_pbid_4523716.jpg",
+      "coverImageUrl": "https://res.cloudinary.com/bookbub/image/upload/t_ci_new_browse_cover,f_auto,q_auto/v1797519745/pro_pbid_4523716.jpg",
+      "source_url": "https://www.bookbub.com/books/the-decline-of-magic-by-michael-hunter",
+      "buyLinks": [
+        {
+          "name": "BookBub",
+          "url": "https://www.bookbub.com/books/the-decline-of-magic-by-michael-hunter"
         }
       ],
       "sales": ""
@@ -1006,9 +1006,9 @@
       "authors": "John A. Heldt",
       "publisher": "Free! (was $3.99)",
       "category": "BookBub: All Ebook Deals",
-      "description": "After returning to his late mother’s home, Nick Robinson discovers an infamous ancestor’s secret diary. Its entries reveal the existence of a nearby time spring — and when he travels to the past with his roommate, they find themselves trapped in 1943 during World War II…\n\nAvailable on: Amazon",
-      "summary": "After returning to his late mother’s home, Nick Robinson discovers an infamous ancestor’s secret diary. Its entries reveal the existence of a nearby time spring — and when he travels to the past with his roommate, they find themselves trapped in 1943 during World War II…\n\nAvailable on: Amazon",
-      "blurb": "After returning to his late mother’s home, Nick Robinson discovers an infamous ancestor’s secret diary. Its entries reveal the existence of a nearby time spring — and when he travels to the past with his roommate, they find themselves trapped in 1943 during World War II…\n\nAvailable on: Amazon",
+      "description": "After returning to his late mother’s home, Nick Robinson discovers an infamous ancestor’s secret diary. Its entries reveal the existence of a nearby time spring — and when he travels to the past with his roommate, they find themselves trapped in 1943 and facing the turbulence of World War II…\n\nAvailable on: Amazon",
+      "summary": "After returning to his late mother’s home, Nick Robinson discovers an infamous ancestor’s secret diary. Its entries reveal the existence of a nearby time spring — and when he travels to the past with his roommate, they find themselves trapped in 1943 and facing the turbulence of World War II…\n\nAvailable on: Amazon",
+      "blurb": "After returning to his late mother’s home, Nick Robinson discovers an infamous ancestor’s secret diary. Its entries reveal the existence of a nearby time spring — and when he travels to the past with his roommate, they find themselves trapped in 1943 and facing the turbulence of World War II…\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",
@@ -1066,9 +1066,9 @@
       "authors": "Jane Merritt",
       "publisher": "Free! (was $3.99)",
       "category": "BookBub: All Ebook Deals",
-      "description": "In the Scottish Highlands to catalogue the genealogical archives of the reclusive Sinclair family, Isla MacBride stumbles across her own surname in the records. As winter descends, the walls close in, and she suspects the enigmatic Caileen Sinclair may not be her ally — since he should have died 200 years ago…\n\nAvailable on: Amazon",
-      "summary": "In the Scottish Highlands to catalogue the genealogical archives of the reclusive Sinclair family, Isla MacBride stumbles across her own surname in the records. As winter descends, the walls close in, and she suspects the enigmatic Caileen Sinclair may not be her ally — since he should have died 200 years ago…\n\nAvailable on: Amazon",
-      "blurb": "In the Scottish Highlands to catalogue the genealogical archives of the reclusive Sinclair family, Isla MacBride stumbles across her own surname in the records. As winter descends, the walls close in, and she suspects the enigmatic Caileen Sinclair may not be her ally — since he should have died 200 years ago…\n\nAvailable on: Amazon",
+      "description": "In the Scottish Highlands to catalogue the genealogical archives of the reclusive Sinclair family, Isla MacBride stumbles across her own surname in the records. As winter descends, the walls close in, and she suspects enigmatic Caileen Sinclair may not be her ally — since he should have died 200 years ago…\n\nAvailable on: Amazon",
+      "summary": "In the Scottish Highlands to catalogue the genealogical archives of the reclusive Sinclair family, Isla MacBride stumbles across her own surname in the records. As winter descends, the walls close in, and she suspects enigmatic Caileen Sinclair may not be her ally — since he should have died 200 years ago…\n\nAvailable on: Amazon",
+      "blurb": "In the Scottish Highlands to catalogue the genealogical archives of the reclusive Sinclair family, Isla MacBride stumbles across her own surname in the records. As winter descends, the walls close in, and she suspects enigmatic Caileen Sinclair may not be her ally — since he should have died 200 years ago…\n\nAvailable on: Amazon",
       "isbn": "",
       "isbn13": "",
       "pages": "",

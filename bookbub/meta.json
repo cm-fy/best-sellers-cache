@@ -1,20 +1,20 @@
 {
   "source": "BookBub Deals",
-  "updated_at": "2027-01-02T12:55:34.533303+00:00",
+  "updated_at": "2027-01-02T15:56:05.616152+00:00",
   "categories": {
     "all": 42,
     "free": 42,
     "bestsellers": 42,
     "fiction": 42,
     "crime": 42,
-    "thrillers": 42,
+    "thrillers": 0,
     "scifi": 42,
-    "fantasy": 42,
+    "fantasy": 0,
     "romance": 42,
     "historical": 42,
     "biographies": 29,
     "history": 42,
-    "nonfiction": 37,
+    "nonfiction": 36,
     "ya": 42
   },
   "total_books": 28
